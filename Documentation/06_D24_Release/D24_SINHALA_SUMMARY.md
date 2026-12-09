@@ -17,14 +17,16 @@
 | D24 built-player checks | **41 / 41** |
 | Startup සහ මෙනු පරීක්ෂණ | **14 / 14** |
 | D23 පසුගාමී පරීක්ෂණ | **110 / 110** |
-| D24 release ගොනු checksums | **942 / 942** |
+| D24 release ගොනු checksums (බෙදාහැරීම) | **436 / 436** |
+| D24 build-tree checksums | **942 / 942** |
+| D23 මූලික checksums | **316 / 316** |
 | D24 සාක්ෂි ගොනු | **63 / 63** |
 | කාර්ය සාධනය (2304×1440) | 32.5 fps, p95 38.63 ms, රාමු 859 |
 
 ## ලේඛන
 
-- **වාර්තාව:** `LAST_SIGNAL_D24_COMPLETE_PROJECT_REPORT.docx` — පිටු 110, වචන 36,325,රූප 39, වගු 64, සජීවී TOC. සම්පූර්ණ කතාව, චරිත 14, M1–M30 උප ඡේද, ප්‍රදේශ 10 සහ සලකුණු 15, සාක්ෂි ඡායාරූප සහිතව.
-- **ඉදිරිපත් කිරීම:** `LAST_SIGNAL_D24_COMPLETE_PROJECT_PRESENTATION.pptx` — ස්ලයිඩ 33, අඳුරු සිනමා ශෛලිය, සැබෑ රූප.
+- **වාර්තාව:** `Project Reports/LAST_SIGNAL_COMPLETE_PROJECT_REPORT.docx` — පිටු 111, වචන 36,225,රූප 39, වගු 64, සජීවී TOC. සම්පූර්ණ කතාව, චරිත 14, M1–M30 උප ඡේද, ප්‍රදේශ 10 සහ සලකුණු 15, සාක්ෂි ඡායාරූප සහිතව.
+- **ඉදිරිපත් කිරීම:** `Project Reports/LAST_SIGNAL_COMPLETE_PROJECT_PRESENTATION.pptx` — ස්ලයිඩ 33, අඳුරු සිනමා ශෛලිය, සැබෑ රූප.
 - **සාක්ෂි දර්ශක:** `D24_REPORT_EVIDENCE_INDEX.md`, `D24_PRESENTATION_MEDIA_INDEX.md`.
 - **ලේඛන QA:** `D24_DOCUMENT_QA_REPORT.md` — සොයාගත් දෝෂ 13ක් සහ ඒවා නිවැරදි කළ ආකාරය.
 
@@ -34,14 +36,12 @@
 - C01-A cockpit prelude සහ C03–C10/C16–C18 සිනමාටික් නොමැත.
 - GOV-09 Military Radio ගෙවන ලද asset එක ලබා දී නැත.
 - Windows සහ Apple Silicon ධාවනය මෙම Intel Mac මත පරීක්ෂා කළ නොහැක; build සහ ගොනු අඛණ්ඩතාව පමණක් තහවුරු කර ඇත.
-- Spotlight එකේ දැන් ක්‍රීඩා කළ හැකි LAST SIGNAL app එකක් පමණි. පැරණි builds `Archive.noindex/` තුළ ආරක්ෂිතව ඇත. කිසිදු project/source/sාක්ෂි ගොනුවක් මකා නැත.
+- Spotlight එකේ දැන් ක්‍රීඩා කළ හැකි LAST SIGNAL app එකක් පමණි: `Builds/macOS/Intel/LAST SIGNAL.app`. පැරණි builds `Builds/Archive.noindex/` තුළ ආරක්ෂිතව ඇත; කිසිදු project/source/සාක්ෂි ගොනුවක් මකා නැත.
 
 ## GitHub
 
-`gh` සහ `git-lfs` මෙම යන්ත්‍රයේ ස්ථාපිත නොමැත. Git identity හෝ token/SSH සත්‍යාපනයක් නොමැති බැවින් private `LAST-SIGNAL` repository එකට push කළ නොහැක. අවශ්‍ය පියවර:
+Private repository එක: `https://github.com/Ridma-kithara/LAST-SIGNAL` — owner `Ridma-kithara`, branch `main`. Source, Blender සහ Unity project, audit ලේඛන සහ tests Git LFS සමඟ push කර ඇත.
 
-1. `gh auth login` මගින් ගිණුම සම්බන්ධ කරන්න (හෝ SSH key එකක් එකතු කරන්න).
-2. `brew install git-lfs` කර `git lfs install` කරන්න.
-3. `D24_GITHUB_PUSH_INSTRUCTIONS.md` හි ඇති repo සෑදීම, LFS track කිරීම, push කිරීම සහ Wiki පිටු සෑදීමේ පියවර අනුගමනය කරන්න.
+Wiki පිටු 57ක් (`Documentation/06_D24_Release/wiki/`) සූදානම්. Free plan private repository සඳහා GitHub wiki ලබා නොදෙන බැවින් (`has_wiki=false`) ඒවා publish කළ නොහැක; owner කළ යුතු පියවර `wiki/WIKI_PUBLISHING.md` හි ඇත.
 
 **අවසන් වචනය:** D24 යනු සම්පූර්ණයෙන් ක්‍රීඩා කළ හැකි, සත්‍යාපිත, සත්‍යවශයෙන් ලේඛනගත කළ release candidate එකකි. ඉහත නොමැති කරුණු සම්පූර්ණ කළ විට පමණක් එය වාණිජ නිකුතුවක් ලෙස හැඳින්විය හැක.

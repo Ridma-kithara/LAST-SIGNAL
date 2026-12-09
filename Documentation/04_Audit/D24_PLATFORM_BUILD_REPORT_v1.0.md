@@ -11,9 +11,9 @@
 
 | Target | Output | Arch | Scripting | Errors | Warnings | Size (bytes) | Runtime tested |
 |---|---|---|---|---:|---:|---:|---|
-| macOS Intel | `D24/macOS/Intel/LAST SIGNAL.app` | x86_64 | Mono2x | 0 | 1* | 797,233,962 | **Yes** |
-| Windows x64 | `D24/Windows/x64/LAST SIGNAL.exe` | x86-64 | Mono | 0 | 0 | 817,677,365 | **No** (no Windows host) |
-| macOS Apple Silicon | `D24/macOS/AppleSilicon.noindex/LAST SIGNAL.app` | arm64 | IL2CPP | 0 | 0 | 797,848,414* | **No** (no ARM host) |
+| macOS Intel | `Builds/macOS/Intel/LAST SIGNAL.app` | x86_64 | Mono2x | 0 | 1* | 797,233,962 | **Yes** |
+| Windows x64 | `Builds/Windows/x64/LAST SIGNAL.exe` | x86-64 | Mono | 0 | 0 | 817,677,365 | **No** (no Windows host) |
+| macOS Apple Silicon | `Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app` | arm64 | IL2CPP | 0 | 0 | 797,848,414* | **No** (no ARM host) |
 
 \* Apple Silicon bundle size excludes the adjacent 925 MB
 `_BackUpThisFolder_ButDontShipItWithYourGame` symbols folder; the whole
@@ -33,20 +33,23 @@ Architecture check (`file`):
 
 | Artifact | SHA-256 |
 |---|---|
-| `Windows/x64/LAST SIGNAL.exe` | `fb0c712f30d435af802571a154a93b24f6f7e4a4c1b422c9f6540a62ebb15d6e` |
-| `Windows/x64/UnityPlayer.dll` | `38db99e19730fad74e8cc21758c87ffe7387b7774ebd9a14405c62ae481f2550` |
-| `Packages/LAST_SIGNAL_D24_Windows_x64.zip` | `566de7e3c113668570edf8a675795101d7530b8ba39df70801a8cce23ca84bc0` |
-| `macOS/Intel/.../Contents/MacOS/LAST SIGNAL` | `c29c42319f72646f2e3e782e9cc81850178ca132ac918d42b656eaf00a9d2cd1` |
-| `macOS/AppleSilicon.noindex/.../LAST SIGNAL` | `72de386e202b49b8a243d8d24a53c9100c90c9c7c3161773b064f4641b65479d` |
+| `Builds/Windows/x64/LAST SIGNAL.exe` | `fb0c712f30d435af802571a154a93b24f6f7e4a4c1b422c9f6540a62ebb15d6e` |
+| `Builds/Windows/x64/UnityPlayer.dll` | `38db99e19730fad74e8cc21758c87ffe7387b7774ebd9a14405c62ae481f2550` |
+| `Builds/Release/LAST_SIGNAL_D24_Windows_x64.zip` | `566de7e3c113668570edf8a675795101d7530b8ba39df70801a8cce23ca84bc0` |
+| `Builds/macOS/Intel/.../Contents/MacOS/LAST SIGNAL` | `c29c42319f72646f2e3e782e9cc81850178ca132ac918d42b656eaf00a9d2cd1` |
+| `Builds/macOS/AppleSilicon.noindex/.../LAST SIGNAL` | `72de386e202b49b8a243d8d24a53c9100c90c9c7c3161773b064f4641b65479d` |
 
-The complete per-file manifest is `D24/Checksums/D24_RELEASE_SHA256.txt`
-(942 entries, `shasum -c` 942/942 OK).
+The complete per-file manifest is `Builds/Release/D24_RELEASE_SHA256.txt`
+(436 entries over the consolidated distribution, `shasum -c` 436/436 OK). The build-time
+manifest `Builds/Release/D24_BUILD_TREE_SHA256_942.txt` preserves the original 942-entry
+record and still verifies 942/942. Every hash above is identical before and after the
+consolidation move.
 
 ## C. Windows packaging
 
 | Item | Value |
 |---|---|
-| ZIP | `D24/Packages/LAST_SIGNAL_D24_Windows_x64.zip` |
+| ZIP | `Builds/Release/LAST_SIGNAL_D24_Windows_x64.zip` |
 | ZIP size | 444,135,126 bytes (424 MiB) |
 | Top-level folder | `LAST SIGNAL/` |
 | Required contents | `LAST SIGNAL.exe`, `UnityPlayer.dll`, `LAST SIGNAL_Data/` (incl. `globalgamemanagers`) |

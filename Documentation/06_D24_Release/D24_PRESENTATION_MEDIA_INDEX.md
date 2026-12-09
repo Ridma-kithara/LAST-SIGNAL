@@ -3,7 +3,7 @@
 **Document:** `LAST_SIGNAL_D24_COMPLETE_PROJECT_PRESENTATION.pptx`  
 **Version:** D24 Release Candidate, 8 December 2026  
 **Slides:** 33 (16:9, 13.333 × 7.5 in)  
-**Media folder:** `D24/Documentation/media/` (77 files, 83 MB)
+**Media folder:** `Documentation/06_D24_Release/media/` (77 files, 83 MB)
 
 Every image in the deck is either a built-player capture, a Blender render, or an
 owner-supplied ident frame. No image is a photoreal mock-up and none is described as

@@ -8,7 +8,7 @@ one directory; nothing here is a second copy of the game project.
 
 | File | What it is |
 |---|---|
-| `LAST_SIGNAL_COMPLETE_PROJECT_REPORT.docx` | 110-page editable Word report (39 figures, 64 tables, live table of contents) |
+| `LAST_SIGNAL_COMPLETE_PROJECT_REPORT.docx` | 111-page editable Word report (39 figures, 64 tables, live table of contents) |
 | `LAST_SIGNAL_COMPLETE_PROJECT_REPORT.pdf` | PDF export of the same report, produced from the final `.docx` |
 | `LAST_SIGNAL_COMPLETE_PROJECT_PRESENTATION.pptx` | 33-slide editable deck (16:9, dark cinematic) |
 

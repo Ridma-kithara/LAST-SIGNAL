@@ -420,7 +420,7 @@ kpis = [
     ("3", "platform builds", 0.7, 4.0),
     ("51", "original WAV cues", 3.2, 4.0),
     ("41/41", "D24 built-player checks", 5.7, 4.0),
-    ("942", "release files checksummed", 8.2, 4.0),
+    ("436", "release files checksummed", 8.2, 4.0),
     ("~39", "fps, Low 720p, test host", 10.7, 4.0),
 ]
 for value, label, x, y in kpis:
@@ -889,7 +889,7 @@ for i, (name, arch, result, status) in enumerate(builds):
     add_text(s, arch, x + 0.25, 2.62, 3.4, 0.35, size=9, color=TEAL, font=FONT)
     add_text(s, result, x + 0.25, 3.1, 3.4, 0.7, size=9, color=MUTED, font=SERIF)
     add_text(s, status, x + 0.25, 4.55, 3.4, 0.3, size=8.5, color=CRIMSON if i > 0 else BONE, font=FONT, bold=True, caps=True, spacing=1.2)
-add_text(s, "Windows ZIP 417 MB · 0 __MACOSX entries · 942/942 release checksums · unsigned builds",
+add_text(s, "Windows ZIP 417 MB · 0 __MACOSX entries · 436/436 release checksums · unsigned builds",
          0.62, 5.75, 11.9, 0.35, size=9, color=BONE, font=FONT)
 add_text(s, "Windows and Apple Silicon runtime remains unverified on this Intel host. Owner testing is mandatory before platform-complete.",
          0.62, 6.2, 11.9, 0.4, size=9, color=CRIMSON, font=FONT, bold=True)
@@ -900,7 +900,7 @@ s = prs.slides.add_slide(prs.slide_layouts[6])
 set_bg(s)
 slide_title(s, "verification", "Proof, not adjectives.")
 numbers = [("41/41", "D24 built-player checks"), ("14/14", "startup and menu checks"),
-           ("110/110", "D23 regression checks"), ("942/942", "D24 release files"),
+           ("110/110", "D23 regression checks"), ("436/436", "D24 release files, 942/942 build tree"),
            ("316/316", "D23 preserved files"), ("63/63", "D24 evidence files")]
 for i, (v, l) in enumerate(numbers):
     col = i % 3

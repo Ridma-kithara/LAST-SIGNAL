@@ -11,7 +11,7 @@
 Microsoft Word 16 and Microsoft PowerPoint 16 on the build host, saved, exported to PDF,
 and inspected page by page as raster images. The Word table of contents is a live field
 and was updated twice: once on open and once after a forced repagination. Slide imagery
-was compared against the source files in `D24/Documentation/media/` and the audit
+was compared against the source files in `Documentation/06_D24_Release/media/` and the audit
 evidence tree.
 
 ## Result summary
@@ -19,8 +19,8 @@ evidence tree.
 | Check | Report | Presentation |
 |---|---|---|
 | Opens without repair prompt | Yes | Yes |
-| Page / slide count | 110 pages | 33 slides |
-| Word count | 36,325 | — |
+| Page / slide count | 111 pages | 33 slides |
+| Word count | 36,225 | — |
 | Numbered figures | 39 | — |
 | Tables | 64 | — |
 | Table of contents | Live field, page numbers resolved | — |
@@ -45,7 +45,7 @@ evidence tree.
 | DOC-10 | Medium | Rowan's portrait was under a 92% black scrim and read as a silhouette. | Scrim reduced; the model is now visible. |
 | DOC-11 | Low | Cinematics caption described an establishing frame as a "Maren frame". | Caption corrected to "C01 opening frame". |
 | DOC-12 | Low | Report source captions derived wrong filenames for titled characters (`CHR_Vanya_…`, `CHR_Dr.…`). | Explicit character-to-source map added. |
-| DOC-13 | Low | Performance table left a single orphan row on its own page. | Table consolidated; report paginates to 110 pages with no orphan table. |
+| DOC-13 | Low | Performance table left a single orphan row on its own page. | Table consolidated; report paginates to 111 pages with no orphan table. |
 
 ## Known limitations
 

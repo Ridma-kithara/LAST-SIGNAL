@@ -69,8 +69,8 @@ The frame time is unchanged from 320×180 to 2304×1440 and barely moves when wi
 
 | Target | Artifact | Status |
 |---|---|---|
-| macOS Intel | `D24/macOS/Intel/LAST SIGNAL.app` (x86_64) | Built and runtime-tested on this host |
-| Windows x64 | `D24/Windows/x64/LAST SIGNAL.exe` + `LAST SIGNAL_Data/` | Built; **not executed** (no Windows host) |
+| macOS Intel | `Builds/macOS/Intel/LAST SIGNAL.app` (x86_64) | Built and runtime-tested on this host |
+| Windows x64 | `Builds/Windows/x64/LAST SIGNAL.exe` + `LAST SIGNAL_Data/` | Built; **not executed** (no Windows host) |
 | Windows ZIP | `Builds/Release/LAST_SIGNAL_D24_Windows_x64.zip` | Packaged; `__MACOSX` metadata excluded; extract-tested |
 | macOS Apple Silicon | `Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app` (arm64, IL2CPP) | Built; **not executed** (no Apple Silicon host) |
 

@@ -68,6 +68,15 @@ gaps.
 | `Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt` | 316 | **316 / 316 OK** | Preserved baseline; D23 bundle symlinked from `Archive.noindex/` |
 | `Evidence/D24/D24_EVIDENCE_MANIFEST.sha256` | 63 | **63 / 63 OK** | All D24 evidence JSON/PNG, including the cast stage and menu shots |
 
+**Re-capture note (9 December 2026).** The three verification suites were re-run from
+the consolidated `Builds/macOS/Intel/` location (41/41, 14/14 and 110/110, all exit 0).
+Sixteen capture files are non-deterministic renders — the three ident frames plus the
+menu stage, eight cast-stage frames, the wildlife and Field Cutter shots — and were
+rewritten by that run. `D24_EVIDENCE_MANIFEST.sha256` was regenerated over the current
+files and verifies **63 / 63 OK**. The document media in
+`Documentation/06_D24_Release/media/` still holds the 8 December frames; both sets are
+captures of the same build. No hand-editing was performed on any capture.
+
 Key artifact hashes:
 
 | Artifact | SHA-256 |

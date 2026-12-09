@@ -455,7 +455,7 @@ add_table(
         ["Primary 3D tool", "Blender 4.5.17 LTS"],
         ["Canon source", "LAST SIGNAL Complete Story Bible v1.5 (approved)"],
         ["Classification", "Confidential — owner review"],
-        ["Distribution", "D24/Documentation and the private project repository"],
+        ["Distribution", "Project Reports/ and the private project repository"],
     ],
     widths=[5.2, 11.4], font_size=9)
 
@@ -544,7 +544,7 @@ add_table(
         ["Cast", "14 canonical characters resolve; 13 imported prefabs with rig/LODs/shape keys", "14-character stage capture; cloth-deformation frames"],
         ["Wildlife", "51 animals: 12 goats, 15 gulls, 21 rats, 3 reef eels", "Built-player wildlife checks"],
         ["Endings", "C11 Clear Sky, C12 Black Box, C13 Open Channel, C14 Standing Watch", "Resolver preserved; ending clips present"],
-        ["Builds", "Windows x64, macOS Intel, Apple Silicon (IL2CPP)", "Three build records; 942-entry manifest"],
+        ["Builds", "Windows x64, macOS Intel, Apple Silicon (IL2CPP)", "Three build records; 436-file distribution manifest + 942-entry build-tree record"],
         ["Verification", "41/41 D24, 14/14 startup, 110/110 D23 regression", "Built-player logs"],
     ],
     widths=[2.8, 9.4, 4.8], font_size=8.5)
@@ -1390,12 +1390,13 @@ h2("Paths")
 add_table(
     ["Deliverable", "Path"],
     [
-        ["Windows standalone", "LAST_SIGNAL_BUILDS/D24/Windows/x64/LAST SIGNAL.exe"],
-        ["Windows ZIP", "LAST_SIGNAL_BUILDS/D24/Packages/LAST_SIGNAL_D24_Windows_x64.zip"],
-        ["macOS Intel", "LAST_SIGNAL_BUILDS/D24/macOS/Intel/LAST SIGNAL.app"],
-        ["macOS Apple Silicon", "LAST_SIGNAL_BUILDS/D24/macOS/AppleSilicon.noindex/LAST SIGNAL.app"],
-        ["Release checksums", "LAST_SIGNAL_BUILDS/D24/Checksums/D24_RELEASE_SHA256.txt"],
-        ["Archive manifest", "LAST_SIGNAL_BUILDS/Archive.noindex/ARCHIVE_MANIFEST.txt"],
+        ["Windows standalone", "LAST_SIGNAL/Builds/Windows/x64/LAST SIGNAL.exe"],
+        ["Windows ZIP", "LAST_SIGNAL/Builds/Release/LAST_SIGNAL_D24_Windows_x64.zip"],
+        ["macOS Intel", "LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app"],
+        ["macOS Apple Silicon", "LAST_SIGNAL/Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app"],
+        ["Release checksums", "LAST_SIGNAL/Builds/Release/D24_RELEASE_SHA256.txt (436 files)"],
+        ["Build-tree checksums", "LAST_SIGNAL/Builds/Release/D24_BUILD_TREE_SHA256_942.txt"],
+        ["Archive manifest", "LAST_SIGNAL/Builds/Archive.noindex/ARCHIVE_MANIFEST.txt"],
     ],
     widths=[4.8, 11.8], font_size=8.2)
 h2("Spotlight and distribution")
@@ -1440,8 +1441,9 @@ h2("Checksums")
 add_table(
     ["Manifest", "Entries", "Verified"],
     [
-        ["D24/Checksums/D24_RELEASE_SHA256.txt", "942", "942 / 942 OK"],
-        ["Checksums/D23_RELEASE_SHA256.txt", "316", "316 / 316 OK"],
+        ["Builds/Release/D24_RELEASE_SHA256.txt", "436", "436 / 436 OK"],
+        ["Builds/Release/D24_BUILD_TREE_SHA256_942.txt", "942", "942 / 942 OK"],
+        ["Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt", "316", "316 / 316 OK"],
         ["Evidence/D24/D24_EVIDENCE_MANIFEST.sha256", "63", "63 / 63 OK"],
     ],
     widths=[9.6, 3.0, 4.0], font_size=8.8)
@@ -1544,9 +1546,10 @@ ev_rows = [
 ]
 add_table(["Evidence file", "Type", "Supports"], ev_rows,
           widths=[8.4, 4.2, 4.0], font_size=7.6)
-add_para("The D24 evidence manifest (63 files) and the release manifest (942 files) "
-         "are the authoritative checksum records. This index is a reading aid, not a "
-         "replacement for them.", size=8.8, italic=True, color=MUTED)
+add_para("The D24 evidence manifest (63 files), the distribution manifest (436 files) "
+         "and the unchanged 942-entry build-tree record are the authoritative checksum "
+         "records. This index is a reading aid, not a replacement for them.",
+         size=8.8, italic=True, color=MUTED)
 
 # ---------------------------------------------------------------- end
 endp = doc.add_paragraph()

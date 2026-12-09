@@ -11,7 +11,7 @@ optional steps to finish distribution.
 
 ### A.1 Windows x64 runtime test
 
-1. Copy `D24/Packages/LAST_SIGNAL_D24_Windows_x64.zip` (423,093,057 bytes, SHA-256
+1. Copy `Builds/Release/LAST_SIGNAL_D24_Windows_x64.zip` (423,093,057 bytes, SHA-256
    `566de7e3...a84bc0`) to a Windows 10/11 x64 PC.
 2. Extract and run `LAST SIGNAL.exe`; approve SmartScreen if prompted.
 3. Verify: three idents in order → animated menu → New Game → C01 → M1; Continue;
@@ -25,7 +25,7 @@ optional steps to finish distribution.
 
 ### A.2 Apple Silicon runtime test
 
-1. Copy `D24/macOS/AppleSilicon.noindex/LAST SIGNAL.app` to an Apple Silicon Mac.
+1. Copy `Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app` to an Apple Silicon Mac.
 2. Right-click → Open the first time (unsigned build).
 3. Verify startup, menu, New Game, M1 and one wildlife sighting; check audio.
 4. Record macOS version, chip, resolution and frame rate.
@@ -49,21 +49,21 @@ optional steps to finish distribution.
 
 ## C. Release/distribution
 
-1. Keep `D24/macOS/Intel/LAST SIGNAL.app` as the single Spotlight app. The Apple
+1. Keep `Builds/macOS/Intel/LAST SIGNAL.app` as the single Spotlight app. The Apple
    Silicon bundle stays under `.noindex`.
-2. Keep `Archive.noindex/` intact (obsolete bundles + `ARCHIVE_MANIFEST.txt`); do not
+2. Keep `Builds/Archive.noindex/` intact (obsolete bundles + `ARCHIVE_MANIFEST.txt`); do not
    delete it while D23 evidence is still required.
 3. If Spotlight shows stale entries on another Mac, run `sudo mdutil -E /` once.
-4. Distribute the Windows ZIP and the macOS apps from the D24 folder; no
+4. Distribute the Windows ZIP and the macOS apps from `Builds/`; no
    `/Applications` install was performed.
 5. Verify checksums before distribution:
-   - `D24/Checksums/D24_RELEASE_SHA256.txt` — 942 entries.
-   - `Checksums/D23_RELEASE_SHA256.txt` — 316 entries (D23 preserved).
+   - `Builds/Release/D24_RELEASE_SHA256.txt` — 436 entries (distribution), plus `D24_BUILD_TREE_SHA256_942.txt` — 942 entries (build tree).
+   - `Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt` — 316 entries (D23 preserved).
 
 ## D. Documentation approvals
 
 - Review the D24 audit set in `Documentation/04_Audit/D24_*.md`.
-- Review the Word report and PowerPoint in `D24/Documentation/`.
+- Review the Word report and PowerPoint in `Project Reports/`.
 - Approve or amend the stated limitations; do not remove them without the
   corresponding production work.
 - The report and slides intentionally state that voice/score, C01-A, AAA character
