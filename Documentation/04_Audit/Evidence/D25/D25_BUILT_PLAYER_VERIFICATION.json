@@ -1,0 +1,17 @@
+{
+  "phase": "D25",
+  "passes": 61,
+  "failures": 0,
+  "campaign_completed": 31,
+  "d12_stations": true,
+  "d12_complete": true,
+  "frame_committed": true,
+  "counterweight_armed": true,
+  "psn_final_sent": true,
+  "cast_prefabs": 13,
+  "cast_signatures": 13,
+  "cast_shaped": 13,
+  "cinematic_clips": 14,
+  "wildlife_total": 51,
+  "species": {"goat": 12, "gull": 15, "rat": 21, "eel": 3}
+}

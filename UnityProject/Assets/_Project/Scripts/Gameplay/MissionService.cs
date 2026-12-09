@@ -515,6 +515,13 @@ namespace LastSignal.Survival
             unlockedMissions.Clear();
             completedObjectives.Clear();
             firedTriggers.Clear();
+            // A null snapshot is an empty campaign, not "keep the current
+            // mission". Leaking the previous id here made a reset keep the old
+            // mission active and refuse to start M1.
+            activeMissionId = snapshot != null
+                ? snapshot.activeMissionId ?? ""
+                : "";
+            beachTimer = 0f;
             if (snapshot != null)
             {
                 if (snapshot.completedMissions != null)
@@ -525,7 +532,6 @@ namespace LastSignal.Survival
                     completedObjectives.AddRange(snapshot.completedObjectives);
                 if (snapshot.firedTriggers != null)
                     firedTriggers.AddRange(snapshot.firedTriggers);
-                activeMissionId = snapshot.activeMissionId ?? "";
             }
             active = string.IsNullOrEmpty(activeMissionId) ? null : FindDefinition(activeMissionId);
             Changed?.Invoke();

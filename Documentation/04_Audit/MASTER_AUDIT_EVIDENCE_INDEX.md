@@ -272,3 +272,34 @@ python3 -c "import pypdf; ..."
 - `D22_EVIDENCE_MANIFEST.sha256` records 80 project evidence files and verifies **80/80 OK**. The D22 release manifest (preserved at `LAST_SIGNAL/Builds/Release/prior_release_checksums/D22_RELEASE_SHA256.txt`) records 1,243 release files and verified **1,243/1,243 OK** at the time; its paths point at the retired staging tree, so it is a historical record, not a live check.
 - Current truth is `D22_CONSOLIDATED_EXECUTION_REPORT_v1.0.md`, the D22 visual/cinematic/graphics/platform/defect reports, the character/animal/object registers and dataset v2.2 — not any earlier completion claim. The verdict remains **PARTIALLY COMPLETE**.
 - D22 did not modify `Documentation/Final`; any reissue still requires backup and owner approval. GOV-09 Military Radio remains unacquired and open.
+
+## 19. D23, D24 and D25 addenda (8–9 December 2026)
+
+- D23 consolidated the campaign and cast work; D24 delivered the verified release
+  candidate (`main` @ `23c5778`): 41/41 D24 built-player checks, 14/14 startup,
+  110/110 D23 regression, 436/436 distribution, 316/316 preserved D23 checksums,
+  63/63 evidence files, three platform builds and the D24 report set.
+- D25 is the master production phase on top of the preserved D24 baseline. It authors
+  the D12 canon gate (Story Bible v1.5 §H.5, Act IV) between M28 and M29, links it with
+  `autoStartMissionId`, and drives it through the real stations, frame console and
+  two-option decision panel. It adds the emblem → title → menu sequence and extends the
+  in-engine cinematic library to 14 clips (C01-A, C02–C10, C15–C18), while preserving
+  C11–C14 endings and the precedence Open Channel → Standing Watch → Black Box → Clear Sky.
+- D25 built-player verification: **61/61 PASS, failures=0, exit=0**, with 31/31 campaign
+  entries completed in the walk, `d12_stations=true`, `d12_complete=true`,
+  `frame_committed=true`, 13/13 distinct cast signatures, 13/13 shaped heads,
+  14 cinematic clips and 51 wildlife agents (12/15/21/3). Record:
+  `Documentation/04_Audit/Evidence/D25/D25_BUILT_PLAYER_VERIFICATION.json`.
+- D25 produced Windows x64, macOS Intel and macOS Apple Silicon players plus a Windows
+  ZIP. Only the Intel player was launched; every build record writes
+  `runtime_tested_on_host: false`, and the Intel runtime proof is the separate
+  `D25_RUNTIME_INTEL.json`. No runtime claim is made for Windows or Apple Silicon.
+- D25 distribution and evidence records are `Builds/Release/D25_RELEASE_SHA256.txt`,
+  `BUILD_NOTES_D25.md`, `Documentation/07_D25_Production/D25_PRODUCTION_MATRIX.md`,
+  `D25_DEFECT_REGISTER.md`, `D25_EVIDENCE_INDEX.md` and the three D25 captures.
+- D25 did not delete or downgrade D24 work. The D24 players are archived intact under
+  `Builds/Archive.noindex/D24_builds/`; the D24 manifests, evidence and reports are
+  preserved; Git history is not rewritten.
+- Current truth is the D25 matrix, defect register, evidence index and the three files
+  in `Project Reports/` — not any earlier completion claim. GOV-09 remains unacquired;
+  voice, lip-sync, score/mix, character performance and AAA art remain open.

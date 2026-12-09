@@ -82,3 +82,7 @@ qa_*_preview.pdf
 
 # Release deliverables (inside the project, not in version control)
 /Project Reports/
+
+# D25 report deliverables are tracked; player binaries stay out of Git.
+!/Project Reports/
+!/Project Reports/**

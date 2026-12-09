@@ -90,7 +90,7 @@ MonoBehaviour:
     repeatable: 0
     timerSeconds: 0
   dependencies:
-  - M28
+  - D12
   savePoints:
   - id: SP_M29
     label: Cinder Ridge / Cormorant Tower

@@ -54,7 +54,15 @@ namespace LastSignal.EditorTools
             }
 
             for (int i = 0; i < D23MissionTable.Missions.Count; i++)
-                missions.Add(BuildMission(D23MissionTable.Missions[i], i));
+            {
+                D23MissionTable.MissionRow row = D23MissionTable.Missions[i];
+                missions.Add(BuildMission(row, i));
+                // D25: D12 is the canon point-of-no-return gate that runs
+                // between M28 and M29 (Story Bible v1.5 §H.6 M28). It is a
+                // separate twelve-minute mission, not part of M28.
+                if (row.id == "M28")
+                    missions.Add(BuildMission(BuildD12Row(), 0));
+            }
 
             // Chain M1 -> ... -> M30. M1 stays the startup mission; every other
             // mission becomes playable and auto-starts when its predecessor ends.
@@ -121,7 +129,9 @@ namespace LastSignal.EditorTools
             mission.estimatedMinutes = row.minutes;
             mission.summary = row.summary;
             mission.location = row.location;
-            mission.canonSource = "Story Bible v1.5 §H." + (row.act) + " " + row.id;
+            mission.canonSource = row.id == "D12"
+                ? "Story Bible v1.5 §H.5 D12 — THE QUIET WINDOW"
+                : "Story Bible v1.5 §H." + (row.act) + " " + row.id;
             mission.playable = true;
             mission.startUnlocked = false;
             mission.objectives = new List<ObjectiveDefinition>();
@@ -150,6 +160,17 @@ namespace LastSignal.EditorTools
                     amount = 1
                 }
             };
+            // D25: the D12 gate is the only mission whose completion arms the
+            // rest of the campaign. The canon flag name the shipped code reads
+            // is d12_complete (Story Bible §H.5 branching consequences).
+            if (row.id == "D12")
+            {
+                mission.rewards.Add(new MissionRewardDefinition
+                {
+                    flag = "d12_complete",
+                    amount = 1
+                });
+            }
             mission.tags = new List<string>
             {
                 "act-" + row.act,
@@ -170,7 +191,9 @@ namespace LastSignal.EditorTools
                 objective.completion = "on-event";
                 objective.markerId = "";
                 objective.requiredTool = "";
-                objective.canonSource = "Story Bible v1.5 §H." + row.act + " " + row.id;
+                objective.canonSource = row.id == "D12"
+                    ? "Story Bible v1.5 §H.5 D12 — THE QUIET WINDOW"
+                    : "Story Bible v1.5 §H." + row.act + " " + row.id;
                 EditorUtility.SetDirty(objective);
                 mission.objectives.Add(objective);
             }
@@ -195,6 +218,43 @@ namespace LastSignal.EditorTools
 
             EditorUtility.SetDirty(mission);
             return mission;
+        }
+
+        /// <summary>
+        /// D12 — the canon point-of-no-return gate between M28 and M29. Act IV,
+        /// section §H.5, twelve minutes, at Lumen Station / Cormorant Tower;
+        /// titles, objectives and wording come from Story Bible v1.5 §H.5 (the
+        /// D12 entry), and this builder only supplies the runtime plumbing.
+        /// </summary>
+        private static D23MissionTable.MissionRow BuildD12Row()
+        {
+            var row = new D23MissionTable.MissionRow(
+                "D12", "THE QUIET WINDOW", 4, "lumen_station", 12,
+                "Lumen Station / Cormorant Tower",
+                "The scheduled quiet window. Arm the charger, choose the frame path " +
+                "and commit the Counterweight decision before the storm closes the window.",
+                4.0f, 50.0f);
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "precharge_checklist", "Complete the pre-charge checklist", "Primary", false));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "arm_charger", "Arm the charger", "Primary", false));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "select_frame_path", "Select the frame path", "Primary", false));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "counterweight_decision", "Commit the Counterweight decision", "Primary", false));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "confirm_component_chain", "Confirm the component chain", "Sub-objective", true));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "confirm_evidence_chain", "Confirm the evidence chain, including any manifest copy obtained under M20.1", "Sub-objective", true));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "confirm_ally_positions", "Confirm ally positions", "Sub-objective", true));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "final_psn_message", "Send a final message to the PSN", "Optional", true));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "brief_allies", "Brief the allies", "Optional", true));
+            row.objectives.Add(new D23MissionTable.ObjectiveRow(
+                "personal_log", "Record a personal log", "Optional", true));
+            return row;
         }
 
         public static string EventKey(string missionId, string objectiveRowId)

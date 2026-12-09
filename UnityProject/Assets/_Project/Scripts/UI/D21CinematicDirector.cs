@@ -56,21 +56,52 @@ namespace LastSignal.UI
             missions = FindAnyObjectByType<MissionService>();
             if (missions == null) return;
             missions.MissionCompleted += OnMissionCompleted;
+            missions.MissionStarted += OnMissionStarted;
             subscribed = true;
         }
 
         private void Unsubscribe()
         {
-            if (missions != null) missions.MissionCompleted -= OnMissionCompleted;
+            if (missions != null)
+            {
+                missions.MissionCompleted -= OnMissionCompleted;
+                missions.MissionStarted -= OnMissionStarted;
+            }
             missions = null;
             subscribed = false;
+        }
+
+        /// <summary>
+        /// D25: entry beats (a cinematic that opens a mission) are raised when
+        /// the mission becomes active. Only canon beats named in Production
+        /// Bible §K.1 are mapped; no dialogue or outcome is added.
+        /// </summary>
+        private void OnMissionStarted(MissionDefinition mission)
+        {
+            if (mission == null) return;
+            switch (mission.id)
+            {
+                case "M5": Request(D21CinematicLibrary.C03Id); break;
+                case "M10": Request(D21CinematicLibrary.C04Id); break;
+                case "M16": Request(D21CinematicLibrary.C05Id); break;
+                case "M26": Request(D21CinematicLibrary.C06Id); break;
+                case "M28": Request(D21CinematicLibrary.C07Id); break;
+                case "D12": Request(D21CinematicLibrary.C08Id); break;
+                case "M29": Request(D21CinematicLibrary.C09Id); break;
+            }
         }
 
         private void OnMissionCompleted(MissionDefinition mission)
         {
             if (mission == null) return;
-            if (mission.id == "M1") Request(D21CinematicLibrary.C02Id);
-            else if (mission.id == "M6") Request(D21CinematicLibrary.C15Id);
+            switch (mission.id)
+            {
+                case "M1": Request(D21CinematicLibrary.C02Id); break;
+                case "M6": Request(D21CinematicLibrary.C15Id); break;
+                case "M12": Request(D21CinematicLibrary.C16Id); break;
+                case "M18": Request(D21CinematicLibrary.C17Id); break;
+                case "M28": Request(D21CinematicLibrary.C18Id); break;
+            }
         }
 
         /// <summary>
@@ -108,6 +139,8 @@ namespace LastSignal.UI
                 string a = args[i];
                 if (a == "-smokeTest" || a == "-verifyStartup" ||
                     a == "-verifyCinematic" || a == "-verifyMissions" ||
+                    a == "-verifyD23" || a == "-verifyD24" || a == "-verifyD25" ||
+                    a == "-verifyPerf" || a == "-verifyWildlife" ||
                     a == "-runTests")
                     return false;
             }

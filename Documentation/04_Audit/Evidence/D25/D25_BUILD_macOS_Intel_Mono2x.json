@@ -1,0 +1,13 @@
+{
+  "phase": "D25",
+  "platform": "macOS Intel (Mono2x)",
+  "architecture": "x64",
+  "configuration": "release",
+  "output": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app",
+  "result": "SUCCESS",
+  "errors": 0,
+  "warnings": 1,
+  "size_bytes": 797510681,
+  "seconds": 74.3,
+  "runtime_tested_on_host": false
+}

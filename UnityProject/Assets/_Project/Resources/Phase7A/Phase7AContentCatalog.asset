@@ -44,6 +44,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 07835766f179a4165b20aacb63c63051, type: 2}
   - {fileID: 11400000, guid: d22c377572d9241f0adb3701b898a25e, type: 2}
   - {fileID: 11400000, guid: 7f2addf748b4f4447a05831166648661, type: 2}
+  - {fileID: 11400000, guid: a45a5589646f64f09b44421ece4c115d, type: 2}
   - {fileID: 11400000, guid: 64db7bdbf23034034a8ad568fc8c00a9, type: 2}
   - {fileID: 11400000, guid: c82e657bad4d24c508c27836b8f73c85, type: 2}
   dialogueGraphs:

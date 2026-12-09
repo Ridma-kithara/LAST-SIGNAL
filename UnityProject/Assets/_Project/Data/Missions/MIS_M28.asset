@@ -22,7 +22,7 @@ MonoBehaviour:
   canonSource: "Story Bible v1.5 \xA7H.5 M28"
   playable: 1
   startUnlocked: 0
-  autoStartMissionId: M29
+  autoStartMissionId: D12
   objectives:
   - {fileID: 11400000, guid: 2117961b1ab23453fad1b6ed3c684691, type: 2}
   - {fileID: 11400000, guid: 7dc93ea52515f48c2aa83113a65d1419, type: 2}

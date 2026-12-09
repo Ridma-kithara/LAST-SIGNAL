@@ -3,7 +3,7 @@
 **A single-player survival-mystery campaign set on a drowned island that decides who can be heard.**
 
 RK VANTAGE GAMES · in association with NEXUS FORGE
-Release candidate **D24** · 8 December 2026
+Master production build **D25** · 9 December 2026
 
 ![Last Signal](Documentation/04_Audit/Evidence/D24/D24_MAIN_MENU.png)
 
@@ -11,20 +11,21 @@ Release candidate **D24** · 8 December 2026
 
 ## 1. What this repository is
 
-The complete source of **LAST SIGNAL** as delivered at the D24 release candidate:
+The complete source of **LAST SIGNAL** as delivered at the D25 master production build
+(the D24 release candidate is preserved in the same history and build archive):
 
 - the full Unity project (scripts, scenes, prefabs, materials, shaders, audio, resources),
 - every Blender source file for the island, the structures, the props, the vegetation,
   the wildlife and all fourteen characters,
 - the exported FBX/PNG asset derivatives used by Unity,
 - the owner-supplied startup idents,
-- the production bibles and the D24 audit record with its evidence captures and checksums.
+- the production bibles, the preserved D24 audit record and the D25 production matrix, defect register and evidence captures.
 
 This repository is **not** a storefront or a demo package. It is the working project:
 a reviewer can open it, read it, rebuild it and re-run the verification harness.
 
-The game itself was delivered as a release candidate. Section 8 lists, without
-softening, what is finished and what is not.
+The game itself is delivered as a master production build with documented production
+gaps. Section 8 lists, without softening, what is finished and what is not.
 
 ---
 
@@ -35,7 +36,7 @@ softening, what is finished and what is not.
 | Studio | **RK VANTAGE GAMES** |
 | Production partner | **NEXUS FORGE** |
 | Project | LAST SIGNAL |
-| Release | D24 release candidate, 8 December 2026 |
+| Release | D25 master production build, 9 December 2026 |
 
 The project is owned and directed by the repository owner
 ([@Ridma-kithara](https://github.com/Ridma-kithara)). The startup idents — RK VANTAGE,
@@ -51,29 +52,29 @@ A storm flood drowns an island research network. The player, **Rowan Hale**, is 
 ashore on Vessa's coast with a wound, no radio and no idea why the island's emergency
 network answered a call that was never made.
 
-The campaign runs five acts and thirty missions. The crash is not the inciting
-incident; the signal is. Six factions, four endings, one question: whether the network
-that was built to protect the coast should be switched back on, handed over, or
-let go quiet.
+The campaign runs five acts, thirty standard missions (M1–M30) and the separate
+twelve-minute D12 quiet window in Act IV. The crash is not the inciting incident; the
+signal is. Six factions, four endings, one question: whether the network that was built
+to protect the coast should be switched back on, handed over, or let go quiet.
 
 Locations, regions, landmarks, characters and the full approved story are documented in
 `Documentation/02_Story_Bible/` and `Documentation/03_Production_Bible/`, and are
-reproduced with evidence in the D24 project report.
+reproduced with evidence in the D25 project report.
 
 ---
 
 ## 4. Feature summary
 
-| Area | Delivered in D24 |
+| Area | Delivered in D25 |
 |---|---|
-| Campaign | Five acts, M1–M30, four endings, credits |
+| Campaign | Five acts, M1–M30 + D12, four endings, credits |
 | Characters | 14 canonical characters rebuilt in Blender 4.5.17 LTS (13 cast prefabs + Rowan's live rig) |
 | Island | 10 regions, 15 landmark anchors, streamed terrain, weather, tides |
 | Wildlife | 4 species, 51 animals, procedural behaviour |
-| Menu | Realtime 3D island diorama: ocean, storm sky, forest passes, gulls, rain, six-shot camera choreography |
+| Menu | Emblem → cinematic title → interactive menu over the realtime 3D island diorama: ocean, storm sky, forest passes, gulls, rain, six-shot camera choreography |
 | Startup | RK VANTAGE → NEXUS FORGE → LAST SIGNAL idents, skippable, never replayed on return to menu |
 | Audio | 51 original project-owned WAVs, three ident stings |
-| Presentation | Letterboxed cinematic player, subtitle-led dialogue, campaign archive |
+| Presentation | Letterboxed cinematic player, 14 in-engine clips (C01-A, C02–C10, C15–C18) plus C11–C14 endings, subtitle-led dialogue, campaign archive |
 | Platforms | Windows x64, macOS Intel, macOS Apple Silicon |
 
 ---
@@ -181,37 +182,43 @@ the checkout, not in a separate staging tree.
 
 ## 8. What is finished, and what is not
 
-D24 is a **release candidate**. The distinction matters, so it is stated plainly.
+D25 is a **master production build**. The distinction matters, so it is stated plainly.
 
 ### Verified in the built player
 
-- Campaign start: menu → New Game → opening cinematic → M1 with the wound objective and
-  cockpit prompt live.
+- Campaign: M1→M30 + D12 walked end to end in the built player; 31/31 entries complete.
+- D12 gate: charger armed, a legal Disclosure frame committed in the shipped console,
+  Counterweight and final PSN decisions taken in the real two-option panel,
+  `d12_complete` raised, and the gate sits immediately between M28 and M29.
+- Menu: emblem → cinematic title → interactive menu, skippable and reduced-motion aware.
 - Startup idents play once, skip correctly, and do not replay on return to the menu.
-- Menu navigation: keyboard, mouse and controller; every listed option opens.
-- 41/41 D24 built-player checks, 14/14 startup checks, 110/110 D23 regression checks.
-- 436/436 distribution checksums, 316/316 preserved D23 checksums and 63/63 evidence
-  files verified. The 942-entry build-time manifest is kept as the builder's record.
-- Performance on the reference host (macOS Intel, 2304×1440): 32.5 fps average,
-  30.74 ms mean frame, p95 38.63 ms, p99 41.05 ms.
+- 61/61 D25 built-player checks, with the preserved startup and D23/D24 suites re-run.
+- 14 in-engine cinematic clips (C01-A, C02–C10, C15–C18) and the C11–C14 endings with
+  the canon precedence Open Channel → Standing Watch → Black Box → Clear Sky.
+- 14 canonical characters resolve; 13/13 distinct appearance signatures; 13/13 cast
+  heads carry facial shape keys. Four wildlife species, 51 animals, live state machines.
+- Performance on the reference host (macOS Intel, 2304×1440, D24 measurement preserved):
+  32.5 fps average, 30.74 ms mean frame, p95 38.63 ms, p99 41.05 ms.
 
 ### Complete in source and build, not runtime-verified here
 
-- **Windows x64** and **Apple Silicon** player builds were produced and their integrity
-  was verified statically, but they could not be launched on the Intel Mac used for
-  this release. No runtime claim is made for either target.
+- **Windows x64** and **Apple Silicon** D25 player builds were produced and their
+  integrity was verified statically, but they could not be launched on the Intel Mac
+  used for this release. Every build record says `runtime_tested_on_host: false`; no
+  runtime claim is made for either target.
 
 ### Not delivered
 
 | Gap | Status |
 |---|---|
 | Voice cast and dialogue performance | Not supplied; dialogue is subtitle-led |
-| Original score and final mix | No composed score; four procedural music beds only |
+| Original score and final mix | No composed score; procedural music beds only |
 | Lip-sync takes | Not produced |
-| C01-A cockpit prelude, C03–C10, C16–C18 | Cinematics not produced (sets, performance and voice missing) |
+| C01-A, C03–C10, C16–C18 character performance | In-engine camera/subtitle presentations exist; rendered character acting and voice are not produced |
 | `GOV-09` Military Radio | Paid asset not acquired |
 | Character fidelity | 13 characters share the P01 topology and pose; identity comes from garment, silhouette, hair, palette and proportion, not unique sculpts. Not AAA parity. |
-| Menu diorama | Purpose-built low-cost menu scene, not the playable island |
+| Open-world traversal | The campaign is played in the 260 m slice, not the full 70.3 km² envelope |
+| M20.1 bonded-copy route | `evidence_full` is not raised in normal play, so Handover cannot be unlocked from a real bonded copy; disclosed as a canon gap |
 
 The audit record in `Documentation/04_Audit/` documents each of these with the same
 frankness; nothing here is claimed as complete when it is not.
@@ -224,6 +231,7 @@ The release audit is reproducible from the repository:
 
 ```bash
 # built-player verification (macOS)
+"/path/to/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL" -verifyD25
 "/path/to/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL" -verifyD24
 "/path/to/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL" -verifyStartup
 "/path/to/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL" -verifyD23
@@ -231,7 +239,10 @@ The release audit is reproducible from the repository:
 
 | Report | Contents |
 |---|---|
-| `Documentation/04_Audit/D24_CONSOLIDATED_EXECUTION_REPORT_v1.0.md` | Release summary and held limitations |
+| `Documentation/07_D25_Production/D25_PRODUCTION_MATRIX.md` | D25 audit, implementation and verification record |
+| `Documentation/07_D25_Production/D25_DEFECT_REGISTER.md` | Every open D25 defect, dependency and canon gap |
+| `Documentation/07_D25_Production/D25_EVIDENCE_INDEX.md` | D25 evidence files and their limits |
+| `Documentation/04_Audit/D24_CONSOLIDATED_EXECUTION_REPORT_v1.0.md` | Preserved D24 release summary and held limitations |
 | `Documentation/04_Audit/D24_MISSION_AND_CAMPAIGN_REPORT_v1.0.md` | M1–M30 implementation status |
 | `Documentation/04_Audit/D24_CANONICAL_CHARACTER_REGISTER_v1.0.md` | All 14 characters, sources, rigs, limits |
 | `Documentation/04_Audit/D24_STARTUP_AND_MENU_REPORT_v1.0.md` | Idents, menu diorama, choreography |
@@ -243,23 +254,27 @@ The release audit is reproducible from the repository:
 | `Documentation/04_Audit/D24_VERIFICATION_AND_CHECKSUMS_REPORT_v1.0.md` | Test matrix and hash policy |
 | `Documentation/04_Audit/D24_OWNER_ACTION_CHECKLIST_v1.0.md` | What the owner must supply or approve |
 
-Evidence captures live under `Documentation/04_Audit/Evidence/` with a SHA-256
-manifest at `Documentation/04_Audit/Evidence/D24/…` so a reviewer can confirm that a
-figure in a report is the frame that was actually captured.
+Evidence captures live under `Documentation/04_Audit/Evidence/`; the D25 set is in
+`Evidence/D25/` and the D24 manifest remains preserved in `Evidence/D24/`. The D25
+machine-readable result is `D25_BUILT_PLAYER_VERIFICATION.json`; the Intel runtime note
+is `D25_RUNTIME_INTEL.json`.
 
 ---
 
 ## 10. Repository layout and storage
 
-- **Git LFS** holds unity scene files, archives, audio, video, EXR/PSD/TIFF masters
+- **Git LFS** holds Unity scene files, archives, audio, video and EXR/PSD/TIFF masters
   (see `.gitattributes`). Run `git lfs pull` after cloning, or LFS files arrive as
   pointer text.
-- **Blender `.blend` sources** are stored in the standard object store to stay inside
-  the account's LFS quota; `.blend1` autosave backups are excluded entirely.
-- **Generated players** (`Builds/`), Unity caches (`Library/`), logs, local backups and
-  the Word/PowerPoint deliverables (`Project Reports/`) are intentionally not in this
-  repository, but they *do* live inside the project checkout so the release is one
-  directory:
+- **Blender `.blend` sources** are committed in the standard object store. All 107
+  project `.blend` files outside local backups are tracked; `.blend1` autosave copies
+  are excluded.
+- **Generated players** are published on the GitHub **D25 release**. Complete macOS
+  `.app` bundles and the Windows x64 tree are not stored as Git blobs: the Free plan's
+  Git LFS quota (1 GB, with 354 MB already used) cannot hold the 2.7 GB build set, and
+  GitHub rejects any single file over 100 MB outside LFS. The same verified binaries
+  are attached to the release in full, with SHA-256 sums. The local checkout keeps them
+  under `Builds/` so the release is one directory:
 
   ```text
   LAST_SIGNAL/
@@ -272,8 +287,10 @@ figure in a report is the frame that was actually captured.
   └── Project Reports/                     The three deliverables: .docx, .pdf, .pptx
   ```
 
-  `Builds/` and `Project Reports/` are ignored by Git; they are verified by
-  `Builds/Release/D24_RELEASE_SHA256.txt` (436 files, all OK).
+  `Builds/` remains ignored by Git and is verified by
+  `Builds/Release/D25_RELEASE_SHA256.txt`. The three report deliverables in
+  `Project Reports/` are tracked so a reader can open them without a build. The
+  preserved D24 manifest records 436 files.
 - Commit messages follow a plain `area: summary` convention.
 
 ---
@@ -293,25 +310,46 @@ material, it must be recorded in `NOTICE.md` with its licence before merge.
 
 ## 12. Wiki
 
-The project Wiki mirrors the documentation for readers who do not want to clone:
+The 58-page wiki source is prepared and versioned in
+`Documentation/07_D25_Production/wiki/` (the preserved D24 set remains in
+`Documentation/06_D24_Release/wiki/`). It covers home, 14 character pages,
+M1–M30 + D12, and the systems, builds, audio and defect pages.
 
-- Home — project overview and navigation
-- 14 character pages — one per canonical character, with role, status and source
-- M1–M30 pages — one per mission, with act, region, objectives and implementation status
-- Systems and evidence pages — startup, menu, wildlife, audio, builds, defects
-
-Start at the
-[Wiki home](https://github.com/Ridma-kithara/LAST-SIGNAL/wiki).
+It is **not published** to GitHub Wiki: Wiki cannot be enabled on a private repository
+on the current Free plan. The source is the deliverable until the owner upgrades the
+plan or authorises a public repository. No published-wiki claim is made.
 
 ---
 
-## 13. Status
+## 13. D25 release downloads
 
-**D24 RELEASE CANDIDATE — 8 December 2026.**
+The complete D25 distributables are attached to the repository's
+[**D25 release**](https://github.com/Ridma-kithara/LAST-SIGNAL/releases/tag/D25):
 
-Playable end to end: startup → menu → New Game → opening → M1–M30 → correct ending →
-credits. Verified in the built macOS Intel player. Windows x64 and Apple Silicon builds
-exist and verify statically; their runtime is unproven on the release host.
+| Package | Platform | Contents | Runtime status |
+|---|---|---|---|
+| `LAST_SIGNAL_D25_macOS_Intel.zip` | macOS Intel x86_64 | Full `LAST SIGNAL.app` | **Runtime-tested** on the Intel host: 61/61 D25 checks, exit 0 |
+| `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | macOS Apple Silicon ARM64 | Full `LAST SIGNAL.app` | Built and manifest-verified; **not runtime-tested** (no ARM host) |
+| `LAST_SIGNAL_D25_Windows_x64.zip` | Windows x64 | Full player tree (`LAST SIGNAL.exe`, `UnityPlayer.dll`, `_Data`) | Built and manifest-verified; **not runtime-tested** (Intel macOS host) |
+| `D25_RELEASE_SHA256.txt` | — | SHA-256 for the shipped trees | Verified locally |
 
-It is a complete release candidate, not a finished commercial release. The difference is
-documented in section 8 and in the audit record.
+All players are unsigned and not notarised. On macOS, right-click → Open. On Windows,
+approve SmartScreen if prompted. The repository also records the exact local paths,
+sizes and build records under `Releases/D25/` and
+`Documentation/04_Audit/Evidence/D25/`.
+
+The binaries are release assets rather than Git blobs because of the plan's Git LFS
+quota; that limit is reported exactly, not hidden.
+
+## 14. Status
+
+**D25 MASTER PRODUCTION BUILD — 9 December 2026.**
+
+Playable end to end: startup → emblem/title → menu → New Game → opening → M1–M30 + D12 →
+correct ending → credits. Verified in the built macOS Intel player. Windows x64 and
+Apple Silicon builds exist and verify statically; their runtime is unproven on the
+release host.
+
+It is a complete master production build, not a finished commercial release. The
+difference is documented in section 8, the D25 defect register and the production
+matrix.

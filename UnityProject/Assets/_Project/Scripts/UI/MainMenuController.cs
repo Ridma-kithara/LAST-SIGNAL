@@ -51,9 +51,11 @@ namespace LastSignal.Menu
         private Text continueLabel;
         private IntroSequence intro;
         private MenuCinematic cinematic;
+        private MenuTitleSequence titleSequence;
 
         public bool IsMenuOpen => modal == Modal.None;
         public MenuCinematic Cinematic => cinematic;
+        public MenuTitleSequence TitleSequence => titleSequence;
         public int MenuButtonCount => menuButtons.Count;
         public string ActiveModal => modal.ToString();
         public string StatusText => statusLabel != null ? statusLabel.text : string.Empty;
@@ -78,6 +80,13 @@ namespace LastSignal.Menu
             // SkipIntros (and the reduced-motion preset) are honoured here.
             startup = gameObject.AddComponent<StartupSequence>();
             startup.menu = this;
+
+            // D25: a distinct cinematic title stage between the idents and the
+            // interactive menu. SkipIntros/reduced motion resolves it at once so
+            // automated checks and returning players are never held up.
+            titleSequence = gameObject.AddComponent<MenuTitleSequence>();
+            titleSequence.Build(canvas.transform, font, SettingsService.SkipIntros);
+            startup.OnCompleted += titleSequence.Play;
         }
 
         // ------------------------------------------------------------- public API

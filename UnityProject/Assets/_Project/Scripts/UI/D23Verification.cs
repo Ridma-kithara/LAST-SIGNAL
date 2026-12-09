@@ -79,8 +79,8 @@ namespace LastSignal.Diagnostics
             if (catalog == null) { Finish(); yield break; }
 
             // ------------------------------------------------------ catalogue
-            Check(catalog.missions.Count == 30,
-                "catalogue carries all 30 campaign missions (found " +
+            Check(catalog.missions.Count == 31,
+                "catalogue carries all 31 campaign entries (M1-M30 + D12) (found " +
                 catalog.missions.Count + ")");
             var byId = new Dictionary<string, MissionDefinition>(StringComparer.Ordinal);
             for (int i = 0; i < catalog.missions.Count; i++)
@@ -89,15 +89,24 @@ namespace LastSignal.Diagnostics
                 if (mission == null) continue;
                 byId[mission.id] = mission;
             }
-            Check(byId.ContainsKey("M1") && byId.ContainsKey("M30"),
-                "catalogue spans M1 through M30");
+            Check(byId.ContainsKey("M1") && byId.ContainsKey("M30") &&
+                  byId.ContainsKey("D12"),
+                "catalogue spans M1 through M30 and carries the D12 gate");
             Check(catalog.startupMissionId == "M1", "startup mission remains M1");
+
+            // D25: the campaign order is M7..M28, D12, M29, M30.
+            var order = new List<string>();
+            for (int i = 7; i <= 30; i++)
+            {
+                order.Add("M" + i);
+                if (i == 28) order.Add("D12");
+            }
 
             int objectives = 0;
             int badTargets = 0;
-            for (int i = 7; i <= 30; i++)
+            for (int i = 0; i < order.Count; i++)
             {
-                string id = "M" + i;
+                string id = order[i];
                 if (!byId.TryGetValue(id, out MissionDefinition mission))
                 {
                     Check(false, "mission " + id + " exists");
@@ -108,7 +117,7 @@ namespace LastSignal.Diagnostics
                     "mission " + id + " has objectives");
                 if (mission.objectives == null) continue;
                 objectives += mission.objectives.Count;
-                string expectedNext = i < 30 ? "M" + (i + 1) : "";
+                string expectedNext = i + 1 < order.Count ? order[i + 1] : "";
                 Check(mission.autoStartMissionId == expectedNext,
                     "mission " + id + " hands off to '" + expectedNext + "'");
                 for (int j = 0; j < mission.objectives.Count; j++)
@@ -122,10 +131,10 @@ namespace LastSignal.Diagnostics
                 }
             }
             Check(badTargets == 0,
-                "every M7-M30 objective resolves to a D23 mission event (" +
+                "every M7-M30/D12 objective resolves to a D23 mission event (" +
                 badTargets + " bad)");
-            Check(objectives == 192,
-                "M7-M30 carry the 192 approved objectives (found " + objectives + ")");
+            Check(objectives == 202,
+                "M7-M30 and D12 carry the 202 approved objectives (found " + objectives + ")");
 
             // ------------------------------------------------------- Blender assets
             string[] castNames =
@@ -380,8 +389,9 @@ namespace LastSignal.Diagnostics
                 }
             }
 
-            Check(completed == 30,
-                "the full M1-M30 chain completes in the built player (" + completed + "/30)");
+            Check(completed == 31,
+                "the full M1-M30 + D12 chain completes in the built player (" +
+                completed + "/31)");
             Check(missions.CompletedMissions.Contains("M30"),
                 "M30 is recorded complete and the ending hand-off is reachable");
             Check(missions.ActiveMissionId == "",

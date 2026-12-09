@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_D12
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: D12
+  title: THE QUIET WINDOW
+  act: 4
+  regionId: lumen_station
+  estimatedMinutes: 12
+  summary: The scheduled quiet window. Arm the charger, choose the frame path and commit the Counterweight decision before the storm closes the window.
+  location: Lumen Station / Cormorant Tower
+  canonSource: "Story Bible v1.5 \xA7H.5 D12 \u2014 THE QUIET WINDOW"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M29
+  objectives:
+  - {fileID: 11400000, guid: da936597c13f84a4ab0309835db7d8ba, type: 2}
+  - {fileID: 11400000, guid: a687c4e6b77a147beb596997c738f9d8, type: 2}
+  - {fileID: 11400000, guid: 8c991348a309240eda2110b15c738dd4, type: 2}
+  - {fileID: 11400000, guid: 6b60309a4801741d4ad185b15b004c54, type: 2}
+  - {fileID: 11400000, guid: e901b6360a482433d87cdb01f7f4e493, type: 2}
+  - {fileID: 11400000, guid: 3f36028c2fc864c0392c81b08e81873c, type: 2}
+  - {fileID: 11400000, guid: 4a6aac9c81a43410b97f4d7d587edcaa, type: 2}
+  - {fileID: 11400000, guid: 7cd7587d4d50a4566a0d02e387097dfa, type: 2}
+  - {fileID: 11400000, guid: 870217022a95b465eaceb57dc91e8e4e, type: 2}
+  - {fileID: 11400000, guid: 8974f00769ef747db9a92de0f3689fd2, type: 2}
+  triggers:
+  - id: TR_D12_precharge_checklist
+    type: 3
+    target: D23:D12:precharge_checklist
+    effect: 0
+    effectTarget: D12_precharge_checklist
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_arm_charger
+    type: 3
+    target: D23:D12:arm_charger
+    effect: 0
+    effectTarget: D12_arm_charger
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_select_frame_path
+    type: 3
+    target: D23:D12:select_frame_path
+    effect: 0
+    effectTarget: D12_select_frame_path
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_counterweight_decision
+    type: 3
+    target: D23:D12:counterweight_decision
+    effect: 0
+    effectTarget: D12_counterweight_decision
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_confirm_component_chain
+    type: 3
+    target: D23:D12:confirm_component_chain
+    effect: 0
+    effectTarget: D12_confirm_component_chain
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_confirm_evidence_chain
+    type: 3
+    target: D23:D12:confirm_evidence_chain
+    effect: 0
+    effectTarget: D12_confirm_evidence_chain
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_confirm_ally_positions
+    type: 3
+    target: D23:D12:confirm_ally_positions
+    effect: 0
+    effectTarget: D12_confirm_ally_positions
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_final_psn_message
+    type: 3
+    target: D23:D12:final_psn_message
+    effect: 0
+    effectTarget: D12_final_psn_message
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_brief_allies
+    type: 3
+    target: D23:D12:brief_allies
+    effect: 0
+    effectTarget: D12_brief_allies
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_D12_personal_log
+    type: 3
+    target: D23:D12:personal_log
+    effect: 0
+    effectTarget: D12_personal_log
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M28
+  savePoints:
+  - id: SP_D12
+    label: Lumen Station / Cormorant Tower
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_D12_Playable
+  - D23_Mission_D12_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.d12.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  - itemId: 
+    amount: 1
+    flag: d12_complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

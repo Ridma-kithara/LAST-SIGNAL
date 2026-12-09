@@ -147,6 +147,7 @@ namespace LastSignal.UI
                 { "M25", new[] { "Isha", "Nuwan" } },
                 { "M26", new[] { "Noor" } },
                 { "M28", new[] { "Noor", "Vask" } },
+                { "D12", new[] { "Noor", "Vask" } },
                 { "M29", new[] { "Noor", "Vask", "Strand" } },
                 { "M30", new[] { "Noor", "Ostrander", "Cantor", "Vask" } }
             };
@@ -251,6 +252,8 @@ namespace LastSignal.UI
             MissionDefinition active = missions.Active;
             if (active == null) return;
             D23MissionTable.MissionRow row = D23MissionTable.Find(active.id);
+            if (row == null)
+                row = SynthesizeRow(active);
             if (row == null) return; // M1-M6 are built by D19CampaignWorld.
 
             builtMissionId = active.id;
@@ -265,6 +268,35 @@ namespace LastSignal.UI
 
             BuildStations(active, anchor);
             BuildCast(active, anchor);
+
+            // D25: D12's decision stations need the frame console and the
+            // counterweight/PSN choice panels before they can resolve.
+            if (active.id == D12GateController.MissionId)
+            {
+                var gate = stationRoot.AddComponent<D12GateController>();
+                gate.Bind(missions);
+            }
+        }
+
+        /// <summary>
+        /// D25: missions authored after the generated D23 table (currently D12)
+        /// still get a world representation. The row only supplies the region
+        /// anchor and fallback point; objectives come from the mission asset.
+        /// M1-M6 stay with D19CampaignWorld and return null here.
+        /// </summary>
+        private static D23MissionTable.MissionRow SynthesizeRow(MissionDefinition mission)
+        {
+            if (mission == null || string.IsNullOrEmpty(mission.id)) return null;
+            if (mission.id.Length > 1 && mission.id[0] == 'M' &&
+                int.TryParse(mission.id.Substring(1), out int number) && number <= 6)
+                return null;
+            Vector2 anchor = Anchors.TryGetValue(mission.regionId, out Vector2 found)
+                ? found
+                : Vector2.zero;
+            return new D23MissionTable.MissionRow(mission.id, mission.title,
+                Mathf.Max(1, mission.act), mission.regionId,
+                Mathf.Max(1, mission.estimatedMinutes), mission.location,
+                mission.summary, anchor.x, anchor.y);
         }
 
         private void BuildStations(MissionDefinition mission, Vector2 anchor)

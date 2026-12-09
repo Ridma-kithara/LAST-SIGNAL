@@ -27,6 +27,16 @@ namespace LastSignal.Gameplay
         public string ObjectiveId => objectiveId;
         public string EventKey => eventKey;
 
+        /// <summary>
+        /// D25: optional gate that runs before the objective event is fired.
+        /// Returning false defers completion (the station stays in the world);
+        /// the gate owner is responsible for calling <see cref="CompleteNow"/>
+        /// once the real pre-condition is satisfied. Used by D12 for decisions
+        /// that need the frame console or a binary choice, so a station cannot
+        /// be "clicked through" without the canonical commitment.
+        /// </summary>
+        public System.Func<GameObject, bool> BeforeComplete;
+
         public void ConfigureStation(string mission, string objective, string key,
             string displayName, string verb, string itemId, int amount)
         {
@@ -69,6 +79,21 @@ namespace LastSignal.Gameplay
                 if (journal != null) journal.DiscoverLore(loreId, loreTitle, loreDetail);
             }
 
+            if (BeforeComplete != null && !BeforeComplete(interactor))
+            {
+                AudioCue.Ui("Hover");
+                return;
+            }
+
+            CompleteNow();
+        }
+
+        /// <summary>
+        /// Fires the objective event and retires the station. Public so a gate
+        /// owner can finish the beat after its real pre-condition is met.
+        /// </summary>
+        public void CompleteNow()
+        {
             MissionService missions = Object.FindAnyObjectByType<MissionService>();
             if (missions != null && !string.IsNullOrEmpty(eventKey))
                 missions.NotifyEvent(eventKey);
