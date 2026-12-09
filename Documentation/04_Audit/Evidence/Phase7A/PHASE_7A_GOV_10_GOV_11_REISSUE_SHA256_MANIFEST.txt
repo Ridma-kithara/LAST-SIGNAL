@@ -1,0 +1,51 @@
+LAST SIGNAL - PHASE 7A GOV-10 / GOV-11 REISSUE CURRENT-STATE SHA-256 MANIFEST
+Authority: Owner decision D16, 4 December 2026
+Dataset version: v1.4 (supersedes v1.3)
+Generated UTC: 2026-12-04 11:54:20Z
+Entries: 41 (excludes this manifest)
+
+SHA-256                                                            BYTES      PATH
+562f130ab5ccc33cb38d495303ab8623737a9e91da72e9804d70c8efb0a2b27f      238026  Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json
+7504cb9842280f9a49dcc241feaefc341add4fe6470d5f1e2a2bd3792482e333      137938  Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.csv
+fec114d19cb127f83f0ec2a6a74e03c95ec9505673a048bb2728c22a516fbb59      225311  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.0_20261203.json
+8e65edc1cebbcf47272068aad4460812004ebd0fbe7c1f5754a927c30f5c1b40      131200  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.0_20261203.csv
+52af6583c28aad7811d53a12fe76a7e749bc0bc4c74831246002951fb649dc2b      226807  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.1_20261204.json
+47f9fc9f36baaab0a055803d4ab32e24a5675c3fb634c403d5e155f7c56dccf8      131971  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.1_20261204.csv
+7ee2232471278e46f078bb74cfea846112e1701a5fe0d95b4530e5e74bfc4bea      229210  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.json
+86ab815af9c9e703a939c4c8a32f4e1405e11b73343c4e09c99f13ac17fdb627      133415  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.csv
+6256c0ed1b044f71a58eb62886769ec4e90cac2522191cf9517b46568bff0356      235219  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.3_20261204.json
+bd2fb69afe38b73138f8770973ab1752c283dff572ca6193059f2a4df3cb01a2      136339  Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.3_20261204.csv
+8b581d6bafbcdbd8c653c71f044fdc80a9917ad650a81b14c692da010abcf11d        6323  Documentation/04_Audit/PHASE_7A_OWNER_DECISION_RECORD_v1.4_D16.md
+2b9a127d76e8aa14dbfe12cdf38740caef9c943532159527cc952f53a2d92c23       12062  Documentation/04_Audit/PHASE_7A_GOV_10_GOV_11_REISSUE_REPORT.md
+4845c6f2ed448b54414686216f9374921a9ea076c758bec4da19e60ea5db557b       11550  Documentation/04_Audit/PHASE_7A_DATASET_VERSION_AND_HASH_RECORD.md
+ca4530ee844f759047d4afbd26f746f30738004779f2188869b712feb1ca903d       19817  Documentation/04_Audit/PHASE_7A_GATE_STATUS.md
+6171a9d0cdbc1e22753f90fcebecbb6a826780bbef9a21b4896c726b756d97c3       17110  Documentation/04_Audit/PHASE_7A_PROGRESS_SUMMARY.md
+e2fd6faab7b8e6227cbf188d4d7d65c17fcedf7bd2284e770a192b897b75dd61       15390  Documentation/04_Audit/PHASE_7A_OWNER_REVIEW_STOP.md
+60461ae28bd1d40dc5af9578b0dfd834164fabb5ea3a672bb8f43834256c3c5f        8072  Documentation/04_Audit/PHASE_7A_GOV_10_GOV_11_PUBLICATION_RECOMMENDATION.md
+647e2662081144c02b6ecdcfc18cc30a4d5fceee9e68e0c9f4c5dc0849e51c94       20271  Documentation/04_Audit/PHASE_7A_B3_EVIDENCE_INDEX.md
+0019f55fc2893164e6063b9f43c6bd675be545ec71fc0230e7cab68e637fd598        4850  Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_VALIDATION.txt
+2e132ac15e695a38d6d67dd41e72695c059018efd1c8cd601ad5807e490c985a        3145  Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_PROTECTED_SOURCE_VERIFICATION.txt
+bedcbb2c1f2c4d739a18923c42dda902e07700bf87423c50d242f183c65a5c0f        3938  Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_CHANGE_REPORT.json
+5d84acc5ca1f7221ca152218533b93992a77021344e15f5e6999602afff7a0b9        5371  Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_EVIDENCE_INDEX.md
+81b07c51f8fb898a0f7ae786df5ad91bf78255c686d42b989fef989df3bef502        3951  Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_FILE_CHANGE_RECORD.txt
+b05499aafbf1e012772942230aacff14918c13e8227314d34d352c1be12dad75        9722  Documentation/04_Audit/_superseded/PHASE_7A_DATASET_VERSION_AND_HASH_RECORD_v1.3_B3.md
+c0a9e583e118294a6b89e8dc31a01ce7dd101b84fff5315686eb510771bc65f2       18691  Documentation/04_Audit/_superseded/PHASE_7A_GATE_STATUS_v1.4_D15.md
+872d56abad98eb1b022c5ad316f10ae7c19d2aa148fd4a7771bf23afb5b07e5e       15808  Documentation/04_Audit/_superseded/PHASE_7A_PROGRESS_SUMMARY_v1.4_D15.md
+acafb676b65b774d2fe7d9aecba0036caef4249e1f890eb174803a82cf16c87e       13348  Documentation/04_Audit/_superseded/PHASE_7A_OWNER_REVIEW_STOP_v1.4_D15.md
+9cbb454c89d37d8992970259b6dc05e1b23b5c25317a7a537928a912adc14a56        7413  Documentation/04_Audit/_superseded/PHASE_7A_GOV_10_GOV_11_PUBLICATION_RECOMMENDATION_v1.0_D15.md
+4bbb6da59723f1408739ff5dc3324def33c82aae4e20a1fc35313eefc6a9f028       19713  Documentation/04_Audit/_superseded/PHASE_7A_B3_EVIDENCE_INDEX_v1.1_D15.md
+140eeef89a1a254feb233ffc5c7089557c02c04aec293e2f5095a177bbf7619b   160261515  _backups/phase7a_gov_reissue_pre_20261204_172420.tar.gz
+c41a07999037ffae485deaf93b73561a38bb888ac8bd5dc6d421e2349849510d   160544522  _backups/phase7a_b3_reissue_pre_20261204_153114.tar.gz
+bee56ef00b93a026a16894d0a8c61bfaccfc1f42296000906c9bea052cf256af  1196466240  _backups/phase7a_b3_post_20261204_143414.tar.gz
+c38b8ba64ab0a75b5b8351bfeddba93c13d599885582109ecc2644c225d726b5      434880  Documentation/02_Story_Bible/LAST_SIGNAL_Story_Bible_Part_1_v1.5.md
+9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624      383608  Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.3.md
+bad103fc6622440c8441674783518501a3fa46da738e18e9700f6192908eaeb0      385393  Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.4.md
+a24ffa477b799a4e0addf4303d6013694db47f3c00284b5f1a4a4b694357ad5e       16296  Documentation/Assets/GAMORA_Official_Asset_Register.md
+d8489e58a14c21807361d4dbdbd3149c75ffae3072df5f914874f6fe1fcfdee8       18303  Documentation/Assets/GAMORA_Official_Asset_Register_v1.1.md
+316fb45ea8ebb44eb4977e106e563755ef5d7d802470e958d83fb711526a3e0e        9516  Assets/GAMORA_Official/_MANIFEST.csv
+30cde905df7d0feab2985acd852c4c52e95043f4ec93dad7fd90e6b694397d0f    65275680  UnityProject/Assets/_Project/Scenes/Island_Phase6.unity
+4ce2220f64a21d2177c8d9f9d93d02eeeb5029b50cbd2b6bad918161715e821e       16751  UnityProject/Assets/_Project/Data/Items/Phase6ContentCatalog.asset
+dafe266986f33534fd397895d373f55caab7c4d50b4f0396eddc8fc614f57a65        1602  UnityProject/Assets/_Project/Art/Custom/Materials/Phase4_Sky.mat
+
+VERIFICATION: all entries recomputed and confirmed; historical archives v1.0-v1.3 unchanged;
+protected documents and gameplay sources unchanged; pre-D16 archive gzip -t PASS.

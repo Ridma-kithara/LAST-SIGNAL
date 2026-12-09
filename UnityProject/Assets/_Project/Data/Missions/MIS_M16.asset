@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M16
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M16
+  title: THE CANTOR'S TERMS
+  act: 3
+  regionId: the_hollows
+  estimatedMinutes: 18
+  summary: Establish the Counterweight, the Sealed outcome and the Choir's conditional alliance.
+  location: Hollow Choir settlement
+  canonSource: "Story Bible v1.5 \xA7H.3 M16"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M17
+  objectives:
+  - {fileID: 11400000, guid: bf218d669c9a240ba84ff79ec4233ae2, type: 2}
+  - {fileID: 11400000, guid: 5574bea32fb884b72a0a4b2f622a0fb1, type: 2}
+  - {fileID: 11400000, guid: 79f8424ef5d8349c890ff6f4cb8f1531, type: 2}
+  - {fileID: 11400000, guid: 9a9c78b049a49414c9d57a5d406dec30, type: 2}
+  - {fileID: 11400000, guid: 67bd3df33d82d4e91ae61ad0d8b040cb, type: 2}
+  - {fileID: 11400000, guid: ac1d6301e9dd04e37897a2acd744c33b, type: 2}
+  - {fileID: 11400000, guid: 13b986cc9cb4e464eb36a3e8c6cb0141, type: 2}
+  triggers:
+  - id: TR_M16_speak_cantor
+    type: 3
+    target: D23:M16:speak_cantor
+    effect: 0
+    effectTarget: M16_speak_cantor
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M16_stabilise_listening_chamber
+    type: 3
+    target: D23:M16:stabilise_listening_chamber
+    effect: 0
+    effectTarget: M16_stabilise_listening_chamber
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M16_recover_stolen_gallery_page
+    type: 3
+    target: D23:M16:recover_stolen_gallery_page
+    effect: 0
+    effectTarget: M16_recover_stolen_gallery_page
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M16_decide_whether_accept_choir_s_terms
+    type: 3
+    target: D23:M16:decide_whether_accept_choir_s_terms
+    effect: 0
+    effectTarget: M16_decide_whether_accept_choir_s_terms
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M16_learn_counterweight_s_location
+    type: 3
+    target: D23:M16:learn_counterweight_s_location
+    effect: 0
+    effectTarget: M16_learn_counterweight_s_location
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M16_attend_listening_ritual
+    type: 3
+    target: D23:M16:attend_listening_ritual
+    effect: 0
+    effectTarget: M16_attend_listening_ritual
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M16_trade_cave_supplies
+    type: 3
+    target: D23:M16:trade_cave_supplies
+    effect: 0
+    effectTarget: M16_trade_cave_supplies
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M15
+  savePoints:
+  - id: SP_M16
+    label: Hollow Choir settlement
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M16_Playable
+  - D23_Mission_M16_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m16.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-3
+  - d23-campaign

@@ -1,0 +1,62 @@
+--- Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.3.md	2026-11-30 01:35:16
++++ Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.4.md	2026-12-04 11:04:54
+@@ -4,7 +4,7 @@
+ 
+ ### UNITY 6 URP PRODUCTION, SYSTEMS, CONTENT PIPELINE AND DELIVERY
+ 
+-**Version 1.3**
++**Version 1.4**
+ 
+ ---
+ 
+@@ -23,9 +23,10 @@
+ 
+ ---
+ 
+-**Document status:** Authoritative production and implementation source, subordinate to Part 1 where narrative canon is concerned.
++**Document status:** Authoritative production and implementation source, subordinate to Part 1 where narrative canon is concerned. v1.4 supersedes v1.3 only for the §A.6.2 asset-constraint correction recorded in CH-005; all other text is carried from v1.3.
+ **Classification:** Internal production document.
+ **Prepared:** 29 November 2026.
++**Revised:** 4 December 2026 (v1.4).
+ 
+ ---
+ 
+@@ -329,7 +330,29 @@
+ 
+ ### A.6.2 The asset constraint
+ 
+-All four official assets are free at the Personal tier. The Military Radio Professional tier at $10.99 is not required and is not purchased. The blocker is account authentication, not money. This is recorded in §H and in the asset reports. Production must not proceed on the assumption that the assets are in the project until the files exist and have been hashed.
++Three of the four official GAMORA Fab assets — the Wooden Crate, Power Cable
++and Bridge — are acquired, verified and imported. Their files, hashes, licences
++and Unity import status are recorded in the Phase 1 completion report and the
++asset registers. The original Phase 1 report is retained as the anonymous-session
++listing/login evidence; it is not the current acquisition record.
++
++The fourth asset, the Military Radio, remains `PAID_NOT_ACQUIRED` and
++`NOT_IMPORTED`. Its embedded listing payload contains a USD 0.00 Personal tier
++and a USD 10.99 Professional tier, but the storefront presented a paid purchase
++flow with no `Free` badge. No cart, checkout, payment method or EULA acceptance
++was performed. This is a project status decision, not a claim that Fab offers no
++zero-price tier. If the owner later elects to acquire the Personal tier at USD
++0.00, that is a new decision and must be recorded as such; it must not be
++described as a free Phase 1 acquisition.
++
++The field radio in the project is an original in-house asset. It is labelled as
++such and must never be presented as a copy of the Fab Military Radio. The
++official radio slot remains open until a licensed file exists, has been hashed
++and is confirmed imported.
++
++Production must not proceed on the assumption that an unacquired asset is in the
++project. A slot is satisfied only when the file exists, its licence is recorded,
++and its import and tests pass.
+ 
+ ---
+ 
+@@ -477,6 +500,7 @@
+ | CH-002 | 29 Nov 2026 | C1 | Part 2 v1.1: Phase 4 audit corrections; asset counts and cross-document references reconciled | §A, §E, §G, §H | Documentation lead |
+ | CH-003 | 29 Nov 2026 | C1 | Part 2 v1.2: owner approval release. Accessibility scope (P-06) and vertical-slice definition (P-07) specified; Part 1 reference updated to v1.4; no system or mission content changed | §A.6, §A.11, §I.15, §R | Project owner (P-06, P-07); Documentation lead |
+ | CH-004 | 30 Nov 2026 | C1 | Part 2 v1.3: independent audit correction pass (F-01 to F-07). The verified bonded manifest copy is made equivalent to the original for Full Evidence with no duplicate credit; M20/M22/D12 evidence notes aligned; M30B Noor listed as radio only; vertical-slice timing and performer count corrected; §S.9 change log consolidated under §A.10.3 | §A.10, §B.6, §E M20/M22/M30B, §R, §S | Documentation lead |
++| CH-005 | 4 Dec 2026 | C1 | Part 2 v1.4: §A.6.2 corrected to match the verified acquisition state. The Wooden Crate, Power Cable and Bridge are recorded as acquired, verified and imported; the Military Radio remains `PAID_NOT_ACQUIRED` / `NOT_IMPORTED`; the in-project field radio is identified as an original in-house asset; authentication is no longer described as the only blocker. No story, mission, system or budget rule changed. v1.3 remains byte-identical and authoritative for all other text | §A.6.2, §A.10.3 | Project owner; Documentation lead |
+ 
+ Every change after baseline gets a row. The log lives beside the document, not inside a chat.
+ 

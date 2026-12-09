@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694886a25d3054342a8487dc218d03d2, type: 3}
+  m_Name: SPEC_WildBoar_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.World.SpeciesProfile
+  speciesId: SPEC_WildBoar_A
+  displayName: Wild boar; wild pig
+  scientificName: Sus scrofa
+  commonNames: Wild boar; wild pig
+  origin: Eurasia; introduced across Sri Lanka
+  habitat: forest floor, scrub and village margins
+  diet: roots, tubers, fallen fruit, carrion, invertebrates
+  conservationStatus: Least Concern (IUCN)
+  activity: 2
+  role: 7
+  bodyLength: 1.751
+  bodyHeight: 0.911
+  massKg: 65
+  scaleMin: 0.9
+  scaleMax: 1.1
+  walkSpeed: 1.1
+  runSpeed: 4.2
+  fleeSpeed: 5
+  turnSpeed: 210
+  canFly: 0
+  canSwim: 0
+  perches: 0
+  flightHeight: 0
+  sightRange: 18
+  sightAngle: 120
+  hearingRange: 20
+  fleeDistance: 9
+  defendDistance: 2.6
+  aggression: 0.62
+  groupMin: 3
+  groupMax: 8
+  groupRadius: 18
+  territoryRadius: 45
+  groupCohesion: 0.5
+  habitatMinHeight: 0.2
+  habitatMaxHeight: 32
+  maxSlope: 24
+  forestAffinity: 0.75
+  coastAffinity: 0
+  waterAffinity: 0.45
+  idleClip: Idle
+  walkClip: Walk
+  runClip: Run
+  eatClip: Eat
+  fleeClip: Flee
+  lookClip: Look
+  callClip: Look
+  specialClip: 
+  callSfx: {fileID: 8300000, guid: dec9cb227c54a40dc9515c6561ae55b4, type: 3}
+  fleeSfx: {fileID: 8300000, guid: dec9cb227c54a40dc9515c6561ae55b4, type: 3}
+  callIntervalMin: 8
+  callIntervalMax: 22
+  uiTint: {r: 0.56, g: 0.72, b: 0.52, a: 1}
+  provenance: Original LAST SIGNAL procedural interpretation of Sus scrofa; not a scan

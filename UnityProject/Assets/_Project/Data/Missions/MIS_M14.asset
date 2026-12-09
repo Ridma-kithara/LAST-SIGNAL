@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M14
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M14
+  title: THE QUIET WARDENS
+  act: 3
+  regionId: meridian_annex
+  estimatedMinutes: 12
+  summary: Reveal the Warden Corps' operational role in the cover-up and open the route to the Hollows.
+  location: Annex service road
+  canonSource: "Story Bible v1.5 \xA7H.3 M14"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M15
+  objectives:
+  - {fileID: 11400000, guid: 56665818010694923ae6c3df79fa14bd, type: 2}
+  - {fileID: 11400000, guid: 9be4f92cdab5142f6890a5870dcb83ef, type: 2}
+  - {fileID: 11400000, guid: ba611937d460e43c2a75b55b8d775151, type: 2}
+  - {fileID: 11400000, guid: e90d362f2c66143688bfe36b48aaea3c, type: 2}
+  - {fileID: 11400000, guid: 143d5beef47e9481281d68cd45fad035, type: 2}
+  - {fileID: 11400000, guid: 621df8671149244ca945515d1872f830, type: 2}
+  - {fileID: 11400000, guid: 5609609ae65814115b5392f53e21dc99, type: 2}
+  triggers:
+  - id: TR_M14_observe_patrol
+    type: 3
+    target: D23:M14:observe_patrol
+    effect: 0
+    effectTarget: M14_observe_patrol
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M14_obtain_route_order
+    type: 3
+    target: D23:M14:obtain_route_order
+    effect: 0
+    effectTarget: M14_obtain_route_order
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M14_escape_service_road
+    type: 3
+    target: D23:M14:escape_service_road
+    effect: 0
+    effectTarget: M14_escape_service_road
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M14_copy_order_without_being_seen
+    type: 3
+    target: D23:M14:copy_order_without_being_seen
+    effect: 0
+    effectTarget: M14_copy_order_without_being_seen
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M14_learn_hollows_approach
+    type: 3
+    target: D23:M14:learn_hollows_approach
+    effect: 0
+    effectTarget: M14_learn_hollows_approach
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M14_sabotage_truck
+    type: 3
+    target: D23:M14:sabotage_truck
+    effect: 0
+    effectTarget: M14_sabotage_truck
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M14_disable_annex_mast_already
+    type: 3
+    target: D23:M14:disable_annex_mast_already
+    effect: 0
+    effectTarget: M14_disable_annex_mast_already
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M13
+  savePoints:
+  - id: SP_M14
+    label: Annex service road
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M14_Playable
+  - D23_Mission_M14_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m14.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-3
+  - d23-campaign

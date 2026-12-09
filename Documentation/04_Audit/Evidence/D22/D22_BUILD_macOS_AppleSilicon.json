@@ -1,0 +1,14 @@
+{
+  "milestone": "D22",
+  "platform": "macOS AppleSilicon",
+  "architecture": "ARM64",
+  "scriptingBackend": "IL2CPP",
+  "generatedUtc": "2026-12-07T12:53:07.2907880Z",
+  "result": "Succeeded",
+  "output": "/Users/ridma/Games/LAST_SIGNAL_BUILDS/macOS/AppleSilicon/LAST_SIGNAL_D22_macOS_AppleSilicon.app",
+  "playerPresent": true,
+  "totalErrors": 0,
+  "totalWarnings": 0,
+  "totalSizeBytes": 815474115,
+  "elapsedSeconds": 83.2
+}

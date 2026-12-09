@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="33" result="Passed" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:12:34Z" duration="210.8543897">
+  <test-suite type="TestSuite" id="1047" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:12:34Z" duration="210.854390" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1041" name="NexusForge.Tests.PlayMode.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/NexusForge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:12:34Z" duration="210.844277" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="26540" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1042" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:12:34Z" duration="210.843087" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1043" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:12:34Z" duration="210.842160" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1044" name="PlayMode" fullname="LastSignal.Tests.PlayMode" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:12:34Z" duration="210.841220" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="AssetVerificationPlayModeTests" fullname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests" classname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:09:04Z" duration="0.754051" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1002" name="SceneLoads_InteractionWorks_NoMissingScripts_AndScreenshot" fullname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests.SceneLoads_InteractionWorks_NoMissingScripts_AndScreenshot" methodname="SceneLoads_InteractionWorks_NoMissingScripts_AndScreenshot" classname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests" runstate="Runnable" seed="14852918" result="Passed" start-time="2026-12-04 06:09:03Z" end-time="2026-12-04 06:09:04Z" duration="0.740502" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[PHASE3] Batchmode editor frame interval over 60 frames: 0.43 ms
+[PHASE3] PlayMode screenshot: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/phase3_playmode_scene.png
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1003" name="IslandPlayModeTests" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-04 06:09:04Z" end-time="2026-12-04 06:09:51Z" duration="47.847993" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1009" name="BridgeCanBeCrossedWithoutFalling" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.BridgeCanBeCrossedWithoutFalling" methodname="BridgeCanBeCrossedWithoutFalling" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="879648138" result="Passed" start-time="2026-12-04 06:09:04Z" end-time="2026-12-04 06:09:09Z" duration="5.339185" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1008" name="CableAndCratePromptsAreReachable" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.CableAndCratePromptsAreReachable" methodname="CableAndCratePromptsAreReachable" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1812262592" result="Passed" start-time="2026-12-04 06:09:09Z" end-time="2026-12-04 06:09:14Z" duration="4.832970" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1006" name="CameraFollowsAndRotatesWithThePlayer" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.CameraFollowsAndRotatesWithThePlayer" methodname="CameraFollowsAndRotatesWithThePlayer" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1246558675" result="Passed" start-time="2026-12-04 06:09:14Z" end-time="2026-12-04 06:09:19Z" duration="4.928509" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1007" name="CrateCanBeLiftedCarriedAndStacked" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.CrateCanBeLiftedCarriedAndStacked" methodname="CrateCanBeLiftedCarriedAndStacked" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1305854132" result="Passed" start-time="2026-12-04 06:09:19Z" end-time="2026-12-04 06:09:24Z" duration="4.845214" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1012" name="PlayerCanStepOntoACrateAndJump" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.PlayerCanStepOntoACrateAndJump" methodname="PlayerCanStepOntoACrateAndJump" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="2105788141" result="Passed" start-time="2026-12-04 06:09:24Z" end-time="2026-12-04 06:09:28Z" duration="4.898402" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1004" name="PlayerSpawnsGroundedOnTheBeach" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.PlayerSpawnsGroundedOnTheBeach" methodname="PlayerSpawnsGroundedOnTheBeach" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1376656535" result="Passed" start-time="2026-12-04 06:09:28Z" end-time="2026-12-04 06:09:33Z" duration="4.918292" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1005" name="PlayerWalksForwardAlongTheTrailAndStaysGrounded" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.PlayerWalksForwardAlongTheTrailAndStaysGrounded" methodname="PlayerWalksForwardAlongTheTrailAndStaysGrounded" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="2039509286" result="Passed" start-time="2026-12-04 06:09:33Z" end-time="2026-12-04 06:09:38Z" duration="4.887567" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1011" name="RelayReceiverTogglesPowerFromCloseRange" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.RelayReceiverTogglesPowerFromCloseRange" methodname="RelayReceiverTogglesPowerFromCloseRange" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="285422308" result="Passed" start-time="2026-12-04 06:09:38Z" end-time="2026-12-04 06:09:43Z" duration="4.823901" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+]]></output>
+              </test-case>
+              <test-case id="1010" name="SceneHasNoMissingScriptsAndRendersAScreenshot" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.SceneHasNoMissingScriptsAndRendersAScreenshot" methodname="SceneHasNoMissingScriptsAndRendersAScreenshot" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1858641119" result="Passed" start-time="2026-12-04 06:09:43Z" end-time="2026-12-04 06:09:51Z" duration="8.367621" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+[PHASE4] PlayMode screenshot: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/phase4_playmode_scene.png
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1013" name="MenuPlayModeTests" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-04 06:09:51Z" end-time="2026-12-04 06:10:32Z" duration="40.506137" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1020" name="AllSlotsFull_NewGameAsksBeforeOverwriting" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.AllSlotsFull_NewGameAsksBeforeOverwriting" methodname="AllSlotsFull_NewGameAsksBeforeOverwriting" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="938762593" result="Passed" start-time="2026-12-04 06:09:51Z" end-time="2026-12-04 06:10:01Z" duration="9.821248" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1014" name="Boot_MenuOffersEveryOptionAndCapturesEvidence" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.Boot_MenuOffersEveryOptionAndCapturesEvidence" methodname="Boot_MenuOffersEveryOptionAndCapturesEvidence" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="601959146" result="Passed" start-time="2026-12-04 06:10:01Z" end-time="2026-12-04 06:10:02Z" duration="0.962281" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1018" name="Continue_RestoresSavedPosition" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.Continue_RestoresSavedPosition" methodname="Continue_RestoresSavedPosition" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="878586482" result="Passed" start-time="2026-12-04 06:10:02Z" end-time="2026-12-04 06:10:11Z" duration="8.863977" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1019" name="ContinueAndLoad_AreEnabledOnlyWithAReadableSave" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.ContinueAndLoad_AreEnabledOnlyWithAReadableSave" methodname="ContinueAndLoad_AreEnabledOnlyWithAReadableSave" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="1191419899" result="Passed" start-time="2026-12-04 06:10:11Z" end-time="2026-12-04 06:10:12Z" duration="0.743568" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1021" name="LogoReveal_PlaysAndSkipsWithCompletionCallback" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.LogoReveal_PlaysAndSkipsWithCompletionCallback" methodname="LogoReveal_PlaysAndSkipsWithCompletionCallback" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="566469948" result="Passed" start-time="2026-12-04 06:10:12Z" end-time="2026-12-04 06:10:12Z" duration="0.264807" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="NewGame_WithoutSave_IsEnabledAndStartsIntro" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.NewGame_WithoutSave_IsEnabledAndStartsIntro" methodname="NewGame_WithoutSave_IsEnabledAndStartsIntro" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="833556727" result="Passed" start-time="2026-12-04 06:10:12Z" end-time="2026-12-04 06:10:22Z" duration="9.501861" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1017" name="NewGame_WithSkipPreference_LoadsIslandDirectly" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.NewGame_WithSkipPreference_LoadsIslandDirectly" methodname="NewGame_WithSkipPreference_LoadsIslandDirectly" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="491686495" result="Passed" start-time="2026-12-04 06:10:22Z" end-time="2026-12-04 06:10:31Z" duration="9.614942" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1015" name="Settings_WriteThroughToPersistedValues" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.Settings_WriteThroughToPersistedValues" methodname="Settings_WriteThroughToPersistedValues" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="1908768887" result="Passed" start-time="2026-12-04 06:10:31Z" end-time="2026-12-04 06:10:32Z" duration="0.724844" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1022" name="Phase5IslandPlayModeTests" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-04 06:10:32Z" end-time="2026-12-04 06:11:12Z" duration="40.196165" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1024" name="ClockCyclesThroughDayAndNightWithoutBlackout" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests.ClockCyclesThroughDayAndNightWithoutBlackout" methodname="ClockCyclesThroughDayAndNightWithoutBlackout" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" seed="529991441" result="Passed" start-time="2026-12-04 06:10:32Z" end-time="2026-12-04 06:10:38Z" duration="5.933665" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1025" name="HorrorZoneRaisesAndClearsDread" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests.HorrorZoneRaisesAndClearsDread" methodname="HorrorZoneRaisesAndClearsDread" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" seed="2139157677" result="Passed" start-time="2026-12-04 06:10:38Z" end-time="2026-12-04 06:10:43Z" duration="5.246212" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1023" name="IslandContainsAllSpeciesAndSystems" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests.IslandContainsAllSpeciesAndSystems" methodname="IslandContainsAllSpeciesAndSystems" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" seed="1863769779" result="Passed" start-time="2026-12-04 06:10:43Z" end-time="2026-12-04 06:10:49Z" duration="6.241543" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1027" name="RowanAnimatorPlaysCanonicalClips" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests.RowanAnimatorPlaysCanonicalClips" methodname="RowanAnimatorPlaysCanonicalClips" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" seed="1636972809" result="Passed" start-time="2026-12-04 06:10:49Z" end-time="2026-12-04 06:10:55Z" duration="5.228548" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1028" name="WeatherPushesFoliageGlobals" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests.WeatherPushesFoliageGlobals" methodname="WeatherPushesFoliageGlobals" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" seed="429489111" result="Passed" start-time="2026-12-04 06:10:55Z" end-time="2026-12-04 06:11:01Z" duration="6.135954" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1026" name="WildlifeFleesAndSleepsByActivityWindow" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests.WildlifeFleesAndSleepsByActivityWindow" methodname="WildlifeFleesAndSleepsByActivityWindow" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" seed="1751521453" result="Passed" start-time="2026-12-04 06:11:01Z" end-time="2026-12-04 06:11:06Z" duration="5.236667" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1029" name="WildlifeManagerIntervalsAreDistanceBanded" fullname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests.WildlifeManagerIntervalsAreDistanceBanded" methodname="WildlifeManagerIntervalsAreDistanceBanded" classname="LastSignal.Tests.PlayMode.Phase5IslandPlayModeTests" runstate="Runnable" seed="1018833917" result="Passed" start-time="2026-12-04 06:11:06Z" end-time="2026-12-04 06:11:12Z" duration="6.167279" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1030" name="Phase6IslandPlayModeTests" fullname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests" classname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-04 06:11:12Z" end-time="2026-12-04 06:11:53Z" duration="40.820137" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              <test-case id="1031" name="Island_ContainsTheWholePhase6Layer" fullname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests.Island_ContainsTheWholePhase6Layer" methodname="Island_ContainsTheWholePhase6Layer" classname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests" runstate="Runnable" seed="83348941" result="Passed" start-time="2026-12-04 06:11:12Z" end-time="2026-12-04 06:11:20Z" duration="8.198874" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1033" name="ShelterAndSurvey_SupportRestAndNavigation" fullname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests.ShelterAndSurvey_SupportRestAndNavigation" methodname="ShelterAndSurvey_SupportRestAndNavigation" classname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests" runstate="Runnable" seed="1972640694" result="Passed" start-time="2026-12-04 06:11:20Z" end-time="2026-12-04 06:11:29Z" duration="8.263441" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1034" name="VersionTwoSave_RestoresPackSurveyAndWorld" fullname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests.VersionTwoSave_RestoresPackSurveyAndWorld" methodname="VersionTwoSave_RestoresPackSurveyAndWorld" classname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests" runstate="Runnable" seed="691285384" result="Passed" start-time="2026-12-04 06:11:29Z" end-time="2026-12-04 06:11:45Z" duration="16.206221" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1032" name="WreckEvidence_GatherCraftAndStoreAreRealActions" fullname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests.WreckEvidence_GatherCraftAndStoreAreRealActions" methodname="WreckEvidence_GatherCraftAndStoreAreRealActions" classname="LastSignal.Tests.PlayMode.Phase6IslandPlayModeTests" runstate="Runnable" seed="645467016" result="Passed" start-time="2026-12-04 06:11:45Z" end-time="2026-12-04 06:11:53Z" duration="8.148129" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1035" name="Phase7AB3PlayModeTests" fullname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" classname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-04 06:11:53Z" end-time="2026-12-04 06:12:25Z" duration="32.372032" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              <test-case id="1038" name="Bridge_PhysicalCrossingSetsTheCrossedFlag" fullname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests.Bridge_PhysicalCrossingSetsTheCrossedFlag" methodname="Bridge_PhysicalCrossingSetsTheCrossedFlag" classname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" runstate="Runnable" seed="694581061" result="Passed" start-time="2026-12-04 06:11:53Z" end-time="2026-12-04 06:12:01Z" duration="8.150890" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1037" name="CrateCableAndBridge_StateSurvivesSaveAndReload" fullname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests.CrateCableAndBridge_StateSurvivesSaveAndReload" methodname="CrateCableAndBridge_StateSurvivesSaveAndReload" classname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" runstate="Runnable" seed="2009593038" result="Passed" start-time="2026-12-04 06:12:01Z" end-time="2026-12-04 06:12:17Z" duration="16.225522" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1036" name="Scene_OfficialAssetsCarryRealB3Behaviours" fullname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests.Scene_OfficialAssetsCarryRealB3Behaviours" methodname="Scene_OfficialAssetsCarryRealB3Behaviours" classname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" runstate="Runnable" seed="586785579" result="Passed" start-time="2026-12-04 06:12:17Z" end-time="2026-12-04 06:12:25Z" duration="7.991534" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1039" name="Phase7AToolPlayModeTests" fullname="LastSignal.Tests.PlayMode.Phase7AToolPlayModeTests" classname="LastSignal.Tests.PlayMode.Phase7AToolPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-04 06:12:25Z" end-time="2026-12-04 06:12:34Z" duration="8.338964" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              <test-case id="1040" name="Multitool_EquipsShowsModelAndPriesARealTarget" fullname="LastSignal.Tests.PlayMode.Phase7AToolPlayModeTests.Multitool_EquipsShowsModelAndPriesARealTarget" methodname="Multitool_EquipsShowsModelAndPriesARealTarget" classname="LastSignal.Tests.PlayMode.Phase7AToolPlayModeTests" runstate="Runnable" seed="1685031727" result="Passed" start-time="2026-12-04 06:12:25Z" end-time="2026-12-04 06:12:34Z" duration="8.335745" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[PHASE7A] Multitool capture: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_B2_MULTITOOL_INTERACTION.png
+Saving results to: /Users/ridma/Library/Application Support/RK VANTAGE GAMES/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

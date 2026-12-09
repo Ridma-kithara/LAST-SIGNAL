@@ -1,0 +1,67 @@
+LAST SIGNAL - PHASE 7A GOV-10 / GOV-11 REISSUE FILE CHANGE RECORD
+Authority: Owner decision D16, 4 December 2026
+Generated UTC: 2026-12-04 11:54:20Z
+
+== CLASSIFICATION OF CHANGES ==
+
+A. DATASET (authoritative content change)
+  MODIFIED  Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json
+            v1.3 -> v1.4; exactly GOV-10 and GOV-11 changed; 327 rows unchanged
+  MODIFIED  Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.csv
+            regenerated from JSON; 329 rows; 15 fields; byte-identical regeneration
+
+B. DATASET ARCHIVE (new byte-identical copies; no historical file edited)
+  ADDED     Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.3_20261204.json
+            byte-identical to pre-D16 authoritative JSON
+  ADDED     Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.3_20261204.csv
+            byte-identical to pre-D16 authoritative CSV
+
+C. NEW GOVERNANCE / EVIDENCE RECORDS
+  ADDED     Documentation/04_Audit/PHASE_7A_OWNER_DECISION_RECORD_v1.4_D16.md
+  ADDED     Documentation/04_Audit/PHASE_7A_GOV_10_GOV_11_REISSUE_REPORT.md
+  ADDED     Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_VALIDATION.txt
+  ADDED     Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_PROTECTED_SOURCE_VERIFICATION.txt
+  ADDED     Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_CHANGE_REPORT.json
+  ADDED     Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_EVIDENCE_INDEX.md
+  ADDED     Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_FILE_CHANGE_RECORD.txt
+  ADDED     Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_GOV_10_GOV_11_REISSUE_SHA256_MANIFEST.txt
+
+D. UPDATED CLOSE-OUT RECORDS (current-state pointers only)
+  MODIFIED  Documentation/04_Audit/PHASE_7A_DATASET_VERSION_AND_HASH_RECORD.md
+  MODIFIED  Documentation/04_Audit/PHASE_7A_GATE_STATUS.md
+  MODIFIED  Documentation/04_Audit/PHASE_7A_PROGRESS_SUMMARY.md
+  MODIFIED  Documentation/04_Audit/PHASE_7A_OWNER_REVIEW_STOP.md
+  MODIFIED  Documentation/04_Audit/PHASE_7A_GOV_10_GOV_11_PUBLICATION_RECOMMENDATION.md
+  MODIFIED  Documentation/04_Audit/PHASE_7A_B3_EVIDENCE_INDEX.md
+
+E. SUPERSEDED COPIES (byte-identical pre-D16 copies, new files)
+  ADDED     Documentation/04_Audit/_superseded/PHASE_7A_DATASET_VERSION_AND_HASH_RECORD_v1.3_B3.md
+  ADDED     Documentation/04_Audit/_superseded/PHASE_7A_GATE_STATUS_v1.4_D15.md
+  ADDED     Documentation/04_Audit/_superseded/PHASE_7A_PROGRESS_SUMMARY_v1.4_D15.md
+  ADDED     Documentation/04_Audit/_superseded/PHASE_7A_OWNER_REVIEW_STOP_v1.4_D15.md
+  ADDED     Documentation/04_Audit/_superseded/PHASE_7A_GOV_10_GOV_11_PUBLICATION_RECOMMENDATION_v1.0_D15.md
+  ADDED     Documentation/04_Audit/_superseded/PHASE_7A_B3_EVIDENCE_INDEX_v1.1_D15.md
+
+F. ROLLBACK ARCHIVE
+  ADDED     _backups/phase7a_gov_reissue_pre_20261204_172420.tar.gz
+            350 entries; complete pre-D16 Documentation/04_Audit tree; gzip -t PASS
+
+== EXPLICITLY NOT CHANGED ==
+
+  Documentation/02_Story_Bible/LAST_SIGNAL_Story_Bible_Part_1_v1.5.md
+  Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.3.md
+  Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.4.md
+  Documentation/Assets/GAMORA_Official_Asset_Register.md
+  Documentation/Assets/GAMORA_Official_Asset_Register_v1.1.md
+  Assets/GAMORA_Official/_MANIFEST.csv
+  All Unity scenes, scripts, prefabs, assets, materials and save schema
+  All historical dataset archives v1.0, v1.1, v1.2
+  All B1/B2/B3 implementation evidence files
+
+  No purchase, cart, checkout, payment, subscription or licence acceptance.
+  No B4, B5, B6, B7 or Phase 7B/7C/8A/8B/8C/9/10/11 work started.
+
+== RESULT ==
+Exactly two dataset rows changed (GOV-10, GOV-11). 327 rows unchanged.
+All other changes are documentation, metadata, archives or close-out records.
+STOP FOR OWNER REVIEW.

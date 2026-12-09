@@ -1,0 +1,112 @@
+{
+  "generated_by": "UnityProject/Tools/P01/generate_p01_rowan.py",
+  "blender": "4.5.17 LTS",
+  "units": "meters",
+  "licence": "Original LAST SIGNAL procedural asset (project-owned)",
+  "assets": [
+    {
+      "name": "CHR_Rowan_Phase5",
+      "p01_version": "1.0",
+      "category": "Character",
+      "role": "Rowan Hale, player character",
+      "height_m": 1.735,
+      "blend": "Assets_Custom/Blender/Phase5/Character/CHR_Rowan_Phase5.blend",
+      "fbx": "Assets_Custom/Exports/Phase5/Character/CHR_Rowan_Phase5.fbx",
+      "combined_lods": true,
+      "lod_count": 4,
+      "lod_triangles": [
+        59282,
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "finger_bones": 30,
+      "fingers_per_hand": 5,
+      "hit_volumes": 6,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Rowan_Body",
+        "MAT_Rowan_Head",
+        "MAT_Rowan_Hair",
+        "MAT_Rowan_Gear"
+      ],
+      "shape_keys": [
+        "Sil",
+        "PP",
+        "FF",
+        "TH",
+        "DD",
+        "kk",
+        "CH",
+        "SS",
+        "nn",
+        "RR",
+        "aa",
+        "E",
+        "ih",
+        "oh",
+        "ou",
+        "BlinkL",
+        "BlinkR",
+        "BrowDownL",
+        "BrowDownR",
+        "BrowUpL",
+        "BrowUpR",
+        "SquintL",
+        "SquintR",
+        "SmileL",
+        "SmileR",
+        "FrownL",
+        "FrownR",
+        "CheekRaiseL",
+        "CheekRaiseR",
+        "NoseSneerL",
+        "NoseSneerR",
+        "LipPucker",
+        "LipFunnel",
+        "JawOpen",
+        "JawLeft",
+        "JawRight",
+        "TongueUp",
+        "EyeLookUp",
+        "EyeLookDown",
+        "EyeLookSide"
+      ],
+      "shape_key_count": 40,
+      "textures": {
+        "TEX_Rowan_Head_4K": {
+          "Albedo": true,
+          "Normal": true,
+          "Roughness": true
+        },
+        "TEX_Rowan_Body_2K": {
+          "Albedo": true,
+          "Normal": true,
+          "Roughness": true
+        },
+        "TEX_Rowan_Gear_1K": {
+          "Albedo": true,
+          "Normal": true,
+          "Roughness": true
+        },
+        "TEX_Rowan_Hair_2K": {
+          "Albedo": true,
+          "Normal": true,
+          "Roughness": true
+        }
+      },
+      "provenance": "Original LAST SIGNAL procedural visual interpretation of Rowan Hale. No scanned likeness, downloaded portrait or third-party character asset; no story canon added."
+    }
+  ]
+}

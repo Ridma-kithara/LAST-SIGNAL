@@ -1,0 +1,83 @@
+LAST SIGNAL - PHASE 7A GOV-10 / GOV-11 CONTROLLED DATASET REISSUE VALIDATION
+Authority: Owner decision D16, 4 December 2026
+Dataset version: v1.4 (supersedes v1.3)
+Generated UTC: 2026-12-04 11:54Z
+
+== 1. EVIDENCE GATE (INDEPENDENT OF THE RECOMMENDATION) ==
+GOV-10 acceptance criterion: Owner signs the correction; v1.4 carries the approved paragraph and a
+change-log entry; v1.3 remains byte-identical.
+  PASS Owner approval: D9 in the signed v1.2 owner decision record approves the replacement text.
+  PASS Approved paragraph: PB v1.4 section A.6.2 records 3 acquired/imported assets and the radio as
+       PAID_NOT_ACQUIRED / NOT_IMPORTED, with the in-house field radio distinguished.
+  PASS Change log: CH-005 in section A.10.3 records the correction and its scope.
+  PASS v1.3 preserved: SHA-256 9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624.
+  PASS Publication scope: diff limited to version marker, status/date note, A.6.2 and CH-005.
+GOV-11 acceptance criterion: Register reissued with 3 acquired + 1 blocked, or a signed supersession
+note; hashes and licence rows reconcile.
+  PASS Reissued register: v1.1, SHA-256 d8489e58a14c21807361d4dbdbd3149c75ffae3072df5f914874f6fe1fcfdee8.
+  PASS State: three ACQUIRED_AND_VERIFIED; Military Radio PAID_NOT_ACQUIRED / NOT_IMPORTED.
+  PASS Supersession: v1.1 explicitly supersedes v1.0; v1.0 preserved byte-for-byte.
+  PASS Non-official prototype: Poly Haven radio marked ALTERNATIVE_FOR_PROTOTYPE_ONLY.
+  PASS Hash reconciliation: register/manifest/provenance together with actual archive and extracted files.
+  PASS Licence reconciliation: Fab Standard (Crate/Cable), CC BY 4.0 with attribution (Bridge),
+       radio paid/not acquired, prototype CC0 non-official.
+  PASS Owner signature: D10 in the signed v1.2 owner decision record authorizes register v1.1.
+  PASS Dependency: GOV-11 depends on GOV-10; GOV-10 evidence gate passed independently.
+RESULT: BOTH EVIDENCE GATES PASS. Reissue authorized by D16 for GOV-10 and GOV-11 only.
+
+== 2. DATASET SHAPE AND SCHEMA ==
+JSON rows: 329; total: 329; unique IDs: 329
+CSV rows: 329; fields: 15; exact field order: True
+CSV header: id,domain,title,status,phase,priority,deps,evidence,gap,ac,test,current,target,severity,tags
+CSV regenerated from JSON byte-identical: True
+
+== 3. CONTROLLED CHANGE SET ==
+Row order preserved: True
+Changed rows: 2 ['GOV-10', 'GOV-11']
+Unchanged rows: 327
+Unauthorized changed rows: none
+GOV-10: REQUIRES_OWNER_APPROVAL -> VERIFIED_COMPLETE
+GOV-11: REQUIRES_OWNER_APPROVAL -> VERIFIED_COMPLETE
+For both rows: id, domain, title, phase, priority, deps, ac, test, tags, current, target and severity
+are unchanged; gap is emptied; evidence is updated to the executed publication evidence; one history
+entry preserves the v1.3 status/evidence/gap; reissued=2026-12-04; authority names D16.
+
+== 4. JSON/CSV PARITY ==
+Cells compared: 4935; mismatches: 0
+
+== 5. COUNTS ==
+VERIFIED_COMPLETE: metadata=49 actual=49
+PARTIALLY_IMPLEMENTED: metadata=89 actual=89
+BLOCKED: metadata=4 actual=4
+REQUIRES_OWNER_APPROVAL: metadata=1 actual=1
+SOURCE_NOT_AVAILABLE: metadata=1 actual=1
+NOT_IMPLEMENTED: metadata=159 actual=159
+REQUIRES_VISUAL_QUALITY_UPGRADE: metadata=24 actual=24
+REQUIRES_FUNCTIONAL_VERIFICATION: metadata=2 actual=2
+Counts sum: 329
+Overall VERIFIED_COMPLETE: 49/329
+Phase 7A rows: 45; VERIFIED_COMPLETE 11; PARTIALLY_IMPLEMENTED 8; NOT_IMPLEMENTED 26
+Phase 7A: 11/45 - INCOMPLETE
+GOV-10 and GOV-11 are phase OWNER; they are not Phase 7A rows.
+
+== 6. DEPENDENCIES AND GOVERNANCE ==
+GOV-10 status: VERIFIED_COMPLETE; deps: —
+GOV-11 status: VERIFIED_COMPLETE; deps: GOV-10 - dependency satisfied by GOV-10
+GOV-08 deps: GOV-11; GOV-11 is now VERIFIED_COMPLETE. The D15 owner-authorized exception
+remains recorded in GOV-08 history and is not rewritten by D16.
+GOV-09 status: BLOCKED; official asset set remains 3/4; radio remains PAID_NOT_ACQUIRED / NOT_IMPORTED.
+
+== 7. ARCHIVES AND ROLLBACK ==
+v1.3 JSON archive: PASS 6256c0ed1b044f71a58eb62886769ec4e90cac2522191cf9517b46568bff0356 235219 bytes
+v1.3 CSV archive: PASS bd2fb69afe38b73138f8770973ab1752c283dff572ca6193059f2a4df3cb01a2 136339 bytes
+v1.2 JSON archive: PASS 7ee2232471278e46f078bb74cfea846112e1701a5fe0d95b4530e5e74bfc4bea 229210 bytes
+v1.2 CSV archive: PASS 86ab815af9c9e703a939c4c8a32f4e1405e11b73343c4e09c99f13ac17fdb627 133415 bytes
+pre-reissue archive: PASS 140eeef89a1a254feb233ffc5c7089557c02c04aec293e2f5095a177bbf7619b 160261515 bytes
+gzip -t pre-reissue archive: PASS
+Rollback: the pre-reissue archive contains the complete pre-D16 Documentation/04_Audit tree (350 entries).
+
+== 8. AUTHORITATIVE HASHES ==
+v1.4 JSON 562f130ab5ccc33cb38d495303ab8623737a9e91da72e9804d70c8efb0a2b27f 238026 bytes
+v1.4 CSV  7504cb9842280f9a49dcc241feaefc341add4fe6470d5f1e2a2bd3792482e333 137938 bytes
+
+RESULT: ALL DATASET REISSUE VALIDATIONS PASSED

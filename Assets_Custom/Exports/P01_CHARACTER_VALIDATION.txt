@@ -1,0 +1,20 @@
+LAST SIGNAL P01 ROWAN CHARACTER VALIDATION
+
+PASS  height 1.735 m within 1.70-1.75 m
+PASS  bone count 180 (target 180)
+PASS  finger bones 30 (5 x 3 x 2)
+PASS  facial blend shapes 40 (target 40)
+PASS  canonical actions 9
+PASS  materials 4 (target 4)
+PASS  LOD0 59282 triangles <= 60,000
+PASS  LOD0 59282 triangles realistic class
+PASS  LOD3 6000 triangles <= 6,200
+PASS  LOD triangles descend 59282/32478/13786/6000
+INFO  LOD0 59282 triangles
+INFO  LOD1 32478 triangles
+INFO  LOD2 13786 triangles
+INFO  LOD3 6000 triangles
+PASS  4K head / 2K body / 1K gear / 2K hair PBR maps present
+
+SUMMARY: 0 failures
+RESULT: PASS

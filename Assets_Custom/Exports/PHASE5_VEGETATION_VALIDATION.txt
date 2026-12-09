@@ -1,0 +1,53 @@
+LAST SIGNAL PHASE 5 VEGETATION VALIDATION
+
+PASS  VEG_Hora_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Hora_A.fbx
+PASS  VEG_Hora_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Hora_A_LOD1.fbx
+PASS  VEG_Hora_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Hora_A_LOD2.fbx
+PASS  VEG_Hora_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_Hora_A.blend
+PASS  VEG_Na_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Na_A.fbx
+PASS  VEG_Na_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Na_A_LOD1.fbx
+PASS  VEG_Na_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Na_A_LOD2.fbx
+PASS  VEG_Na_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_Na_A.blend
+PASS  VEG_Jakfruit_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Jakfruit_A.fbx
+PASS  VEG_Jakfruit_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Jakfruit_A_LOD1.fbx
+PASS  VEG_Jakfruit_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Jakfruit_A_LOD2.fbx
+PASS  VEG_Jakfruit_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_Jakfruit_A.blend
+PASS  VEG_Coconut_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Coconut_A.fbx
+PASS  VEG_Coconut_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Coconut_A_LOD1.fbx
+PASS  VEG_Coconut_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Coconut_A_LOD2.fbx
+PASS  VEG_Coconut_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_Coconut_A.blend
+PASS  VEG_FishtailPalm_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_FishtailPalm_A.fbx
+PASS  VEG_FishtailPalm_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_FishtailPalm_A_LOD1.fbx
+PASS  VEG_FishtailPalm_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_FishtailPalm_A_LOD2.fbx
+PASS  VEG_FishtailPalm_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_FishtailPalm_A.blend
+PASS  VEG_Kapok_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Kapok_A.fbx
+PASS  VEG_Kapok_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Kapok_A_LOD1.fbx
+PASS  VEG_Kapok_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Kapok_A_LOD2.fbx
+PASS  VEG_Kapok_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_Kapok_A.blend
+PASS  VEG_Mangrove_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Mangrove_A.fbx
+PASS  VEG_Mangrove_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Mangrove_A_LOD1.fbx
+PASS  VEG_Mangrove_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Mangrove_A_LOD2.fbx
+PASS  VEG_Mangrove_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_Mangrove_A.blend
+PASS  VEG_TreeFern_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_TreeFern_A.fbx
+PASS  VEG_TreeFern_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_TreeFern_A_LOD1.fbx
+PASS  VEG_TreeFern_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_TreeFern_A_LOD2.fbx
+PASS  VEG_TreeFern_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_TreeFern_A.blend
+PASS  VEG_UnderstoryShrub_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_UnderstoryShrub_A.fbx
+PASS  VEG_UnderstoryShrub_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_UnderstoryShrub_A_LOD1.fbx
+PASS  VEG_UnderstoryShrub_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_UnderstoryShrub_A_LOD2.fbx
+PASS  VEG_UnderstoryShrub_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_UnderstoryShrub_A.blend
+PASS  VEG_KingFern_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_KingFern_A.fbx
+PASS  VEG_KingFern_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_KingFern_A_LOD1.fbx
+PASS  VEG_KingFern_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_KingFern_A_LOD2.fbx
+PASS  VEG_KingFern_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_KingFern_A.blend
+PASS  VEG_SeaHibiscus_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_SeaHibiscus_A.fbx
+PASS  VEG_SeaHibiscus_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_SeaHibiscus_A_LOD1.fbx
+PASS  VEG_SeaHibiscus_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_SeaHibiscus_A_LOD2.fbx
+PASS  VEG_SeaHibiscus_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_SeaHibiscus_A.blend
+PASS  VEG_Liana_A fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Liana_A.fbx
+PASS  VEG_Liana_A lod1_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Liana_A_LOD1.fbx
+PASS  VEG_Liana_A lod2_fbx: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Vegetation/VEG_Liana_A_LOD2.fbx
+PASS  VEG_Liana_A blend: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Blender/Phase5/Vegetation/VEG_Liana_A.blend
+
+SUMMARY: 0 failures
+RESULT: PASS

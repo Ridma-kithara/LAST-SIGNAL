@@ -1,0 +1,552 @@
+
+===== PAGE 1 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 1
+LAST SIGNAL
+COMPLETE STORY BIBLE
+RECONSTRUCTED EDITION | GAMORA 2026
+NEXUS FORGE | Unity 6 URP | Single-player Survival Adventure
+
+===== PAGE 2 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 2
+DOCUMENT CONTROL & SOURCE INTEGRITY
+Project: LAST SIGNAL Competition: GAMORA 2026 Gaming Buildathon & Interactive Expo Team: NEXUS FORGE Studio
+identity: RK VANTAGE GAMES (separate from the competition team) Document: Complete Story Bible - Reconstructed Edition
+Status: Complete narrative-development draft; requires owner review and gameplay validation Engine target: Unity 6 URP |
+Platforms: Windows PC and macOS Camera: Hybrid third-person / first-person Visual target: Realistic, performance-balanced,
+high-detail presentation
+SOURCE LABELS [RECOVERED ORIGINAL] - wording recovered from the supplied v3.3 source extract. Preserved as source
+material. [NEW DEVELOPMENT] - newly authored material filling missing sections and mission narratives. [RECONSTRUCTED
+RULE] - a proposed rule created to close a gap or resolve a contradiction; requires owner approval. [FICTIONAL TECH] - invented
+technology used for narrative/gameplay. It is not a claim about real engineering. [PRODUCTION NOTE] - implementation guidance,
+not story canon until approved.
+This document is a complete working reconstruction because the original §B-§I, §P and full M1-M30 mission narratives were not
+recovered. New material must not be represented as verbatim v3.3 text. The recovered §A, §J-§O and §Q extracts are retained in
+substance; where a contradiction required a playable rule, the proposed resolution is explicitly labelled.
+CORE CREATIVE PROMISE One survivor reaches a remote island after an aircraft disaster. The island's damaged communication
+infrastructure conceals a deliberate system of silence. The survivor must explore, endure, uncover the truth, restore the warning
+network and transmit a rescue signal. The player succeeds in sending the signal in every ending; the ending changes what the
+signal reveals and what survives on the island.
+§A. MASTER HEADER BLOCK - RECOVERED ORIGINAL
+[RECOVERED ORIGINAL - v3.3] LAST SIGNAL
+YOUR MISSION Explore the island, overcome its challenges, restore the communication system, and successfully transmit a
+rescue signal to escape.
+ONE ISLAND. ONE SURVIVOR. ONE LAST CHANCE TO BE HEARD.
+LAST SIGNAL - Will your signal reach the outside world?
+§B. HIGH CONCEPT, GENRE & DESIGN PILLARS
+[NEW DEVELOPMENT] High concept: LAST SIGNAL is a single-player survival adventure with mystery and action-thriller
+elements. The player explores Vessa Island, scavenges equipment, survives hostile terrain and human threats, solves
+environmental puzzles, repairs a broken relay chain and makes a consequential choice about the truth carried by the final distress
+transmission.
+Official mission alignment: Explore the island, overcome its challenges, restore the communication system, and successfully
+transmit a rescue signal to escape.
+Genre: Single-player survival adventure; mystery; action thriller. Setting: A remote tropical island with abandoned research
+infrastructure, storm-battered settlements, jungle routes, cliffs, caves and a coastal communications tower. Camera: Hybrid.
+Third-person is the default for traversal, combat and environmental readability. First-person is used for precision interactions,
+inspection, selected enclosed spaces and deliberate story moments. Tone: Isolated, tense, mysterious and grounded. Horror is
+atmospheric rather than graphic. The island should feel dangerous without turning the game into a supernatural horror title.
+PILLAR 1 - EXPLORE TO UNDERSTAND Every region reveals a piece of the island's history or a practical route to the
+communications system. Landmarks, field notes, radio fragments and environmental storytelling reward observation.
+PILLAR 2 - SURVIVAL WITH PURPOSE Food, clean water, shelter, stamina, injuries and equipment condition support exploration.
+Survival pressure should create meaningful decisions, not repetitive chores.
+PILLAR 3 - REPAIR THE SIGNAL The relay chain is the central progression spine. Components, power, mast alignment, cable
+routing and radio tuning are all tied to the rescue objective.
+PILLAR 4 - HUMAN THREATS, HUMAN MOTIVES The principal danger comes from people protecting a secret, unstable terrain
+and the island's acoustic phenomena. No faction is simply evil without motive.
+PILLAR 5 - CONSEQUENCES WITHOUT A FALSE MISSION All four endings transmit a successful rescue signal. The choice
+affects disclosure, oversight and the island's physical outcome; it never replaces the official objective.
+
+===== PAGE 3 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 3
+§C. WORLD HISTORY & THE CENTRAL MYSTERY
+[NEW DEVELOPMENT] VESSA ISLAND - "THE LISTENING ISLAND" Vessa is a fictional tropical island on a remote maritime
+route. Its interior contains a network of naturally resonant limestone caverns known locally as the Hollows. Certain chambers
+amplify low-frequency sounds travelling through rock and water. Before modern technology, island communities used changes in
+these sounds as one warning sign of distant ocean disturbances.
+THE TIDE KEEPERS Generations ago, island navigators and cave listeners maintained simple observation points near the
+Hollows. They did not possess a supernatural power or perfect prediction. They learned to interpret changes in vibration, tides, wind
+and animal behaviour. Their knowledge survives in carved markers, oral accounts and the Lantern Pages.
+THE MERIDIAN PERIOD In the 1970s, the Meridian Consortium established Lumen Station and Cormorant Tower to study coastal
+resonance and build an experimental warning network. The project was publicly described as a disaster-prevention initiative. Its
+later leadership expanded it into a system capable of shaping, masking and redirecting selected signal bands.
+THE SILENCE FIELD [FICTIONAL TECH] The Silence Field is the name used by islanders for a set of interference emitters and
+relay controls that can suppress or distort selected distress and telemetry frequencies around Vessa. It cannot erase every radio
+signal or create a magical bubble. Its coverage is uneven, depends on power and terrain, and leaves detectable gaps.
+THE WARNING NETWORK AND THE COVER-UP The network can detect certain dangerous ocean conditions and transmit
+warnings. A hidden operating mode, however, allows authorised operators to create a "quiet window" in which distress traffic is
+suppressed. Harrow Salvage exploited these windows to reach wreck sites before outside responders. Some crews were
+abandoned or reported as lost. The system's public value and its abuse are both real within the story.
+THE CENTRAL QUESTION Was the network built to protect the coast, or did its protectors turn it into a tool for controlling who
+could be heard? Rowan's journey uncovers both the lives saved by the warning system and the people sacrificed to keep its
+operation secret.
+THE THROAT [NEW DEVELOPMENT] "The Throat" is the islanders' name for the most sensitive resonant passage beneath the
+central ridge. It is not a monster. It is a fragile geological-acoustic pathway. Excessive energy and badly timed mast operation can
+destabilise its chambers, flood passages and damage settlements. The mast-count / Quiet Limit system represents the island's
+capacity to withstand the final transmission event.
+§D. CHARACTERS & RELATIONSHIPS
+[NEW DEVELOPMENT] ROWAN HALE - PLAYER CHARACTER A practical rescue-beacon technician with field experience
+repairing emergency transmitters. Rowan is observant, resourceful and capable under pressure, but not a soldier or a scientist.
+Rowan arrives on Vessa under a short-term technical contract connected to a maritime survey. The aircraft is forced down near the
+island during a Silence Field event. Rowan's immediate goal is survival; the deeper goal becomes finding Noor and proving what
+happened to the missing crews.
+NOOR HALE - MISSING SIBLING / SYSTEMS SCIENTIST Noor is a marine geophysicist who studied Vessa's resonant geology
+and later worked inside Lumen Station. She disappeared two years before Rowan's arrival. Noor discovered that the warning
+network had been repurposed and began preparing evidence and a controlled way to restore it. She is alive when Rowan reaches
+the island, but her ability to act openly is constrained by the Operator Key and the people controlling Lumen.
+MARGUERITE OSTRANDER - PRINCIPAL ANTAGONIST Former Meridian chief signals engineer and current authority over the
+Array Core. Ostrander believes the network prevented mass-casualty events and that exposing its abuse will cause panic, collapse
+the warning system and destroy the only infrastructure capable of protecting the coast. She accepts morally indefensible sacrifices
+as the cost of control. She is intelligent, composed and dangerous because her argument contains partial truths.
+CAPTAIN LUCAN STRAND - WARDEN COMMANDER A disciplined security commander who enforces Ostrander's restrictions.
+Strand values order and chain of command. He is not the architect of the Silence Field but has repeatedly chosen obedience over
+investigation. His forces provide the main organised human threat around the station and tower.
+VANYA "KESTREL" ROOK - HARROW SALVAGE LEADER Kestrel runs a salvage crew that profits from wrecks and quiet
+windows. She is pragmatic, opportunistic and protective of her crew. Her manifest records vessel names, dates, cargo and the quiet
+windows used. It is optional evidence, but essential to the strongest disclosure outcome.
+NUWAN KARUNARATNE - DRIFTWARD ELDER A former island infrastructure worker who knows the old routes, the stashes and
+the movement of heavy equipment. Nuwan values survival and community trust. He helps move components without violating
+Noor's Rule.
+ISHA WREN - SCOUT AND SKIFF PILOT A capable scout who knows the coastal channels and can move through exposed
+routes. Isha carries Component B during part of the custody chain and coordinates its withdrawal from the Second Stash.
+ELAN WARD "THE CANTOR" - HOLLOW CHOIR LEADER The Cantor leads a group living near the Hollows. The group has
+learned to interpret the island's acoustic patterns but has also developed dangerous rituals around them. Their beliefs are rooted in
+real observations mixed with fear and misinformation. The Choir can become an ally if Rowan respects their knowledge and helps
+them survive.
+
+===== PAGE 4 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 4
+CAPTAIN IDRIS MAREN - PILOT A pilot connected to Rowan and Noor's family. His actions around the flight path are initially
+suspicious. The truth is that he was pressured to follow a route that intersected the interference zone. He attempted to divert too
+late. His role should be revealed through flight records rather than an implausible confession.
+OLD PELL - MAPMAKER A solitary mapmaker who maintains route sketches and old Tide Keeper markers. Pell provides optional
+navigation knowledge and helps the player understand that the island's apparent dead ends are connected by older paths.
+RELATIONSHIP CORE Rowan and Noor are siblings whose trust has been strained by Noor's disappearance and secrecy.
+Ostrander and Noor represent two opposing answers to the same problem: preserve a dangerous system under control, or expose
+it and accept the consequences. Kestrel and the Driftward survivors represent the human cost of the system.
+§E. FACTIONS, LOCATIONS & ISLAND REGIONS
+[NEW DEVELOPMENT] FACTIONS DRIFTWARD: A loose survivor community based around Tideline Camp. They prioritise food,
+shelter, routes and mutual aid. Their trust is earned through practical help. WARDEN CORPS: Strand's armed security force. They
+guard Lumen, the Array Core and selected relay sites. HARROW SALVAGE: Kestrel's salvage organisation. It scavenges wrecks
+and profits from the Silence Field. Some members are loyal; others are trapped by debt or fear. HOLLOW CHOIR: A cave-dwelling
+group led by the Cantor. They preserve fragments of Tide Keeper knowledge but have become suspicious of outsiders. MERIDIAN
+REMNANTS: Engineers, records and automated infrastructure left from the original consortium. Not all systems are active, and not
+every former employee supported the cover-up.
+REGIONS 1. WRECK COAST - Rowan's crash site, debris field, first shelter and Tidewatch recovery. 2. TIDELINE CAMP -
+Driftward settlement, supply routes, social hub and first safe crafting location. 3. GREENROOF JUNGLE - Dense interior forest,
+wildlife, rain channels, abandoned paths and survival resources. 4. SILVERFALL DAM - Water-control facility and location of
+Component A. The dam influences access and power routing. 5. MERIDIAN ANNEX - Research buildings, medical rooms, records
+and Vault 9, where Component B is recovered. 6. HARBOR & WRECK HARBOR - Salvage operations, Kestrel's office, vessel
+records and the six discharged bank cells. 7. THE HOLLOWS - Resonant cave network, Tide Keeper markers, Choir territory and
+Listeners' Gallery. 8. CINDER RIDGE - High ground, exposed weather, relay masts and routes toward the Tower. 9. LUMEN
+STATION - Noor's laboratory, Operator Desk, Ledger Core and Array Core. 10. CORMORANT TOWER - Final transmission site,
+mast head, transmitter hall, coupling vault and bank room.
+KEY LOCATIONS Tideline Stash and Second Stash are concealed logistics caches used to move components safely. Switchyard
+is the power distribution point defended during M29. Ridge Line is the exposed route and power connection used during the final
+charge cycle. Listeners' Gallery is the Counterweight Run location. The Transmitter Hall houses Component B. The Coupling Vault
+houses Component C. The Bank Room houses the six cells.
+§F. SURVIVAL, EXPLORATION & GAMEPLAY SYSTEMS
+[NEW DEVELOPMENT] SURVIVAL LOOP Explore -> collect -> assess risk -> craft/repair -> reach shelter -> uncover information
+-> unlock a route or system -> advance the relay objective.
+CORE METERS Health: reduced by falls, attacks and environmental hazards. Stamina: consumed by sprinting, climbing and
+heavy actions; restored by rest and food. Hydration: decreases over time and faster in heat or exertion. Nutrition: decreases
+gradually; poor nutrition weakens stamina recovery. Exposure: rain, cold nights and wet clothing increase exposure risk. Equipment
+condition: selected tools and field devices degrade and require repair materials.
+SURVIVAL DESIGN RULE Survival systems should support the story and exploration. They must not require constant menu
+management. Safe zones and story checkpoints should prevent unfair loss of long mission progress.
+RESOURCES Clean water, untreated water, food, medicinal plants, cloth, scrap metal, wire, batteries, fuel, timber, fasteners and
+electronic components. Crafting is limited to field-use items: bandages, water filters, basic traps, tool repairs, simple cable splices
+and emergency shelter improvements.
+TOOLS Field Cutter: clears selected vegetation, cuts light obstructions and interacts with marked Hum Zones. Tidewatch:
+navigation, mission tracking, Quiet Limit gauge, radio tuning and final frame configuration. Faraday pouch: protects selected
+electronics and Rowan during designated interference events. Lantern Pages: field notes and clues tied to Relay Chain
+components and Tide Keeper knowledge.
+COMBAT Combat is deliberate and resource-aware. Rowan is a technician-survivor, not a super-soldier. Melee, stealth, distraction,
+environmental advantage and limited ranged tools are preferable to endless firefights. Avoid graphic excess; tension comes from
+threat, sound, scarcity and consequence.
+PUZZLES Environmental puzzles include power routing, cable continuity, water gates, acoustic alignment, mechanical
+counterweights, access codes, mast orientation and radio tuning. Clues must be discoverable in the environment or notes, not
+arbitrary hidden logic.
+PROGRESSION Equipment upgrades improve carrying capacity, tool durability, stamina efficiency, stealth, medical efficiency and
+Tidewatch interpretation. Skill branches: - Fieldcraft: resource efficiency, shelter, water and crafting. - Technician: repair speed,
+
+===== PAGE 5 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 5
+cable work, power diagnostics and radio tuning. - Survival: stamina, injury recovery, traversal and hazard resistance. - Awareness:
+tracking, stealth, sound interpretation and enemy detection.
+OPEN-WORLD STRUCTURE The island is interconnected but gated by tools, weather, story events and repaired infrastructure. It
+is not a featureless map filled with icons. Main missions unlock regions and routes; optional discoveries deepen the story and
+improve ending readiness.
+§G. COMMUNICATION RESTORATION & TECHNICAL SYSTEMS
+[RECOVERED ORIGINAL + RECONSTRUCTED RULES] THE RELAY CHAIN Four physical components A-D restore the
+communication path: A - Power Regulator, installed at Silverfall Dam in M9. B - Final-Amplifier Tetrode, recovered from Annex Vault
+9 in M13 and installed in the Transmitter Hall in M26. It is destroyed by the final one-shot burst. C - Coupling Assembly, recovered
+in M18, moved to Nuwan at the M24 trailhead and installed in the Coupling Vault in M26. D - Mast Exciter Head, recovered at the
+Ash Trail survey hut in M24 and installed at the Tower mast head in M27.
+NOOR'S RULE [RECOVERED ORIGINAL] "No one carries two pieces" applies to Relay Chain components A-D: no person holds
+two at the same time. Bank Cells are moved by vehicle or porters, never more than one cell per person on foot. It does not apply to
+personal gear, Tidewatch, Faraday pouch, Field Cutter, clothing, survival supplies, Lantern Pages, Ledger Core, Operator Key or
+manifest.
+BANK CELLS & POWER [RECOVERED ORIGINAL] The discharge bank comprises a 10 QU base buffer plus six 20 QU cells, for
+130 QU total. The cells are discharged salvage cells until the M29 charge cycle. M26: install the bank and run a short
+conditioning/diagnostic test; charger remains OFF. M27-M28: bank dormant. D12 afternoon: show the forecast and allow final mast
+runs; player commits to the overnight charge cycle. M29: charge from 0 to 130 QU overnight while defending the Switchyard and
+Ridge Line. M30 Phase 1: isolate the charger, close cell-group breakers and stabilise temperature. M30 Phase 6: one-shot
+discharge through Component B. Component B is destroyed and cells are spent.
+[RECONSTRUCTED RULE] M26 diagnostic is a low-energy test pulse through a separate dummy/test load. Cell groups remain
+isolated from bulk charging. A low-energy sensing circuit measures individual cell voltage and temperature; impedance is estimated
+by a brief diagnostic response without charging the bank. This is fictionalised and must be treated as gameplay logic, not a real
+engineering design.
+QUIET LIMIT Let d be the number of disabled masts. Plain demand: P = 110 − 10d QU. Disclosure demand: P = 140 − 10d QU.
+Bank capacity: 130 QU. Therefore Plain is available at any mast count. Disclosure requires at least one mast disabled. At zero
+disabled masts, Disclosure would require 140 QU and is disabled.
+MAST OUTCOMES [RECONSTRUCTED RULE - HUMAN APPROVAL REQUIRED] 5-7 masts disabled: Safe. 3-4 masts disabled:
+Strain. 0-2 masts disabled: Fracture. Counterweight armed: Sealed, regardless of mast count. The exact physical consequences of
+Safe, Strain, Fracture and Sealed must be shown in the story and gameplay before final approval.
+OPERATOR KEY [RECOVERED ORIGINAL] A palm-sized ceramic-and-brass cartridge worn on Ostrander's chain. It is the unique
+hardware credential that switches the Core between Closed and Open Mode and countersigns Warning Window credentials. It is
+never inserted into Tidewatch; only a compact seal derived from it is loaded.
+LEDGER CORE [RECOVERED ORIGINAL] Holds three partitions: Ledger (evidence), Resonance Table (thresholds), and Retune
+Model (Noor's map for running the warning network on the Counterweight). The Ledger, Resonance Table and Retune Model
+become available through Noor at M28.
+HANDOVER [RECOVERED ORIGINAL] In Open Mode at M30 Part B, Noor inserts the Operator Key at the Operator Desk. The
+Core confirms her profile, countersigns the Retune Model/Open Mode state and creates a physical Handover Record plus a 32-bit
+Handover seal tag. Rowan loads the tag into Tidewatch through the Desk service port. At Phase 5 Rowan's PSN token signs the
+whole frame. The 32-bit tag is a label, not cryptographic proof; the physical record and Operator Key are later evidence.
+[RECONSTRUCTED RULE] The Ledger Core remains at Lumen after the rescue. The physical Handover Record and Operator
+Key travel with Noor/PSN in Open Mode. PSN retrieves the digital Ledger Entry from Lumen during the post-rescue investigation.
+This avoids requiring Rowan to carry the large Core during the final assault. Terms and Hostile custody branches must be recorded
+separately in the final production script.
+DISTRESS FRAME [RECOVERED ORIGINAL] Every burst is 64 symbols at 160 baud (0.4 seconds). Plain uses a 4-level alphabet
+(2 bits/symbol); Disclosure uses a 16-level alphabet (4 bits/symbol). Higher-order modulation requires a stronger signal. The extra
++30 QU for Disclosure is fictional technology. The four frame options are Plain, Plain + Oversight, Disclosure, and Disclosure +
+Handover. The frame carries identifiers, coarse position, nature code, time slot, signature and applicable seal tags. It does not carry
+the Ledger or manifest itself; those remain physical evidence.
+[RECONSTRUCTED RULE] Frame allocation is retained from the recovered v3.3 symbol table. Later v3.5/v3.6 corrections should
+be treated as the working bit-accounting explanation, not as recovered v3.3 prose. The 28-bit/56-bit signature and 32-bit seal tags
+are intentionally weak fictional identifiers, not real-world secure cryptography.
+
+===== PAGE 6 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 6
+§H. STORY STRUCTURE & NARRATIVE RULES
+[NEW DEVELOPMENT] FIVE-ACT STRUCTURE ACT I - SURVIVE (M1-M6): crash, first shelter, Tidewatch, first signs of
+interference and the first human contact. ACT II - MAP THE SILENCE (M7-M12): tools, camp, jungle routes, Field Cutter, Hard
+Pulse schedule and Faraday pouch. ACT III - THE ISLAND LISTENS (M13-M18): Annex, Component B, Choir, Silverfall,
+Component C and the first proof that the island's acoustic system is being abused. ACT IV - THE PEOPLE WHO CONTROL THE
+SIGNAL (M19-M28): Harbor, bank cells, Kestrel's manifest, stashes, Operator Key, component logistics, Lumen and the Ledger
+Core. ACT V - ONE LAST CHANCE (M29-M30): charge cycle, defence, final decisions, one-shot transmission and rescue.
+NARRATIVE RULES 1. Rowan must personally perform the final transmission. 2. Every ending successfully transmits the rescue
+signal. 3. No alternate escape method replaces the signal. 4. The communication system remains the central objective throughout.
+5. The island's acoustic phenomena are grounded in fictionalised geology and signal engineering, not magic. 6. Evidence is
+discovered through exploration, not delivered entirely in exposition. 7. The player should understand the risk before committing to
+the final charge cycle. 8. Optional content may change evidence, allies and outcomes but must not make the official mission
+unclear. 9. The main story is single-player. No multiplayer feature is required for GAMORA. 10. Keep violence and horror within
+organizer rules once those rules are obtained.
+§I. COMPLETE MAIN CAMPAIGN - M1-M30
+[NEW DEVELOPMENT - COMPLETE MISSION NARRATIVE RECONSTRUCTION] The following mission narratives are newly
+authored from recovered milestones and established project concepts. They are not verbatim recovered source text. Mission
+durations must be validated in playtests; the historic 486-minute baseline is not independently proven by the recovered material.
+M1 - DEAD AIR
+[NEW DEVELOPMENT] Location: Wreck Coast Story: Rowan's aircraft crashes near Vessa during a violent storm. The radio falls
+silent and the emergency beacon fails to acquire a channel. Rowan escapes the wreck, treats an injury and reaches higher ground.
+Gameplay: Tutorial: movement, camera switching, basic interaction, injury treatment and scavenging. Find dry shelter before
+nightfall. Discovery / dialogue: Rowan hears a fragment of a familiar voice inside static. The player sees a distant tower light blink
+once. Mission outcome: Unlocks Wreck Coast exploration and establishes the rescue objective.
+M2 - THE WATCH THAT WASHED ASHORE
+[NEW DEVELOPMENT] Location: Wreck Coast Story: Rowan returns to the wreck and recovers Tidewatch, a rugged field device
+with a damaged map and partial emergency log. Gameplay: Search wreckage, use a simple fuse bypass, recover Tidewatch and
+scan the first signal trace. Discovery / dialogue: Tidewatch records a repeating interference pattern from inland. The aircraft's
+distress call was not simply lost to weather. Mission outcome: Tidewatch becomes the player's navigation, mission and signal
+interface.
+M3 - A PLACE TO BREATHE
+[NEW DEVELOPMENT] Location: Coastal shelter Story: Rowan finds an abandoned fishing shelter and must secure water and a
+safe sleeping place. Gameplay: Collect timber and cloth, boil/filter water, make a basic bandage and reinforce the shelter.
+Discovery / dialogue: A wall marking shows a wave symbol and three short lines: an old Tide Keeper route marker. Mission
+outcome: Introduces survival loop and first safe rest point.
+M4 - FOOTPRINTS IN THE SALT
+[NEW DEVELOPMENT] Location: Wreck Coast to Tideline approach Story: Fresh footprints lead away from the wreck. Rowan
+follows them and discovers that someone has been watching the crash site. Gameplay: Track prints, avoid a coastal hazard, cross
+a broken path and locate a dropped supply pouch. Discovery / dialogue: A radio voice warns an unseen person not to approach the
+wreck. The voice uses Warden terminology. Mission outcome: Opens route toward Tideline Camp.
+M5 - THE PEOPLE OF TIDELINE
+[NEW DEVELOPMENT] Location: Tideline Camp Story: Rowan reaches the Driftward settlement. Nuwan refuses to help until
+Rowan proves the crash was not followed by Warden patrols. Gameplay: Help repair a water collector, bring medical supplies and
+negotiate access to the camp map. Discovery / dialogue: Nuwan recognises the aircraft route and says the island has been "quiet"
+whenever ships disappear. Mission outcome: Driftward becomes a limited safe hub; Nuwan becomes an ally.
+
+===== PAGE 7 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 7
+M6 - THE FIRST RELAY
+[NEW DEVELOPMENT] Location: Tideline ridge Story: A damaged local relay can receive but not transmit. Rowan climbs to
+inspect it and finds a cable cut cleanly rather than torn by weather. Gameplay: Climb the ridge, repair a cable splice, align a small
+antenna and survive a patrol search. Discovery / dialogue: A short burst contains the words "quiet window" and a timestamp.
+Mission outcome: Establishes deliberate interference and unlocks the wider island map.
+M7 - THE CUTTER
+[NEW DEVELOPMENT] Location: Greenroof Jungle Story: A blocked jungle route forces Rowan to recover a Field Cutter from an
+abandoned ranger station. Gameplay: Find the tool case, restore its battery/edge, clear marked Hum Zones and open a shortcut.
+Discovery / dialogue: Tidewatch begins displaying the Quiet Limit gauge from this point onward. Mission outcome: Field Cutter
+unlocked; first optional jungle routes open.
+M8 - GREEN ROOF
+[NEW DEVELOPMENT] Location: Greenroof Jungle Story: Rowan crosses a dense jungle basin where rain channels and
+unstable ground make the direct route unsafe. Gameplay: Read terrain, build a temporary crossing, collect medicinal plants and
+avoid a wildlife encounter. Discovery / dialogue: A field recording mentions the old Tide Keepers and their listening posts. Mission
+outcome: Unlocks the northern jungle and a route to Silverfall.
+M9 - THE SILVERFALL SPILLWAY
+[NEW DEVELOPMENT] Location: Silverfall Dam Story: Rowan reaches the dam and discovers Component A, the Power
+Regulator, in a flooded service chamber. Gameplay: Drain a service passage, solve a gate/pressure puzzle, recover Component A
+and install it at the Dam relay. Discovery / dialogue: The Lantern Page associated with A describes the regulator as the "first breath"
+of the chain. Mission outcome: Component A installed permanently; dam-side relay restored.
+M10 - THE HARD PULSE
+[NEW DEVELOPMENT] Location: Dam control annex Story: A scheduled power pulse threatens to overload the route. Rowan
+recovers a Hard Pulse schedule from the control annex. Gameplay: Decode a timing chart, bypass a locked cabinet, evade a
+Warden sweep and copy the pulse schedule to Tidewatch. Discovery / dialogue: The schedule shows deliberate power windows
+matching several wreck dates. Mission outcome: Hard Pulse schedule becomes available for later timing and stealth sections.
+M11 - THE FLOODED WARD
+[NEW DEVELOPMENT] Location: Meridian Annex outskirts Story: Rowan searches a partially flooded medical wing for supplies
+and finds signs that survivors were detained there. Gameplay: Navigate flooded rooms, restore emergency lighting, gather
+medicine and open a sealed patient archive. Discovery / dialogue: A patient log refers to a marine geophysicist transferred to
+Lumen two years earlier. Mission outcome: Noor's presence becomes a concrete possibility; medical wing becomes optional
+exploration space.
+M12 - THE FARADAY POUCH
+[NEW DEVELOPMENT] Location: Meridian Annex lab Story: Rowan finds a protective pouch in a laboratory and learns that some
+devices can survive the interference if shielded. Gameplay: Solve a lab access puzzle, test the pouch against a pulse source and
+escape a security lockdown. Discovery / dialogue: A lab note says the field is selective, powered and directional-not an island-wide
+natural phenomenon. Mission outcome: Faraday pouch unlocked; designated Hard Pulse zones become manageable.
+M13 - VAULT 9
+[NEW DEVELOPMENT] Location: Meridian Annex Story: Rowan enters Vault 9 and recovers Component B, the Final-Amplifier
+Tetrode. Isha helps move it toward the Tideline Stash. Gameplay: Stealth through Annex, restore vault power, solve a mechanical
+lock and escort/coordinate the component transfer. Discovery / dialogue: A service log shows B was removed from the Tower chain
+after an unexplained overload. Mission outcome: Component B recovered; Isha takes custody under Noor's Rule.
+
+===== PAGE 8 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 8
+M14 - THE QUIET WARDENS
+[NEW DEVELOPMENT] Location: Annex service road Story: Rowan intercepts a Warden patrol carrying a route order that
+contradicts the official evacuation story. Gameplay: Observe patrol routes, steal or copy the order, choose stealth or a short
+confrontation and escape. Discovery / dialogue: The order directs patrols to keep civilians away from the Hollows during scheduled
+"quiet windows." Mission outcome: Reveals the Warden Corps' role and opens the Hollow approach.
+M15 - THE LISTENERS' PATH
+[NEW DEVELOPMENT] Location: Hollows outer path Story: Rowan follows Tide Keeper markers toward the caves and is
+challenged by the Hollow Choir. Gameplay: Interpret environmental sound cues, follow safe markers and avoid unstable resonant
+pockets. Discovery / dialogue: The Choir believes the caves are warning the island. Their fear is based on real acoustic changes.
+Mission outcome: Introduces the Hollow Choir and their territory.
+M16 - THE CANTOR'S TERMS
+[NEW DEVELOPMENT] Location: Hollow Choir settlement Story: The Cantor offers passage if Rowan helps stabilise a damaged
+listening chamber and returns a stolen page. Gameplay: Repair a resonant marker, retrieve a Lantern Page and choose dialogue
+that respects or dismisses the Choir. Discovery / dialogue: The Choir knows a counterweight mechanism can reduce the final
+strain, but activating it will seal the Throat. Mission outcome: Choir alliance becomes available; Part A later becomes easier if allied.
+M17 - THE WATER UNDER STONE
+[NEW DEVELOPMENT] Location: Hollows lower passage Story: Rowan discovers an old route connecting the Hollows to the
+Meridian trade passage. A recent Warden team has disturbed the chamber. Gameplay: Navigate a cave traversal puzzle, manage
+light and sound, recover a route sketch and escape a rising-water event. Discovery / dialogue: A carved record describes the
+Throat as fragile, not divine: too much force can close it. Mission outcome: Unlocks trade passage to Component C and deepens
+the Safe/Sealed foreshadowing.
+M18 - THE COUPLING NICHE
+[NEW DEVELOPMENT] Location: Hollows trade passage Story: Rowan recovers Component C, the Coupling Assembly, from a
+concealed niche and carries it to the Tideline Stash. Gameplay: Solve an acoustic alignment puzzle, retrieve C, secure Lantern
+Page C and reach the stash without carrying another component. Discovery / dialogue: Lantern Page C reads: "The Throat has a
+limit." Noor's recorded voice warns: "Don't shout, Rowan." Mission outcome: Component C recovered; Quiet Limit narrative is
+explicitly foreshadowed.
+M19 - SIX EMPTY HEARTS
+[NEW DEVELOPMENT] Location: Harbor Story: Rowan learns that six discharged bank cells are stored at the Harbor. Kestrel
+offers a deal; stealing them is possible but creates hostility. Gameplay: Negotiate or heist the six cells. Choice changes Harbor alert
+level, resources and Kestrel's later attitude. Discovery / dialogue: The cells are salvage equipment, not charged power. A
+handwritten note says they were kept empty to avoid detection. Mission outcome: Six bank cells acquired; deal/heist route is
+recorded.
+M20 - THE MANIFEST
+[NEW DEVELOPMENT] Location: Harbor Office and road Story: Rowan finds Kestrel's manifest, an optional record linking wrecks
+to quiet windows. The cells must be moved by vehicle to the Tideline Stash. Gameplay: Drive/guide a vehicle haul, protect the load,
+optionally infiltrate the Harbor Office and secure the manifest. Discovery / dialogue: The manifest links vessel losses to dates when
+the Silence Field was deliberately active. Mission outcome: Manifest becomes optional Full Evidence; cells reach the Stash.
+
+===== PAGE 9 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 9
+M21 - THE SECOND STASH
+[NEW DEVELOPMENT] Location: Tideline backcountry Story: Nuwan moves Components B and C and the bank cells to a more
+secure Second Stash. Rowan retrieves the Coupling Vault code and Handshake Table from an envelope. Gameplay: Defend the
+transfer route, locate the envelope, verify codes and prepare the convoy route. Discovery / dialogue: The envelope contains Noor's
+logistics plan and confirms the component custody rule. Mission outcome: B and C reach Second Stash; codes and handshake
+table unlocked.
+M22 - DINNER AT THE EDGE
+[NEW DEVELOPMENT] Location: Driftward safehouse Story: A tense dinner brings Rowan, Nuwan, Isha and Ostrander's
+emissary into the same room. Ostrander appears remotely or in person depending on staging. Gameplay: Dialogue and
+observation sequence; no combat. Player can inspect the Operator Key when Ostrander touches it. Discovery / dialogue: Ostrander
+says, "The Window obeys one key." Noor whispers, "Only one exists." Mission outcome: Operator Key is foreshadowed; Ostrander
+becomes the personal face of the system.
+M23 - THE WITHDRAWAL
+[NEW DEVELOPMENT] Location: Second Stash to coastal route Story: Warden pressure forces the Driftward group to abandon
+the Second Stash. Isha's skiff team withdraws B; Rowan retrieves C; the cells move by rig convoy. Gameplay: Coordinate parallel
+movement, defend a narrow route, choose which group to assist first and keep the custody chain intact. Discovery / dialogue:
+Strand's forces are not searching randomly; they know exactly which relay parts are being moved. Mission outcome: B, C and cells
+are withdrawn according to Noor's Rule.
+M24 - ASH TRAIL
+[NEW DEVELOPMENT] Location: Ash Trail survey hut Story: Rowan reaches an old survey hut and recovers Component D, the
+Mast Exciter Head. At the trailhead, C passes to Nuwan. Gameplay: Traverse exposed ridge terrain, solve a survey marker puzzle,
+recover D and transfer C to Nuwan. Discovery / dialogue: A survey log indicates the Tower can transmit only if all four relay
+components are restored. Mission outcome: D recovered by Rowan; C transferred to Nuwan; bank-cell porter chain begins.
+M25 - THE LONG CARRY
+[NEW DEVELOPMENT] Location: Ridge Line Story: Porters move the six cells toward the Tower while Rowan clears a safe path
+and disables a Warden observation post. Gameplay: Protect the porters, manage weather exposure, choose a route and avoid
+dropping/damaging cells. Discovery / dialogue: The Driftward group commits to helping Rowan despite the risk. Mission outcome:
+Cells reach the Tower logistics area; allies and route state affect later defence.
+M26 - THE ARRAY'S HEART
+[NEW DEVELOPMENT] Location: Lumen / Tower service levels Story: Rowan and Noor reunite. Noor explains the Ledger Core
+and the Operator Key. Components B and C and the six cells are installed; the bank receives a short diagnostic test with charger
+OFF. Gameplay: Reunion dialogue, inspect the Ledger Core partitions, install B/C and cells, perform diagnostic checks and avoid a
+Hard Pulse. Discovery / dialogue: Noor confirms that the Silence Field was used to hide salvage operations and that Ostrander still
+controls the Core. Mission outcome: Noor joins the endgame; Ledger, Resonance Table and Retune Model become available.
+M27 - THE MAST HEAD
+[NEW DEVELOPMENT] Location: Cormorant Tower Story: Rowan carries Component D to the mast head and installs it. The
+restored chain can now be tuned, but the masts remain a source of risk. Gameplay: Climb the tower, install D, align the exciter and
+disable or inspect accessible masts. Discovery / dialogue: Noor explains that the final burst may save the survivors but damage the
+Throat if the island's limits are ignored. Mission outcome: Component D installed; tower tuning unlocked.
+
+===== PAGE 10 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 10
+M28 - THE LEDGER
+[NEW DEVELOPMENT] Location: Lumen Station / Operator Desk Story: Noor opens the Ledger Core. Rowan can scan Kestrel's
+manifest if recovered, producing Full Evidence; otherwise the Ledger remains Partial. Gameplay: Explore Noor's lab, solve
+Operator Desk access conditions, scan manifest and read the Resonance Table forecast. Discovery / dialogue: Noor explains mast
+thresholds and the difference between evidence, warning control and the Operator Key. The Operator Desk refuses operation
+without the Key. Mission outcome: Ledger Core and forecast panel unlocked; Full Evidence available only with manifest.
+M29 - THE CHARGE CYCLE
+[NEW DEVELOPMENT] Location: Switchyard and Ridge Line Story: At dusk, Rowan commits to the final charge cycle. The six
+cells charge overnight while Warden forces attack the Switchyard and Ridge Line. Gameplay: Defend two linked positions, manage
+load and cell temperature, reroute power and choose which ally team receives support. Discovery / dialogue: Ostrander's forces
+attempt to stop the final transmission. The player sees that the network can still protect the coast if restored responsibly. Mission
+outcome: Bank reaches 130 QU at dawn; final mission begins.
+M30 - LAST SIGNAL
+[NEW DEVELOPMENT] Location: Hollows, Array Core and Cormorant Tower Story: The final mission has three parts: A
+Counterweight Run (10 min, optional except ending-specific conditions); B Core Parley (8 min, optional except Terms/Open Mode);
+C Transmission (27 min, globally mandatory). Rowan must personally transmit the rescue signal. Gameplay: Part A: reach
+Listeners' Gallery and operate the counterweight mechanism. Part B: confront Ostrander and choose Hostile, Terms or Open Mode
+when eligible. Part C: isolate and arm the 130 QU bank; tune the frame; couple Component C; lock the frame; authenticate with
+Tidewatch PIN and PSN token; fire one 0.4-second burst; hold tuning for acknowledgement. Discovery / dialogue: The truth is not
+that every warning was false. The network did save lives-but its operators used the same system to decide whose distress would
+be heard. Rowan's final choice determines what the outside world receives and what remains of the island. Mission outcome: Every
+ending transmits successfully. Component B is destroyed, the bank cells are spent, and rescue acknowledgement confirms the
+mission objective.
+§J-§M. RECOVERED TECHNICAL SYSTEMS - CONSOLIDATED
+[RECOVERED ORIGINAL - CONSOLIDATED] §J Operator Key and Handover Digest: The Operator Key is a unique
+ceramic-and-brass hardware credential. It is not loaded into Tidewatch. The Ledger Core has Ledger, Resonance Table and
+Retune Model partitions. Open Mode creates a physical Handover Record and a 32-bit Handover seal tag. The tag is a label, not
+proof. The physical record and Key provide later evidence.
+§K Compact Distress Frames: 64 symbols at 160 baud = 0.4 seconds. Plain uses 4-level modulation; Disclosure uses 16-level
+modulation. The frame carries identifiers, coarse position, nature code, time slot, signature and relevant seal tags. It does not
+transmit the physical Ledger or manifest.
+§L Noor's Rule: No person carries two Relay Chain components simultaneously. Bank cells are moved by vehicle or porters, no
+more than one per person on foot. A remains installed at the Dam; B is moved by Isha/stash chain; C transfers to Nuwan at M24; D
+is carried by Rowan to the mast head.
+§M Bank Cells: 10 QU base buffer plus six 20 QU cells = 130 QU. M26 conditioning only, charger OFF; M27-M28 dormant; D12
+commitment gate; M29 overnight charge; M30 Phase 1 isolate and arm; Phase 6 one-shot discharge destroys B and spends the
+cells.
+§N. ENDINGS, FINAL MISSION & PLAYER CHOICES
+[RECOVERED ORIGINAL + RECONSTRUCTED CLARIFICATIONS] M30 STRUCTURE Part A - Counterweight Run, Hollows /
+Listeners' Gallery, 10 minutes. Part B - Core Parley, Array Core / Operator Desk, 8 minutes. Part C - Transmission, Tower, 27
+minutes (22 + 5-minute allocation). Part C is mandatory in every route.
+FRAME-TO-ENDING Plain -> CLEAR SKY. Disclosure -> BLACK BOX. Disclosure + Handover -> OPEN CHANNEL. Plain +
+Oversight -> STANDING WATCH.
+PART B OUTCOMES Hostile (default): Ostrander refuses cooperation and fights. Hard Pulse remains active in Part C unless both
+Ridge and Lumen Masts are disabled. Terms: Requires Ledger Core and a Plain forecast of Safe or Sealed. Unlocks Oversight.
+Ostrander retains the Key until PSN arrives and surrenders it in person. Open Mode: Requires Counterweight armed and Full
+Evidence (manifest scanned at M28). Ostrander gives the Key to Noor; Handover tag is generated; Hard Pulse is withdrawn.
+ENDING REQUIREMENTS CLEAR SKY: Part C Plain. Parts A and B are not required. BLACK BOX: Part C Disclosure; at least
+one mast disabled. OPEN CHANNEL: Part A completed and Counterweight armed; Part B Open Mode; Full Evidence; Part C
+
+===== PAGE 11 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 11
+Disclosure + Handover; at least one mast disabled. STANDING WATCH: Part B Terms; Part C Plain + Oversight.
+[RECONSTRUCTED RULE] Part A is not automatically required if at least five masts are disabled. If fewer than five are disabled,
+the player must complete Part A and arm the Counterweight, which results in Sealed. This is a provisional rules resolution and
+requires owner approval.
+PART C PHASES 1. Isolate and Arm - charger isolated; six cell-group breakers closed; stabilise temperature. 2. Tune - choose
+band, window and power using Resonance Table and PSN Watch Table. 3. Couple - confirm Component C and engage coupling
+lever. 4. Lock Frame - player confirms the frame; predicted physical tier is displayed. 5. Authenticate - Tidewatch PIN and PSN
+token authentication. 6. Fire - one 0.4-second burst; Component B is destroyed and bank cells are spent. 7. Listen - hold tuning
+until PSN acknowledgement is received.
+PHYSICAL OUTCOME TIERS [RECONSTRUCTED RULE - OWNER APPROVAL REQUIRED] Safe: 5-7 masts disabled; the
+Throat remains stable and the island community has the best chance of recovery. Strain: 3-4 masts disabled; the Throat is
+damaged, some routes and structures are lost, and recovery is difficult. Fracture: 0-2 masts disabled; the Throat collapses in key
+areas, causing severe island damage and isolating parts of the survivor community. Sealed: Counterweight armed; the Throat's
+main passage closes in a controlled but permanent way. The island survives in a changed state, but the old resonant route and
+some settlements are lost. These effects are proposed narrative definitions because the full v3.2 §E.2 source was not recovered.
+ENDING SUMMARIES CLEAR SKY - The signal reaches the outside world with a restrained distress message. Rescue arrives.
+The truth remains incomplete, and the island's future depends on later investigation. The physical outcome follows the mast tier.
+BLACK BOX - The signal includes the Ledger disclosure tag. PSN receives evidence of the Silence Field and the wreck pattern.
+Ostrander's operation is exposed, but without the full handover the warning network's future is uncertain. OPEN CHANNEL - The
+signal carries Disclosure and Handover. The manifest and Noor's Retune Model provide the strongest evidence and a path to
+operate the warning network transparently. Counterweight is armed; the Throat is Sealed. STANDING WATCH - The signal
+requests rescue and formal oversight. Ostrander's authority is constrained by the Terms outcome. The network is placed under
+monitored control, but the evidence is less complete than Open Channel. The physical outcome follows the mast tier unless
+Counterweight was armed.
+§O. PLAYER WARNING, FORECAST & COMMITMENT
+[RECOVERED ORIGINAL + RECONSTRUCTED CLARIFICATIONS] The player is never misled about the physical risk. M7
+onward: Tidewatch Quiet Limit gauge is visible. M18: Lantern Page C warns, "The Throat has a limit." M22: Noor says, "Don't
+shout, Rowan." M28: Noor explains thresholds; Resonance Table unlocks the forecast panel. D12 afternoon: forecast, remedies
+and consequences are displayed before the Charge Cycle commitment. M30 start: Branch Panel shows mandatory transmission,
+optional Counterweight and Core Parley, and forecast tiers. Phase 2: live predicted tier while tuning. Phase 4: final consequence
+prompt before frame lock.
+The player can disable more masts during the D12 free-roam window. The Ridge and Lumen Masts are the two nearest late-game
+options. The Counterweight is available to all players; Choir alliance makes the route easier. Without alliance, the player must fight
+or stealth through Choir and Warden-controlled territory.
+§P. OPTIONAL CONTENT, COLLECTIBLES & REPLAY VALUE
+[NEW DEVELOPMENT] OPTIONAL CONTENT TYPES 1. Tide Keeper Markers: environmental clues that explain the old warning
+practice and reveal safer cave routes. 2. Lantern Pages A-D: field notes associated with components and the Quiet Limit. They
+provide fallback evidence and explain system history. 3. Wreck Records: optional logs that identify missing vessels and deepen the
+human cost of the quiet windows. 4. Kestrel's Manifest: the key optional evidence objective. Scanning it into the Ledger Core
+creates Full Evidence and enables Open Mode / Open Channel. 5. Driftward Requests: supply, medicine, route-clearing and rescue
+tasks that build trust and provide practical support. 6. Hollow Choir Trials: sound-navigation and chamber-stabilisation challenges
+that improve access to the Counterweight. 7. Mast Runs: optional sabotage/disable activities that reduce final power demand and
+improve the physical outcome. 8. Old Pell's Maps: hidden route sketches that reveal shortcuts and resource caches.
+REPLAY VALUE The four endings encourage replay through evidence, mast count, Choir alliance, Harbor choice and Part B
+outcome. The game should not require collecting every optional item to finish the official mission. The manifest is specifically
+required for Open Channel, while other optional content improves understanding, resources or route difficulty.
+COMPLETIONIST TARGET The historical v3.3 estimate of approximately 18.2 hours is retained as an unverified target, not a
+guaranteed duration. The full campaign's actual duration must be measured after mission implementation. The GAMORA
+competition build should be a polished 45-60 minute vertical slice rather than an attempt to implement the entire 8-hour vision under
+a short deadline.
+
+===== PAGE 12 =====
+LAST SIGNAL — Reconstructed Story Bible | Page 12
+§Q. COMPLIANCE, INVENTORY & VALIDATION AUDIT
+[RECOVERED ORIGINAL AUDIT + UPDATED STATUS] INVENTORY / CUSTODY Tidewatch - M2 wreck - Rowan - M30 signing.
+Faraday pouch - M12 lab - Rowan - Hard Pulse zones and M30. Field Cutter - M7 - Rowan - Hum Zones and mast routes. A - M9
+spillway - installed at Dam - power regulation. B - M13 Vault 9 - Isha -> Stash -> Second Stash -> Isha - M26 Transmitter Hall;
+destroyed M30. C - M18 niche - Rowan -> Stash -> Second Stash -> Rowan -> Nuwan - M26 Coupling Vault. D - M24 hut - Rowan -
+M27 mast head. Bank Cells ×6 - M19 Harbor - Stash chain -> Rig -> porters - M26-M30. Coupling Vault code and Handshake Table
+- M21 envelope - Rowan - M26. Lantern Pages A-D - with components - Rowan - clues and fallback evidence. Kestrel's manifest -
+M20 Harbor Office - Rowan -> scanned at M28 - Full Evidence. Ledger Core - M28 - Noor / Lumen - tuning, evidence and digests.
+Ledger seal tag - M28 - Tidewatch slot - Disclosure frames. Operator Key - Ostrander's chain - revealed M22; branch-specific
+transfer at M30 - Open Mode / PSN evidence. Handover seal tag - M30 Part B - Tidewatch slot - Open Channel frame. Hard Pulse
+schedule - M10 - Rowan - Phase 5 timing.
+RULE ZERO CHECK - Master mission preserved. - Communication restoration remains central. - Player personally performs the
+transmission. - One-shot rule remains intact. - Every ending transmits successfully. - Optional parts do not replace the official
+objective. - No alternate escape method replaces the rescue signal. - Tagline meaning preserved.
+GAMORA ASSET INTEGRATION - REQUIRED 1. Wooden Crate: searchable supply crates and stashes, not decorative placement
+only. 2. Power Cable: generator/radio repair and cable-routing puzzles. 3. Bridge: traversal across ravines or river channels; may
+be damaged and repaired as a route challenge. 4. Military Radio: core communication interaction and rescue-transmission staging.
+Use the organizer-provided Fab assets and comply with the competition's download/licensing instructions. Do not assume the
+Military Radio asset is free or already owned; confirm access with organizers if necessary. Import FBX versions manually into Unity
+where required.
+VALIDATION GAPS - Obtain and audit official horror/content rules. - Confirm asset access and permitted use for all four Fab
+assets. - Validate M26 diagnostic topology with a technically coherent fictional explanation. - Approve Safe / Strain / Fracture /
+Sealed consequences. - Approve Standing Watch / Counterweight rule. - Finalise post-rescue Ledger Core custody. - Playtest and
+measure M1-M30 durations; do not claim 8.4 hours until measured. - Verify all endings, frame gating, component custody and
+no-softlock conditions in a mission-state test matrix.
+PRODUCTION SCOPE & IMPLEMENTATION NOTES
+[PRODUCTION NOTE] This Story Bible defines the full-game narrative vision. It is not a promise that the complete 30-mission
+game can be built within the competition schedule.
+COMPETITION VERTICAL SLICE Recommended slice: 45-60 minutes covering M1-M3, a condensed M6 relay repair, one
+meaningful survival loop, one environmental puzzle and a clear teaser of the Silence Field. Include the official Fab assets
+meaningfully in the playable slice where practical. If the organizers require more of the official objective in the demo, prioritise one
+component repair and a short signal-restoration sequence.
+UNITY 6 URP Use modular region scenes, additive loading where useful, ScriptableObjects for mission definitions, data-driven
+inventory/resources, a central objective state machine and save checkpoints. Keep the mission state separate from dialogue/UI
+state. Use a single authoritative game-state service for mast count, components, evidence, allies, power and ending eligibility.
+BLENDER Create original island props, damaged infrastructure, modular rocks, foliage clusters, tools and character assets. Use
+optimised LODs, texture atlases/material reuse, collision proxies and baked lighting where appropriate. Maintain high visual detail
+through composition, material quality and lighting while protecting performance on mid-range PCs.
+PERFORMANCE Target stable playable performance before adding expensive post-processing. Use occlusion culling, LOD
+groups, GPU instancing for foliage, light probes, reflection probes and sensible shadow distances. Profile on the actual target
+hardware.
+NARRATIVE IMPLEMENTATION Use short environmental storytelling beats and avoid long unskippable exposition. Each mission
+must have a start condition, objective chain, fail/retry behaviour, completion condition, rewards, state changes and a continuity
+check. Every ending must be reachable through a validated combination of player states.

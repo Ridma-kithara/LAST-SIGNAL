@@ -1,0 +1,115 @@
+{
+  "batch": "D19",
+  "date": "2026-12-06",
+  "project": "LAST SIGNAL",
+  "determination": "PARTIALLY COMPLETE \u2014 Act I M1\u2013M6 playable at slice scale; blockers remain",
+  "verification": {
+    "compile": "clean",
+    "editmode": {
+      "passed": 102,
+      "failed": 0
+    },
+    "playmode": {
+      "passed": 50,
+      "failed": 0,
+      "d19_tests": 7
+    },
+    "build": {
+      "result": "Succeeded",
+      "bytes": 773525615,
+      "errors": 0,
+      "warnings": 1
+    },
+    "startup_failures": 0,
+    "smoke_failures": 0
+  },
+  "datasetVersion": "1.8",
+  "supersedesDataset": "1.7",
+  "traceabilityVersion": "1.1",
+  "files": {
+    "Documentation/04_Audit/Evidence/P01/D19_COMPILE.log": {
+      "bytes": 36543,
+      "sha256": "b0a9e8b1665cfdd34c0a5d35fee444dda31f0aed14fd05cae00b45a947615ab2"
+    },
+    "Documentation/04_Audit/Evidence/P01/D19_EDITMODE_RESULTS.xml": {
+      "bytes": 80350,
+      "sha256": "597d9d6e773f1e47945a3860130284c38d682d89b265f6d756fe4bae53de950c"
+    },
+    "Documentation/04_Audit/Evidence/P01/D19_PLAYMODE_RESULTS.xml": {
+      "bytes": 204001,
+      "sha256": "b806b9efb0f74c08b2d5bbfcc403849a6ac1b3544dd93afe3186016bdef53a73"
+    },
+    "Documentation/04_Audit/Evidence/P01/D19_BUILD.log": {
+      "bytes": 450495,
+      "sha256": "f01653946962082e06bd5a8b4ea226cbf449e06381d07a9025e716b3cec7e3ca"
+    },
+    "Documentation/04_Audit/P01_BUILD_REPORT.json": {
+      "bytes": 903,
+      "sha256": "60ad650219fa1b4e1e565e68f8598a3effa5984f81c43997d164f5977c6d4a53"
+    },
+    "Documentation/04_Audit/Evidence/P01/D19_BUILT_PLAYER_STARTUP_VERIFY.log": {
+      "bytes": 24694,
+      "sha256": "63467d2242aa2867d38ee9e1d8537ab885312a696d9d7d70696d6af6c37c1201"
+    },
+    "Documentation/04_Audit/Evidence/P01/D19_BUILT_PLAYER_SMOKE_FINAL.log": {
+      "bytes": 192848,
+      "sha256": "9ff4b3d93fef35d6a5c028ffcd5993405c6571e996d0011c5e47960a8c6cf2dc"
+    },
+    "Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json": {
+      "bytes": 248086,
+      "sha256": "baeb2fe4a148a512ba983a0877c64a3448e6b29e1e3c6cdd4fff117191598484"
+    },
+    "Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.csv": {
+      "bytes": 148020,
+      "sha256": "eff3d56805daa8b1ea7e965fa543d1a441467e76dc949f4f6180f85388d034e7"
+    },
+    "Documentation/04_Audit/STORY_TO_GAME_TRACEABILITY_MATRIX_v1.1.md": {
+      "bytes": 183625,
+      "sha256": "889ecadfe9dccb191acf53f28107e1033ebbb4b9e68382e284eb8de811edf5e1"
+    },
+    "Documentation/04_Audit/STORY_TO_GAME_TRACEABILITY_MATRIX_v1.1.csv": {
+      "bytes": 172811,
+      "sha256": "dc2d257f14fbfd10feb39e65e5c2bca8694626dd7d9b660db87c70f1c20388b0"
+    },
+    "Documentation/04_Audit/D19_CONSOLIDATED_EXECUTION_REPORT_v1.0.md": {
+      "bytes": 13183,
+      "sha256": "b2fe0af3afab11dfc7d77c365b17378b87c149b8f4e23b936d1d30f93e1668f6"
+    },
+    "Documentation/04_Audit/D19_DEFECT_REGISTER_v1.0.md": {
+      "bytes": 7910,
+      "sha256": "534d061f1ff9c220bab705dd3c9b6a1fbc8507063a4cd08bba1375a9a47b93a6"
+    },
+    "UnityProject/Assets/_Project/Resources/Data/campaign_manifest.json": {
+      "bytes": 64564,
+      "sha256": "65c679704684bbb8ef189d3b8bddff50cb69aa9e94ec6e52a1067bf557aecd9f"
+    },
+    "UnityProject/Assets/_Project/Scripts/UI/D19CampaignWorld.cs": {
+      "bytes": 28268,
+      "sha256": "a7001534e4ba934bb546bfce75faa4a579e27c974e930e1c2f05a2861cf49bc0"
+    },
+    "UnityProject/Assets/_Project/Scripts/UI/D19Interactables.cs": {
+      "bytes": 16920,
+      "sha256": "59b7d40cd427a803a8b4f549e1fd0b99746dbd158e2050227d3d110b9235322b"
+    },
+    "UnityProject/Assets/_Project/Scripts/UI/WardenPatrolAgent.cs": {
+      "bytes": 12915,
+      "sha256": "5caaccfd0bddd8c5e69c38bf01c9a4015b46f6dcf03ab87b14b2a275dcb4f78c"
+    },
+    "UnityProject/Assets/_Project/Scripts/UI/CampaignDialogueLibrary.cs": {
+      "bytes": 7345,
+      "sha256": "9b6f64a9a62f68b9c7de6b5a20b3da4662dce77aeea2e104a5950c134a54f54b"
+    },
+    "UnityProject/Assets/Tests/PlayMode/D19CampaignPlayModeTests.cs": {
+      "bytes": 16717,
+      "sha256": "16edb2a638d937c77fe551984b4e8a1d0903336c46f49be78e3b09a699543e91"
+    },
+    "Documentation/04_Audit/MASTER_AUDIT_EVIDENCE_INDEX.md": {
+      "bytes": 16025,
+      "sha256": "1d773cc84a1e3024c0301e05df05c327d7edb25c0a8027d9550568cc447e8bfa"
+    },
+    "Documentation/04_Audit/MASTER_AUDIT_DOCUMENT_HASHES.txt": {
+      "bytes": 2865,
+      "sha256": "86fe92eff7682054350d7f4f78baa99b5b69d2e0b1d2d834d743e5a7e8fe82da"
+    }
+  }
+}

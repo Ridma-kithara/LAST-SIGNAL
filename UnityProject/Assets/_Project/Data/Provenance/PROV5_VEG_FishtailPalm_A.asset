@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV5_VEG_FishtailPalm_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: PHASE5_VEG_FishtailPalm_A
+  displayName: VEG_FishtailPalm_A
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original procedural asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Authored in Blender 4.5 LTS by the LAST SIGNAL Phase 5 procedural asset tools.
+  originalArchive: Assets_Custom/Blender/Phase5/Vegetation/VEG_FishtailPalm_A.blend
+  originalSha256: ba0b454b9dff191b14a24b1f74c48acfb0b3ceb5e151b89528554d1768ea7058
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: PHASE5_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Original LAST SIGNAL procedural interpretation of Caryota urens; not a scan Category: VEGETATION. Original species interpretation; not a scan.'

@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M21
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M21
+  title: THE SECOND STASH
+  act: 4
+  regionId: tideline_camp
+  estimatedMinutes: 14
+  summary: Consolidate the component chain, formalise custody, and deliver Noor's logistics plan in her own handwriting.
+  location: Tideline backcountry
+  canonSource: "Story Bible v1.5 \xA7H.4 M21"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M22
+  objectives:
+  - {fileID: 11400000, guid: de0c6bf59519d44738991d7ab12cde07, type: 2}
+  - {fileID: 11400000, guid: e4999e0eec018427195c1d711e6ba4e8, type: 2}
+  - {fileID: 11400000, guid: 645d069fefbd344238c492dc8d249eab, type: 2}
+  - {fileID: 11400000, guid: 3188540d9a71a488c9f9b27cd3dc79db, type: 2}
+  - {fileID: 11400000, guid: 7131117b4cbbd452d973cf21a5fdd272, type: 2}
+  - {fileID: 11400000, guid: 2d0742a9865e24c8ca2862e36619356b, type: 2}
+  - {fileID: 11400000, guid: c55176afb9486403894673423cc5f542, type: 2}
+  - {fileID: 11400000, guid: 473e618ed9bd747c79894f993c0eb301, type: 2}
+  triggers:
+  - id: TR_M21_receive_b_isha
+    type: 3
+    target: D23:M21:receive_b_isha
+    effect: 0
+    effectTarget: M21_receive_b_isha
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M21_move_c_first_stash
+    type: 3
+    target: D23:M21:move_c_first_stash
+    effect: 0
+    effectTarget: M21_move_c_first_stash
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M21_store_both_components_safely
+    type: 3
+    target: D23:M21:store_both_components_safely
+    effect: 0
+    effectTarget: M21_store_both_components_safely
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M21_find_noor_s_logistics_plan
+    type: 3
+    target: D23:M21:find_noor_s_logistics_plan
+    effect: 0
+    effectTarget: M21_find_noor_s_logistics_plan
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M21_choose_bay_separation
+    type: 3
+    target: D23:M21:choose_bay_separation
+    effect: 0
+    effectTarget: M21_choose_bay_separation
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M21_shield_bays
+    type: 3
+    target: D23:M21:shield_bays
+    effect: 0
+    effectTarget: M21_shield_bays
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M21_repair_cave_drainage
+    type: 3
+    target: D23:M21:repair_cave_drainage
+    effect: 0
+    effectTarget: M21_repair_cave_drainage
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M21_catalogue_stash_inventory
+    type: 3
+    target: D23:M21:catalogue_stash_inventory
+    effect: 0
+    effectTarget: M21_catalogue_stash_inventory
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M20
+  savePoints:
+  - id: SP_M21
+    label: Tideline backcountry
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M21_Playable
+  - D23_Mission_M21_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m21.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

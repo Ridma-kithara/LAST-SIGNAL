@@ -1,0 +1,174 @@
+LAST SIGNAL - PHASE 6 VALIDATION
+Generated UTC: 2026-12-03 17:34:18Z
+Unity: 6000.6.7f1
+Scene: Assets/Scenes/Island_Phase6.unity
+
+
+== Frozen Phase 4 and Phase 5 baseline ==
+PASS  Phase 4 scene exists
+PASS  Phase 4 scene SHA-256 unchanged
+PASS  Phase 4 final quality report SHA-256 unchanged
+PASS  Phase 4 final verdict remains PARTIALLY COMPLETE
+PASS  Phase 5 scene exists as a separate file
+PASS  Phase 5 scene SHA-256 unchanged
+PASS  Phase 5 scene still holds the full island (62 MB)
+PASS  Phase 5 completion report preserved
+PASS  Phase 5 verdict remains PARTIALLY COMPLETE
+PASS  Phase 6 scene exists as a separate file
+PASS  Phase 6 scene copy holds the full island (62 MB)
+PASS  Phase 6 scene is distinct from the frozen Phase 5 scene
+PASS  Pre-Phase 6 source backup exists (9 MB)
+PASS  Phase 5 scene remains in build settings
+PASS  Phase 6 scene is in build settings after Phase 5
+PASS  MainMenu remains the first shipped scene
+
+== Item, recipe and menu content ==
+PASS  Phase 6 content catalog asset exists
+PASS  Catalog authors 31 items (31)
+PASS  Catalog authors exactly 3 approved recipes (3)
+PASS  Every item id is unique and non-empty
+PASS  Every item has a name, description, glyph, stack cap and weight
+PASS  Every item has a visible authored icon colour
+PASS  Bandage is a belt-eligible medical item that stops bleeding
+PASS  Water restores hydration
+PASS  Field ration restores calories
+PASS  Tidewatch is a non-droppable canon quest item
+PASS  Multitool and emergency flare exist as recoverable items
+PASS  Torch exists as an item but has no unapproved recipe
+PASS  Every recipe ingredient and output resolves to a catalog item
+PASS  Water filter is a four-part camp-bench recipe
+PASS  Splint is an approved field recipe
+PASS  MainMenu serialises the Phase 6 island target
+PASS  MainMenuController defaults to the Phase 6 island
+
+== Phase 6 island scene ==
+PASS  Phase 5 player root retained
+PASS  PlayerInventory present
+PASS  PlayerSurvival present
+PASS  MissionService present
+PASS  JournalService present
+PASS  WorldMapService present
+PASS  Phase6SaveController present
+PASS  Phase6UI present
+PASS  WildlifePlayerLink present
+PASS  Phase 4 third-person controller retained
+PASS  Phase 4 interaction bridge retained
+PASS  Rowan rig retained under the player root
+PASS  Legacy Phase 5 PlayerAutoSave is disabled
+PASS  PlayerInventory is wired to the Phase 6 catalog
+PASS  Inventory serialises 12 pack and 4 belt slots
+PASS  PlayerSurvival exposes motor and inventory wiring
+PASS  One canon dune shelter rest point authored
+PASS  Dune shelter sits at the canon (-13, -72) site (1.8 m)
+PASS  Shelter carries the dune-shelter name
+PASS  Shelter has a working ShelterZone trigger
+PASS  Tide Keeper lintel lore object authored
+PASS  Camp storage container present and identified
+PASS  Camp workbench present and tagged CampBench
+PASS  Wreck and camp pickups authored (8)
+PASS  Every pickup references a unique catalog item
+PASS  Every pickup has a trigger collider for the interaction sensor
+PASS  Multitool and flare are recovered from wreck pickups
+PASS  Cargo pod and cockpit recorder evidence objects exist
+PASS  Cargo pod and recorder register their canon log entries
+PASS  Gatherable resource nodes authored (29)
+PASS  Every node has a unique id, known item and positive yield
+PASS  Authored hazard volumes present (2)
+PASS  Every hazard is a trigger volume
+PASS  Survey base texture generated
+PASS  Fog-of-war mask generated
+PASS  Survey authors at least 7 regions (7)
+PASS  Survey authors at least 25 markers (37)
+PASS  Dune shelter appears on the survey map
+PASS  Wreck debris appears on the survey map
+PASS  Standing at spawn reveals the player's own ground
+PASS  Survey exposes no fast-travel network
+PASS  No missing scripts in the Phase 6 scene
+PASS  No missing materials in the Phase 6 scene
+PASS  No missing meshes in the Phase 6 scene
+PASS  Every Phase 6 scene material uses a URP or LAST SIGNAL shader
+
+== Survival, inventory, crafting, missions and survey behaviour ==
+PASS  Starting kit grants two bandages, water, painkillers and a blanket
+PASS  Starting kit excludes the wreck-recovery items
+PASS  Timber accepts a full stack plus spill
+PASS  Both timber stacks count together
+PASS  Removing a partial stack works
+PASS  Pack-only add works for storage transfers
+PASS  Weight is derived from real item weights
+PASS  New game starts at 82 health
+PASS  New game starts bleeding
+PASS  New game starts with 28 pain
+PASS  Bleeding costs health over time
+PASS  Hydration and calories drain over time
+PASS  Standing still regenerates stamina
+PASS  Bandage can be applied
+PASS  Bandage stops the bleed
+PASS  Antiseptic can be applied
+PASS  Antiseptic clears infection
+PASS  Painkiller can be taken
+PASS  Painkiller reduces pain
+PASS  Water can be drunk
+PASS  Water restores hydration
+PASS  Ration can be eaten
+PASS  Ration restores calories
+PASS  Hazard flags do not duplicate
+PASS  Hazard flags clear on exit
+PASS  Resting at shelter restores rest
+PASS  Shelter zone marks the player sheltered
+PASS  Leaving shelter clears the sheltered flag
+PASS  M1 starts
+PASS  M1 uses the canon title DEAD AIR
+PASS  M1 has three primary objectives
+PASS  Recovering the flare ticks the optional objective
+PASS  M1 completes on its three primary beats
+PASS  M1 hands over to M2
+PASS  M2 completes on its canon evidence
+PASS  No playable mission remains after M2
+PASS  M3-M6 remain locked without their authored set pieces
+PASS  All six canon missions are present in the journal
+PASS  Canon mission titles are preserved
+PASS  Field bandage recipe crafts
+PASS  Field bandage recipe returns two bandages
+PASS  Field splint recipe crafts
+PASS  Field kit rejects the camp-bench water filter
+PASS  Camp bench crafts the water filter
+PASS  Crafted water filter enters the pack
+PASS  Water-filter ingredients are consumed
+PASS  Storage accepts a deposit
+PASS  Storage retains the deposited stack
+PASS  Storage returns a withdrawn item
+PASS  Withdraw restores the pack count
+PASS  Discovery clears fog at the dune shelter
+PASS  Waypoint can be set on discovered ground
+PASS  Waypoint is retained
+PASS  Waypoint distance is measured from the player
+PASS  Waypoint bearing is a real compass heading
+PASS  Current objective can be tracked on the survey
+PASS  Fog state serialises as a PNG payload
+PASS  Discovered markers are captured
+PASS  Waypoints survive a capture/restore cycle
+PASS  UI scale clamps to the 0.75x floor
+PASS  UI scale clamps to the 1.5x ceiling
+
+== Version-2 save, migration and recovery ==
+PASS  Version-1 save is readable
+PASS  Version-1 save migrates to the current schema version
+PASS  Version-1 island target migrates to Phase 6
+PASS  Migration is flagged for the Phase 6 controller
+PASS  Phase 6 controller writes a readable save
+PASS  Written save can be read back
+PASS  Written save uses the current schema version for the Phase 6 scene
+PASS  Written save carries the Phase 6 world payload
+PASS  Written save carries the 12-slot pack
+PASS  Written save carries survey waypoints
+PASS  Written save carries the fog mask
+PASS  Written save carries the crash injury
+PASS  Written save mirrors the settings block
+PASS  Written save carries the campaign state block
+PASS  Written save carries the multitool condition block
+PASS  Corrupt main file falls back to the backup
+PASS  Backup recovery returns the Phase 6 record
+
+SUMMARY: 156 passed, 0 failed, 156 total
+RESULT: PHASE 6 VALIDATION PASSED

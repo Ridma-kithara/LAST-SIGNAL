@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M5
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.MissionDefinition
+  id: M5
+  title: THE PEOPLE OF TIDELINE
+  act: 1
+  regionId: tideline_camp
+  estimatedMinutes: 16
+  summary: Earn entry to Tideline, repair the water collector and earn Nuwan's trust.
+  location: Tideline Camp
+  canonSource: "Story Bible v1.5 \xA7H.1 M5"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M6
+  objectives:
+  - {fileID: 11400000, guid: 8caf3b565b30c423c8fbba8545871067, type: 2}
+  - {fileID: 11400000, guid: 969a03bfa3441457dbc5fbe749763de7, type: 2}
+  - {fileID: 11400000, guid: 0410ed89d8b1f420c92aef6785425967, type: 2}
+  - {fileID: 11400000, guid: f8df4085e31384d5aa6eaff00af884b1, type: 2}
+  - {fileID: 11400000, guid: cb890aeda6723435b83f7f6f6a57044d, type: 2}
+  - {fileID: 11400000, guid: e25cadf3de5f14969a20ec3334399957, type: 2}
+  triggers:
+  - id: m5_trust
+    type: 3
+    target: nuwan_trust
+    effect: 1
+    effectTarget: m5_nuwan_trust
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M4
+  savePoints:
+  - id: SP_M5_CAMP
+    label: Tideline Camp
+    autosave: 1
+  testCaseIds:
+  - Data_MissionsAreLockedUntilTheirContentExists
+  dialogue: {fileID: 11400000, guid: b300ab0047f434f959956a678cdacf65, type: 2}
+  rewards:
+  - itemId: camp_map
+    amount: 1
+    flag: m5_complete
+    factionId: driftward
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-1
+  - vertical-slice
+  - d23-campaign

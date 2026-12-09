@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M27
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M27
+  title: THE MAST HEAD
+  act: 5
+  regionId: cormorant_tower
+  estimatedMinutes: 16
+  summary: Install the final component and make the mast count a deliberate choice.
+  location: Cormorant Tower mast head
+  canonSource: "Story Bible v1.5 \xA7H.5 M27"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M28
+  objectives:
+  - {fileID: 11400000, guid: b1423f26f4476417581a0c025a9d1633, type: 2}
+  - {fileID: 11400000, guid: c87550f979e1b463990cc9dc6b6a1ef3, type: 2}
+  - {fileID: 11400000, guid: cf361574b585c4402950155f402a0bbd, type: 2}
+  - {fileID: 11400000, guid: c0ac061b72e0f44b6aae5c251f87255f, type: 2}
+  - {fileID: 11400000, guid: 5ae7abda4abfd48b9918eb7ce7e9c727, type: 2}
+  - {fileID: 11400000, guid: 5ed7169f994374c4aa6af3bffa5bf20e, type: 2}
+  - {fileID: 11400000, guid: 571c7246921464b4795ad93f41bc22b0, type: 2}
+  - {fileID: 11400000, guid: 4867c68e4b06146ce8837d6e064ebb97, type: 2}
+  triggers:
+  - id: TR_M27_climb_mast_head
+    type: 3
+    target: D23:M27:climb_mast_head
+    effect: 0
+    effectTarget: M27_climb_mast_head
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M27_install_component_d
+    type: 3
+    target: D23:M27:install_component_d
+    effect: 0
+    effectTarget: M27_install_component_d
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M27_couple_seven_mast_feeds
+    type: 3
+    target: D23:M27:couple_seven_mast_feeds
+    effect: 0
+    effectTarget: M27_couple_seven_mast_feeds
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M27_survive_wind
+    type: 3
+    target: D23:M27:survive_wind
+    effect: 0
+    effectTarget: M27_survive_wind
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M27_avoid_warden_patrol_ridge
+    type: 3
+    target: D23:M27:avoid_warden_patrol_ridge
+    effect: 0
+    effectTarget: M27_avoid_warden_patrol_ridge
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M27_disable_individual_masts
+    type: 3
+    target: D23:M27:disable_individual_masts
+    effect: 0
+    effectTarget: M27_disable_individual_masts
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M27_read_tower_s_test_log
+    type: 3
+    target: D23:M27:read_tower_s_test_log
+    effect: 0
+    effectTarget: M27_read_tower_s_test_log
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M27_recover_original_callsign_plate
+    type: 3
+    target: D23:M27:recover_original_callsign_plate
+    effect: 0
+    effectTarget: M27_recover_original_callsign_plate
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M26
+  savePoints:
+  - id: SP_M27
+    label: Cormorant Tower mast head
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M27_Playable
+  - D23_Mission_M27_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m27.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-5
+  - d23-campaign

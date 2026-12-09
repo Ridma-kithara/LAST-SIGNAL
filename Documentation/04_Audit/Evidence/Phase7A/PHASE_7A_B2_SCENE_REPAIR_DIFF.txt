@@ -1,0 +1,28 @@
+PHASE 7A B2 SCENE REPAIR DIFF
+Generated UTC: 2026-12-04 03:51:05Z
+Original: Assets/_TempB2Audit/Island_Phase6_PreB2.unity
+Repaired: Assets/_Project/Scenes/Island_Phase6.unity
+
+originalRoots=30980
+repairedRoots=30980
+originalHashedObjects=116333
+repairedHashedObjects=116333
+originalNonTargetDigest=90fd41b9d65f8b80f043b2a05be26d6acdfc3503dbdf7f56c685c108e9daa7df
+repairedNonTargetDigest=90fd41b9d65f8b80f043b2a05be26d6acdfc3503dbdf7f56c685c108e9daa7df
+nonTargetContentMatches=True
+
+targets=4
+TARGET P7A_Tool_PryPanel match=True originalHasTarget=False repairedHasTarget=True
+  before pos=(0.60, 1.20, 2.40) rot=(0.00, 18.00, 0.00) scale=(0.80, 0.70, 0.12) mesh=Cube material=P6_RustMetal colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+  after  pos=(0.60, 1.20, 2.40) rot=(0.00, 18.00, 0.00) scale=(0.80, 0.70, 0.12) mesh=Cube material=P6_RustMetal colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+TARGET P7A_Tool_Cable match=True originalHasTarget=False repairedHasTarget=True
+  before pos=(2.40, 0.80, 1.60) rot=(0.00, 336.00, 0.00) scale=(1.40, 0.08, 0.08) mesh=Cube material=P6_Metal colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+  after  pos=(2.40, 0.80, 1.60) rot=(0.00, 336.00, 0.00) scale=(1.40, 0.08, 0.08) mesh=Cube material=P6_Metal colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+TARGET P7A_Tool_ScrewPanel match=True originalHasTarget=False repairedHasTarget=True
+  before pos=(-2.20, 1.00, 1.80) rot=(0.00, 30.00, 0.00) scale=(0.50, 0.50, 0.08) mesh=Cube material=P6_Plastic colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+  after  pos=(-2.20, 1.00, 1.80) rot=(0.00, 30.00, 0.00) scale=(0.50, 0.50, 0.08) mesh=Cube material=P6_Plastic colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+TARGET P7A_Tool_HullPlate match=True originalHasTarget=False repairedHasTarget=True
+  before pos=(1.50, 1.40, -0.60) rot=(0.00, 352.00, 0.00) scale=(1.00, 0.80, 0.08) mesh=Cube material=P6_Metal colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+  after  pos=(1.50, 1.40, -0.60) rot=(0.00, 352.00, 0.00) scale=(1.00, 0.80, 0.08) mesh=Cube material=P6_Metal colliderCenter=(0.00, 0.00, 0.00) colliderSize=(1.00, 1.00, 1.00) trigger=True
+
+RESULT=PASS

@@ -1,0 +1,13 @@
+LAST SIGNAL PHASE 5 WILDLIFE VALIDATION
+
+PASS  ANI_ToqueMacaque_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_ToqueMacaque_A.fbx
+PASS  ANI_WildBoar_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_WildBoar_A.fbx
+PASS  ANI_AxisDeer_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_AxisDeer_A.fbx
+PASS  ANI_MonitorLizard_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_MonitorLizard_A.fbx
+PASS  ANI_Junglefowl_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_Junglefowl_A.fbx
+PASS  ANI_GreyHornbill_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_GreyHornbill_A.fbx
+PASS  ANI_LandCrab_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_LandCrab_A.fbx
+PASS  ANI_BirdwingButterfly_A FBX: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Assets_Custom/Exports/Phase5/Wildlife/ANI_BirdwingButterfly_A.fbx
+
+SUMMARY: 0 failures
+RESULT: PASS

@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M13
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M13
+  title: VAULT 9
+  act: 3
+  regionId: meridian_annex
+  estimatedMinutes: 18
+  summary: Deliver the second component, establish its fragility, and show that the chain now requires other people's hands.
+  location: Meridian Annex
+  canonSource: "Story Bible v1.5 \xA7H.3 M13"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M14
+  objectives:
+  - {fileID: 11400000, guid: 687965b5fa93f4f52b470261be0fd701, type: 2}
+  - {fileID: 11400000, guid: 8f4a75c077bf94d308ac23fc56cfd0a5, type: 2}
+  - {fileID: 11400000, guid: 896499b516c5442c2a8f38f7dd2768d3, type: 2}
+  - {fileID: 11400000, guid: 6ec1940f49d47488d960ed6a0762cb7f, type: 2}
+  - {fileID: 11400000, guid: 5b63cf23881ac4aac818ddacede477e5, type: 2}
+  - {fileID: 11400000, guid: 7b489f5afad484d189537678da160511, type: 2}
+  - {fileID: 11400000, guid: 644b52222955a49f4b8adf8102584f74, type: 2}
+  - {fileID: 11400000, guid: cbf6c9baca9e64428a6705c496c242a9, type: 2}
+  - {fileID: 11400000, guid: 26907779ab44740368d9993da689091d, type: 2}
+  triggers:
+  - id: TR_M13_infiltrate_annex
+    type: 3
+    target: D23:M13:infiltrate_annex
+    effect: 0
+    effectTarget: M13_infiltrate_annex
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_restore_vault_9_power
+    type: 3
+    target: D23:M13:restore_vault_9_power
+    effect: 0
+    effectTarget: M13_restore_vault_9_power
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_open_vault
+    type: 3
+    target: D23:M13:open_vault
+    effect: 0
+    effectTarget: M13_open_vault
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_recover_component_b
+    type: 3
+    target: D23:M13:recover_component_b
+    effect: 0
+    effectTarget: M13_recover_component_b
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_hand_b_isha
+    type: 3
+    target: D23:M13:hand_b_isha
+    effect: 0
+    effectTarget: M13_hand_b_isha
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_avoid_patrol_sweep
+    type: 3
+    target: D23:M13:avoid_patrol_sweep
+    effect: 0
+    effectTarget: M13_avoid_patrol_sweep
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_read_service_log
+    type: 3
+    target: D23:M13:read_service_log
+    effect: 0
+    effectTarget: M13_read_service_log
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_disable_annex_mast
+    type: 3
+    target: D23:M13:disable_annex_mast
+    effect: 0
+    effectTarget: M13_disable_annex_mast
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M13_recover_vault_manifest
+    type: 3
+    target: D23:M13:recover_vault_manifest
+    effect: 0
+    effectTarget: M13_recover_vault_manifest
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M12
+  savePoints:
+  - id: SP_M13
+    label: Meridian Annex
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M13_Playable
+  - D23_Mission_M13_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m13.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-3
+  - d23-campaign

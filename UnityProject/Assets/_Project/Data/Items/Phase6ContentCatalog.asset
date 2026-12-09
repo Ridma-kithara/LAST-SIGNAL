@@ -1,0 +1,1063 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2ee956abcbac4edea9eb8fe444f5fcd, type: 3}
+  m_Name: Phase6ContentCatalog
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Survival.Phase6ContentCatalog
+  items:
+  - id: multitool
+    displayName: Multitool
+    description: Folding pry bar, screwdriver and wire cutters. The Phase 6 slice uses it for inspection and salvage, not combat.
+    category: 0
+    useKind: 0
+    maxStack: 1
+    weight: 2
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 1
+    iconColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    glyph: MT
+  - id: tidewatch
+    displayName: Tidewatch
+    description: Maren's rugged field terminal. Survives the crash; its first scan points inland.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 1
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.5, g: 0.76, b: 0.7, a: 1}
+    glyph: TW
+  - id: bandage
+    displayName: Bandage
+    description: Clean cloth dressing. Stops a laceration bleeding and restores a little health.
+    category: 1
+    useKind: 1
+    maxStack: 5
+    weight: 0.2
+    health: 8
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 1
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.88, g: 0.86, b: 0.78, a: 1}
+    glyph: BD
+  - id: antiseptic
+    displayName: Antiseptic
+    description: Stings on application. Prevents infection in an open wound.
+    category: 1
+    useKind: 2
+    maxStack: 3
+    weight: 0.2
+    health: 2
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 1
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.62, g: 0.86, b: 0.8, a: 1}
+    glyph: AS
+  - id: painkillers
+    displayName: Painkillers
+    description: Reduces pain and restores a little stamina. Repeated use builds a habit flag in the save.
+    category: 1
+    useKind: 3
+    maxStack: 5
+    weight: 0.1
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 35
+    stamina: 10
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.9, g: 0.82, b: 0.54, a: 1}
+    glyph: PK
+  - id: splint
+    displayName: Splint
+    description: Timber and cloth brace for a fracture. Requires two free hands to apply.
+    category: 1
+    useKind: 4
+    maxStack: 2
+    weight: 0.5
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.68, g: 0.53, b: 0.33, a: 1}
+    glyph: SP
+  - id: antibiotics
+    displayName: Antibiotics
+    description: Finite course for infection. Does not replace cleaning a wound.
+    category: 1
+    useKind: 5
+    maxStack: 2
+    weight: 0.1
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 1
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.78, g: 0.88, b: 0.96, a: 1}
+    glyph: AB
+  - id: space_blanket
+    displayName: Space blanket
+    description: Foil sheet from the survival kit. Restores warmth and slows exposure.
+    category: 0
+    useKind: 6
+    maxStack: 1
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 30
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.8, g: 0.84, b: 0.9, a: 1}
+    glyph: SB
+  - id: emergency_flare
+    displayName: Emergency flare
+    description: Red handheld flare. Lights the immediate area and marks a position at night.
+    category: 6
+    useKind: 9
+    maxStack: 2
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.96, g: 0.34, b: 0.22, a: 1}
+    glyph: FL
+  - id: water
+    displayName: Fresh water
+    description: Clean drinking water. Restores hydration without illness risk.
+    category: 2
+    useKind: 7
+    maxStack: 3
+    weight: 0.5
+    health: 0
+    hydration: 35
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.46, g: 0.74, b: 0.92, a: 1}
+    glyph: WA
+  - id: untreated_water
+    displayName: Untreated water
+    description: Stream water. Restores hydration but carries an illness risk until filtered or boiled.
+    category: 2
+    useKind: 7
+    maxStack: 3
+    weight: 0.5
+    health: 0
+    hydration: 25
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.53, g: 0.64, b: 0.55, a: 1}
+    glyph: UW
+  - id: water_filter
+    displayName: Water filter
+    description: Sand, charcoal and cloth in a sealed container. Makes stream water safe.
+    category: 0
+    useKind: 0
+    maxStack: 1
+    weight: 0.8
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.66, g: 0.58, b: 0.4, a: 1}
+    glyph: WF
+  - id: splice_kit
+    displayName: Splice kit
+    description: Insulated connector, sealing tape and spare wire. Consumed when a power cable is spliced; the multitool loses condition.
+    category: 0
+    useKind: 0
+    maxStack: 3
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.86, g: 0.72, b: 0.3, a: 1}
+    glyph: SK
+  - id: shellfish
+    displayName: Shellfish
+    description: Tide-pool shellfish. Calories, with a spoilage risk if carried warm.
+    category: 3
+    useKind: 8
+    maxStack: 4
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 15
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.78, g: 0.62, b: 0.48, a: 1}
+    glyph: SH
+  - id: edible_roots
+    displayName: Edible roots
+    description: Identified roots. Filling, earthy and safe when prepared.
+    category: 3
+    useKind: 8
+    maxStack: 4
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 20
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.64, g: 0.5, b: 0.3, a: 1}
+    glyph: RT
+  - id: fruit
+    displayName: Jungle fruit
+    description: Small forest fruit. Safe and light.
+    category: 3
+    useKind: 8
+    maxStack: 5
+    weight: 0.2
+    health: 0
+    hydration: 4
+    calories: 10
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.88, g: 0.55, b: 0.26, a: 1}
+    glyph: FR
+  - id: ration
+    displayName: Warden ration
+    description: Sealed field ration. Dense, bland and finite.
+    category: 3
+    useKind: 8
+    maxStack: 3
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 40
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.58, g: 0.6, b: 0.42, a: 1}
+    glyph: RA
+  - id: cloth
+    displayName: Cloth
+    description: Salvaged fabric. Used for bandages and splints.
+    category: 4
+    useKind: 0
+    maxStack: 10
+    weight: 0.2
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.76, g: 0.72, b: 0.64, a: 1}
+    glyph: CL
+  - id: timber
+    displayName: Timber
+    description: Dry driftwood and cut branches. Used for splints and repairs.
+    category: 4
+    useKind: 0
+    maxStack: 10
+    weight: 0.6
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.52, g: 0.38, b: 0.24, a: 1}
+    glyph: TB
+  - id: charcoal
+    displayName: Charcoal
+    description: Camp-fire charcoal. Used in filters and for treating illness.
+    category: 4
+    useKind: 0
+    maxStack: 10
+    weight: 0.2
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 1
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    glyph: CH
+  - id: sand
+    displayName: Sand
+    description: Clean sand for a layered water filter.
+    category: 4
+    useKind: 0
+    maxStack: 10
+    weight: 0.4
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.78, g: 0.7, b: 0.52, a: 1}
+    glyph: SD
+  - id: cordage
+    displayName: Cordage
+    description: Twisted fibre. Used for lashings and repairs.
+    category: 4
+    useKind: 0
+    maxStack: 10
+    weight: 0.2
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.66, g: 0.58, b: 0.38, a: 1}
+    glyph: CD
+  - id: scrap
+    displayName: Scrap metal
+    description: Salvage-grade metal. Used for tools and repairs.
+    category: 4
+    useKind: 0
+    maxStack: 10
+    weight: 0.5
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.52, g: 0.55, b: 0.56, a: 1}
+    glyph: SC
+  - id: container
+    displayName: Filter container
+    description: A clean salvaged container with a lid. The fourth part of a water filter.
+    category: 4
+    useKind: 0
+    maxStack: 2
+    weight: 0.5
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.45, g: 0.62, b: 0.64, a: 1}
+    glyph: CT
+  - id: battery
+    displayName: Spare battery
+    description: Sealed lantern battery. Useful for the relay and for light.
+    category: 4
+    useKind: 0
+    maxStack: 4
+    weight: 0.4
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.42, g: 0.5, b: 0.32, a: 1}
+    glyph: BT
+  - id: torch
+    displayName: Torch
+    description: Cloth-wrapped timber torch. Light and warmth, at the cost of fuel.
+    category: 6
+    useKind: 0
+    maxStack: 1
+    weight: 0.5
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.95, g: 0.63, b: 0.28, a: 1}
+    glyph: TO
+  - id: safety_card
+    displayName: Aircraft safety card
+    description: Laminated evacuation card from the crash. The inspection tutorial.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.05
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.84, g: 0.78, b: 0.58, a: 1}
+    glyph: AC
+  - id: tide_keeper_rubbing
+    displayName: Tide Keeper rubbing
+    description: Charcoal rubbing of the wave and three lines carved into the shelter lintel.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.05
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.7, g: 0.62, b: 0.44, a: 1}
+    glyph: TK
+  - id: camp_map
+    displayName: Tideline camp map
+    description: Nuwan's pencil map of the west coast, Greenroof, Silverfall and the ridge relay.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.1
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.8, g: 0.72, b: 0.54, a: 1}
+    glyph: MP
+  - id: flight_log
+    displayName: Maren's flight log
+    description: Water-stained cockpit log with two diversion requests and an unlisted cargo pod.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.15
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.62, g: 0.58, b: 0.48, a: 1}
+    glyph: LG
+  - id: beacon
+    displayName: Emergency beacon
+    description: Collapsed beacon casing. No channel, but the cells and antenna are salvage.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.9
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.8, g: 0.5, b: 0.24, a: 1}
+    glyph: BC
+  - id: first_aid_kit
+    displayName: Aircraft first-aid kit
+    description: Shock-case first-aid kit from the rear cabin. Bandages, antiseptic and a cold pack.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.8
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.86, g: 0.84, b: 0.76, a: 1}
+    glyph: FA
+  - id: field_cutter
+    displayName: Field Cutter
+    description: Ranger-station cutting tool. Opens Hum Zones and vine-blocked routes; the blade must be cleaned before it is powered.
+    category: 0
+    useKind: 0
+    maxStack: 1
+    weight: 1.4
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.72, g: 0.42, b: 0.18, a: 1}
+    glyph: FC
+  - id: cutter_battery
+    displayName: Cutter battery
+    description: Rebuilt cell pack for the Field Cutter. Polarity matters.
+    category: 4
+    useKind: 0
+    maxStack: 1
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.42, g: 0.5, b: 0.32, a: 1}
+    glyph: CB
+  - id: solvent
+    displayName: Cleaning solvent
+    description: Ranger-station solvent. Frees a seized blade without stripping the motor.
+    category: 4
+    useKind: 0
+    maxStack: 2
+    weight: 0.2
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 1
+    questItem: 0
+    iconColor: {r: 0.62, g: 0.78, b: 0.74, a: 1}
+    glyph: SV
+  - id: power_regulator
+    displayName: "Component A \u2014 Power Regulator"
+    description: Silverfall spillway regulator. The first of four burst components.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 2.4
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.58, g: 0.64, b: 0.7, a: 1}
+    glyph: CA
+  - id: final_amplifier_tetrode
+    displayName: "Component B \u2014 Final-Amplifier Tetrode"
+    description: Vault 9 tetrode, carried by Isha and installed in the Lumen transmitter hall.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 1.1
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.72, g: 0.58, b: 0.3, a: 1}
+    glyph: CB
+  - id: coupling_assembly
+    displayName: "Component C \u2014 Coupling Assembly"
+    description: Hollows coupling assembly. Must not be carried beside another component.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 2
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.46, g: 0.52, b: 0.56, a: 1}
+    glyph: CC
+  - id: mast_coupling
+    displayName: "Component D \u2014 Mast Coupling"
+    description: Cinder Ridge mast coupling. Installed at the Cormorant Tower mast head.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 2.6
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.4, g: 0.44, b: 0.48, a: 1}
+    glyph: CD
+  - id: bank_cell
+    displayName: Bank cell
+    description: One of six sealed Warden bank cells. Keep it dry and upright.
+    category: 4
+    useKind: 0
+    maxStack: 6
+    weight: 1.6
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.36, g: 0.48, b: 0.44, a: 1}
+    glyph: BC
+  - id: faraday_pouch
+    displayName: Faraday pouch
+    description: Shielded pouch from the Meridian laboratory. Carries a component through a hard pulse.
+    category: 0
+    useKind: 0
+    maxStack: 1
+    weight: 0.5
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 1
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.48, g: 0.46, b: 0.42, a: 1}
+    glyph: FP
+  - id: gallery_page
+    displayName: Lantern Gallery Page
+    description: Carved Tide Keeper record. The Hollow Choir wants it returned to the Gallery.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.2
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.78, g: 0.68, b: 0.46, a: 1}
+    glyph: GP
+  - id: warden_route_order
+    displayName: Warden route order
+    description: Annex service-road patrol schedule and the Hollows approach.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.05
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.82, g: 0.8, b: 0.68, a: 1}
+    glyph: RO
+  - id: operator_key
+    displayName: Operator Key
+    description: Ostrander's custody key for the Array Core. Inspected at the Tideline dinner.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.3
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.86, g: 0.74, b: 0.34, a: 1}
+    glyph: OK
+  - id: retune_model
+    displayName: Retune Model copy
+    description: The wreck-pattern model Noor hid in the Lumen records vault.
+    category: 5
+    useKind: 0
+    maxStack: 1
+    weight: 0.05
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.6, g: 0.76, b: 0.86, a: 1}
+    glyph: RM
+  - id: ledger_copy
+    displayName: Ledger partition copy
+    description: One of three Lumen Ledger partitions. Evidence of the organised wreck pattern.
+    category: 5
+    useKind: 0
+    maxStack: 3
+    weight: 0.05
+    health: 0
+    hydration: 0
+    calories: 0
+    warmth: 0
+    rest: 0
+    painRelief: 0
+    stamina: 0
+    stopsBleeding: 0
+    curesInfection: 0
+    curesIllness: 0
+    beltEligible: 0
+    droppable: 0
+    questItem: 1
+    iconColor: {r: 0.74, g: 0.7, b: 0.58, a: 1}
+    glyph: LC
+  recipes:
+  - id: bandage
+    displayName: Bandage
+    description: Clean and fold salvaged cloth.
+    station: 0
+    outputItemId: bandage
+    outputCount: 2
+    ingredients:
+    - itemId: cloth
+      amount: 2
+  - id: splint
+    displayName: Splint
+    description: Brace a fracture with timber and cloth.
+    station: 0
+    outputItemId: splint
+    outputCount: 1
+    ingredients:
+    - itemId: timber
+      amount: 1
+    - itemId: cloth
+      amount: 1
+  - id: water_filter
+    displayName: Water filter
+    description: Layer sand, charcoal and cloth in a sealed container.
+    station: 1
+    outputItemId: water_filter
+    outputCount: 1
+    ingredients:
+    - itemId: sand
+      amount: 1
+    - itemId: charcoal
+      amount: 1
+    - itemId: cloth
+      amount: 1
+    - itemId: container
+      amount: 1

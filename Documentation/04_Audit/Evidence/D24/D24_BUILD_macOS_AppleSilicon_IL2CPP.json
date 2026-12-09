@@ -1,0 +1,13 @@
+{
+  "phase": "D24",
+  "platform": "macOS AppleSilicon (IL2CPP)",
+  "architecture": "ARM64",
+  "configuration": "release",
+  "output": "/Users/ridma/Games/LAST_SIGNAL_BUILDS/D24/macOS/AppleSilicon/LAST SIGNAL.app",
+  "result": "SUCCESS",
+  "errors": 0,
+  "warnings": 0,
+  "size_bytes": 1714390072,
+  "seconds": 208.6,
+  "runtime_tested_on_host": false
+}

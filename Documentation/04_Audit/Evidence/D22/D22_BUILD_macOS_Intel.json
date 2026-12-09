@@ -1,0 +1,14 @@
+{
+  "milestone": "D22",
+  "platform": "macOS Intel",
+  "architecture": "x64",
+  "scriptingBackend": "Mono2x",
+  "generatedUtc": "2026-12-07T12:51:44.0353530Z",
+  "result": "Succeeded",
+  "output": "/Users/ridma/Games/LAST_SIGNAL_BUILDS/macOS/Intel/LAST_SIGNAL_D22_macOS_Intel.app",
+  "playerPresent": true,
+  "totalErrors": 0,
+  "totalWarnings": 1,
+  "totalSizeBytes": 774099093,
+  "elapsedSeconds": 81.1
+}

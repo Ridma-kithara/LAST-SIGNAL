@@ -1,0 +1,13 @@
+# OFFICIAL PREFAB USAGE CHECK
+
+GUID occurrences counted with `strings -n 4 <scene> | grep -c <guid>` on 2026-12-03.
+
+| Prefab | GUID | MainMenu.unity | AssetVerification.unity | Island_Phase4.unity | Island_Phase5.unity | Island_Phase6.unity |
+|---|---|---|---|---|---|---|
+| PRP_Crate_Wooden_A | `d4135ee3cadc2445d9c161a3a139a1f1` | 0 | 12 | 0 | 0 | 0 |
+| PRP_Cable_Power_A | `6fcf5a5a5aa6d45a59d2085df9ddeabb` | 0 | 12 | 0 | 0 | 0 |
+| STR_Bridge_Kakoyto_A | `80d4f3304ee0044a0aa834f701b5f6eb` | 0 | 12 | 0 | 0 | 0 |
+| PRP_Radio_Vintage_Prototype_A | `4bdc8e1e34f594a30a0eaef9785902aa` | 0 | 12 | 0 | 0 | 0 |
+
+All four GUIDs are used only in `AssetVerification.unity`. None is referenced by a playable Phase 4, 5 or 6 scene, `MainMenu`, or runtime script.
+The Military Radio remains `PAID_NOT_ACQUIRED`; the radio prefab above is the non-official Poly Haven prototype wrapper.

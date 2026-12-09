@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_ROCK_Basalt_B
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: CUSTOM_ROCK_Basalt_B
+  displayName: ROCK_Basalt_B
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Authored procedurally in Blender 4.5 LTS by UnityProject/Tools/Blender/generate_environment_assets.py.
+  originalArchive: Assets_Custom/Blender/Rocks/ROCK_Basalt_B.blend
+  originalSha256: 68abe7eb27041cb410296431cfd1dfcb75eba6e3da78ee1404c77050ebb441f9
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: PHASE4_FOLLOWUP_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Category: Rocks; 80 / 0 / 0 triangles (LOD0/1/2); 5.161 x 3.318 x 3.478 m; textures from the custom procedural library.'

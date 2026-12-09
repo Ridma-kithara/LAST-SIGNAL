@@ -1,0 +1,997 @@
+{
+  "generated_by": "UnityProject/Tools/D23/generate_d23_characters.py",
+  "blender": "4.5.17 LTS",
+  "units": "meters",
+  "licence": "Original LAST SIGNAL procedural assets (project-owned)",
+  "topology_source": "P01 project-owned rigged humanoid",
+  "assets": [
+    {
+      "name": "CHR_Noor",
+      "character": "Noor Hale",
+      "role": "Missing sibling, geophysicist",
+      "canon_age": 34,
+      "height_m": 1.683,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Noor.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Noor.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Noor.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Noor_Body",
+        "MAT_Noor_Head",
+        "MAT_Noor_Hair",
+        "MAT_Noor_Gear"
+      ],
+      "face_profile": {
+        "jaw": 1.02,
+        "cheek": 1.03,
+        "nose": 1.05,
+        "mouth": 1.0,
+        "brow": 1.0,
+        "eyes": 1.02,
+        "chin": 1.03,
+        "forehead": 1.0,
+        "hair_len": 0.92
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.72,
+        0.52,
+        0.4
+      ],
+      "hair_tint": [
+        0.1,
+        0.08,
+        0.07
+      ],
+      "gear_tint": [
+        0.2,
+        0.28,
+        0.34
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Ostrander",
+      "character": "Marguerite Ostrander",
+      "role": "Array Core director, antagonist",
+      "canon_age": 58,
+      "height_m": 1.725,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Ostrander.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Ostrander.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Ostrander.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Ostrander_Body",
+        "MAT_Ostrander_Head",
+        "MAT_Ostrander_Hair",
+        "MAT_Ostrander_Gear"
+      ],
+      "face_profile": {
+        "jaw": 0.96,
+        "cheek": 1.06,
+        "nose": 1.12,
+        "mouth": 0.96,
+        "brow": 1.08,
+        "eyes": 1.06,
+        "chin": 0.94,
+        "forehead": 1.02,
+        "hair_len": 1.06
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.8,
+        0.66,
+        0.55
+      ],
+      "hair_tint": [
+        0.62,
+        0.6,
+        0.57
+      ],
+      "gear_tint": [
+        0.18,
+        0.18,
+        0.19
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Strand",
+      "character": "Captain Lucan Strand",
+      "role": "Warden commander",
+      "canon_age": 47,
+      "height_m": 1.866,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Strand.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Strand.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Strand.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Strand_Body",
+        "MAT_Strand_Head",
+        "MAT_Strand_Hair",
+        "MAT_Strand_Gear"
+      ],
+      "face_profile": {
+        "jaw": 1.1,
+        "cheek": 0.98,
+        "nose": 1.08,
+        "mouth": 1.04,
+        "brow": 1.14,
+        "eyes": 0.97,
+        "chin": 1.1,
+        "forehead": 1.04,
+        "hair_len": 0.88
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.74,
+        0.58,
+        0.45
+      ],
+      "hair_tint": [
+        0.3,
+        0.29,
+        0.27
+      ],
+      "gear_tint": [
+        0.22,
+        0.26,
+        0.22
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Kestrel",
+      "character": "Vanya 'Kestrel' Rook",
+      "role": "Harrow Salvage leader",
+      "canon_age": 39,
+      "height_m": 1.737,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Kestrel.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Kestrel.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Kestrel.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Kestrel_Body",
+        "MAT_Kestrel_Head",
+        "MAT_Kestrel_Hair",
+        "MAT_Kestrel_Gear"
+      ],
+      "face_profile": {
+        "jaw": 0.98,
+        "cheek": 1.02,
+        "nose": 0.96,
+        "mouth": 0.98,
+        "brow": 0.98,
+        "eyes": 1.04,
+        "chin": 0.97,
+        "forehead": 0.99,
+        "hair_len": 1.0
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.66,
+        0.47,
+        0.35
+      ],
+      "hair_tint": [
+        0.14,
+        0.1,
+        0.08
+      ],
+      "gear_tint": [
+        0.42,
+        0.3,
+        0.18
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Maren",
+      "character": "Captain Idris Maren",
+      "role": "Deceased pilot, family friend",
+      "canon_age": 51,
+      "height_m": 1.783,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Maren.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Maren.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Maren.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Maren_Body",
+        "MAT_Maren_Head",
+        "MAT_Maren_Hair",
+        "MAT_Maren_Gear"
+      ],
+      "face_profile": {
+        "jaw": 1.08,
+        "cheek": 0.99,
+        "nose": 1.1,
+        "mouth": 1.02,
+        "brow": 1.1,
+        "eyes": 0.98,
+        "chin": 1.06,
+        "forehead": 1.03,
+        "hair_len": 0.9
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.58,
+        0.4,
+        0.29
+      ],
+      "hair_tint": [
+        0.12,
+        0.11,
+        0.1
+      ],
+      "gear_tint": [
+        0.26,
+        0.3,
+        0.28
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Nuwan",
+      "character": "Nuwan Karunaratne",
+      "role": "Tideline elder",
+      "canon_age": 63,
+      "height_m": 1.666,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Nuwan.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Nuwan.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Nuwan.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Nuwan_Body",
+        "MAT_Nuwan_Head",
+        "MAT_Nuwan_Hair",
+        "MAT_Nuwan_Gear"
+      ],
+      "face_profile": {
+        "jaw": 0.97,
+        "cheek": 1.05,
+        "nose": 1.06,
+        "mouth": 1.06,
+        "brow": 1.02,
+        "eyes": 1.03,
+        "chin": 0.96,
+        "forehead": 1.0,
+        "hair_len": 0.94
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.6,
+        0.42,
+        0.3
+      ],
+      "hair_tint": [
+        0.68,
+        0.66,
+        0.62
+      ],
+      "gear_tint": [
+        0.52,
+        0.47,
+        0.33
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Isha",
+      "character": "Isha Wren",
+      "role": "Scout and skiff pilot",
+      "canon_age": 29,
+      "height_m": 1.671,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Isha.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Isha.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Isha.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Isha_Body",
+        "MAT_Isha_Head",
+        "MAT_Isha_Hair",
+        "MAT_Isha_Gear"
+      ],
+      "face_profile": {
+        "jaw": 0.95,
+        "cheek": 1.06,
+        "nose": 0.94,
+        "mouth": 1.03,
+        "brow": 0.96,
+        "eyes": 1.05,
+        "chin": 0.94,
+        "forehead": 0.98,
+        "hair_len": 1.14
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.55,
+        0.38,
+        0.27
+      ],
+      "hair_tint": [
+        0.09,
+        0.08,
+        0.07
+      ],
+      "gear_tint": [
+        0.28,
+        0.36,
+        0.31
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Cantor",
+      "character": "Elan Ward / the Cantor",
+      "role": "Hollow Choir leader",
+      "canon_age": 55,
+      "height_m": 1.758,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Cantor.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Cantor.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Cantor.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Cantor_Body",
+        "MAT_Cantor_Head",
+        "MAT_Cantor_Hair",
+        "MAT_Cantor_Gear"
+      ],
+      "face_profile": {
+        "jaw": 0.94,
+        "cheek": 1.1,
+        "nose": 1.14,
+        "mouth": 0.94,
+        "brow": 1.12,
+        "eyes": 1.07,
+        "chin": 0.92,
+        "forehead": 1.05,
+        "hair_len": 1.02
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.7,
+        0.55,
+        0.44
+      ],
+      "hair_tint": [
+        0.74,
+        0.72,
+        0.68
+      ],
+      "gear_tint": [
+        0.3,
+        0.26,
+        0.34
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Pell",
+      "character": "Old Pell",
+      "role": "Optional mapmaker",
+      "canon_age": 68,
+      "height_m": 1.617,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Pell.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Pell.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Pell.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Pell_Body",
+        "MAT_Pell_Head",
+        "MAT_Pell_Hair",
+        "MAT_Pell_Gear"
+      ],
+      "face_profile": {
+        "jaw": 1.04,
+        "cheek": 0.94,
+        "nose": 1.12,
+        "mouth": 0.98,
+        "brow": 1.06,
+        "eyes": 0.95,
+        "chin": 1.08,
+        "forehead": 1.02,
+        "hair_len": 0.96
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.76,
+        0.61,
+        0.48
+      ],
+      "hair_tint": [
+        0.78,
+        0.77,
+        0.74
+      ],
+      "gear_tint": [
+        0.42,
+        0.36,
+        0.26
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Vask",
+      "character": "Lieutenant Soren Vask",
+      "role": "Warden XO, dissenter",
+      "canon_age": 41,
+      "height_m": 1.804,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Vask.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Vask.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Vask.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Vask_Body",
+        "MAT_Vask_Head",
+        "MAT_Vask_Hair",
+        "MAT_Vask_Gear"
+      ],
+      "face_profile": {
+        "jaw": 1.07,
+        "cheek": 1.0,
+        "nose": 1.04,
+        "mouth": 1.0,
+        "brow": 1.08,
+        "eyes": 0.98,
+        "chin": 1.06,
+        "forehead": 1.02,
+        "hair_len": 0.9
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.78,
+        0.63,
+        0.51
+      ],
+      "hair_tint": [
+        0.28,
+        0.24,
+        0.19
+      ],
+      "gear_tint": [
+        0.24,
+        0.28,
+        0.24
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Miri",
+      "character": "Miri Tal",
+      "role": "Driftward medic",
+      "canon_age": 32,
+      "height_m": 1.643,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Miri.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Miri.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Miri.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Miri_Body",
+        "MAT_Miri_Head",
+        "MAT_Miri_Hair",
+        "MAT_Miri_Gear"
+      ],
+      "face_profile": {
+        "jaw": 0.94,
+        "cheek": 1.07,
+        "nose": 0.95,
+        "mouth": 1.05,
+        "brow": 0.94,
+        "eyes": 1.06,
+        "chin": 0.93,
+        "forehead": 0.97,
+        "hair_len": 1.08
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.62,
+        0.45,
+        0.33
+      ],
+      "hair_tint": [
+        0.16,
+        0.12,
+        0.09
+      ],
+      "gear_tint": [
+        0.56,
+        0.51,
+        0.4
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Hal",
+      "character": "Halden 'Hal' Pike",
+      "role": "Salvage engineer",
+      "canon_age": 44,
+      "height_m": 1.809,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Hal.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Hal.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Hal.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Hal_Body",
+        "MAT_Hal_Head",
+        "MAT_Hal_Hair",
+        "MAT_Hal_Gear"
+      ],
+      "face_profile": {
+        "jaw": 1.05,
+        "cheek": 1.03,
+        "nose": 1.03,
+        "mouth": 1.02,
+        "brow": 1.03,
+        "eyes": 1.0,
+        "chin": 1.04,
+        "forehead": 1.0,
+        "hair_len": 1.24
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.72,
+        0.55,
+        0.43
+      ],
+      "hair_tint": [
+        0.36,
+        0.3,
+        0.23
+      ],
+      "gear_tint": [
+        0.46,
+        0.34,
+        0.2
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    },
+    {
+      "name": "CHR_Rusk",
+      "character": "Dr. Emilia Rusk",
+      "role": "Deceased resonance researcher",
+      "canon_age": 57,
+      "height_m": 1.685,
+      "blend": "Assets_Custom/Blender/D23/Characters/CHR_Rusk.blend",
+      "fbx": "Assets_Custom/Exports/D23/Characters/CHR_Rusk.fbx",
+      "unity_resources": "UnityProject/Assets/_Project/Resources/D23/Characters/CHR_Rusk.prefab",
+      "combined_lods": true,
+      "lod_count": 3,
+      "lod_triangles": [
+        32478,
+        13786,
+        6000
+      ],
+      "bones": 180,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Rusk_Body",
+        "MAT_Rusk_Head",
+        "MAT_Rusk_Hair",
+        "MAT_Rusk_Gear"
+      ],
+      "face_profile": {
+        "jaw": 0.97,
+        "cheek": 1.04,
+        "nose": 1.02,
+        "mouth": 0.97,
+        "brow": 1.04,
+        "eyes": 1.03,
+        "chin": 0.96,
+        "forehead": 1.01,
+        "hair_len": 1.0
+      },
+      "shape_keys": [
+        "Basis",
+        "Blink",
+        "JawOpen",
+        "Smile",
+        "BrowRaise"
+      ],
+      "skin_tint": [
+        0.71,
+        0.55,
+        0.44
+      ],
+      "hair_tint": [
+        0.52,
+        0.49,
+        0.45
+      ],
+      "gear_tint": [
+        0.3,
+        0.32,
+        0.36
+      ],
+      "provenance": "Original LAST SIGNAL procedural character on the project-owned P01 humanoid topology and texture set. Character-specific proportions, skin tint, hair and field-gear colour. No scanned likeness, downloaded portrait or third-party character asset.",
+      "limitations": [
+        "Shared P01 head topology with per-character facial proportions",
+        "Facial blend shapes authored (Blink/JawOpen/Smile/BrowRaise); no lip-sync takes",
+        "Procedural likeness, not a scanned performance",
+        "No approved voice or performance"
+      ]
+    }
+  ]
+}

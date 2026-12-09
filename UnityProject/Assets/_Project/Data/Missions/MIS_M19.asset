@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M19
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M19
+  title: THE DRY DOCK
+  act: 4
+  regionId: wreck_harbor
+  estimatedMinutes: 16
+  summary: 'Present the campaign''s clearest faction fork: a fair deal or a clean heist.'
+  location: Wreck Harbor
+  canonSource: "Story Bible v1.5 \xA7H.4 M19"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M20
+  objectives:
+  - {fileID: 11400000, guid: fd087021a19f641ffacc806aa5824f74, type: 2}
+  - {fileID: 11400000, guid: ff30b8dbe5cba4e3a95c55d6825d3950, type: 2}
+  - {fileID: 11400000, guid: e8a9082005fb142e3b710e1ede040bc2, type: 2}
+  - {fileID: 11400000, guid: 270006e4d1f0e4e1fa40997de24aab43, type: 2}
+  - {fileID: 11400000, guid: 2b46688d1b21e4707bf63259a0f7ce16, type: 2}
+  - {fileID: 11400000, guid: 65e459b70ad034b39826b4dc213691fd, type: 2}
+  - {fileID: 11400000, guid: 31df56ce2c49a4896b1cc7c109c29256, type: 2}
+  - {fileID: 11400000, guid: e6cdd47d9e9c84076935b2cfb9843643, type: 2}
+  - {fileID: 11400000, guid: 69838dd81de664de49811196d3f58b89, type: 2}
+  - {fileID: 11400000, guid: 34d1bf319c10f4bc2a6bd7894759de32, type: 2}
+  triggers:
+  - id: TR_M19_reach_wreck_harbor
+    type: 3
+    target: D23:M19:reach_wreck_harbor
+    effect: 0
+    effectTarget: M19_reach_wreck_harbor
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_meet_kestrel
+    type: 3
+    target: D23:M19:meet_kestrel
+    effect: 0
+    effectTarget: M19_meet_kestrel
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_inspect_six_cells
+    type: 3
+    target: D23:M19:inspect_six_cells
+    effect: 0
+    effectTarget: M19_inspect_six_cells
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_learn_terms_deal
+    type: 3
+    target: D23:M19:learn_terms_deal
+    effect: 0
+    effectTarget: M19_learn_terms_deal
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_choose_deal_heist
+    type: 3
+    target: D23:M19:choose_deal_heist
+    effect: 0
+    effectTarget: M19_choose_deal_heist
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_speak_hal
+    type: 3
+    target: D23:M19:speak_hal
+    effect: 0
+    effectTarget: M19_speak_hal
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_inspect_dock_drain_controls
+    type: 3
+    target: D23:M19:inspect_dock_drain_controls
+    effect: 0
+    effectTarget: M19_inspect_dock_drain_controls
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_clear_warden_lien_deal_route
+    type: 3
+    target: D23:M19:clear_warden_lien_deal_route
+    effect: 0
+    effectTarget: M19_clear_warden_lien_deal_route
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_map_guard_rotation_heist_route
+    type: 3
+    target: D23:M19:map_guard_rotation_heist_route
+    effect: 0
+    effectTarget: M19_map_guard_rotation_heist_route
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M19_recover_kestrel_s_brother_s_name_crew_list
+    type: 3
+    target: D23:M19:recover_kestrel_s_brother_s_name_crew_list
+    effect: 0
+    effectTarget: M19_recover_kestrel_s_brother_s_name_crew_list
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M18
+  savePoints:
+  - id: SP_M19
+    label: Wreck Harbor
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M19_Playable
+  - D23_Mission_M19_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m19.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

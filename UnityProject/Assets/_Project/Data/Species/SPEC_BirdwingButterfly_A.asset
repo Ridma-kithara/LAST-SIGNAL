@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694886a25d3054342a8487dc218d03d2, type: 3}
+  m_Name: SPEC_BirdwingButterfly_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.World.SpeciesProfile
+  speciesId: SPEC_BirdwingButterfly_A
+  displayName: Sri Lanka birdwing
+  scientificName: Troides darsius
+  commonNames: Sri Lanka birdwing
+  origin: Sri Lanka
+  habitat: flowering forest edges and gardens
+  diet: nectar
+  conservationStatus: Least Concern (IUCN)
+  activity: 0
+  role: 4
+  bodyLength: 0.2
+  bodyHeight: 0.062
+  massKg: 0.003
+  scaleMin: 0.9
+  scaleMax: 1.1
+  walkSpeed: 0.8
+  runSpeed: 1.2
+  fleeSpeed: 1.9
+  turnSpeed: 420
+  canFly: 1
+  canSwim: 0
+  perches: 0
+  flightHeight: 1.4
+  sightRange: 7
+  sightAngle: 320
+  hearingRange: 2
+  fleeDistance: 3
+  defendDistance: 0.4
+  aggression: 0
+  groupMin: 1
+  groupMax: 3
+  groupRadius: 8
+  territoryRadius: 14
+  groupCohesion: 0.5
+  habitatMinHeight: 0.2
+  habitatMaxHeight: 32
+  maxSlope: 28
+  forestAffinity: 0.5
+  coastAffinity: 0
+  waterAffinity: 0
+  idleClip: Rest
+  walkClip: Flutter
+  runClip: Flutter
+  eatClip: Rest
+  fleeClip: Flutter
+  lookClip: Rest
+  callClip: Rest
+  specialClip: Flutter
+  callSfx: {fileID: 8300000, guid: 678afcc635359421b8ebc4a8fd8db355, type: 3}
+  fleeSfx: {fileID: 8300000, guid: 678afcc635359421b8ebc4a8fd8db355, type: 3}
+  callIntervalMin: 8
+  callIntervalMax: 22
+  uiTint: {r: 0.56, g: 0.72, b: 0.52, a: 1}
+  provenance: Original LAST SIGNAL procedural interpretation of Troides darsius; not a scan

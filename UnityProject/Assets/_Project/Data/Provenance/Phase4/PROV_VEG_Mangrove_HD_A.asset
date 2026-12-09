@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_VEG_Mangrove_HD_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: CUSTOM_VEG_Mangrove_HD_A
+  displayName: VEG_Mangrove_HD_A
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original geometry; Poly Haven CC0 1.0 textures
+  licenceUrl: https://creativecommons.org/publicdomain/zero/1.0/
+  sourceUrl: 'https://polyhaven.com/a/coast_sand_01 (texture provenance: Assets_External/PolyHaven/LICENCE_AND_SOURCES.json)'
+  attribution: Original geometry and alpha-card art authored in Blender 4.5 LTS by UnityProject/Tools/Blender/generate_foliage_assets.py; tree bark and terrain textures sourced under CC0 1.0 from Poly Haven with a full provenance record in Assets_External/PolyHaven.
+  originalArchive: Assets_Custom/Blender/Vegetation/VEG_Mangrove_HD_A.blend
+  originalSha256: becf71f0a3f0d21d9d6701d312556ffb0bbcf98e42c52c8cbdb50c0f07d6e714
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: PHASE4_FOLLOWUP_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Category: Vegetation; 344 / 224 / 104 triangles (LOD0/1/2); 4.796 x 4.66 x 6.188 m; 2K alpha-card foliage and CC0 Poly Haven bark; original card art.'

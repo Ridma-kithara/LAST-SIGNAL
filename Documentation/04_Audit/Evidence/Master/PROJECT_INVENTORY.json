@@ -1,0 +1,25 @@
+{
+  "runtime_scripts": 58,
+  "editor_scripts": 20,
+  "prefabs": 67,
+  "dot_asset": 79,
+  "fbx": 117,
+  "blend": 56,
+  "wav": 18,
+  "shaders": 4,
+  "materials": 131,
+  "png": 162,
+  "animator_controllers": 9,
+  "authored_scenes": 5,
+  "texture_resolutions": {
+    "1024x1024": 63,
+    "2048x2048": 42,
+    "512x512": 34,
+    "4096x4096": 8,
+    "2048x4096": 2,
+    "other": 10
+  },
+  "audio_clips": 18,
+  "official_prefabs": 4,
+  "canon_missions": 31
+}

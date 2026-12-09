@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="14" result="Passed" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.2143432">
+  <test-suite type="TestSuite" id="1000" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="116" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.214343" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1135" name="NexusForge.Tests.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/NexusForge.Tests.dll" runstate="Runnable" testcasecount="116" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.204935" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="62064" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1136" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="116" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.200540" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1137" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="116" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.199482" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1138" name="EditMode" fullname="LastSignal.Tests.EditMode" runstate="Runnable" testcasecount="116" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.197087" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="D20WorldLayoutTests" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.189095" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1010" name="D20_ActISliceHeightFieldIsPreservedExactly" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_ActISliceHeightFieldIsPreservedExactly" methodname="D20_ActISliceHeightFieldIsPreservedExactly" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="280802966" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.020034" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="D20_CanonicalRouteDistancesArePlausible" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_CanonicalRouteDistancesArePlausible" methodname="D20_CanonicalRouteDistancesArePlausible" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="823014834" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.001671" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="D20_CausewayNorthEndIsDryLand" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_CausewayNorthEndIsDryLand" methodname="D20_CausewayNorthEndIsDryLand" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="975345595" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.003384" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="D20_EveryLandmarkIsOnLandAndInsideWorldBounds" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_EveryLandmarkIsOnLandAndInsideWorldBounds" methodname="D20_EveryLandmarkIsOnLandAndInsideWorldBounds" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1470704571" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.001183" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="D20_EveryRegionCentreIsOnDryLand" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_EveryRegionCentreIsOnDryLand" methodname="D20_EveryRegionCentreIsOnDryLand" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="2110309748" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.000326" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="D20_EveryRegionHasLandArea" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_EveryRegionHasLandArea" methodname="D20_EveryRegionHasLandArea" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1409336192" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.093629" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="D20_IslandAreaIs214SquareKilometres" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_IslandAreaIs214SquareKilometres" methodname="D20_IslandAreaIs214SquareKilometres" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1382606204" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.016550" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="D20_IslandFootprintMatchesCanonicalScale" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_IslandFootprintMatchesCanonicalScale" methodname="D20_IslandFootprintMatchesCanonicalScale" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1321867872" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.000357" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="D20_MapRoundTrip" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_MapRoundTrip" methodname="D20_MapRoundTrip" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1994684060" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.000541" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="D20_MeshKitProducesIndexedGeometry" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_MeshKitProducesIndexedGeometry" methodname="D20_MeshKitProducesIndexedGeometry" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="2033623190" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.007684" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="D20_MountVessaIsExactly780Metres" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_MountVessaIsExactly780Metres" methodname="D20_MountVessaIsExactly780Metres" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="487162081" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.021144" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="D20_RegionLookupReturnsTheCanonicalRegion" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_RegionLookupReturnsTheCanonicalRegion" methodname="D20_RegionLookupReturnsTheCanonicalRegion" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1822303829" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.002627" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="D20_SliceEdgeIsContinuous" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_SliceEdgeIsContinuous" methodname="D20_SliceEdgeIsContinuous" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1567292045" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.000459" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="D20_TenCanonicalRegionsWithExactDeclaredArea" fullname="LastSignal.Tests.EditMode.D20WorldLayoutTests.D20_TenCanonicalRegionsWithExactDeclaredArea" methodname="D20_TenCanonicalRegionsWithExactDeclaredArea" classname="LastSignal.Tests.EditMode.D20WorldLayoutTests" runstate="Runnable" seed="1115017941" result="Passed" start-time="2026-12-06 10:29:36Z" end-time="2026-12-06 10:29:36Z" duration="0.000701" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/ridma/Library/Application Support/RK VANTAGE GAMES/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,20 @@
+LAST SIGNAL D24 CHARACTER VALIDATION
+
+PASS  CHR_Noor FBX
+PASS  CHR_Ostrander FBX
+PASS  CHR_Strand FBX
+PASS  CHR_Kestrel FBX
+PASS  CHR_Maren FBX
+PASS  CHR_Nuwan FBX
+PASS  CHR_Isha FBX
+PASS  CHR_Cantor FBX
+PASS  CHR_Pell FBX
+PASS  CHR_Vask FBX
+PASS  CHR_Miri FBX
+PASS  CHR_Hal FBX
+PASS  CHR_Rusk FBX
+
+hair styles: 11 (bald_sides, braid, crop, curly_bun, long_loose, low_bun, shock, short_messy, side_part, topknot, twin_braids)
+garment tops: 13 (choir_robe, drysuit, field_vest, fisher_sweater, flight_jacket, labcoat, linen_shirt, long_coat, medic_vest, overalls, scout_jacket, warden_shirt, warden_tunic)
+SUMMARY: 13 characters, 0 failures
+RESULT: PASS

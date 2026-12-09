@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M4
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.MissionDefinition
+  id: M4
+  title: FOOTPRINTS IN THE SALT
+  act: 1
+  regionId: wreck_coast
+  estimatedMinutes: 12
+  summary: Follow the footprints north, avoid the Warden patrol and reach the Tideline approach.
+  location: Wreck Coast to Tideline approach
+  canonSource: "Story Bible v1.5 \xA7H.1 M4"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M5
+  objectives:
+  - {fileID: 11400000, guid: 1f192e714e69c4531ba073c1072452d3, type: 2}
+  - {fileID: 11400000, guid: dfc401a5bb44b44148ccd6e48b3a2a7e, type: 2}
+  - {fileID: 11400000, guid: d9da06539201846e389025c730fc9694, type: 2}
+  - {fileID: 11400000, guid: 8d3c1913d546d4761bf9448221b23bef, type: 2}
+  - {fileID: 11400000, guid: a42f01ef0167042ceb25b7caf4fca518, type: 2}
+  - {fileID: 11400000, guid: c66b97554084e4dd2996a9a8b6226664, type: 2}
+  triggers:
+  - id: m4_patrol
+    type: 3
+    target: warden_patrol_avoided
+    effect: 1
+    effectTarget: m4_patrol_avoided
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M3
+  savePoints:
+  - id: SP_M4_APPROACH
+    label: Tideline approach
+    autosave: 1
+  testCaseIds:
+  - Data_MissionsAreLockedUntilTheirContentExists
+  dialogue: {fileID: 0}
+  rewards: []
+  tags:
+  - act-1
+  - vertical-slice
+  - d23-campaign

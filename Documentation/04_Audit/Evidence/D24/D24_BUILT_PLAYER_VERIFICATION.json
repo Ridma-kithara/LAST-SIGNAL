@@ -1,0 +1,18 @@
+{
+  "phase": "D24",
+  "passes": 41,
+  "failures": 0,
+  "result": "PASS",
+  "built_player": true,
+  "startup_videos": 3,
+  "canonical_characters": 14,
+  "wildlife": 51,
+  "menu_shots": 6,
+  "menu_trees": 4450,
+  "species": { "goat": 12, "gull": 15, "rat": 21, "eel": 3 },
+  "limitations": [
+    "Menu island is a low-cost diorama, not the streamed gameplay island",
+    "Character likenesses remain procedural, not scanned performances",
+    "Windows runtime requires owner testing on a Windows PC"
+  ]
+}

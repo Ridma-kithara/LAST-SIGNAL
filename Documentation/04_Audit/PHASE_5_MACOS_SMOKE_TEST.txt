@@ -1,0 +1,462 @@
+LAST SIGNAL - Phase 5 macOS development player smoke test
+Date: 2026-12-02
+Build: Builds/Phase5/macOS/LAST SIGNAL.app (x86_64 development build)
+Command: LAST SIGNAL -smokeTest -smokeRes 1920x1080 -logFile /tmp/p5_smoke_player.log
+Exit code: 0
+Checks: 25 PASS / 0 FAIL
+Measurement: 1920x1080, 162 frames, 32.3 avg FPS, 30.97 ms avg, 33.08 ms p95,
+             39.95 ms worst, AMD Radeon Pro 5500M, 8176 MB VRAM.
+Note: this is a macOS development-player measurement, not a Windows, RTX 5050
+      or true-4K claim. The 32 FPS result is below a 60 FPS target and is
+      reported as a limitation, not a pass.
+
+Mono path[0] = '/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/Phase5/macOS/LAST SIGNAL.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/Phase5/macOS/LAST SIGNAL.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 1 interfaces on host : 0) 192.168.43.39
+Player connection [140704268676352]  Target information:
+
+Player connection [140704268676352]  * "[IP] 192.168.43.39 [Port] 55000 [Flags] 2 [Guid] 3405440143 [EditorId] 3915650051 [Version] 1048832 [Id] OSXPlayer(1,MacBookPro) [Debug] 0 [PackageName] OSXPlayer [ProjectName] LAST SIGNAL" 
+
+Player connection [140704268676352] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Color LCD preferred device: Intel(R) UHD Graphics 630 (low power)
+Metal devices available: 2
+0: AMD Radeon Pro 5500M (high power)
+1: Intel(R) UHD Graphics 630 (low power)
+Using device AMD Radeon Pro 5500M (high power)
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/Phase5/macOS/LAST SIGNAL.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Initializing Metal device caps: AMD Radeon Pro 5500M
+Mac GPU Family: 2
+Apple GPU Family: 0
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.011 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Metal RecreateSurface[0x600003728c00]: surface size 1920x1080
+UnloadTime: 1.479214 ms
+[SMOKE] start; product=LAST SIGNAL version=1.0 screen=1920x1080
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:49)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS menu controller present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:59)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS boot scene is MainMenu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:60)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS NEW GAME button exists
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:61)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS SETTINGS button exists
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:62)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS menu targets the Phase 5 island
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:63)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS screenshot phase5_build_menu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Capture>d__14:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:217)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.750251 ms
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 1920x1080
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.World.QualityTierController:Apply (int) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/World/QualityTierController.cs:49)
+LastSignal.World.QualityTierController:Awake () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/World/QualityTierController.cs:27)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Unloading 11 unused Assets / (75.8 KB). Loaded Objects now: 518277.
+Memory consumption went from 468.3 MB to 468.2 MB.
+Total: 62.159235 ms (FindLiveObjects: 33.683356 ms CreateObjectMapping: 9.992990 ms MarkObjects: 14.896435 ms  DeleteObjects: 0.606995 ms)
+
+[SMOKE] PASS third-person controller spawned in island scene
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:78)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS island scene loaded
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS day/night clock present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:81)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS weather system present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:82)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS wildlife manager present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:83)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS wildlife population present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:84)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS vegetation population present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:86)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS five horror zones present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:88)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS Rowan rig present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:90)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS primitive avatar removed
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:92)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS screenshot phase5_build_gameplay
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Capture>d__14:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:217)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PERF resolution=1920x1080 frames=162 avgFps=32.3 avgMs=30.97 vsync=0 p95Ms=33.08 worstMs=39.95 gpu=AMD Radeon Pro 5500M vram=8176MB tier=150
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest/<MeasurePerformance>d__12:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:192)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS save written
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:109)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS save read back at the recorded position
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:110)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS master volume persisted through PlayerPrefs
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:118)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 345.022096 ms
+Unloading 526 unused Assets / (110.7 MB). Loaded Objects now: 1265.
+Memory consumption went from 305.4 MB to 194.7 MB.
+Total: 12.057597 ms (FindLiveObjects: 0.626344 ms CreateObjectMapping: 0.060227 ms MarkObjects: 1.277300 ms  DeleteObjects: 8.654514 ms)
+
+[SMOKE] PASS menu reloaded
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:127)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS CONTINUE enabled with a save present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:130)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS LoadSlot accepted the written save
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:132)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.470898 ms
+[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 1920x1080
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.World.QualityTierController:Apply (int) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/World/QualityTierController.cs:49)
+LastSignal.World.QualityTierController:Awake () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/World/QualityTierController.cs:27)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Unloading 9 unused Assets / (75.3 KB). Loaded Objects now: 518277.
+Memory consumption went from 480.2 MB to 480.2 MB.
+Total: 65.309941 ms (FindLiveObjects: 35.952833 ms CreateObjectMapping: 10.610480 ms MarkObjects: 15.293001 ms  DeleteObjects: 0.549773 ms)
+
+[SMOKE] PASS island reloaded from the save
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:136)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] PASS player restored near the saved position
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Check (bool,string) (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:224)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:138)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[SMOKE] COMPLETE failures=0 exit=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+LastSignal.Diagnostics.PlayerSmokeTest:Finish () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:273)
+LastSignal.Diagnostics.PlayerSmokeTest/<Start>d__10:MoveNext () (at /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/_Project/Scripts/Diagnostics/PlayerSmokeTest.cs:143)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed
+PlayerConnection::Cleanup##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796183906180,"processId":13487,"allocatedMemory":831160,"memoryLabels":[{"Default":54359},{"Permanent":1472},{"Thread":4088},{"Manager":15975},{"VertexData":8},{"Geometry":408},{"Texture":16},{"Shader":77892},{"Material":148},{"GfxDevice":37944},{"GfxThread":400},{"Animation":58880},{"FreeType":8},{"FontEngine":736},{"Physics":1872},{"Physics2D":16},{"Serialization":341592},{"Input":42448},{"JobScheduler":256},{"TextLib":280},{"Mono":56},{"ScriptingNativeRuntime":128},{"BaseObject":51984},{"Resource":804},{"Renderer":2544},{"Transform":6525},{"File":4024},{"WebCam":32},{"Culling":32},{"Terrain":11298},{"Wind":24},{"String":3169},{"Utility":298904},{"PoolAlloc":1536},{"AI":40},{"TypeTree":5256},{"ScriptManager":5696},{"CodeReload":440},{"RuntimeInitializeOnLoadManager":64},{"Sprites":78},{"SpriteAtlas":120},{"GI":7200},{"CloudService":144},{"WebRequest":520},{"VR":49402},{"SceneManager":408},{"Video":1056},{"LazyScriptCache":32},{"Camera":721},{"Secure":241},{"SerializationCache":3416},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57496},{"Baselib":16},{"Analytics":80},{"Hierarchy":1452},{"UIElements":40},{"CoreStats":14472},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":40},{"CoreBusinessMetrics":128},{"AssetReference":32}]}

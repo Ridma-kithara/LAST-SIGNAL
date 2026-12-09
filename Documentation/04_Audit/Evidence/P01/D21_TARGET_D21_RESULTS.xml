@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.0737768">
+  <test-suite type="TestSuite" id="1086" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="66" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.073777" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1080" name="NexusForge.Tests.PlayMode.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/NexusForge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="66" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.062617" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="74585" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+      <test-suite type="TestSuite" id="1081" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="66" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.060944" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+        <test-suite type="TestSuite" id="1082" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="66" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.059631" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+          <test-suite type="TestSuite" id="1083" name="PlayMode" fullname="LastSignal.Tests.PlayMode" runstate="Runnable" testcasecount="66" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.058367" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+            <test-suite type="TestFixture" id="1022" name="D21VisualAndCinematicTests" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.051167" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              <test-case id="1023" name="D21_CinematicLibraryDefinesC02AndC15" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests.D21_CinematicLibraryDefinesC02AndC15" methodname="D21_CinematicLibraryDefinesC02AndC15" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" seed="968040383" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.016518" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="D21_CinematicShotsAreOrderedAndInsideDuration" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests.D21_CinematicShotsAreOrderedAndInsideDuration" methodname="D21_CinematicShotsAreOrderedAndInsideDuration" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" seed="1928251353" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.004289" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1026" name="D21_ContinueTransitionUsesCanonicalSavedPose" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests.D21_ContinueTransitionUsesCanonicalSavedPose" methodname="D21_ContinueTransitionUsesCanonicalSavedPose" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" seed="780239363" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.003203" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1029" name="D21_DirectorHonoursDisabledAutoTrigger" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests.D21_DirectorHonoursDisabledAutoTrigger" methodname="D21_DirectorHonoursDisabledAutoTrigger" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" seed="535238226" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.000919" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="D21_OpeningPreludeUsesApprovedLinesAndFullDuration" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests.D21_OpeningPreludeUsesApprovedLinesAndFullDuration" methodname="D21_OpeningPreludeUsesApprovedLinesAndFullDuration" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" seed="1893363815" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.000263" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="D21_PlayerRefusesToStartWhileGateIsActive" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests.D21_PlayerRefusesToStartWhileGateIsActive" methodname="D21_PlayerRefusesToStartWhileGateIsActive" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" seed="39564442" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.000313" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1027" name="D21_VisualQualityInstallsPostProcessing" fullname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests.D21_VisualQualityInstallsPostProcessing" methodname="D21_VisualQualityInstallsPostProcessing" classname="LastSignal.Tests.PlayMode.D21VisualAndCinematicTests" runstate="Runnable" seed="659045717" result="Passed" start-time="2026-12-07 06:16:49Z" end-time="2026-12-07 06:16:49Z" duration="0.008606" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/ridma/Library/Application Support/RK VANTAGE GAMES/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

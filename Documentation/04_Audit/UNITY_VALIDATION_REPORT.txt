@@ -1,0 +1,50 @@
+LAST SIGNAL - UNITY PHASE 2 VALIDATION
+Generated UTC: 2026-12-02 13:29:11Z
+Unity: 6000.6.7f1
+
+PASS  GraphicsSettings.defaultRenderPipeline is a URP asset
+PASS  QualitySettings.renderPipeline is a URP asset
+PASS  Colour space is Linear
+PASS  Prefab exists: Assets/ThirdParty/GAMORA_Official/Prefabs/Wooden_Crate.prefab
+PASS  crate: has renderers (1)
+PASS  crate: no missing materials
+PASS  crate: all materials use URP/Lit
+PASS  crate: every material has a _BaseMap texture
+PASS  crate: non-zero bounds (0.240 x 0.240 x 0.240 m)
+PASS  Prefab exists: Assets/ThirdParty/GAMORA_Official/Prefabs/Power_Cable.prefab
+PASS  cable: has renderers (1)
+PASS  cable: no missing materials
+PASS  cable: all materials use URP/Lit
+PASS  cable: every material has a _BaseMap texture
+PASS  cable: non-zero bounds (0.584 x 0.093 x 0.321 m)
+PASS  Prefab exists: Assets/ThirdParty/GAMORA_Official/Prefabs/Bridge.prefab
+PASS  bridge: has renderers (2)
+PASS  bridge: no missing materials
+PASS  bridge: all materials use URP/Lit
+PASS  bridge: every material has a _BaseMap texture
+PASS  bridge: non-zero bounds (1.988 x 2.190 x 8.597 m)
+PASS  Prefab exists: Assets/ThirdParty/GAMORA_Official/Prefabs/Prototype_Vintage_Radio.prefab
+PASS  radio: has renderers (15)
+PASS  radio: no missing materials
+PASS  radio: all materials use URP/Lit
+PASS  radio: every material has a _BaseMap texture
+PASS  radio: non-zero bounds (0.618 x 0.434 x 0.418 m)
+PASS  Normal map imported as NormalMap: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Normal.png
+PASS  Normal map is linear: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Normal.png
+PASS  Normal map imported as NormalMap: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Normal.jpg
+PASS  Normal map is linear: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Normal.jpg
+PASS  Normal map imported as NormalMap: Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bridge_Normal.jpg
+PASS  Normal map is linear: Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bridge_Normal.jpg
+PASS  Normal map imported as NormalMap: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_nor_gl_2k.png
+PASS  Normal map is linear: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_nor_gl_2k.png
+PASS  Test scene file exists
+PASS  Test scene opened
+PASS  Scene contains OFFICIAL_Crate
+PASS  Scene contains OFFICIAL_Cable
+PASS  Scene contains OFFICIAL_Bridge
+PASS  Scene contains prototype radio, clearly labelled
+PASS  Scene contains Main Camera
+PASS  Scene contains Directional Light
+PASS  Scene renders through URP at runtime
+
+RESULT: ALL CHECKS PASSED

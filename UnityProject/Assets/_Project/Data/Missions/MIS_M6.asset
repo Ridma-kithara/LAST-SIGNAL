@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M6
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.MissionDefinition
+  id: M6
+  title: THE FIRST RELAY
+  act: 1
+  regionId: tideline_camp
+  estimatedMinutes: 14
+  summary: Climb to the relay, splice the cable, align the antenna and survive the Warden search.
+  location: Tideline ridge
+  canonSource: "Story Bible v1.5 \xA7H.1 M6"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M7
+  objectives:
+  - {fileID: 11400000, guid: 67671bf1e97284b96aab51c494811051, type: 2}
+  - {fileID: 11400000, guid: ac7bb7d559e3e4515b496320c6b05a53, type: 2}
+  - {fileID: 11400000, guid: e6b08d4b3ffba412db7a293439dee228, type: 2}
+  - {fileID: 11400000, guid: c57b5cf9c0dc146f9bd1a6ae84d91474, type: 2}
+  - {fileID: 11400000, guid: 9dc88b205156842aa8c1e79914ebfaf4, type: 2}
+  - {fileID: 11400000, guid: 99bed8a1a985c46eaa147d1c4805dfa4, type: 2}
+  - {fileID: 11400000, guid: 4a5b693afc04b4a648cbc7c3910f1b9b, type: 2}
+  triggers:
+  - id: m6_search
+    type: 6
+    target: warden_search
+    effect: 0
+    effectTarget: survive_search
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M5
+  savePoints:
+  - id: SP_M6_RELAY
+    label: Tideline ridge
+    autosave: 1
+  testCaseIds:
+  - Data_MissionsAreLockedUntilTheirContentExists
+  dialogue: {fileID: 11400000, guid: 195ac811134bc4b3caafc2006a1b642b, type: 2}
+  rewards: []
+  tags:
+  - act-1
+  - vertical-slice
+  - d23-campaign

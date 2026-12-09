@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc7e3ccbea7ea4411855089c77b6e3df, type: 3}
+  m_Name: DLG_M5_TIDELINE
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.DialogueGraph
+  id: DLG_M5_TIDELINE
+  speakerDefault: Nuwan
+  canonSource: "Story Bible v1.5 \xA7H.1 M5"
+  nodes:
+  - id: nuwan_01
+    speaker: Nuwan
+    text: You want the map. Everyone wants the map. First you fix the water. Then we eat. Then we talk about maps.
+    nextNodeId: nuwan_02
+    cinematicId: 
+    choices: []
+    conditions: []
+    effects: []
+  - id: nuwan_02
+    speaker: Rowan
+    text: I'm looking for my sister. Noor Hale. She came here two years ago.
+    nextNodeId: nuwan_03
+    cinematicId: 
+    choices:
+    - id: m5_truth
+      text: Tell Nuwan the truth
+      nextNodeId: nuwan_03
+      conditions: []
+      effects:
+      - key: told_truth_m5
+        value: true
+    - id: m5_lie
+      text: Repeat the survey-contract lie
+      nextNodeId: nuwan_03
+      conditions: []
+      effects:
+      - key: told_truth_m5
+        value: false
+    conditions: []
+    effects: []
+  - id: nuwan_03
+    speaker: Nuwan
+    text: I know who she was. I know what she was doing. That is why I am still deciding whether to help you.
+    nextNodeId: 
+    cinematicId: 
+    choices: []
+    conditions: []
+    effects: []
+  - id: miri_01
+    speaker: Miri
+    text: Sit. Drink. You're not useful to anyone dehydrated.
+    nextNodeId: 
+    cinematicId: 
+    choices: []
+    conditions: []
+    effects: []

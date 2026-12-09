@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67b5ec2ca9f904cc3801e94b6d45fefc, type: 3}
+  m_Name: OBJ_M26_recover_hidden_retune_model_copy
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.ObjectiveDefinition
+  id: M26_recover_hidden_retune_model_copy
+  text: Recover the hidden Retune Model copy
+  type: 0
+  target: D23:M26:recover_hidden_retune_model_copy
+  optional: 1
+  completion: on-event
+  markerId: 
+  requiredTool: 
+  canonSource: "Story Bible v1.5 \xA7H.5 M26"

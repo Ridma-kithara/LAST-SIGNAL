@@ -1,0 +1,100 @@
+
+===== PAGE 1 =====
+PRESENTED BY 
+SOFTWARE
+ENGINEERING STUDENT
+ASSOCIATION
+IN COLLABORATION
+WITH 
+THE IEEE STUDENT
+BRANCH, UNIVERSITY
+OF KELANIYA
+VISIT OUR OFFICIAL WEBSITE
+GAMING BUILDATHON & INTERACTIVE EXPO
+OFFICIAL GAME TOPIC 
+gamora.sesa.lk
+
+===== PAGE 2 =====
+LAST SIGNAL
+LAST SIGNAL
+LAST SIGNAL
+Genre
+       Single-player survival adventure
+Setting
+        A mysterious, isolated tropical island.
+Main Objective
+      Explore the island, overcome challenges, restore a
+damaged communication system, and send a rescue signal to
+escape.
+PAGE 01
+SURVIVAL / EXPLORATION / ESCAPE
+SURVIVAL / EXPLORATION / ESCAPE
+SURVIVAL / EXPLORATION / ESCAPE
+GAME CONCEPT
+GAME CONCEPT
+GAME CONCEPT
+
+===== PAGE 3 =====
+PAGE 02
+GAME STORY
+GAME STORY
+GAME STORY
+After an unexpected accident, you wake up stranded on a
+mysterious, isolated island. With no communication, no
+immediate rescue, and limited resources, your only hope is to
+find a way back to civilization. 
+As you explore the island, you discover abandoned camps,
+hidden 
+locations, 
+dangerous 
+environments, 
+and 
+clues
+suggesting that an old communication system may still exist
+somewhere on the island.
+ However, reaching it will not be easy. You must navigate
+unfamiliar terrain, overcome environmental challenges, solve
+puzzles, and collect essential resources to survive and
+progress.
+ Eventually, you discover a damaged radio communication
+system. To restore it, you must search for missing components,
+repair the equipment, and reactivate its power supply. 
+With every obstacle overcome, you move closer to your final
+objective: transmitting a rescue signal to the outside world.
+
+===== PAGE 4 =====
+PAGE 03
+CORE REQUIREMENTS
+(MINIMUM)
+CORE REQUIREMENTS
+(MINIMUM)
+CORE REQUIREMENTS
+(MINIMUM)
+The developed game must include the following
+1.A single-player game that can be played offline.
+2.An explorable island environment.
+3.At least one meaningful challenge, such as a puzzle, hazard,
+or enemy.
+4.Item collection and interaction.
+5.A communication-restoration objective (e.g., repairing a
+radio tower).
+6.A clear and successful ending.
+7.Meaningful use of the organizer-provided assets.
+
+===== PAGE 5 =====
+PAGE 04
+YOUR MISSION 
+YOUR MISSION
+YOUR MISSION 
+Explore the island, overcome its challenges, restore the
+communication system, and successfully transmit a rescue
+signal to escape.
+ONE ISLAND. ONE SURVIVOR. ONE LAST CHANCE TO BE HEARD.
+LAST SIGNAL - Will your signal reach the outside world?
+
+===== PAGE 6 =====
+GAMING BUILDATHON & INTERACTIVE EXPO
+THANK YOU
+THANK YOU
+THANK YOU
+PAGE  05

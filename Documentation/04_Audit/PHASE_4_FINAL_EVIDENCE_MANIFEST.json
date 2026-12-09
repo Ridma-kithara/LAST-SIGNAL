@@ -1,0 +1,90 @@
+{
+  "generatedUtc": "2026-12-01T18:26:51Z",
+  "note": "Real editor renders from Phase4IslandBuilder.CaptureScreenshots. 12_island_composition_4k.png is 3840x2160 output evidence, not a performance profile.",
+  "images": [
+    {
+      "file": "01_beach_spawn.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 2282972,
+      "sha256": "4c561f8bd1e1c0836d73c175b20b36a1753c076dce1be818e264879b87a331ca"
+    },
+    {
+      "file": "02_camp_hut.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 2048320,
+      "sha256": "5952e5b3cd41b531de19131f2ec5eae9ebe2d6a3028f4e7db26007fb4849edbc"
+    },
+    {
+      "file": "03_bridge_crossing.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 2179724,
+      "sha256": "082d2de8ee671fd3924bff01e653309f8eebe3bdfb66d8098216096a438e4ebe"
+    },
+    {
+      "file": "04_relay_plateau.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 2009924,
+      "sha256": "6bec54529d0e3fe1e551acdaa381990bf67aee19455948c773dbb4c89449118f"
+    },
+    {
+      "file": "05_island_overview.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 1640738,
+      "sha256": "bb422d2ae82935c5810a0f1d58379f5db9c22d6feac371610ff200eaa374cc54"
+    },
+    {
+      "file": "06_forest_edge.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 1818298,
+      "sha256": "ecafb07926c02e86326d5d309b97b1be1e8fabe240a490c373a3bdbc5f402457"
+    },
+    {
+      "file": "07_radio_closeup.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 1892631,
+      "sha256": "c9ddfc2a4f8ec32ac2eea9979c93c75f0af608e1e99ce713b48f7a47edcabdbe"
+    },
+    {
+      "file": "08_shore_water.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 1745668,
+      "sha256": "6eefd6435cb20c4ee107f5ac00348af23486d4b11171b6d42035cded31ef8ba1"
+    },
+    {
+      "file": "09_vegetation_closeup.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 2307131,
+      "sha256": "e52dd116089edcfe6cdbe3a62096f4b68ed763a7ea9058fbdb4708ae77c1d595"
+    },
+    {
+      "file": "10_shoreline_water.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 1458495,
+      "sha256": "a7ac5f13f3bd6d874bbcd6cfeec011c4e9b1033c1b1ae0a9e9e92edc402415a1"
+    },
+    {
+      "file": "11_long_distance_ridges.png",
+      "width": 1600,
+      "height": 900,
+      "bytes": 1628779,
+      "sha256": "90e7c9afb736d26a2cbb881bd8e18787432e8c9cc6ba34ff6bb1defc5b601692"
+    },
+    {
+      "file": "12_island_composition_4k.png",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 7078228,
+      "sha256": "340db323bcc5bb4c6412facf70fb4f02d12572380fca1f4542900df5ac459ba6"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+LAST SIGNAL - PHASE 3 VALIDATION
+Generated UTC: 2026-12-02 13:30:07Z
+Unity: 6000.6.7f1
+
+PASS  GraphicsSettings.defaultRenderPipeline is a URP asset
+PASS  QualitySettings.renderPipeline is a URP asset
+PASS  Colour space is Linear
+PASS  Wrapper prefab exists: Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab
+PASS  crate: provenance component with record
+PASS  crate: provenance identity and hash fields populated
+PASS  crate: official flag matches expectation
+PASS  crate: has collider(s) (1)
+PASS  crate: has a BoxCollider
+PASS  crate: non-zero bounds (0.600 x 0.600 x 0.600 m)
+PASS  crate: gameplay scale is 0.6 m (measured 0.600 m)
+PASS  crate: no missing materials
+PASS  crate: all materials use URP/Lit
+PASS  crate: every material has a _BaseMap
+PASS  crate: no pointless LODGroup
+PASS  crate: has SimpleInteractable
+PASS  crate: prompt is valid
+PASS  crate: prompt is 'Search crate'
+PASS  crate: prompt does not say 'Use'
+PASS  crate: interaction range > 0
+PASS  crate: hold duration > 0
+PASS  crate: no missing scripts
+PASS  Wrapper prefab exists: Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab
+PASS  cable: provenance component with record
+PASS  cable: provenance identity and hash fields populated
+PASS  cable: official flag matches expectation
+PASS  cable: has collider(s) (3)
+PASS  cable: has segmented BoxColliders (3)
+PASS  cable: uses no convex MeshCollider (avoids the 256-polygon limit)
+PASS  cable: non-zero bounds (0.584 x 0.093 x 0.321 m)
+PASS  cable: measured bounds match documented size within 5%
+PASS  cable: no missing materials
+PASS  cable: all materials use URP/Lit
+PASS  cable: every material has a _BaseMap
+PASS  cable: no pointless LODGroup
+PASS  cable: has SimpleInteractable
+PASS  cable: prompt is valid
+PASS  cable: prompt is 'Splice cable'
+PASS  cable: prompt does not say 'Use'
+PASS  cable: interaction range > 0
+PASS  cable: hold duration > 0
+PASS  cable: no missing scripts
+PASS  Wrapper prefab exists: Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab
+PASS  bridge: provenance component with record
+PASS  bridge: provenance identity and hash fields populated
+PASS  bridge: official flag matches expectation
+PASS  bridge: has collider(s) (2)
+PASS  bridge: has a non-convex MeshCollider
+PASS  bridge: non-zero bounds (1.988 x 2.190 x 8.597 m)
+PASS  bridge: no missing materials
+PASS  bridge: all materials use URP/Lit
+PASS  bridge: every material has a _BaseMap
+PASS  bridge: no pointless LODGroup
+PASS  bridge: no missing scripts
+PASS  Wrapper prefab exists: Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab
+PASS  radio: provenance component with record
+PASS  radio: provenance identity and hash fields populated
+PASS  radio: official flag matches expectation
+PASS  radio: has collider(s) (1)
+PASS  radio: has a BoxCollider
+PASS  radio: non-zero bounds (0.618 x 0.434 x 0.418 m)
+PASS  radio: no missing materials
+PASS  radio: all materials use URP/Lit
+PASS  radio: every material has a _BaseMap
+PASS  radio: has a LODGroup
+PASS  radio: LODGroup has two levels
+PASS  radio: LOD0 keeps the full multi-renderer model
+PASS  radio: LOD1 is a single proxy renderer
+PASS  radio: no missing scripts
+PASS  Verification scene exists
+PASS  Verification scene opens
+PASS  Scene contains OFFICIAL_Crate
+PASS  Scene contains OFFICIAL_Cable
+PASS  Scene contains OFFICIAL_Bridge
+PASS  Scene contains labelled prototype radio
+PASS  Scene contains PlayerProbe
+PASS  Scene contains an InteractionSensor
+PASS  Scene contains Main Camera
+PASS  Scene contains Directional Light
+PASS  Verification scene is in build settings
+PASS  Packed map is linear: Assets/_Project/Art/Textures/Generated/TEX_Crate_MetallicGloss_512.png
+PASS  Packed map is linear: Assets/_Project/Art/Textures/Generated/TEX_Cable_Power_MetallicGloss_2K.png
+PASS  Packed map is linear: Assets/_Project/Art/Textures/Generated/TEX_Bucket_Metal_MetallicGloss_2K.png
+PASS  Packed map is linear: Assets/_Project/Art/Textures/Generated/TEX_Radio_Vintage_MetallicGloss_2K.png
+PASS  Packed map is linear: Assets/_Project/Art/Textures/Generated/TEX_Radio_Accessories_MetallicGloss_2K.png
+PASS  Original Phase 2 import prefab preserved: Assets/ThirdParty/GAMORA_Official/Prefabs/Wooden_Crate.prefab
+PASS  Original Phase 2 import prefab preserved: Assets/ThirdParty/GAMORA_Official/Prefabs/Power_Cable.prefab
+PASS  Original Phase 2 import prefab preserved: Assets/ThirdParty/GAMORA_Official/Prefabs/Bridge.prefab
+PASS  Original Phase 2 import prefab preserved: Assets/ThirdParty/GAMORA_Official/Prefabs/Prototype_Vintage_Radio.prefab
+PASS  Bridge attribution names CC BY 4.0 and kakoyto
+PASS  Radio remains labelled prototype-only and non-official
+
+RESULT: ALL CHECKS PASSED

@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ec3cb81022e745148a1fda0838686c0, type: 3}
+  m_Name: FRM_DISCLOSURE
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.FrameDefinition
+  id: FRM_DISCLOSURE
+  displayName: Disclosure
+  frameTypeCode: 0x03
+  symbolCount: 64
+  bitCount: 384
+  demand: 1
+  canonSource: "Story Bible v1.5 \xA7J.5 (Black Box ending; a full disclosure transmission without handover.)"
+  fields:
+  - name: Sync
+    symbols: 4
+    bits: 24
+    notes: 
+  - name: Frame type
+    symbols: 2
+    bits: 12
+    notes: Disclosure = 0x03
+  - name: Station ID
+    symbols: 4
+    bits: 24
+    notes: 
+  - name: Position
+    symbols: 5
+    bits: 30
+    notes: 
+  - name: Nature
+    symbols: 2
+    bits: 12
+    notes: 
+  - name: Time
+    symbols: 3
+    bits: 18
+    notes: 
+  - name: Sequence
+    symbols: 2
+    bits: 12
+    notes: 
+  - name: Signature
+    symbols: 10
+    bits: 60
+    notes: 56-bit signature + 4 pad
+  - name: Claim digest
+    symbols: 6
+    bits: 36
+    notes: 36-bit digest of the disclosed claim
+  - name: 'Critical block: message word'
+    symbols: 4
+    bits: 24
+    notes: 22-bit codebook entry + 2 pad
+  - name: 'Critical block: FEC'
+    symbols: 15
+    bits: 90
+    notes: 22 info + 66 parity, rate 1/4, 88 bits + 2 pad
+  - name: Reserved
+    symbols: 7
+    bits: 42
+    notes: Zero fill
+  gates:
+  - id: black_box
+    description: Black Box
+    condition: Full disclosure transmitted without handover authority

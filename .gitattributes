@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------
+# LAST SIGNAL — Git attributes
+# Large binaries are stored through Git LFS (see README, "Repository
+# layout and storage"). Source text is normalised to LF on commit.
+# ---------------------------------------------------------------
+
+* text=auto eol=lf
+
+# Large binary objects -> Git LFS
+*.unity filter=lfs diff=lfs merge=lfs -text
+*.zip   filter=lfs diff=lfs merge=lfs -text
+*.wav   filter=lfs diff=lfs merge=lfs -text
+*.mp4   filter=lfs diff=lfs merge=lfs -text
+*.exr   filter=lfs diff=lfs merge=lfs -text
+*.psd   filter=lfs diff=lfs merge=lfs -text
+*.tif   filter=lfs diff=lfs merge=lfs -text
+*.tiff  filter=lfs diff=lfs merge=lfs -text
+
+# Unity YAML assets stay mergeable text
+*.prefab     merge=unityyamlmerge eol=lf
+*.asset      merge=unityyamlmerge eol=lf
+*.mat        merge=unityyamlmerge eol=lf
+*.anim       merge=unityyamlmerge eol=lf
+*.controller merge=unityyamlmerge eol=lf
+
+# Opaque binaries: no line-ending conversion, no text diff
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.fbx   binary
+*.blend binary
+*.dll   binary
+*.so    binary
+*.dylib binary
+*.pdf   binary
+*.xlsx  binary
+*.docx  binary
+*.pptx  binary

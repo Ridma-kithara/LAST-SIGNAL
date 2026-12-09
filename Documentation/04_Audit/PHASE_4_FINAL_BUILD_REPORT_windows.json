@@ -1,0 +1,14 @@
+{
+  "target": "StandaloneWindows64",
+  "development": true,
+  "result": "Succeeded",
+  "outputPath": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/Windows/LAST SIGNAL/LAST SIGNAL.exe",
+  "totalSizeBytes": 680568495,
+  "totalTimeSeconds": 192.43,
+  "totalErrors": 0,
+  "totalWarnings": 6,
+  "scenes": ["Assets/Scenes/MainMenu.unity", "Assets/Scenes/Island_Phase4.unity", "Assets/Scenes/AssetVerification.unity"],
+  "wallClockSeconds": 192.76,
+  "icon": {"exeExists": true, "dataFolderExists": true, "unityPlayerExists": true},
+  "errors": []
+}

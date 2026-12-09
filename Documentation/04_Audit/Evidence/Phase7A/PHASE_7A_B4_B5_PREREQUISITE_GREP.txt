@@ -1,0 +1,236 @@
+== 7C STO-10 trust/reputation/faction ==
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:211:    public readonly struct TrustChangedEvent
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:213:        public readonly string FactionId;
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:216:        public TrustChangedEvent(string factionId, int value)
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:218:            FactionId = factionId ?? string.Empty;
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:349:                if (reward.trustDelta != 0 && !string.IsNullOrEmpty(reward.factionId) &&
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:351:                    campaign.AddTrust(reward.factionId, reward.trustDelta);
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:8:    public sealed class FactionTrustState
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:10:        public string factionId = "";
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:56:    /// flags, faction trust, character relationships, dialogue choices and seen
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:65:        [SerializeField] private List<FactionTrustState> trust = new List<FactionTrustState>();
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:81:        public IReadOnlyList<FactionTrustState> Trust => trust;
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:107:        public int GetTrust(string factionId)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:109:            FactionTrustState entry = FindTrust(factionId);
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:113:        public void SetTrust(string factionId, int value)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:115:            if (string.IsNullOrEmpty(factionId)) return;
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:116:            FactionTrustState entry = FindTrust(factionId);
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:119:                entry = new FactionTrustState { factionId = factionId };
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:120:                trust.Add(entry);
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:126:        public void AddTrust(string factionId, int delta)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:128:            SetTrust(factionId, GetTrust(factionId) + delta);
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:285:            for (int i = 0; i < trust.Count; i++)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:287:                if (trust[i] == null) continue;
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:288:                snapshot.trust.Add(new FactionTrustState
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:290:                    factionId = trust[i].factionId,
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:291:                    value = trust[i].value
+== 8A CHR-02 humanoid/avatar/bones ==
+UnityProject/Assets/_Project/Scripts/UI/PlayerSmokeTest.cs:109:            Check(playerRoot != null && playerRoot.transform.Find("Avatar") == null,
+UnityProject/Assets/_Project/Scripts/UI/PlayerSmokeTest.cs:110:                "primitive avatar removed");
+UnityProject/Assets/_Project/Scripts/Gameplay/CharacterRigController.cs:174:        /// pipeline and tests use this to prove the grip is on the skeleton.
+UnityProject/Assets/_Project/Scripts/Gameplay/PlayerAvatar.cs:6:    /// Lightweight procedural avatar for the Phase 4 controller: swings the
+UnityProject/Assets/_Project/Scripts/Gameplay/PlayerAvatar.cs:12:    public sealed class PlayerAvatar : MonoBehaviour
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:19:    /// species Phase 5 vegetation set, swaps the primitive avatar for Rowan,
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:335:            Transform legacy = player.transform.Find("Avatar");
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:341:            var avatar = (GameObject)PrefabUtility.InstantiatePrefab(prefab);
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:342:            avatar.name = "AVATAR_Rowan";
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:343:            avatar.transform.SetParent(player.transform, false);
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:344:            avatar.transform.localPosition = Vector3.zero;
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:345:            avatar.transform.localRotation = Quaternion.identity;
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:346:            Phase4AssetPipeline.SetLayerRecursive(avatar,
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:359:            var rig = avatar.GetComponent<CharacterRigController>();
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:360:            Animator animator = avatar.GetComponentInChildren<Animator>(true);
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:364:                    FindChild(avatar.transform, "GRIP_LeftHand"),
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:365:                    FindChild(avatar.transform, "GRIP_RightHand"),
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:366:                    FindChild(avatar.transform, "GRIP_TwoHands"));
+UnityProject/Assets/_Project/Scripts/Editor/Phase5IslandBuilder.cs:375:                      (animator != null && animator.avatar != null ? "avatar" : "no-avatar") +
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:345:                importer.avatarSetup = ModelImporterAvatarSetup.CreateFromThisModel;
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:1111:            if (animator.avatar == null)
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:1113:                Animator avatarSource = root.GetComponentInChildren<Animator>(true);
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:1114:                if (avatarSource != null && avatarSource != animator)
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:1115:                    animator.avatar = avatarSource.avatar;
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:1171:            if (animator.avatar == null)
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:1174:                if (source != null && source != animator) animator.avatar = source.avatar;
+UnityProject/Assets/_Project/Scripts/Editor/Phase4Validation.cs:596:            Check(player.GetComponent<PlayerAvatar>() != null ||
+UnityProject/Assets/_Project/Scripts/Editor/Phase4Validation.cs:597:                  player.GetComponentInChildren<PlayerAvatar>(true) != null,
+UnityProject/Assets/_Project/Scripts/Editor/Phase4Validation.cs:598:                "Player has a visible avatar proxy");
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:24:    /// Rowan's rig and hand anchors are on the skeleton, and the Phase 5 scene
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:512:                if (animator != null && animator.avatar != null && controller != null)
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:566:            Check(animatorOk == 8, "All wildlife prefabs have Avatar and Animator (" +
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:605:            Check(animator != null && animator.avatar != null,
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:606:                "Rowan has an imported Generic avatar");
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:637:            Check(bones == 53, "Skeleton exposes 53 bones from Root (" + bones + ")");
+== 8C voice/subtitle/bark/dialogue ==
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:1714:            AddToggleRow(card, ref y, "SUBTITLES", SettingsService.Subtitles,
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:1715:                () => SettingsService.SetSubtitles(!SettingsService.Subtitles));
+UnityProject/Assets/_Project/Scripts/UI/MainMenuController.cs:491:            y = AddToggle("SUBTITLES", SettingsService.Subtitles,
+UnityProject/Assets/_Project/Scripts/UI/MainMenuController.cs:492:                SettingsService.SetSubtitles, y);
+UnityProject/Assets/_Project/Scripts/UI/IntroSequence.cs:37:                "Somewhere under the static, a voice says her name."),
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:237:    public readonly struct DialogueChoiceRecordedEvent
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:239:        public readonly string DialogueId;
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:244:        public DialogueChoiceRecordedEvent(string dialogueId, string nodeId,
+UnityProject/Assets/_Project/Scripts/Core/GameEvents.cs:247:            DialogueId = dialogueId ?? string.Empty;
+UnityProject/Assets/_Project/Scripts/Gameplay/Phase6SaveState.cs:28:        public bool subtitles = true;
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:24:        private const string KeySubtitles = "ls.settings.subtitles";
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:37:        public static bool Subtitles { get; private set; } = true;
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:70:            Subtitles = PlayerPrefs.GetInt(KeySubtitles, 1) == 1;
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:123:        public static void SetSubtitles(bool value)
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:125:            Subtitles = value;
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:126:            Commit(KeySubtitles, value ? 1 : 0);
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:159:            Subtitles = true;
+UnityProject/Assets/_Project/Scripts/Gameplay/SettingsService.cs:169:            PlayerPrefs.DeleteKey(KeySubtitles);
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:224:        public void NotifyDialogue(string dialogueKey)
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:226:            Notify(MissionTriggerType.OnDialogue, dialogueKey);
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:263:                case MissionTriggerType.OnDialogue:
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:264:                    return objectiveType == ObjectiveType.Dialogue;
+UnityProject/Assets/_Project/Scripts/Gameplay/Phase6SaveController.cs:257:                subtitles = SettingsService.Subtitles,
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:23:    public sealed class DialogueChoiceState
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:25:        public string dialogueId = "";
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:56:    /// flags, faction trust, character relationships, dialogue choices and seen
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:68:        [SerializeField] private List<DialogueChoiceState> dialogueChoices =
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:69:            new List<DialogueChoiceState>();
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:70:        [SerializeField] private List<string> seenDialogueNodes = new List<string>();
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:83:        public IReadOnlyList<DialogueChoiceState> DialogueChoices => dialogueChoices;
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:84:        public IReadOnlyList<string> SeenDialogueNodes => seenDialogueNodes;
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:157:        public void RecordChoice(string dialogueId, string nodeId, string choiceId,
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:160:            if (string.IsNullOrEmpty(dialogueId) || string.IsNullOrEmpty(choiceId)) return;
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:161:            if (HasChosen(dialogueId, choiceId)) return;
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:162:            dialogueChoices.Add(new DialogueChoiceState
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:164:                dialogueId = dialogueId,
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:172:        public bool HasChosen(string dialogueId, string choiceId)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:174:            for (int i = 0; i < dialogueChoices.Count; i++)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:176:                DialogueChoiceState choice = dialogueChoices[i];
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:177:                if (choice != null && choice.dialogueId == dialogueId &&
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:183:        public string ChoiceValue(string dialogueId, string choiceId)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:185:            for (int i = 0; i < dialogueChoices.Count; i++)
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:187:                DialogueChoiceState choice = dialogueChoices[i];
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:188:                if (choice != null && choice.dialogueId == dialogueId &&
+UnityProject/Assets/_Project/Scripts/Gameplay/CampaignStateService.cs:194:        public void MarkDialogueNodeSeen(string dialogueId, string nodeId)
+== 7C UAC-05 scan/decode/battery/pouch ==
+UnityProject/Assets/_Project/Scripts/Gameplay/InteractionSensor.cs:12:    /// The sensor is input-agnostic: a future player controller calls Scan,
+UnityProject/Assets/_Project/Scripts/Gameplay/InteractionSensor.cs:43:        /// <summary>Raised when the current target changes after a scan or cycle.</summary>
+UnityProject/Assets/_Project/Scripts/Gameplay/InteractionSensor.cs:62:            Scan();
+UnityProject/Assets/_Project/Scripts/Gameplay/InteractionSensor.cs:66:        public IInteractable Scan()
+UnityProject/Assets/_Project/Scripts/Gameplay/PlayerInteractionBridge.cs:153:            if (sensor != null) sensor.Scan();
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:568:                        // reinitialize/Resize would discard the decoded pixels, so a
+UnityProject/Assets/_Project/Scripts/Data/Phase6Content.cs:185:                "Maren's rugged field terminal. Survives the crash; its first scan points inland.",
+UnityProject/Assets/_Project/Scripts/Data/Phase6Content.cs:265:            Add(items, "battery", "Spare battery", ItemCategory.Resource,
+UnityProject/Assets/_Project/Scripts/Data/Phase6Content.cs:266:                "Sealed lantern battery. Useful for the relay and for light.",
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:1437:                           ". Original species interpretation; not a scan.";
+UnityProject/Assets/_Project/Scripts/Editor/Phase4Validation.cs:861:                "External scan triangle budget is reasonable (" + extTriangles + ")");
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:194:                        !asset.provenance.Contains("not a scan")) badProvenance++;
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:199:                    "Every vegetation record states it is an original interpretation, not a scan");
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:231:                                               a.provenance.Contains("not a scan")),
+UnityProject/Assets/_Project/Scripts/Editor/Phase5Validation.cs:232:                    "Every wildlife record states it is an original interpretation, not a scan");
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:205:            AddObjective(m4, "recover_pouch", "Recover the supply pouch",
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:252:            AddObjective(m6, "decode_burst", "Decode the burst", ObjectiveType.Event,
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:253:                "burst_decoded", true, "");
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M6_decode_burst.asset:13:  m_Name: OBJ_M6_decode_burst
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M6_decode_burst.asset:15:  id: decode_burst
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M6_decode_burst.asset:16:  text: Decode the burst
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M6_decode_burst.asset:18:  target: burst_decoded
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M4_recover_pouch.asset:13:  m_Name: OBJ_M4_recover_pouch
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M4_recover_pouch.asset:15:  id: recover_pouch
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M4_recover_pouch.asset:16:  text: Recover the supply pouch
+UnityProject/Assets/_Project/Data/Species/SPEC_BirdwingButterfly_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Troides darsius; not a scan
+UnityProject/Assets/_Project/Data/Species/SPEC_GreyHornbill_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Ocyceros gingalensis; not a scan
+UnityProject/Assets/_Project/Data/Species/SPEC_MonitorLizard_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Varanus salvator; not a scan
+UnityProject/Assets/_Project/Data/Species/SPEC_AxisDeer_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Axis axis; not a scan
+UnityProject/Assets/_Project/Data/Species/SPEC_LandCrab_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Cardisoma carnifex; not a scan
+UnityProject/Assets/_Project/Data/Species/SPEC_WildBoar_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Sus scrofa; not a scan
+UnityProject/Assets/_Project/Data/Species/SPEC_Junglefowl_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Gallus lafayettii; not a scan
+UnityProject/Assets/_Project/Data/Species/SPEC_ToqueMacaque_A.asset:68:  provenance: Original LAST SIGNAL procedural interpretation of Macaca sinica; not a scan
+UnityProject/Assets/_Project/Data/Provenance/PROV5_CHR_Rowan_Phase5.asset:27:  notes: 'Original LAST SIGNAL procedural visual interpretation of Rowan Hale. No scanned likeness, downloaded portrait or third-party character asset; no story canon added. Category: CHARACTER. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_VEG_Coconut_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Cocos nucifera; not a scan Category: VEGETATION. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_ANI_BirdwingButterfly_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Troides darsius; not a scan Category: WILDLIFE. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_ANI_MonitorLizard_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Varanus salvator; not a scan Category: WILDLIFE. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_VEG_FishtailPalm_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Caryota urens; not a scan Category: VEGETATION. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_VEG_Hora_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Dipterocarpus zeylanicus; not a scan Category: VEGETATION. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_ANI_AxisDeer_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Axis axis; not a scan Category: WILDLIFE. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_ANI_GreyHornbill_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Ocyceros gingalensis; not a scan Category: WILDLIFE. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_VEG_Na_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Mesua ferrea; not a scan Category: VEGETATION. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_VEG_TreeFern_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Cyathea gigantea; not a scan Category: VEGETATION. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_VEG_UnderstoryShrub_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Psychotria-type understory shrubs; not a scan Category: VEGETATION. Original species interpretation; not a scan.'
+UnityProject/Assets/_Project/Data/Provenance/PROV5_VEG_Kapok_A.asset:27:  notes: 'Original LAST SIGNAL procedural interpretation of Ceiba pentandra; not a scan Category: VEGETATION. Original species interpretation; not a scan.'
+== 7B region/map foundation ==
+UnityProject/Assets/_Project/Scripts/UI/PlayerSmokeTest.cs:122:            var map = FindAnyObjectByType<WorldMapService>();
+UnityProject/Assets/_Project/Scripts/UI/PlayerSmokeTest.cs:125:            Check(map != null && map.Regions.Count >= 7 && map.Markers.Count >= 25,
+UnityProject/Assets/_Project/Scripts/UI/PlayerSmokeTest.cs:126:                "survey has regions and markers");
+UnityProject/Assets/_Project/Scripts/UI/PlayerSmokeTest.cs:529:                var map2 = FindAnyObjectByType<WorldMapService>();
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:61:        [SerializeField] private WorldMapService map;
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:93:        private Text regionText;
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:113:        private RectTransform regionLayer;
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:208:            if (map == null) map = FindAnyObjectByType<WorldMapService>();
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:409:            // Region, clock and weather, top-right.
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:410:            RectTransform region = CreatePanel(hudRoot.transform, "Region",
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:413:            region.pivot = new Vector2(1f, 1f);
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:414:            regionText = CreateText(region, "RegionText", "", 24, TextAnchor.UpperRight, Paper);
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:415:            clockText = CreateText(region, "ClockText", "", 17, TextAnchor.LowerRight, Amber);
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:416:            Place(regionText.rectTransform, new Vector2(18f, -14f), new Vector2(384f, 32f));
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:590:            if (map != null) regionText.text = map.CurrentRegionName.ToUpperInvariant();
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:825:            regionLayer = CreateRect(mapZoomRoot, "Regions", Vector2.zero, Vector2.one,
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:831:                for (int i = 0; i < map.Regions.Count; i++)
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:833:                    MapRegion region = map.Regions[i];
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:834:                    Text label = CreateText(regionLayer, "Region_" + region.id, region.name, 13,
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:839:                    Vector2 local = MapLocal(new Vector3(region.centerX, 0f, region.centerZ));
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:929:            for (int i = 0; i < map.Regions.Count; i++)
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:931:                MapRegion region = map.Regions[i];
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:933:                    mapDynamic[i].SetActive(region.discovered);
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:945:                    "\n" + map.CurrentRegionName.ToUpperInvariant() + "   ·   " +
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:1021:            Vector2 uv = WorldMapService.WorldToUv(world);
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:1027:            return WorldMapService.UvToWorld(new Vector2(local.x / MapPixels + 0.5f,
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:234:        public void NotifyEnter(string regionId)
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:236:            Notify(MissionTriggerType.OnEnter, regionId);
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:273:                    // satisfies them; NotifyEnter remains the region entry path.
+UnityProject/Assets/_Project/Scripts/Gameplay/Phase6SaveController.cs:37:        [SerializeField] private WorldMapService map;
+UnityProject/Assets/_Project/Scripts/Gameplay/Phase6SaveController.cs:67:            if (map == null) map = FindAnyObjectByType<WorldMapService>();
+UnityProject/Assets/_Project/Scripts/Gameplay/Phase6SaveController.cs:88:            WorldMapService mapService, IslandTimeOfDay time, IslandWeather islandWeather,
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:18:    public sealed class MapRegion
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:54:        public List<string> discoveredRegions = new List<string>();
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:68:    public sealed class WorldMapService : MonoBehaviour
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:76:        [SerializeField] private List<MapRegion> regions = new List<MapRegion>();
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:85:        private int discoveredRegionCount;
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:92:        public IReadOnlyList<MapRegion> Regions => regions;
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:95:        public int DiscoveredRegionCount => discoveredRegionCount;
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:112:        public string CurrentRegionName
+== TUL-05 tuning fork / resonance ==
+UnityProject/Assets/_Project/Scripts/UI/IntroSequence.cs:34:                "island's resonance. Rowan stayed because Noor stayed."),
+UnityProject/Assets/_Project/Scripts/Gameplay/PlayerSurvival.cs:76:        [Header("Tuning")]
+== TUL-02 tidewatch ==
+UnityProject/Assets/_Project/Scripts/UI/Phase6UI.cs:735:                case Tab.Map: tabTitle.text = "TIDEWATCH SURVEY"; BuildMapPanel(); break;
+UnityProject/Assets/_Project/Scripts/Gameplay/MissionService.cs:174:            // player can recover Tidewatch before finishing M1, so waiting for
+UnityProject/Assets/_Project/Scripts/Gameplay/ItemPickup.cs:198:            if (item.id == "tidewatch" || item.id == "camp_map" ||
+UnityProject/Assets/_Project/Scripts/Gameplay/WorldMapService.cs:409:                        "Region charted on the Tidewatch survey map.");
+UnityProject/Assets/_Project/Scripts/Data/Phase6Content.cs:184:            Add(items, "tidewatch", "Tidewatch", ItemCategory.Quest,
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:585:                { "MAT_Tidewatch", new Color(0.07f, 0.08f, 0.08f) },
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:607:                        materialName == "MAT_Tidewatch" ? 0.36f : 0.68f,
+UnityProject/Assets/_Project/Scripts/Editor/Phase5AssetPipeline.cs:608:                        materialName == "MAT_Tidewatch" ? 0.55f : 0f,
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:142:                "Return to the wreck at dawn, recover Tidewatch and Maren's flight log, " +
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:144:                true, false, "", "DLG_M2_TIDEWATCH", dialogue,
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:150:            AddObjective(m2, "recover_tidewatch", "Recover Tidewatch", ObjectiveType.Item,
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:151:                "tidewatch", false, "wreck_debris");
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:165:            AddTrigger(m2, "m2_tidewatch", MissionTriggerType.OnItem, "tidewatch",
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:166:                MissionTriggerEffect.SetFlag, "tidewatch_recovered");
+UnityProject/Assets/_Project/Scripts/Editor/Phase7AContentBuilder.cs:373:            DialogueGraph m2 = Dialogue("DLG_M2_TIDEWATCH", "Cockpit recorder",
+UnityProject/Assets/_Project/Scripts/Editor/Phase6Validation.cs:204:            ItemDefinition tidewatch = Phase6Content.GetItem("tidewatch");
+UnityProject/Assets/_Project/Scripts/Editor/Phase6Validation.cs:205:            Check(tidewatch != null && tidewatch.category == ItemCategory.Quest &&
+UnityProject/Assets/_Project/Scripts/Editor/Phase6Validation.cs:206:                  tidewatch.questItem && !tidewatch.droppable,
+UnityProject/Assets/_Project/Scripts/Editor/Phase6Validation.cs:207:                "Tidewatch is a non-droppable canon quest item");
+UnityProject/Assets/_Project/Scripts/Editor/Phase6Validation.cs:602:            missionService.NotifyItem("tidewatch");
+UnityProject/Assets/_Project/Scripts/Editor/Phase6IslandBuilder.cs:478:            AddPickup("tidewatch", new Vector3(2.2f, 0.08f, -0.1f),
+UnityProject/Assets/_Project/Scripts/Editor/Phase6IslandBuilder.cs:587:                case "tidewatch":
+UnityProject/Assets/_Project/Data/Missions/MIS_M2.asset:20:  summary: Return to the wreck at dawn, recover Tidewatch and Maren's flight log, and open the cargo pod.
+UnityProject/Assets/_Project/Data/Missions/MIS_M2.asset:42:  - id: m2_tidewatch
+UnityProject/Assets/_Project/Data/Missions/MIS_M2.asset:44:    target: tidewatch
+UnityProject/Assets/_Project/Data/Missions/MIS_M2.asset:46:    effectTarget: tidewatch_recovered
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M2_recover_tidewatch.asset:13:  m_Name: OBJ_M2_recover_tidewatch
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M2_recover_tidewatch.asset:15:  id: recover_tidewatch
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M2_recover_tidewatch.asset:16:  text: Recover Tidewatch
+UnityProject/Assets/_Project/Data/Objectives/OBJ_M2_recover_tidewatch.asset:18:  target: tidewatch
+UnityProject/Assets/_Project/Data/Dialogue/DLG_M2_TIDEWATCH.asset:13:  m_Name: DLG_M2_TIDEWATCH
+UnityProject/Assets/_Project/Data/Dialogue/DLG_M2_TIDEWATCH.asset:15:  id: DLG_M2_TIDEWATCH
+UnityProject/Assets/_Project/Data/Items/Phase6ContentCatalog.asset:38:  - id: tidewatch
+UnityProject/Assets/_Project/Data/Items/Phase6ContentCatalog.asset:39:    displayName: Tidewatch
+UnityProject/Assets/Tests/EditMode/Phase6SystemsTests.cs:59:            Assert.AreEqual(ItemCategory.Quest, Phase6Content.GetItem("tidewatch").category);
+UnityProject/Assets/Tests/EditMode/Phase6SystemsTests.cs:60:            Assert.IsFalse(Phase6Content.GetItem("tidewatch").droppable);
+UnityProject/Assets/Tests/EditMode/Phase6SystemsTests.cs:233:            missions.NotifyItem("tidewatch");

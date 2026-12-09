@@ -1,0 +1,20 @@
+LAST SIGNAL D23 PROP VALIDATION
+
+PASS  PROP_FieldCutter FBX
+PASS  PROP_CutterBattery FBX
+PASS  PROP_PowerRegulator FBX
+PASS  PROP_FinalAmplifierTetrode FBX
+PASS  PROP_CouplingAssembly FBX
+PASS  PROP_MastCoupling FBX
+PASS  PROP_BankCell FBX
+PASS  PROP_FaradayPouch FBX
+PASS  PROP_GalleryPage FBX
+PASS  PROP_RetuneModel FBX
+PASS  PROP_WardenRouteOrder FBX
+PASS  PROP_OperatorKey FBX
+PASS  PROP_LedgerCopy FBX
+PASS  PROP_SolventCan FBX
+PASS  PROP_MilitaryRadio FBX
+
+SUMMARY: 15 props, 0 failures
+RESULT: PASS

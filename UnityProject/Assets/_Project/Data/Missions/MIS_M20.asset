@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M20
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M20
+  title: THE MANIFEST
+  act: 4
+  regionId: wreck_harbor
+  estimatedMinutes: 16
+  summary: Convert the cells from inventory into evidence-bearing cargo.
+  location: Wreck Harbor / Harbor Office
+  canonSource: "Story Bible v1.5 \xA7H.4 M20"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M21
+  objectives:
+  - {fileID: 11400000, guid: d095e97c955134509917de03e23ff036, type: 2}
+  - {fileID: 11400000, guid: 7269374b299af43e2ae98e4214c07798, type: 2}
+  - {fileID: 11400000, guid: 1ab557c5275584b31a34dd4109d9971a, type: 2}
+  - {fileID: 11400000, guid: 04d73d1a14f9c4608946e9c093e4f77d, type: 2}
+  - {fileID: 11400000, guid: af0af68637dfe4c48b46be0965432d62, type: 2}
+  - {fileID: 11400000, guid: e768632d4862f4d62bba57556ea82cf6, type: 2}
+  - {fileID: 11400000, guid: 1d093080b9d0b447ba108964a220c6da, type: 2}
+  - {fileID: 11400000, guid: 55344ea598946489b988adea776a25e4, type: 2}
+  triggers:
+  - id: TR_M20_access_harbor_office
+    type: 3
+    target: D23:M20:access_harbor_office
+    effect: 0
+    effectTarget: M20_access_harbor_office
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M20_recover_manifest
+    type: 3
+    target: D23:M20:recover_manifest
+    effect: 0
+    effectTarget: M20_recover_manifest
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M20_move_six_cells_out_yard
+    type: 3
+    target: D23:M20:move_six_cells_out_yard
+    effect: 0
+    effectTarget: M20_move_six_cells_out_yard
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M20_avoid_delay_warden_patrol
+    type: 3
+    target: D23:M20:avoid_delay_warden_patrol
+    effect: 0
+    effectTarget: M20_avoid_delay_warden_patrol
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M20_keep_cells_dry_upright
+    type: 3
+    target: D23:M20:keep_cells_dry_upright
+    effect: 0
+    effectTarget: M20_keep_cells_dry_upright
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M20_copy_customs_stamp
+    type: 3
+    target: D23:M20:copy_customs_stamp
+    effect: 0
+    effectTarget: M20_copy_customs_stamp
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M20_read_bright_mercy_entry
+    type: 3
+    target: D23:M20:read_bright_mercy_entry
+    effect: 0
+    effectTarget: M20_read_bright_mercy_entry
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M20_recover_hal_s_ledger_he_kept_it
+    type: 3
+    target: D23:M20:recover_hal_s_ledger_he_kept_it
+    effect: 0
+    effectTarget: M20_recover_hal_s_ledger_he_kept_it
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M19
+  savePoints:
+  - id: SP_M20
+    label: Wreck Harbor / Harbor Office
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M20_Playable
+  - D23_Mission_M20_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m20.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="17" result="Passed" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:47Z" duration="4.0366398">
+  <test-suite type="TestSuite" id="1027" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:47Z" duration="4.036640" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1021" name="LastSignal.Tests.PlayMode.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/LastSignal.Tests.PlayMode.dll" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:47Z" duration="4.024777" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="56989" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1022" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:47Z" duration="4.023617" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1023" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:47Z" duration="4.022685" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1024" name="PlayMode" fullname="LastSignal.Tests.PlayMode" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:47Z" duration="4.021915" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="AssetVerificationPlayModeTests" fullname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests" classname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:43Z" duration="0.796311" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1002" name="SceneLoads_InteractionWorks_NoMissingScripts_AndScreenshot" fullname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests.SceneLoads_InteractionWorks_NoMissingScripts_AndScreenshot" methodname="SceneLoads_InteractionWorks_NoMissingScripts_AndScreenshot" classname="LastSignal.Tests.PlayMode.AssetVerificationPlayModeTests" runstate="Runnable" seed="1074734705" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:43Z" duration="0.779751" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[PHASE3] Batchmode editor frame interval over 60 frames: 0.51 ms
+[PHASE3] PlayMode screenshot: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/phase3_playmode_scene.png
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1003" name="IslandPlayModeTests" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:45Z" duration="1.050751" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1009" name="BridgeCanBeCrossedWithoutFalling" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.BridgeCanBeCrossedWithoutFalling" methodname="BridgeCanBeCrossedWithoutFalling" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1025498341" result="Passed" start-time="2026-11-30 18:32:43Z" end-time="2026-11-30 18:32:44Z" duration="0.231553" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="CableAndCratePromptsAreReachable" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.CableAndCratePromptsAreReachable" methodname="CableAndCratePromptsAreReachable" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1468369536" result="Passed" start-time="2026-11-30 18:32:44Z" end-time="2026-11-30 18:32:44Z" duration="0.095903" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="CameraFollowsAndRotatesWithThePlayer" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.CameraFollowsAndRotatesWithThePlayer" methodname="CameraFollowsAndRotatesWithThePlayer" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="1923958897" result="Passed" start-time="2026-11-30 18:32:44Z" end-time="2026-11-30 18:32:44Z" duration="0.093953" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="CrateCanBeLiftedCarriedAndStacked" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.CrateCanBeLiftedCarriedAndStacked" methodname="CrateCanBeLiftedCarriedAndStacked" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="609903481" result="Passed" start-time="2026-11-30 18:32:44Z" end-time="2026-11-30 18:32:44Z" duration="0.081533" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="PlayerCanStepOntoACrateAndJump" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.PlayerCanStepOntoACrateAndJump" methodname="PlayerCanStepOntoACrateAndJump" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="422047107" result="Passed" start-time="2026-11-30 18:32:44Z" end-time="2026-11-30 18:32:44Z" duration="0.085030" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="PlayerSpawnsGroundedOnTheBeach" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.PlayerSpawnsGroundedOnTheBeach" methodname="PlayerSpawnsGroundedOnTheBeach" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="69313542" result="Passed" start-time="2026-11-30 18:32:44Z" end-time="2026-11-30 18:32:44Z" duration="0.090940" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="PlayerWalksForwardAlongTheTrailAndStaysGrounded" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.PlayerWalksForwardAlongTheTrailAndStaysGrounded" methodname="PlayerWalksForwardAlongTheTrailAndStaysGrounded" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="245909970" result="Passed" start-time="2026-11-30 18:32:44Z" end-time="2026-11-30 18:32:44Z" duration="0.091387" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="SceneHasNoMissingScriptsAndRendersAScreenshot" fullname="LastSignal.Tests.PlayMode.IslandPlayModeTests.SceneHasNoMissingScriptsAndRendersAScreenshot" methodname="SceneHasNoMissingScriptsAndRendersAScreenshot" classname="LastSignal.Tests.PlayMode.IslandPlayModeTests" runstate="Runnable" seed="2102304608" result="Passed" start-time="2026-11-30 18:32:44Z" end-time="2026-11-30 18:32:45Z" duration="0.273930" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[PHASE4] PlayMode screenshot: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/phase4_playmode_scene.png
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1012" name="MenuPlayModeTests" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 18:32:45Z" end-time="2026-11-30 18:32:47Z" duration="2.172690" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1019" name="AllSlotsFull_NewGameAsksBeforeOverwriting" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.AllSlotsFull_NewGameAsksBeforeOverwriting" methodname="AllSlotsFull_NewGameAsksBeforeOverwriting" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="1023010815" result="Passed" start-time="2026-11-30 18:32:45Z" end-time="2026-11-30 18:32:45Z" duration="0.285628" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="Boot_MenuOffersEveryOptionAndCapturesEvidence" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.Boot_MenuOffersEveryOptionAndCapturesEvidence" methodname="Boot_MenuOffersEveryOptionAndCapturesEvidence" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="1575855331" result="Passed" start-time="2026-11-30 18:32:45Z" end-time="2026-11-30 18:32:45Z" duration="0.282269" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="Continue_RestoresSavedPosition" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.Continue_RestoresSavedPosition" methodname="Continue_RestoresSavedPosition" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="972967257" result="Passed" start-time="2026-11-30 18:32:45Z" end-time="2026-11-30 18:32:45Z" duration="0.179053" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="ContinueAndLoad_AreEnabledOnlyWithAReadableSave" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.ContinueAndLoad_AreEnabledOnlyWithAReadableSave" methodname="ContinueAndLoad_AreEnabledOnlyWithAReadableSave" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="759242980" result="Passed" start-time="2026-11-30 18:32:45Z" end-time="2026-11-30 18:32:45Z" duration="0.074195" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="LogoReveal_PlaysAndSkipsWithCompletionCallback" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.LogoReveal_PlaysAndSkipsWithCompletionCallback" methodname="LogoReveal_PlaysAndSkipsWithCompletionCallback" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="53775892" result="Passed" start-time="2026-11-30 18:32:45Z" end-time="2026-11-30 18:32:46Z" duration="0.234748" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="NewGame_WithoutSave_IsEnabledAndStartsIntro" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.NewGame_WithoutSave_IsEnabledAndStartsIntro" methodname="NewGame_WithoutSave_IsEnabledAndStartsIntro" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="1039643303" result="Passed" start-time="2026-11-30 18:32:46Z" end-time="2026-11-30 18:32:46Z" duration="0.855229" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="NewGame_WithSkipPreference_LoadsIslandDirectly" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.NewGame_WithSkipPreference_LoadsIslandDirectly" methodname="NewGame_WithSkipPreference_LoadsIslandDirectly" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="2087575383" result="Passed" start-time="2026-11-30 18:32:46Z" end-time="2026-11-30 18:32:47Z" duration="0.199786" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="Settings_WriteThroughToPersistedValues" fullname="LastSignal.Tests.PlayMode.MenuPlayModeTests.Settings_WriteThroughToPersistedValues" methodname="Settings_WriteThroughToPersistedValues" classname="LastSignal.Tests.PlayMode.MenuPlayModeTests" runstate="Runnable" seed="1020679749" result="Passed" start-time="2026-11-30 18:32:47Z" end-time="2026-11-30 18:32:47Z" duration="0.055291" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/ridma/Library/Application Support/RK VANTAGE GAMES/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

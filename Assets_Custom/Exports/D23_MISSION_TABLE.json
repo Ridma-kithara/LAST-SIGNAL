@@ -1,0 +1,1470 @@
+{
+  "generated_from": "Story Bible v1.5 \u00a7H.2-\u00a7H.6",
+  "missions": [
+    {
+      "id": "M7",
+      "title": "THE CUTTER",
+      "act": 2,
+      "regionId": "greenroof_jungle",
+      "minutes": 12,
+      "location": "Greenroof Jungle",
+      "summary": "Unlock the Field Cutter, open the jungle routes, and introduce the Quiet Limit gauge as a persistent interface element.",
+      "anchorX": -72.0,
+      "anchorZ": 6.0,
+      "objectives": [
+        {
+          "id": "reach_ranger_station",
+          "text": "Reach the ranger station",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_field_cutter",
+          "text": "Recover the Field Cutter",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "restore_cutter_s_battery",
+          "text": "Restore the cutter's battery",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "clear_marked_hum_zones",
+          "text": "Clear the marked Hum Zones",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "free_seized_blade",
+          "text": "Free the seized blade",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "read_ranger_log",
+          "text": "Read the ranger log",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recover_station_s_medical_cache",
+          "text": "Recover the station's medical cache",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "title": "GREEN ROOF",
+      "act": 2,
+      "regionId": "greenroof_jungle",
+      "minutes": 14,
+      "location": "Greenroof Jungle",
+      "summary": "Teach route reading and temporary construction; deepen the Tide Keeper history; introduce Old Pell and the idea that the island's dead ends are connected.",
+      "anchorX": -72.0,
+      "anchorZ": 6.0,
+      "objectives": [
+        {
+          "id": "cross_rain_basin",
+          "text": "Cross the rain basin",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "build_temporary_crossing",
+          "text": "Build a temporary crossing",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "reach_northern_rim",
+          "text": "Reach the northern rim",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "collect_medicinal_plants",
+          "text": "Collect medicinal plants",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "avoid_wildlife_trail",
+          "text": "Avoid the wildlife trail",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "find_listening_post",
+          "text": "Find the listening post",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "meet_old_pell",
+          "text": "Meet Old Pell",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "title": "THE SILVERFALL SPILLWAY",
+      "act": 2,
+      "regionId": "silverfall_dam",
+      "minutes": 18,
+      "location": "Silverfall Dam",
+      "summary": "Deliver the first Relay Chain component and teach the game's core repair fantasy: drain, route, install, restore.",
+      "anchorX": 70.0,
+      "anchorZ": 26.0,
+      "objectives": [
+        {
+          "id": "enter_dam_service_area",
+          "text": "Enter the dam service area",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "drain_flooded_service_passage",
+          "text": "Drain the flooded service passage",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_component",
+          "text": "Recover Component A",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "install_dam_relay",
+          "text": "Install A at the dam relay",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "open_lower_gallery_gate",
+          "text": "Open the lower gallery gate",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "stabilise_pressure",
+          "text": "Stabilise the pressure",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "disable_silverfall_mast",
+          "text": "Disable the Silverfall Mast",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "read_maintenance_log",
+          "text": "Read the maintenance log",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "THE HARD PULSE",
+      "act": 2,
+      "regionId": "silverfall_dam",
+      "minutes": 12,
+      "location": "Dam control annex",
+      "summary": "Turn the interference into a timetable and connect Maren's flight to the quiet-window system.",
+      "anchorX": 70.0,
+      "anchorZ": 26.0,
+      "objectives": [
+        {
+          "id": "enter_control_annex",
+          "text": "Enter the control annex",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "decode_timing_chart",
+          "text": "Decode the timing chart",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "bypass_locked_cabinet",
+          "text": "Bypass the locked cabinet",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "copy_hard_pulse_schedule",
+          "text": "Copy the Hard Pulse schedule",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "evade_warden_sweep",
+          "text": "Evade the Warden sweep",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "copy_flight_records",
+          "text": "Copy the flight records",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "restore_annex_lights",
+          "text": "Restore the annex lights",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "THE FLOODED WARD",
+      "act": 2,
+      "regionId": "meridian_annex",
+      "minutes": 12,
+      "location": "Meridian Annex outskirts",
+      "summary": "Make Noor's presence concrete.",
+      "anchorX": 52.0,
+      "anchorZ": -34.0,
+      "objectives": [
+        {
+          "id": "enter_medical_wing",
+          "text": "Enter the medical wing",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "restore_emergency_lighting",
+          "text": "Restore emergency lighting",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "gather_medicine_driftward",
+          "text": "Gather medicine for Driftward",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "open_patient_archive",
+          "text": "Open the patient archive",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "drain_ward",
+          "text": "Drain the ward",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "recover_ward_log_which_carries_rusk_s_1997_objec",
+          "text": "Recover the ward log, which carries Rusk's 1997 objection",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "find_children_s_ward",
+          "text": "Find the children's ward",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "THE FARADAY POUCH",
+      "act": 2,
+      "regionId": "meridian_annex",
+      "minutes": 12,
+      "location": "Meridian Annex laboratory",
+      "summary": "Give the player protection against the Hard Pulse and confirm that the Silence Field is powered and directional.",
+      "anchorX": 52.0,
+      "anchorZ": -34.0,
+      "objectives": [
+        {
+          "id": "enter_laboratory",
+          "text": "Enter the laboratory",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "open_shielded_cabinet",
+          "text": "Open the shielded cabinet",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_faraday_pouch",
+          "text": "Recover the Faraday pouch",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "test_pouch_against_pulse_source",
+          "text": "Test the pouch against a pulse source",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "escape_lockdown",
+          "text": "Escape the lockdown",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "read_lab_note",
+          "text": "Read the lab note",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "recover_emitter_schematic",
+          "text": "Recover the emitter schematic",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "wipe_security_log",
+          "text": "Wipe the security log",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "VAULT 9",
+      "act": 3,
+      "regionId": "meridian_annex",
+      "minutes": 18,
+      "location": "Meridian Annex",
+      "summary": "Deliver the second component, establish its fragility, and show that the chain now requires other people's hands.",
+      "anchorX": 52.0,
+      "anchorZ": -34.0,
+      "objectives": [
+        {
+          "id": "infiltrate_annex",
+          "text": "Infiltrate the Annex",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "restore_vault_9_power",
+          "text": "Restore Vault 9 power",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "open_vault",
+          "text": "Open the vault",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_component_b",
+          "text": "Recover Component B",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "hand_b_isha",
+          "text": "Hand B to Isha",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "avoid_patrol_sweep",
+          "text": "Avoid the patrol sweep",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "read_service_log",
+          "text": "Read the service log",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "disable_annex_mast",
+          "text": "Disable the Annex Mast",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recover_vault_manifest",
+          "text": "Recover the vault manifest",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "THE QUIET WARDENS",
+      "act": 3,
+      "regionId": "meridian_annex",
+      "minutes": 12,
+      "location": "Annex service road",
+      "summary": "Reveal the Warden Corps' operational role in the cover-up and open the route to the Hollows.",
+      "anchorX": 52.0,
+      "anchorZ": -34.0,
+      "objectives": [
+        {
+          "id": "observe_patrol",
+          "text": "Observe the patrol",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "obtain_route_order",
+          "text": "Obtain the route order",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "escape_service_road",
+          "text": "Escape the service road",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "copy_order_without_being_seen",
+          "text": "Copy the order without being seen",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "learn_hollows_approach",
+          "text": "Learn the Hollows approach",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "sabotage_truck",
+          "text": "Sabotage the truck",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "disable_annex_mast_already",
+          "text": "Disable the Annex Mast (if not already)",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "title": "THE LISTENERS' PATH",
+      "act": 3,
+      "regionId": "the_hollows",
+      "minutes": 14,
+      "location": "Hollows outer path",
+      "summary": "Introduce the Hollows and the Choir, and teach sound-based navigation.",
+      "anchorX": -44.0,
+      "anchorZ": 54.0,
+      "objectives": [
+        {
+          "id": "follow_tide_keeper_markers",
+          "text": "Follow the Tide Keeper markers",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "interpret_sound_cues",
+          "text": "Interpret the sound cues",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "avoid_resonant_pockets",
+          "text": "Avoid the resonant pockets",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "reach_choir_settlement",
+          "text": "Reach the Choir settlement",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "light_route_markers",
+          "text": "Light the route markers",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "recover_fallen_lantern",
+          "text": "Recover the fallen lantern",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "map_outer_path",
+          "text": "Map the outer path",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "title": "THE CANTOR'S TERMS",
+      "act": 3,
+      "regionId": "the_hollows",
+      "minutes": 18,
+      "location": "Hollow Choir settlement",
+      "summary": "Establish the Counterweight, the Sealed outcome and the Choir's conditional alliance.",
+      "anchorX": -44.0,
+      "anchorZ": 54.0,
+      "objectives": [
+        {
+          "id": "speak_cantor",
+          "text": "Speak with the Cantor",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "stabilise_listening_chamber",
+          "text": "Stabilise the listening chamber",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_stolen_gallery_page",
+          "text": "Recover the stolen Gallery Page",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "decide_whether_accept_choir_s_terms",
+          "text": "Decide whether to accept the Choir's terms",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "learn_counterweight_s_location",
+          "text": "Learn the Counterweight's location",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "attend_listening_ritual",
+          "text": "Attend a listening ritual",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "trade_cave_supplies",
+          "text": "Trade for cave supplies",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "title": "THE WATER UNDER STONE",
+      "act": 3,
+      "regionId": "the_hollows",
+      "minutes": 16,
+      "location": "Hollows lower passage",
+      "summary": "Reveal the Throat's fragility and recover the Gallery Page.",
+      "anchorX": -44.0,
+      "anchorZ": 54.0,
+      "objectives": [
+        {
+          "id": "enter_lower_passage",
+          "text": "Enter the lower passage",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_gallery_page",
+          "text": "Recover the Gallery Page",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "escape_rising_water",
+          "text": "Escape the rising water",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "read_carved_record",
+          "text": "Read the carved record",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "avoid_warden_survey_team",
+          "text": "Avoid the Warden survey team",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "recover_rusk_s_instrument",
+          "text": "Recover Rusk's instrument",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "map_trade_passage",
+          "text": "Map the trade passage",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "title": "THE COUPLING NICHE",
+      "act": 3,
+      "regionId": "the_hollows",
+      "minutes": 16,
+      "location": "Hollows trade passage",
+      "summary": "Deliver Component C, close Act III, and make the Quiet Limit warning explicit in Noor's voice.",
+      "anchorX": -44.0,
+      "anchorZ": 54.0,
+      "objectives": [
+        {
+          "id": "reach_coupling_niche",
+          "text": "Reach the coupling niche",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "solve_acoustic_alignment",
+          "text": "Solve the acoustic alignment",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_component_c",
+          "text": "Recover Component C",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "carry_c_tideline_stash",
+          "text": "Carry C to the Tideline Stash",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_lantern_page_c",
+          "text": "Recover Lantern Page C",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "avoid_carrying_another_component",
+          "text": "Avoid carrying another component",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "trigger_noor_s_recording",
+          "text": "Trigger Noor's recording",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "map_trade_passage_exit",
+          "text": "Map the trade passage exit",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "title": "THE DRY DOCK",
+      "act": 4,
+      "regionId": "wreck_harbor",
+      "minutes": 16,
+      "location": "Wreck Harbor",
+      "summary": "Present the campaign's clearest faction fork: a fair deal or a clean heist.",
+      "anchorX": -58.0,
+      "anchorZ": -44.0,
+      "objectives": [
+        {
+          "id": "reach_wreck_harbor",
+          "text": "Reach Wreck Harbor",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "meet_kestrel",
+          "text": "Meet Kestrel",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "inspect_six_cells",
+          "text": "Inspect the six cells",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "learn_terms_deal",
+          "text": "Learn the terms of the deal",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "choose_deal_heist",
+          "text": "Choose deal or heist",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "speak_hal",
+          "text": "Speak with Hal",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "inspect_dock_drain_controls",
+          "text": "Inspect the dock drain controls",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "clear_warden_lien_deal_route",
+          "text": "Clear the Warden lien (deal route)",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "map_guard_rotation_heist_route",
+          "text": "Map the guard rotation (heist route)",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recover_kestrel_s_brother_s_name_crew_list",
+          "text": "Recover Kestrel's brother's name from the crew list",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "title": "THE MANIFEST",
+      "act": 4,
+      "regionId": "wreck_harbor",
+      "minutes": 16,
+      "location": "Wreck Harbor / Harbor Office",
+      "summary": "Convert the cells from inventory into evidence-bearing cargo.",
+      "anchorX": -58.0,
+      "anchorZ": -44.0,
+      "objectives": [
+        {
+          "id": "access_harbor_office",
+          "text": "Access the Harbor Office",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_manifest",
+          "text": "Recover the manifest",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "move_six_cells_out_yard",
+          "text": "Move the six cells out of the yard",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "avoid_delay_warden_patrol",
+          "text": "Avoid or delay the Warden patrol",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "keep_cells_dry_upright",
+          "text": "Keep the cells dry and upright",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "copy_customs_stamp",
+          "text": "Copy the customs stamp",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "read_bright_mercy_entry",
+          "text": "Read the *Bright Mercy* entry",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recover_hal_s_ledger_he_kept_it",
+          "text": "Recover Hal's ledger if he kept it",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "title": "THE SECOND STASH",
+      "act": 4,
+      "regionId": "tideline_camp",
+      "minutes": 14,
+      "location": "Tideline backcountry",
+      "summary": "Consolidate the component chain, formalise custody, and deliver Noor's logistics plan in her own handwriting.",
+      "anchorX": 0.0,
+      "anchorZ": -58.0,
+      "objectives": [
+        {
+          "id": "receive_b_isha",
+          "text": "Receive B from Isha",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "move_c_first_stash",
+          "text": "Move C from the first stash",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "store_both_components_safely",
+          "text": "Store both components safely",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "find_noor_s_logistics_plan",
+          "text": "Find Noor's logistics plan",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "choose_bay_separation",
+          "text": "Choose bay separation",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "shield_bays",
+          "text": "Shield the bays",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "repair_cave_drainage",
+          "text": "Repair the cave drainage",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "catalogue_stash_inventory",
+          "text": "Catalogue the stash inventory",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M22",
+      "title": "THE DINNER",
+      "act": 4,
+      "regionId": "tideline_camp",
+      "minutes": 16,
+      "location": "Tideline Camp safehouse",
+      "summary": "Put the antagonist across a table.",
+      "anchorX": 0.0,
+      "anchorZ": -58.0,
+      "objectives": [
+        {
+          "id": "attend_dinner",
+          "text": "Attend the dinner",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "hear_ostrander_s_offer",
+          "text": "Hear Ostrander's offer",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "inspect_operator_key",
+          "text": "Inspect the Operator Key",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "hear_noor_s_transmission",
+          "text": "Hear Noor's transmission",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "keep_peace_table",
+          "text": "Keep the peace at the table",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "learn_key_s_custody",
+          "text": "Learn the Key's custody",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "question_vask_outside",
+          "text": "Question Vask outside",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "record_dinner_tidewatch",
+          "text": "Record the dinner on Tidewatch",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "refuse_truce_publicly",
+          "text": "Refuse the truce publicly",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "ask_ostrander_bonded_manifest_copy_only_m20_mani",
+          "text": "Ask Ostrander for the bonded manifest copy (only if the M20 manifest was lost)",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M23",
+      "title": "THE WITHDRAWAL",
+      "act": 4,
+      "regionId": "tideline_camp",
+      "minutes": 16,
+      "location": "Tideline approach / stash road",
+      "summary": "Test the custody chain under attack.",
+      "anchorX": 0.0,
+      "anchorZ": -58.0,
+      "objectives": [
+        {
+          "id": "move_b_c_second_stash",
+          "text": "Move B and C to the second stash",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "survive_raid",
+          "text": "Survive the raid",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "clear_drainage_channel",
+          "text": "Clear the drainage channel",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "hold_cave_mouth",
+          "text": "Hold the cave mouth",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "save_first_stash_s_supplies",
+          "text": "Save the first stash's supplies",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "capture_warden_questioning",
+          "text": "Capture a Warden for questioning",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "call_vask_delay",
+          "text": "Call Vask for a delay",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M24",
+      "title": "THE ASH TRAIL",
+      "act": 4,
+      "regionId": "cinder_ridge",
+      "minutes": 16,
+      "location": "Cinder Ridge",
+      "summary": "Recover the final component and hand C to someone else.",
+      "anchorX": 54.0,
+      "anchorZ": 54.0,
+      "objectives": [
+        {
+          "id": "climb_ash_trail",
+          "text": "Climb the Ash Trail",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "open_survey_cache",
+          "text": "Open the survey cache",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "recover_component_d",
+          "text": "Recover Component D",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "hand_c_nuwan",
+          "text": "Hand C to Nuwan",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "avoid_observation_post",
+          "text": "Avoid the observation post",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "secure_d_descent",
+          "text": "Secure D for the descent",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "read_survey_log",
+          "text": "Read the survey log",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "mark_safe_route_porters",
+          "text": "Mark the safe route for the porters",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "disable_ridge_mast",
+          "text": "Disable the Ridge Mast",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M25",
+      "title": "THE RIDGE LINE",
+      "act": 4,
+      "regionId": "cinder_ridge",
+      "minutes": 16,
+      "location": "Cinder Ridge / Switchyard",
+      "summary": "Move the cells to the Tower and convert faction trust into visible manpower.",
+      "anchorX": 54.0,
+      "anchorZ": 54.0,
+      "objectives": [
+        {
+          "id": "move_six_cells_across_ridge",
+          "text": "Move the six cells across the ridge",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "reach_switchyard",
+          "text": "Reach the Switchyard",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "set_power_route",
+          "text": "Set the power route",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "keep_cells_upright",
+          "text": "Keep the cells upright",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "avoid_warden_patrol",
+          "text": "Avoid the Warden patrol",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "recruit_choir_guides",
+          "text": "Recruit the Choir guides",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recruit_harrow_crew",
+          "text": "Recruit Harrow crew",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "secure_wind_shelters",
+          "text": "Secure the wind shelters",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "disable_ridge_mast",
+          "text": "Disable the Ridge Mast",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M26",
+      "title": "THE REUNION",
+      "act": 5,
+      "regionId": "lumen_station",
+      "minutes": 19,
+      "location": "Lumen Station / Cormorant Tower",
+      "summary": "Deliver the emotional centre of the campaign, install two components, run the diagnostic that proves the bank can stay at zero, and let Noor tell Rowan what Maren was carrying.",
+      "anchorX": 4.0,
+      "anchorZ": 50.0,
+      "objectives": [
+        {
+          "id": "reach_noor",
+          "text": "Reach Noor",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "install_component_b",
+          "text": "Install Component B",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "install_component_c",
+          "text": "Install Component C",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "run_coupling_diagnostic",
+          "text": "Run the coupling diagnostic",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "keep_bank_zero",
+          "text": "Keep the bank at zero",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "keep_charger_off",
+          "text": "Keep the charger off",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "read_noor_s_lab_notes",
+          "text": "Read Noor's lab notes",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "repair_funicular",
+          "text": "Repair the funicular",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recover_hidden_retune_model_copy",
+          "text": "Recover the hidden Retune Model copy",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "ask_noor_about_transfer_order",
+          "text": "Ask Noor about the transfer order",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M27",
+      "title": "THE MAST HEAD",
+      "act": 5,
+      "regionId": "cormorant_tower",
+      "minutes": 16,
+      "location": "Cormorant Tower mast head",
+      "summary": "Install the final component and make the mast count a deliberate choice.",
+      "anchorX": 0.0,
+      "anchorZ": 78.0,
+      "objectives": [
+        {
+          "id": "climb_mast_head",
+          "text": "Climb to the mast head",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "install_component_d",
+          "text": "Install Component D",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "couple_seven_mast_feeds",
+          "text": "Couple the seven mast feeds",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "survive_wind",
+          "text": "Survive the wind",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "avoid_warden_patrol_ridge",
+          "text": "Avoid the Warden patrol on the ridge",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "disable_individual_masts",
+          "text": "Disable individual masts",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "read_tower_s_test_log",
+          "text": "Read the tower's test log",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recover_original_callsign_plate",
+          "text": "Recover the original callsign plate",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M28",
+      "title": "THE LEDGER",
+      "act": 5,
+      "regionId": "lumen_station",
+      "minutes": 18,
+      "location": "Lumen records vault",
+      "summary": "Open the full accounting.",
+      "anchorX": 4.0,
+      "anchorZ": 50.0,
+      "objectives": [
+        {
+          "id": "open_records_vault",
+          "text": "Open the records vault",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "access_all_three_ledger_partitions",
+          "text": "Access all three Ledger partitions",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "confirm_wreck_pattern",
+          "text": "Confirm the wreck pattern",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "decide_ledger_s_custody",
+          "text": "Decide the Ledger's custody",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "copy_retune_model",
+          "text": "Copy the Retune Model",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "scan_wreck_accounting",
+          "text": "Scan the wreck accounting",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "read_coringa_entry",
+          "text": "Read the Coringa entry",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "read_bright_mercy_entry",
+          "text": "Read the *Bright Mercy* entry",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "confront_ostrander_radio",
+          "text": "Confront Ostrander by radio",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M29",
+      "title": "THE LONG NIGHT",
+      "act": 5,
+      "regionId": "cinder_ridge",
+      "minutes": 28,
+      "location": "Cinder Ridge / Cormorant Tower",
+      "summary": "Convert preparation into endurance.",
+      "anchorX": 54.0,
+      "anchorZ": 54.0,
+      "objectives": [
+        {
+          "id": "charge_bank_frame_demand",
+          "text": "Charge the bank to the frame demand",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "hold_tower",
+          "text": "Hold the Tower",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "keep_cells_within_thermal_limits",
+          "text": "Keep the cells within thermal limits",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "coordinate_allies",
+          "text": "Coordinate allies",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "repair_damaged_feeds",
+          "text": "Repair damaged feeds",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "talk_strand_down",
+          "text": "Talk Strand down",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "save_wounded",
+          "text": "Save the wounded",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "preserve_coolant_reserve",
+          "text": "Preserve the coolant reserve",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "M30",
+      "title": "ONE LAST CHANCE",
+      "act": 5,
+      "regionId": "lumen_station",
+      "minutes": 45,
+      "location": "Hollows / Lumen / Cormorant Tower",
+      "summary": "Resolve the campaign in three movements: the physical choice at the Throat, the political choice at the Core, and the technical act of transmission.",
+      "anchorX": 4.0,
+      "anchorZ": 50.0,
+      "objectives": [
+        {
+          "id": "reach_listeners_gallery",
+          "text": "Reach the Listeners' Gallery",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "arm_counterweight",
+          "text": "Arm the Counterweight",
+          "kind": "Primary",
+          "optional": false
+        },
+        {
+          "id": "keep_choir_calm",
+          "text": "Keep the Choir calm",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "survive_throat_shaft",
+          "text": "Survive the Throat Shaft",
+          "kind": "Sub-objective",
+          "optional": true
+        },
+        {
+          "id": "speak_cantor",
+          "text": "Speak with the Cantor",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "evacuate_choir",
+          "text": "Evacuate the Choir",
+          "kind": "Optional",
+          "optional": true
+        },
+        {
+          "id": "recover_gallery_page_already_held",
+          "text": "Recover the Gallery Page if not already held",
+          "kind": "Optional",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "objective_total": 192
+}

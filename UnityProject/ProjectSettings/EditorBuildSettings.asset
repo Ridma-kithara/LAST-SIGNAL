@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/MainMenu.unity
+    guid: d3bc9b8b6a3dc4acc994e857168fce4c
+  - enabled: 1
+    path: Assets/_Project/Scenes/Island_Phase4.unity
+    guid: 49920cc13adc54c2b9a6c52f720f499e
+  - enabled: 1
+    path: Assets/_Project/Scenes/AssetVerification.unity
+    guid: 6a885a2f210064a669ea2cf32dcd1a65
+  - enabled: 1
+    path: Assets/_Project/Scenes/Island_Phase5.unity
+    guid: 661bd4a7417f4418d98323ae7cca740f
+  - enabled: 1
+    path: Assets/_Project/Scenes/Island_Phase6.unity
+    guid: f91ad22385a6944bb8b118306599b5eb
+  m_configObjects: {}

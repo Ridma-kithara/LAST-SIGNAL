@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694886a25d3054342a8487dc218d03d2, type: 3}
+  m_Name: SPEC_AxisDeer_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.World.SpeciesProfile
+  speciesId: SPEC_AxisDeer_A
+  displayName: Chital; spotted deer
+  scientificName: Axis axis
+  commonNames: Chital; spotted deer
+  origin: Indian subcontinent; introduced to Sri Lanka
+  habitat: forest edge, grassland and riverine clearings
+  diet: grass, leaves, fruit
+  conservationStatus: Least Concern (IUCN)
+  activity: 2
+  role: 0
+  bodyLength: 1.642
+  bodyHeight: 1.17
+  massKg: 48
+  scaleMin: 0.9
+  scaleMax: 1.1
+  walkSpeed: 1.2
+  runSpeed: 5
+  fleeSpeed: 6.4
+  turnSpeed: 260
+  canFly: 0
+  canSwim: 0
+  perches: 0
+  flightHeight: 0
+  sightRange: 28
+  sightAngle: 160
+  hearingRange: 24
+  fleeDistance: 15
+  defendDistance: 2
+  aggression: 0.04
+  groupMin: 5
+  groupMax: 12
+  groupRadius: 26
+  territoryRadius: 60
+  groupCohesion: 0.5
+  habitatMinHeight: 0.2
+  habitatMaxHeight: 32
+  maxSlope: 28
+  forestAffinity: 0.55
+  coastAffinity: 0.2
+  waterAffinity: 0
+  idleClip: Idle
+  walkClip: Walk
+  runClip: Run
+  eatClip: Eat
+  fleeClip: Flee
+  lookClip: Look
+  callClip: Look
+  specialClip: 
+  callSfx: {fileID: 8300000, guid: efdd21e84ad4044f5b81b4490b6871e8, type: 3}
+  fleeSfx: {fileID: 8300000, guid: efdd21e84ad4044f5b81b4490b6871e8, type: 3}
+  callIntervalMin: 8
+  callIntervalMax: 22
+  uiTint: {r: 0.56, g: 0.72, b: 0.52, a: 1}
+  provenance: Original LAST SIGNAL procedural interpretation of Axis axis; not a scan

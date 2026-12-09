@@ -1,0 +1,15 @@
+{
+  "milestone": "D21",
+  "generatedUtc": "2026-12-07T07:28:24.9841220Z",
+  "result": "Succeeded",
+  "target": "StandaloneOSX x64 (development)",
+  "output": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/D21/macOS/LAST SIGNAL.app",
+  "bundleExists": true,
+  "executableExists": true,
+  "totalErrors": 0,
+  "totalWarnings": 1,
+  "auditedErrors": 0,
+  "auditedWarnings": 1,
+  "totalSizeBytes": 773442069,
+  "elapsedSeconds": 72.4
+}

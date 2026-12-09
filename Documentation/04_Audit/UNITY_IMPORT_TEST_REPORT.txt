@@ -1,0 +1,101 @@
+LAST SIGNAL - UNITY PHASE 2 IMPORT / TEST SCENE REPORT
+Generated UTC: 2026-11-30 05:32:04Z
+Unity: 6000.6.7f1 (OSXEditor)
+Project: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject
+URP pipeline: Assets/Settings/URP_AssetTest_Pipeline.asset
+Scene: Assets/Scenes/AssetVerification.unity
+
+Warnings: 0
+
+---- LOG ----
+LAST SIGNAL Phase 2 setup started 2026-11-30 05:31:58Z
+Unity 6000.6.7f1 | OSXEditor
+Colour space already Linear.
+URP pipeline assigned to GraphicsSettings + QualitySettings.
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Crate.fbx
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Albedo.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Normal.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_AO.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Metalness.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Roughness.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Power_Cable_vgyiea1aw_Mid.fbx
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_AO.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_BaseColor.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Bump.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Cavity.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Gloss.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Normal.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Roughness.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Specular.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Bridge/bridge.fbx
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bridge_BaseColor.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bridge_Normal.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bucket_BaseColor.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bucket_Metallic.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bucket_Normal.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/vintage_radio_transceiver_2k.fbx
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_diff_2k.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_metal_2k.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_nor_gl_2k.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_rough_2k.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_diff_2k.jpg
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_metal_2k.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_nor_gl_2k.png
+Copy skipped (same size): Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_rough_2k.png
+Model configured: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Crate.fbx
+Model configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Power_Cable_vgyiea1aw_Mid.fbx
+Model configured: Assets/ThirdParty/GAMORA_Official/Bridge/bridge.fbx
+Model configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/vintage_radio_transceiver_2k.fbx
+Texture configured: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_AO.png (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Albedo.png (normal=False, sRGB=True)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Metalness.png (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Normal.png (normal=True, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Wooden_Crate/Textures/Crate_Roughness.png (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_diff_2k.png (normal=False, sRGB=True)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_metal_2k.png (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_nor_gl_2k.png (normal=True, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_accessories_rough_2k.png (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_metal_2k.png (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_nor_gl_2k.png (normal=True, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_rough_2k.png (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bridge_BaseColor.jpg (normal=False, sRGB=True)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bridge_Normal.jpg (normal=True, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bucket_BaseColor.jpg (normal=False, sRGB=True)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bucket_Metallic.jpg (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Bridge/Textures/Bucket_Normal.jpg (normal=True, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_AO.jpg (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_BaseColor.jpg (normal=False, sRGB=True)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Bump.jpg (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Cavity.jpg (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Gloss.jpg (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Normal.jpg (normal=True, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Roughness.jpg (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Power_Cable/Textures/Power_Cable_vgyiea1aw_Mid_2K_Specular.jpg (normal=False, sRGB=False)
+Texture configured: Assets/ThirdParty/GAMORA_Official/Prototype_Alternative/PolyHaven_Vintage_Radio_Transceiver/Textures/vintage_radio_transceiver_diff_2k.jpg (normal=False, sRGB=True)
+  renderer 'crate' mesh='Crate' -> M_Crate
+Prefab Assets/ThirdParty/GAMORA_Official/Prefabs/Wooden_Crate.prefab: renderers=1, triangles=268, rawBounds=(0.000, 0.120, 0.000) (w=0.240 h=0.240 d=0.240)
+  renderer 'cable' mesh='vgyiea1aw_LOD0_TIER2_000' -> M_PowerCable
+Prefab Assets/ThirdParty/GAMORA_Official/Prefabs/Power_Cable.prefab: renderers=1, triangles=4,962, rawBounds=(0.006, 0.041, -0.025) (w=0.584 h=0.093 d=0.321)
+  excluding environment mesh 'Earth' from Bridge prefab
+  excluding environment mesh 'Water' from Bridge prefab
+  renderer 'Bridge' mesh='Bridge' -> M_Bridge
+  renderer 'Bucket' mesh='Bucket' -> M_Bucket
+Prefab Assets/ThirdParty/GAMORA_Official/Prefabs/Bridge.prefab: renderers=2, triangles=5,036, rawBounds=(-0.023, 0.472, 0.007) (w=1.988 h=2.190 d=8.597)
+  renderer 'vintage_radio_transceiver' mesh='vintage_radio_transceiver' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_antenna' mesh='vintage_radio_transceiver_antenna' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_antenna_plug_a' mesh='vintage_radio_transceiver_antenna_plug_a' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_antenna_plug_b' mesh='vintage_radio_transceiver_antenna_plug_b' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_cable' mesh='vintage_radio_transceiver_cable' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_cable_curve' mesh='vintage_radio_transceiver_cable_curve' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_cables' mesh='vintage_radio_transceiver_cables' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_dial' mesh='vintage_radio_transceiver_dial' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_microphone' mesh='vintage_radio_transceiver_microphone' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_microphone_plug' mesh='vintage_radio_transceiver_microphone_plug' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_morse_key_arm' mesh='vintage_radio_transceiver_morse_key_arm' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_morse_key_base' mesh='vintage_radio_transceiver_morse_key_base' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_morse_key_plug' mesh='vintage_radio_transceiver_morse_key_plug' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_speaker' mesh='vintage_radio_transceiver_speaker' -> M_Radio_Prototype
+  renderer 'vintage_radio_transceiver_speaker_plug' mesh='vintage_radio_transceiver_speaker_plug' -> M_Radio_Prototype
+Prefab Assets/ThirdParty/GAMORA_Official/Prefabs/Prototype_Vintage_Radio.prefab: renderers=15, triangles=42,350, rawBounds=(0.048, 0.216, 0.071) (w=0.618 h=0.434 d=0.418)
+Saved scene: Assets/Scenes/AssetVerification.unity
+Preview captured: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/asset_verification_scene.png (204,559 B)

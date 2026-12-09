@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------
+# LAST SIGNAL — repository ignore rules
+# Generated state, caches, local backups and release artefacts.
+# ---------------------------------------------------------------
+
+# Unity generated / cached
+Library/
+Temp/
+Obj/
+obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+/UnityProject/Builds/
+/UnityProject/Logs/
+
+# Unity / IDE project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.sln.meta
+*.csproj.meta
+
+# Generated player / package output
+*.apk
+*.aab
+*.app/
+*.ipa
+crashlytics-build.properties
+sysinfo.txt
+
+# Build logs
+*.log
+*.log.meta
+
+# Operating system
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local backups, WIP copies and archives
+_backups/
+*.blend1
+*.blend2
+*.bak
+*.orig
+*.tmp
+~$*
+*.crdownload
+*.part
+
+# Release deliverables and project reports stay in the local
+# release folders (LAST_SIGNAL_BUILDS/D24/...), not in this repo.
+LAST_SIGNAL_D24_*.docx
+LAST_SIGNAL_D24_*.pptx
+qa_*_preview.pdf
+*.zip
+!/Assets_External/**/*.zip

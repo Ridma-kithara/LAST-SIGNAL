@@ -1,0 +1,86 @@
+{
+  "generatedUtc": "2026-12-01T18:37:26Z",
+  "licence": "CC0 1.0 Universal",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "textureRecords": 30,
+  "texturesVerified": 30,
+  "missing": [],
+  "mismatched": [],
+  "externalModels": [
+    {
+      "asset": "VEG_Fern_PH_A",
+      "kind": "fbx",
+      "file": "Assets_External/PolyHaven/Models/fern_02/FBX_LOD/fern_02_LOD0.fbx",
+      "exists": true
+    },
+    {
+      "asset": "VEG_Fern_PH_A",
+      "kind": "lod1_fbx",
+      "file": "Assets_External/PolyHaven/Models/fern_02/FBX_LOD/fern_02_LOD1.fbx",
+      "exists": true
+    },
+    {
+      "asset": "VEG_Fern_PH_A",
+      "kind": "lod2_fbx",
+      "file": "Assets_External/PolyHaven/Models/fern_02/FBX_LOD/fern_02_LOD2.fbx",
+      "exists": true
+    },
+    {
+      "asset": "VEG_Fern_PH_A",
+      "kind": "blend",
+      "file": "Assets_External/PolyHaven/Models/fern_02/Original/fern_02_2k.gltf",
+      "exists": true
+    },
+    {
+      "asset": "VEG_GrassClump_PH_A",
+      "kind": "fbx",
+      "file": "Assets_External/PolyHaven/Models/grass_bermuda_01/FBX_LOD/grass_bermuda_01_LOD0.fbx",
+      "exists": true
+    },
+    {
+      "asset": "VEG_GrassClump_PH_A",
+      "kind": "lod1_fbx",
+      "file": "Assets_External/PolyHaven/Models/grass_bermuda_01/FBX_LOD/grass_bermuda_01_LOD1.fbx",
+      "exists": true
+    },
+    {
+      "asset": "VEG_GrassClump_PH_A",
+      "kind": "lod2_fbx",
+      "file": "Assets_External/PolyHaven/Models/grass_bermuda_01/FBX_LOD/grass_bermuda_01_LOD2.fbx",
+      "exists": true
+    },
+    {
+      "asset": "VEG_GrassClump_PH_A",
+      "kind": "blend",
+      "file": "Assets_External/PolyHaven/Models/grass_bermuda_01/Original/grass_bermuda_01_2k.gltf",
+      "exists": true
+    },
+    {
+      "asset": "ROCK_PH_Outcrop_A",
+      "kind": "fbx",
+      "file": "Assets_External/PolyHaven/Models/rock_07/FBX_LOD/rock_07_LOD0.fbx",
+      "exists": true
+    },
+    {
+      "asset": "ROCK_PH_Outcrop_A",
+      "kind": "lod1_fbx",
+      "file": "Assets_External/PolyHaven/Models/rock_07/FBX_LOD/rock_07_LOD1.fbx",
+      "exists": true
+    },
+    {
+      "asset": "ROCK_PH_Outcrop_A",
+      "kind": "lod2_fbx",
+      "file": "Assets_External/PolyHaven/Models/rock_07/FBX_LOD/rock_07_LOD2.fbx",
+      "exists": true
+    },
+    {
+      "asset": "ROCK_PH_Outcrop_A",
+      "kind": "blend",
+      "file": "Assets_External/PolyHaven/Models/rock_07/Original/rock_07_2k.gltf",
+      "exists": true
+    }
+  ],
+  "modelsPresent": 12,
+  "modelsMissing": [],
+  "result": "PASS"
+}

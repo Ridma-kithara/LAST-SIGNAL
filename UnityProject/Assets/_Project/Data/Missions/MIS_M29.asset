@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M29
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M29
+  title: THE LONG NIGHT
+  act: 5
+  regionId: cinder_ridge
+  estimatedMinutes: 28
+  summary: Convert preparation into endurance.
+  location: Cinder Ridge / Cormorant Tower
+  canonSource: "Story Bible v1.5 \xA7H.5 M29"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M30
+  objectives:
+  - {fileID: 11400000, guid: 42a0a34c6be79438583c75697bf15fc7, type: 2}
+  - {fileID: 11400000, guid: 1bda495ee6c0b4e1698ec2c2d48d4c86, type: 2}
+  - {fileID: 11400000, guid: f7025865ab2ec4f99a91639c44cd8a67, type: 2}
+  - {fileID: 11400000, guid: 79cd3385fcdd34b04bdbf084a45baf33, type: 2}
+  - {fileID: 11400000, guid: bdf00695f26344a67b41ee1f6cb46f27, type: 2}
+  - {fileID: 11400000, guid: dc2b39a7f20434203bb2081b05bba512, type: 2}
+  - {fileID: 11400000, guid: 6a76a705e6875432999b75b83a0c795d, type: 2}
+  - {fileID: 11400000, guid: 7c3ab7272b16248ab99fd8513d0f7f4e, type: 2}
+  triggers:
+  - id: TR_M29_charge_bank_frame_demand
+    type: 3
+    target: D23:M29:charge_bank_frame_demand
+    effect: 0
+    effectTarget: M29_charge_bank_frame_demand
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M29_hold_tower
+    type: 3
+    target: D23:M29:hold_tower
+    effect: 0
+    effectTarget: M29_hold_tower
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M29_keep_cells_within_thermal_limits
+    type: 3
+    target: D23:M29:keep_cells_within_thermal_limits
+    effect: 0
+    effectTarget: M29_keep_cells_within_thermal_limits
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M29_coordinate_allies
+    type: 3
+    target: D23:M29:coordinate_allies
+    effect: 0
+    effectTarget: M29_coordinate_allies
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M29_repair_damaged_feeds
+    type: 3
+    target: D23:M29:repair_damaged_feeds
+    effect: 0
+    effectTarget: M29_repair_damaged_feeds
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M29_talk_strand_down
+    type: 3
+    target: D23:M29:talk_strand_down
+    effect: 0
+    effectTarget: M29_talk_strand_down
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M29_save_wounded
+    type: 3
+    target: D23:M29:save_wounded
+    effect: 0
+    effectTarget: M29_save_wounded
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M29_preserve_coolant_reserve
+    type: 3
+    target: D23:M29:preserve_coolant_reserve
+    effect: 0
+    effectTarget: M29_preserve_coolant_reserve
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M28
+  savePoints:
+  - id: SP_M29
+    label: Cinder Ridge / Cormorant Tower
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M29_Playable
+  - D23_Mission_M29_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m29.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-5
+  - d23-campaign

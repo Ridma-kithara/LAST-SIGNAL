@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_ROCK_PH_Outcrop_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: EXTERNAL_ROCK_PH_Outcrop_A
+  displayName: ROCK_PH_Outcrop_A
+  publisher: Poly Haven
+  licence: CC0 1.0 Universal (public domain dedication)
+  licenceUrl: https://creativecommons.org/publicdomain/zero/1.0/
+  sourceUrl: https://polyhaven.com/a/rock_07
+  attribution: Poly Haven model under CC0 1.0; glTF converted to FBX and decimated to LOD1/LOD2 in Blender 4.5 LTS. Source and licence records live under Assets_External/PolyHaven.
+  originalArchive: Assets_External/PolyHaven/Models/rock_07/Original/rock_07_2k.gltf
+  originalSha256: b0ff2386f1225784707df0a07b8bfb0e35e220a42b89a2be5e9e6ac035aa2a85
+  acquisitionStatus: DOWNLOADED_CC0
+  integrationStatus: PHASE4_FINAL_QUALITY_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Poly Haven CC0 source: https://polyhaven.com/a/rock_07; converted to FBX with LOD0/1/2; 2K PBR textures; 0.169 x 0.32 x 0.144 m; 14844 / 6233 / 2374 triangles.'

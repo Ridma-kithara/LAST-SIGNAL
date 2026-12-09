@@ -1,0 +1,182 @@
+LAST SIGNAL - PHASE 5 VALIDATION
+Generated UTC: 2026-12-05 10:33:20Z
+Unity: 6000.6.7f1
+Scene: Assets/_Project/Scenes/Island_Phase5.unity
+
+
+== Frozen Phase 4 baseline ==
+PASS  Phase 4 scene exists
+PASS  Phase 4 scene SHA-256 unchanged (3b072bde075b...)
+PASS  Phase 4 final report preserved
+PASS  Phase 4 final verdict remains PARTIALLY COMPLETE
+PASS  Pre-Phase 5 backup exists (263 MB)
+PASS  Phase 5 scene exists as a separate file
+PASS  Phase 5 scene is a distinct file from Phase 4
+
+== Registers and provenance ==
+PASS  Vegetation register lists 12 species
+PASS  12 unique scientific names in the vegetation register
+PASS  Every vegetation species has an editable .blend
+PASS  Every vegetation species has LOD0/1/2 FBX exports
+PASS  Every vegetation record states it is an original interpretation, not a scan
+PASS  Every vegetation LOD chain reduces triangles monotonically
+PASS  All 12 vegetation species have distinct triangle budgets
+PASS  Wildlife register lists 8 species
+PASS  8 unique scientific names in the wildlife register
+PASS  All wildlife rigs are Generic with authored bone chains
+PASS  Wildlife bone counts are within the authored range
+PASS  Every wildlife species has at least two actions
+PASS  All 8 wildlife species have distinct triangle budgets
+PASS  Every wildlife species has .blend and FBX sources
+PASS  Every wildlife record states it is an original interpretation, not a scan
+PASS  Character register lists Rowan
+PASS  Character id is CHR_Rowan_Phase5
+PASS  Rowan is authored at human scale (1.735 m)
+PASS  Rowan register records 180 bones
+PASS  Rowan has 30 finger bones across five fingers per hand
+PASS  Rowan register records four LODs
+PASS  Rowan register records four materials
+PASS  Rowan register records 40 facial blend shapes
+PASS  Rowan register records six hit volumes
+PASS  Rowan register records the nine canonical actions
+PASS  Rowan .blend and FBX sources exist
+PASS  Rowan provenance rejects scanned likeness and story additions
+PASS  Texture register lists 27 creature/character maps
+PASS  Every registered Phase 5 texture exists
+PASS  Every registered Phase 5 texture hash matches
+PASS  Audio register lists at least 16 original clips
+PASS  Every registered Phase 5 audio clip exists
+PASS  Every registered Phase 5 audio clip hash matches
+PASS  Audio set includes both loops and one-shots
+PASS  Leaf atlas register lists 12 atlases
+PASS  All leaf atlases are authored at 1024 x 1024
+PASS  Every leaf atlas file exists
+PASS  Every leaf atlas hash matches
+
+== Vegetation library ==
+PASS  12 Phase 5 vegetation prefabs built (12)
+PASS  All vegetation prefabs have 3 monotonic LOD levels (12/12)
+PASS  Vegetation LOD0 meshes are distinct across all 12 species
+PASS  Tree species have trunk colliders and understory species do not (12/12)
+PASS  All vegetation prefabs carry botanical metadata (12/12)
+PASS  All vegetation prefabs use non-null URP materials (12/12)
+PASS  All vegetation prefabs carry provenance records (12/12)
+PASS  LAST SIGNAL/Foliage shader compiles and is available
+PASS  Foliage shader exposes wind and translucency properties
+PASS  Foliage shader responds to global wind, wetness, dread and player push
+PASS  12 leaf atlas textures present (12)
+PASS  All leaf atlases import at 1024 max size (12/12)
+
+== Wildlife library ==
+PASS  8 Phase 5 wildlife prefabs built (8)
+PASS  All wildlife prefabs have 3 monotonic skinned LODs (8/8)
+PASS  Wildlife LOD0 meshes are distinct across all 8 species
+PASS  All wildlife prefabs have Avatar and Animator (8/8)
+PASS  Every profile clip exists in its animator controller (8/8)
+PASS  All ground wildlife have colliders and the butterfly does not (8/8)
+PASS  All wildlife profiles carry scientific, habitat, diet and audio data (8/8)
+PASS  All wildlife prefabs use non-null URP materials (8/8)
+PASS  All wildlife prefabs carry provenance records (8/8)
+PASS  All wildlife prefabs have 3D one-shot audio sources (8/8)
+PASS  Eight unique scientific names in prefab profiles
+PASS  Wildlife set covers diurnal, crepuscular and nocturnal activity
+PASS  All three activity classes are represented
+
+== Rowan character ==
+PASS  Rowan prefab exists
+PASS  Rowan has an imported Humanoid avatar
+PASS  Rowan avatar is a valid Unity Humanoid
+PASS  Rowan has an animator controller
+PASS  All nine canonical actions exist as animator states
+PASS  Rowan carries CharacterRigController
+PASS  Left and right hand grip anchors exist
+PASS  Two-handed chest anchor exists
+PASS  Right grip sits on the palm (0.0000 m error)
+PASS  Left grip sits on the palm (0.0000 m error)
+PASS  Skeleton exposes 180 bones from Root (180)
+PASS  Skeleton exposes 30 finger bones (30)
+PASS  Rowan has six authored hit volumes (6)
+PASS  Rowan prefab has four LODs
+PASS  Rowan LOD triangle counts descend (59266/32462/13786/6000)
+PASS  Rowan LOD0 is at the 60,000 triangle budget (59266)
+PASS  Rowan LOD3 is at the 6,000 triangle budget (6000)
+PASS  Rowan carries FacialRigController
+PASS  Rowan exposes 40 facial blend shapes (40)
+PASS  Every viseme and expression resolves to a blend shape
+PASS  Rowan has an audio lip-sync driver
+PASS  Rowan's rendered height is human scale (1.74 m)
+PASS  Rowan uses skinned meshes
+PASS  Rowan's materials are non-null URP materials
+PASS  Rowan is on the Player layer
+PASS  Rowan carries an original-asset provenance record
+
+== Phase 5 island scene ==
+PASS  Phase 5 vegetation population present (1666)
+PASS  All 12 species are planted in the scene (12)
+PASS  Every species meets its population floor
+PASS  Every planted vegetation instance has an LODGroup
+PASS  Every planted tree has a trunk collider (516/516)
+PASS  Legacy Phase 4 trees, shrubs and ferns are removed
+PASS  Phase 4 grass ground cover is retained
+PASS  Wildlife population present (144)
+PASS  All 8 species are present with assigned profiles (8)
+PASS  Every wildlife instance has an animator controller
+PASS  Every wildlife instance has an AudioSource
+PASS  Butterflies are collider-free (20 agents)
+PASS  Every ground wildlife agent has a body collider
+PASS  WildlifeManager present
+PASS  WildlifeManager registers 144 agents / 8 species
+PASS  Phase 4 player root retained
+PASS  Player capsule resized to Rowan's 1.72 m height
+PASS  Primitive Phase 4 avatar removed
+PASS  Rowan rig is integrated under the player root
+PASS  Exactly one Rowan rig is present
+PASS  Phase 4 controller and interaction bridge retained
+PASS  Third-person camera rig retained
+PASS  Camera target is the Phase 5 player
+PASS  IslandTimeOfDay present
+PASS  Clock has sun, moon and sky references
+PASS  Clock authors the 09:24 start hour (9.40)
+PASS  IslandWeather present
+PASS  Weather owns a rain particle system
+PASS  Weather follows the player
+PASS  AmbienceDirector present
+PASS  Ambience has day, night, coast, stream and dread clips
+PASS  Five horror zones authored (5)
+PASS  All five canon landmark names are represented
+PASS  Every horror zone has a radius, dread weight, local Volume and trigger collider
+PASS  Every horror profile grades vignette, colour, grain and aberration (5/5)
+PASS  Relay mast retained
+PASS  Phase 4 HUD retained
+PASS  Phase 4 global volume retained
+PASS  Terrain retained
+PASS  Ocean and stream retained
+PASS  Carry crates retained
+PASS  No missing scripts in the Phase 5 scene
+PASS  No missing materials in the Phase 5 scene
+PASS  No missing meshes in the Phase 5 scene
+PASS  Every scene material uses a URP or LAST SIGNAL shader (0 exceptions)
+
+== Behavioural checks ==
+PASS  Noon evaluates as full day (1.00)
+PASS  Noon sun intensity is daylight strength (2.05)
+PASS  Noon ambient intensity is bright (1.30)
+PASS  Midnight evaluates as full night
+PASS  Sun is effectively off at midnight
+PASS  Moon provides a readable key light at midnight
+PASS  Night ambient floor prevents a black screen (0.550)
+PASS  Night fog is dense but finite (0.00105)
+PASS  Clock restores to 09:24
+PASS  Storm state drives wetness to 0.8
+PASS  Storm wind reaches the foliage shader
+PASS  Wetness reaches the foliage shader
+PASS  Storm flag reaches the foliage shader
+PASS  Clear weather restores the base wind and dry leaves
+PASS  Standing inside a zone raises its dread weight (0.48)
+PASS  Local post-process volume follows the dread weight
+PASS  Global dread equals the strongest active zone
+PASS  Leaving the zone fades dread back to zero
+PASS  Local volume weight clears when the player leaves
+
+SUMMARY: 160 passed, 0 failed, 160 total
+RESULT: PHASE 5 VALIDATION PASSED

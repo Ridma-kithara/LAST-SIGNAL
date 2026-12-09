@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M25
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M25
+  title: THE RIDGE LINE
+  act: 4
+  regionId: cinder_ridge
+  estimatedMinutes: 16
+  summary: Move the cells to the Tower and convert faction trust into visible manpower.
+  location: Cinder Ridge / Switchyard
+  canonSource: "Story Bible v1.5 \xA7H.4 M25"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M26
+  objectives:
+  - {fileID: 11400000, guid: 5d06194808d0e4a15822011986445377, type: 2}
+  - {fileID: 11400000, guid: 8ad01124ea57b4dec9a4bd30fbdad413, type: 2}
+  - {fileID: 11400000, guid: 6f497b07f65444894afad4125804fc0a, type: 2}
+  - {fileID: 11400000, guid: 7b33c2857c3f346a0b36b52cbdab3bae, type: 2}
+  - {fileID: 11400000, guid: 2297410c7be5340cda840e71af1afbed, type: 2}
+  - {fileID: 11400000, guid: 94267e41ae4e749df82937c5f30eaeaf, type: 2}
+  - {fileID: 11400000, guid: b4213aa768a8b44e987221f44f48e7c3, type: 2}
+  - {fileID: 11400000, guid: 44c5a3ff718374665b3cf512b06e516d, type: 2}
+  - {fileID: 11400000, guid: c17fd31faabe7400fb1ff15ab7504077, type: 2}
+  triggers:
+  - id: TR_M25_move_six_cells_across_ridge
+    type: 3
+    target: D23:M25:move_six_cells_across_ridge
+    effect: 0
+    effectTarget: M25_move_six_cells_across_ridge
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_reach_switchyard
+    type: 3
+    target: D23:M25:reach_switchyard
+    effect: 0
+    effectTarget: M25_reach_switchyard
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_set_power_route
+    type: 3
+    target: D23:M25:set_power_route
+    effect: 0
+    effectTarget: M25_set_power_route
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_keep_cells_upright
+    type: 3
+    target: D23:M25:keep_cells_upright
+    effect: 0
+    effectTarget: M25_keep_cells_upright
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_avoid_warden_patrol
+    type: 3
+    target: D23:M25:avoid_warden_patrol
+    effect: 0
+    effectTarget: M25_avoid_warden_patrol
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_recruit_choir_guides
+    type: 3
+    target: D23:M25:recruit_choir_guides
+    effect: 0
+    effectTarget: M25_recruit_choir_guides
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_recruit_harrow_crew
+    type: 3
+    target: D23:M25:recruit_harrow_crew
+    effect: 0
+    effectTarget: M25_recruit_harrow_crew
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_secure_wind_shelters
+    type: 3
+    target: D23:M25:secure_wind_shelters
+    effect: 0
+    effectTarget: M25_secure_wind_shelters
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M25_disable_ridge_mast
+    type: 3
+    target: D23:M25:disable_ridge_mast
+    effect: 0
+    effectTarget: M25_disable_ridge_mast
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M24
+  savePoints:
+  - id: SP_M25
+    label: Cinder Ridge / Switchyard
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M25_Playable
+  - D23_Mission_M25_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m25.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

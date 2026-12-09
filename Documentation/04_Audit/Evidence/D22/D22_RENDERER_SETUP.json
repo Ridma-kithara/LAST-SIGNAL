@@ -1,0 +1,8 @@
+{
+  "milestone": "D22",
+  "generatedUtc": "2026-12-07T08:45:28.9677960Z",
+  "renderer": "Assets/_Project/Settings/URP/URP_AssetTest_Renderer.asset",
+  "featureCount": 1,
+  "ssaoAddedThisRun": false,
+  "features": ["ScreenSpaceAmbientOcclusion"]
+}

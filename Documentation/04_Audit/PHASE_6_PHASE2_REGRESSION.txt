@@ -1,0 +1,17 @@
+LAST SIGNAL — Phase 6 Phase 2 regression
+Date: 2026-12-02
+Command:
+  Unity -batchmode -nographics -projectPath UnityProject \
+    -executeMethod LastSignal.EditorTools.ProjectSetup.ValidateAll -quit
+
+Exit code: 0
+Result: ALL CHECKS PASSED
+Report: Documentation/04_Audit/UNITY_VALIDATION_REPORT.txt
+Checks: 44 PASS / 0 FAIL
+
+The Phase 2 setup, imports, materials, scene and URP runtime checks still pass
+after the Phase 6 island, survival, map, inventory, crafting and save systems
+were added. This is a regression run, not a new Phase 2 claim.
+
+Final re-run: repeated after the last Phase 6 build refresh. Exit 0, same
+44/44 result. No Phase 2 or Phase 6 asset was modified by the run.

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_VEG_Fern_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: CUSTOM_VEG_Fern_A
+  displayName: VEG_Fern_A
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Authored procedurally in Blender 4.5 LTS by UnityProject/Tools/Blender/generate_environment_assets.py.
+  originalArchive: Assets_Custom/Blender/Vegetation/VEG_Fern_A.blend
+  originalSha256: a3dd623b7b02bfaf89cf9e7afe82cf23e36787700ff6774863770a7d014247ea
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: PHASE4_FOLLOWUP_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Category: Vegetation; 1144 / 0 / 0 triangles (LOD0/1/2); 1.248 x 1.212 x 0.661 m; textures from the custom procedural library.'

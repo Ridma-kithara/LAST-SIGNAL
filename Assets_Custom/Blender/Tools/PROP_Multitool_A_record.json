@@ -1,0 +1,17 @@
+{
+  "name": "PROP_Multitool_A",
+  "category": "Tools",
+  "blend": "Assets_Custom/Blender/Tools/PROP_Multitool_A.blend",
+  "fbx": "Assets_Custom/Exports/Tools/PROP_Multitool_A.fbx",
+  "triangles": 836,
+  "budget": 2500,
+  "preview": "Assets_Custom/Previews/PROP_Multitool_A.png",
+  "functions": [
+    "pry",
+    "cut",
+    "screw"
+  ],
+  "condition_lamp": "Multitool_ConditionLight",
+  "origin": "Original LAST SIGNAL procedural asset (not a purchased asset)",
+  "official_asset_status": "PROJECT_CREATED"
+}

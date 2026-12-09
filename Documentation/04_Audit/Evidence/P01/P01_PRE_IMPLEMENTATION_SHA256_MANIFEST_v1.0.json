@@ -1,0 +1,301 @@
+{
+  "document": "P01 pre-implementation SHA-256 manifest",
+  "version": "1.0",
+  "generated": "2026-12-05 08:53:52 +0530",
+  "state": "post-approval, pre-P01 implementation",
+  "archive": "_backups/post_approval_pre_P01_20261205_085134.tar.gz",
+  "archiveSha256": "a33b5b78e48aee34aec83e652ca75b081bc3db1e348751de8342d5425156b22b",
+  "entryCount": 58,
+  "entries": [
+    {
+      "sha256": "5bc03612c59db2eab51f60f9d2560c2baf4ce535e518c02277ba70bf71f608b2",
+      "bytes": 3577410,
+      "path": "Assets_Custom/Blender/Phase5/Character/CHR_Rowan_Phase5.blend"
+    },
+    {
+      "sha256": "21195254fb4c95ea420409d3805a2b352f90915330354366a01d6605b4ae153d",
+      "bytes": 2958412,
+      "path": "Assets_Custom/Exports/Phase5/Character/CHR_Rowan_Phase5.fbx"
+    },
+    {
+      "sha256": "40ac5e372537b5384348a4f65dd8337369316a58a4e3e63b635670bc0d8cb8e3",
+      "bytes": 8779,
+      "path": "UnityProject/Assets/Tests/EditMode/Phase5AssetTests.cs"
+    },
+    {
+      "sha256": "28997107ad99d415a0033aa62ad679c8b3c811d0c37f73f2fa98eed6a60352c4",
+      "bytes": 59,
+      "path": "UnityProject/Assets/Tests/EditMode/Phase5AssetTests.cs.meta"
+    },
+    {
+      "sha256": "e42880f83db6800f26fa70f3e9d8b590b831e888ba552b3fa8ee244bee284ccf",
+      "bytes": 9355,
+      "path": "UnityProject/Assets/Tests/PlayMode/Phase5IslandPlayModeTests.cs"
+    },
+    {
+      "sha256": "06bb05fa5e8ac061bef75809bc1aab403b3aa7bb9d69b12561595e6abf94ae11",
+      "bytes": 59,
+      "path": "UnityProject/Assets/Tests/PlayMode/Phase5IslandPlayModeTests.cs.meta"
+    },
+    {
+      "sha256": "c100c4abb809de130f25ddbeffaaf2065b1e6615bd56238b899250ea7e46d14b",
+      "bytes": 8467,
+      "path": "UnityProject/Assets/_Project/Animations/CHR_Rowan_Phase5.controller"
+    },
+    {
+      "sha256": "a005ea7a77f0a643577d157718da5d23d63a0b46020749ba1db11ea8d58516d6",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Animations/CHR_Rowan_Phase5.controller.meta"
+    },
+    {
+      "sha256": "37ecaf0edb8d19dfea28f4d1a1c46de6a71f43af739cc8a229aadac3585c1430",
+      "bytes": 4081,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Boots_Rowan.mat"
+    },
+    {
+      "sha256": "650e1a48f512563800844fe6f44ef821dfeed50eb050845d0b81a5e1bf2e5305",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Boots_Rowan.mat.meta"
+    },
+    {
+      "sha256": "bbedba9b3663d118f093fe801641014b208b531cea7cd7a9b3a42da74ff8e93a",
+      "bytes": 3929,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Brow_Rowan.mat"
+    },
+    {
+      "sha256": "5280fcf837aa4a06d7fde749ef11c53e698dfbb6d07ec3f33fc48d7c24500417",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Brow_Rowan.mat.meta"
+    },
+    {
+      "sha256": "ca8cee82d2be94c4f1c8e20ebe70abf62ccfd598fc7cba165bb7e1b24b3b89f0",
+      "bytes": 3932,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Hair_Rowan.mat"
+    },
+    {
+      "sha256": "cf220a8a66277e7be731776f9a0939725047efddf6c55b5cfd4a65365966cd71",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Hair_Rowan.mat.meta"
+    },
+    {
+      "sha256": "ad84b41cf7f04a61202a4ca4f7d6428a52b367dda40699e05e820d8224e22c56",
+      "bytes": 3932,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Lips_Rowan.mat"
+    },
+    {
+      "sha256": "b69743139ecf85fe704c025936f1305365e453ab501545553735cf3fb6c01587",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Lips_Rowan.mat.meta"
+    },
+    {
+      "sha256": "48a9dbb87eb94a266d16259835dd8398b17b57a88f328ba2e10f2564fa4ace56",
+      "bytes": 4079,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Pack_Rowan.mat"
+    },
+    {
+      "sha256": "7afb2d1f327b72c4b7496f2cce98587ec89a7c35284209d526988ffc72181030",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Pack_Rowan.mat.meta"
+    },
+    {
+      "sha256": "955090923e78627b2acc681fe7323d657565597ee69c57ecdd905db4cb040581",
+      "bytes": 4081,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Shirt_Rowan.mat"
+    },
+    {
+      "sha256": "4c39d64ca74244b567d82c27ab5ca5d39bf1cdd52d2e9212f9dcb5b78c94bff3",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Shirt_Rowan.mat.meta"
+    },
+    {
+      "sha256": "531a54e9c211ae355efefba60dc977eba391ce7993c3aec8381e3e94839d7a2f",
+      "bytes": 4079,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Skin_Rowan.mat"
+    },
+    {
+      "sha256": "7faff4eaab225fc61bcb231a4f1407654597096daf546084d208ef4328b29aa4",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Skin_Rowan.mat.meta"
+    },
+    {
+      "sha256": "e4245dfc80c10866b3c4cd80644caba54c8678b63f425e1d012a8bafbc91946f",
+      "bytes": 4083,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Trousers_Rowan.mat"
+    },
+    {
+      "sha256": "4de963aa4b76a3571f7d01f4fd0f42102a4753a6b3ca623e240955f2c2bf613c",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Materials/P5_MAT_Trousers_Rowan.mat.meta"
+    },
+    {
+      "sha256": "21195254fb4c95ea420409d3805a2b352f90915330354366a01d6605b4ae153d",
+      "bytes": 2958412,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Models/Character/CHR_Rowan_Phase5.fbx"
+    },
+    {
+      "sha256": "04b2474b43980e64a8930a55051891e6fb3c77396bac8ff09354d34e3037dc9a",
+      "bytes": 10547,
+      "path": "UnityProject/Assets/_Project/Art/Phase5/Models/Character/CHR_Rowan_Phase5.fbx.meta"
+    },
+    {
+      "sha256": "ef5ae9813ad9b7981dfa3c8244c4054467c0022ca9c34406ab45dcf483f23d91",
+      "bytes": 3911,
+      "path": "UnityProject/Assets/_Project/Art/Phase6/Materials/P6_Cloth.mat"
+    },
+    {
+      "sha256": "b805e4bfcdd87b395bf9dbd4e32c5b9d6a6ffc36a127b41b732f5960acac5e9e",
+      "bytes": 188,
+      "path": "UnityProject/Assets/_Project/Art/Phase6/Materials/P6_Cloth.mat.meta"
+    },
+    {
+      "sha256": "9ca368e6cfeee25f7945a381154d93edaa262e94898dad41a98e1bb4b5c9ca43",
+      "bytes": 931496,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Boots_Rowan_1K_Albedo.png"
+    },
+    {
+      "sha256": "26634adf5658eeb6975f5e0ab4aef7db267e2041ea9888ff84d3ff8ba22c8b3f",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Boots_Rowan_1K_Albedo.png.meta"
+    },
+    {
+      "sha256": "a451852b58a6067ded0f9b635c82f2d6194b856136f001b5af1f72e53e506fa8",
+      "bytes": 1865623,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Boots_Rowan_1K_Normal.png"
+    },
+    {
+      "sha256": "1aa6191ba636f5e537bedac2f9e1e0c85f6a832f48eb772fd17e0a686923853a",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Boots_Rowan_1K_Normal.png.meta"
+    },
+    {
+      "sha256": "f6b0328cea6ab065faecc7e4b0a945cee6f0e0751f3dfdb4785887c80daf884a",
+      "bytes": 275520,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Hair_Rowan_1K_Albedo.png"
+    },
+    {
+      "sha256": "0cc971a7496877e655ef7f4d768fc6ba02f6ed99d36c4143f39a92bf0b09d09a",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Hair_Rowan_1K_Albedo.png.meta"
+    },
+    {
+      "sha256": "95c5a5c50626e0d373fe2277fab44d22eeb74776bbe027b5a7a77721b6a11a6e",
+      "bytes": 834839,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Pack_Rowan_1K_Albedo.png"
+    },
+    {
+      "sha256": "4a8a4a79f64ebb4a800bd05b77919ecdefbc441e3c0c434b0a18dee47e2f3f1c",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Pack_Rowan_1K_Albedo.png.meta"
+    },
+    {
+      "sha256": "34cf33c7a6267ef5524c8e2949ea0dc3eb15870654d888c6f53f47f80e9c20ea",
+      "bytes": 1671395,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Pack_Rowan_1K_Normal.png"
+    },
+    {
+      "sha256": "e97ab1747ff3718c8c9a1973f0e6f9c4cae911dab66ae78dc5fc9cb616beec33",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Pack_Rowan_1K_Normal.png.meta"
+    },
+    {
+      "sha256": "6ebb143794b7c57e0094665f13455fc544bc31f6d4a51c92b9727e6859de3499",
+      "bytes": 786748,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Shirt_Rowan_1K_Albedo.png"
+    },
+    {
+      "sha256": "edbf93e6c4c31f8ff8ce8f9f3b3cda52ad9db2c55a6a998960700425ddb8864f",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Shirt_Rowan_1K_Albedo.png.meta"
+    },
+    {
+      "sha256": "83e0e7c977ceab91fd4e15c7186141d0777502e0081d4cedf7e836cb4f865d36",
+      "bytes": 1582912,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Shirt_Rowan_1K_Normal.png"
+    },
+    {
+      "sha256": "247a5d165a2d7991aa08a68a613853d083159b0ffe0ea56de7ba592f25980a64",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Shirt_Rowan_1K_Normal.png.meta"
+    },
+    {
+      "sha256": "09c51576f1977ce04289c6e4c5c4ebcea2746df06977694b7c2d451e641008eb",
+      "bytes": 904015,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Skin_Rowan_1K_Albedo.png"
+    },
+    {
+      "sha256": "bdaa58b1b2134b9f145c9282569ec289e0f19c788e53b8e33f1ba72aa0ac6911",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Skin_Rowan_1K_Albedo.png.meta"
+    },
+    {
+      "sha256": "0a00bc9ec8ac87d5e45796cab16c7f1ea3dd30bd57d30c6ef251510a3214c672",
+      "bytes": 1319830,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Skin_Rowan_1K_Normal.png"
+    },
+    {
+      "sha256": "9697406cd52a8fbfa73a449e317ff492a0d1aba747f0b2735b15013d595a4100",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Skin_Rowan_1K_Normal.png.meta"
+    },
+    {
+      "sha256": "2e2634884eda9c50f3d7fd342e4f4a2ba71cbd01bba6cf22d10b04dff4a23a33",
+      "bytes": 835813,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Trousers_Rowan_1K_Albedo.png"
+    },
+    {
+      "sha256": "a447beb9cb942eadea3a38f445b22e691d9160ce8b4108bf444fc49a43a6cd47",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Trousers_Rowan_1K_Albedo.png.meta"
+    },
+    {
+      "sha256": "e4a8488ac3e767c95ddcab3620c04899a0f9893652b048e60ac726e4ffebf899",
+      "bytes": 2022312,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Trousers_Rowan_1K_Normal.png"
+    },
+    {
+      "sha256": "7d30c13046da2ffcb48e6c01b37741047cc45bf1d2cecf683a3c2c6e292a10c6",
+      "bytes": 3779,
+      "path": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Trousers_Rowan_1K_Normal.png.meta"
+    },
+    {
+      "sha256": "99bbc53cbb4a4d1b8db8e6f385dc5c1b2fe62b0de91e4a77ca08649476778af1",
+      "bytes": 1261,
+      "path": "UnityProject/Assets/_Project/Data/Provenance/PROV5_CHR_Rowan_Phase5.asset"
+    },
+    {
+      "sha256": "8d784705f58342e1f07381e0c0fcc86f531bdcc6d2fafbbaac362f8c5e2536c2",
+      "bytes": 189,
+      "path": "UnityProject/Assets/_Project/Data/Provenance/PROV5_CHR_Rowan_Phase5.asset.meta"
+    },
+    {
+      "sha256": "9ce1f52f46afb1b0e58148407f1057d6811118b2930894e33de3904b004d6d19",
+      "bytes": 31949,
+      "path": "UnityProject/Assets/_Project/Prefabs/Props/Phase5/CHR_Rowan_Phase5.prefab"
+    },
+    {
+      "sha256": "ecf289a6916ae1e350002eadee9fbd3156bbc126982ff3ad69fc4f900d22afbb",
+      "bytes": 154,
+      "path": "UnityProject/Assets/_Project/Prefabs/Props/Phase5/CHR_Rowan_Phase5.prefab.meta"
+    },
+    {
+      "sha256": "80985793a63be62a45b357e01a4bacb0bc2629c79d40bf33c4d0de1089f37ec2",
+      "bytes": 8212,
+      "path": "UnityProject/Assets/_Project/Scripts/Gameplay/CharacterRigController.cs"
+    },
+    {
+      "sha256": "a3ee0f471241e6826ad273197e5d8a4d560a2b7a5aca3c22517658bef54f3e2a",
+      "bytes": 59,
+      "path": "UnityProject/Assets/_Project/Scripts/Gameplay/CharacterRigController.cs.meta"
+    },
+    {
+      "sha256": "53e7db594184f3cb21c1426956d17452c18eb2d4faddbbd04be2344e0281aee0",
+      "bytes": 2949,
+      "path": "UnityProject/Assets/_Project/Scripts/Gameplay/PlayerAvatar.cs"
+    },
+    {
+      "sha256": "9daf3707bccacc594663c6892280fa187dc209f9318f6d03052dd6dfdec217e9",
+      "bytes": 59,
+      "path": "UnityProject/Assets/_Project/Scripts/Gameplay/PlayerAvatar.cs.meta"
+    }
+  ]
+}

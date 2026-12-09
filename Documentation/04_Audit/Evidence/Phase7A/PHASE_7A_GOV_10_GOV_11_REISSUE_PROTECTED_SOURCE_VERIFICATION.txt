@@ -1,0 +1,45 @@
+LAST SIGNAL - PHASE 7A GOV-10 / GOV-11 REISSUE PROTECTED-SOURCE VERIFICATION
+Authority: Owner decision D16, 4 December 2026
+Generated UTC: 2026-12-04 11:54Z
+
+== PROTECTED DOCUMENTS ==
+Story Bible v1.5: PASS c38b8ba64ab0a75b5b8351bfeddba93c13d599885582109ecc2644c225d726b5 434880 bytes
+Production Bible v1.3: PASS 9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624 383608 bytes
+Production Bible v1.4: PASS bad103fc6622440c8441674783518501a3fa46da738e18e9700f6192908eaeb0 385393 bytes
+Official asset register v1.0: PASS a24ffa477b799a4e0addf4303d6013694db47f3c00284b5f1a4a4b694357ad5e 16296 bytes
+Official asset register v1.1: PASS d8489e58a14c21807361d4dbdbd3149c75ffae3072df5f914874f6fe1fcfdee8 18303 bytes
+
+== PROTECTED GAMEPLAY SOURCES ==
+Playable scene: PASS 30cde905df7d0feab2985acd852c4c52e95043f4ec93dad7fd90e6b694397d0f 65275680 bytes
+Content catalogue: PASS 4ce2220f64a21d2177c8d9f9d93d02eeeb5029b50cbd2b6bad918161715e821e 16751 bytes
+Sky material: PASS dafe266986f33534fd397895d373f55caab7c4d50b4f0396eddc8fc614f57a65 1602 bytes
+
+== OFFICIAL ASSET HASH RECONCILIATION ==
+Crate original: PASS 67ccbb4bf6212057d51728270794ee43a902d26246b255bec863dec5b91b4061 5900781 bytes
+Crate extracted FBX: PASS 15875c66acbd91cb7b717bf118f37960cb31c9baac6306137a4a8fdc59962f2e 40400 bytes
+Cable original: PASS ae2cd16d3dac8f0f388b263ee0131986911dd6de1b23d4f0d71f79f071cb2281 9406069 bytes
+Cable extracted FBX: PASS b00c1ec347a9442f407c3901f13e7ccdd406d5fe49917e14a6b982fbd9a2c07f 167488 bytes
+Bridge ZIP: PASS b839323747d363b2d02eedf788a3113425358811bd613da9ab002126478ede4c 49911707 bytes
+Bridge FBX: PASS 0d922c4239bfb212de126a9ea863ad80f6b9878c3e79d1885b034f6f4e0e49b8 595580 bytes
+Poly Haven prototype FBX: PASS 739abdfe223e8e7250b4f67ef70d23af04d929e274e17bd537adc2831069e9b4 1530908 bytes
+
+== MANIFEST / PROVENANCE CROSS-CHECK ==
+Assets/GAMORA_Official/_MANIFEST.csv: 316fb45ea8ebb44eb4977e106e563755ef5d7d802470e958d83fb711526a3e0e 9516 bytes
+UnityProject/Assets/_Project/Data/Provenance/PROV_Wooden_Crate.asset: 8357ada44b96ab0a683cd51f6db11c42ef98170a7fee562f428d0170831ac0df 1238 bytes
+UnityProject/Assets/_Project/Data/Provenance/PROV_Power_Cable.asset: cb77bfce7c775d6ba4f6c434a4b3a777f4ab397e7f1dace3529fa68bb6d90d1d 1414 bytes
+UnityProject/Assets/_Project/Data/Provenance/PROV_Bridge.asset: 71ba26138a048d21e49fcfbd2715bb8866ecd373d4bd2de80489fe3798848b83 1478 bytes
+UnityProject/Assets/_Project/Data/Provenance/PROV_Radio_Prototype.asset: cf2b04ef40716c6b6211375c89ad06b6cb1be5c9059d9d0e3a7a7af52946a713 1377 bytes
+PASS: the manifest and provenance records agree with the register and with the actual files.
+
+== PB v1.3 -> v1.4 DIFF SCOPE ==
+Hunks: 4; changed lines: 30
+  @@ -4,7 +4,7 @@
+  @@ -23,9 +23,10 @@
+  @@ -329,7 +330,29 @@
+  @@ -477,6 +500,7 @@
+PASS: diff is confined to the version marker, document status/date note, section A.6.2 and CH-005.
+
+== RESULT ==
+PASS: no Story Bible, canon, Production Bible v1.3, asset register v1.0, gameplay, scene, prefab,
+asset, material or save-schema file was modified by the D16 reissue. The published v1.4 and register
+v1.1 are unchanged from their D9/D10 publication state.

@@ -1,0 +1,52 @@
+{
+  "identity": "Team_Nexus_Forge",
+  "files": [
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Logo_dark.svg",
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Mark_dark.svg",
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Logo_light.svg",
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Mark_light.svg"
+  ],
+  "palettes": {
+    "dark": {
+      "metal": "#FF6B2C",
+      "metal_hi": "#FFB26B",
+      "metal_lo": "#B33A0E",
+      "light": "#59C7D8",
+      "light2": "#F2EDE2",
+      "accent": "#FF6B2C",
+      "deep": "#12161A",
+      "muted": "#9FB0B6"
+    },
+    "light": {
+      "metal": "#D9501B",
+      "metal_hi": "#F08A4A",
+      "metal_lo": "#8F2E08",
+      "light": "#137D92",
+      "light2": "#12161A",
+      "accent": "#D9501B",
+      "deep": "#F2EDE2",
+      "muted": "#46545A"
+    }
+  },
+  "sha256": {
+    "Logos/Team_Nexus_Forge/Animations/NEXUS_FORGE_LogoReveal.blend": "fbd1239758ec2a97457e10f046837dfd7f857dba1e5ad663d3a4770c8530f79c",
+    "Logos/Team_Nexus_Forge/Animations/NEXUS_FORGE_LogoReveal.mp4": "b3846e0dd55afdffd00e42812d9f914dc9ad190a87382dc7a55c401b02e08572",
+    "Logos/Team_Nexus_Forge/Animations/NEXUS_FORGE_LogoReveal_Poster.png": "e49f527f818ef65c60c1717a9b87e1c7230b722a9840814af58256ac47b0d1cb",
+    "Logos/Team_Nexus_Forge/Animations/NEXUS_FORGE_LogoReveal_preview.gif": "f876a8bebdfc57dd4081395a32c25c76ab5c329baa3fe381e82e68ce6a75bbd9",
+    "Logos/Team_Nexus_Forge/Exports/NEXUS_FORGE_Cinematic_Still_4K.png": "9171a8238c579daf7b1f3523a1157085349441138a7f789f51ba841b410141f3",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Logo_dark_1080p.png": "d15161d68de5c61dec5da63beb970c7d9c402a4267f3ee47ef2eea6829f55725",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Logo_dark_4K.png": "88e7c4856776b5759af23a69ef4f187717cef84dc3c5fad6f7b9b24341312e5f",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Logo_dark_Transparent.png": "0215c1d84852a1d3ce4ec9bbcbf0f9aaecd88caae69490e650df4d25eae5fe41",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Logo_light_1080p.png": "92c5e350a4418ef7a59bd4e524773a3803c9dcc89e7ff882283f7554919331e3",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Logo_light_4K.png": "98bbced043b2ed690e8ba05aceebc9814093545bd92a04d963f218406781fa6b",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Logo_light_Transparent.png": "b952b96bf01f2378bc26574efe2dc2d8f8e4625123337ddce1a49eeb64ba2ffe",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Mark_dark_1024.png": "55e14ec5348819cf75624c6adbcbb4dd6a5b1b042b7e389724769967f4020a44",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Mark_dark_Transparent.png": "8d11e6c99251882e035f845ca450081637e0aa6fa37ffcb31ca8a0813afe0768",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Mark_light_1024.png": "d91b610c973ff21049634ea0d628c060f45d02b9d3ecde1b925e97ecf0da5b5d",
+    "Logos/Team_Nexus_Forge/Exports/TEAM_NEXUS_FORGE_Mark_light_Transparent.png": "238c0fe7c376a9f9fc3f6ad64b66cd18883b5a104b54863c369692b0b079709a",
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Logo_dark.svg": "e17097ed0a1805f0ac1d4d858ce773c357ef866cf3f47875d3c365fa496271ae",
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Logo_light.svg": "dd57eb66dbc237e55f5cb1ec5763f266ace241a5105ae002a00a7338884676de",
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Mark_dark.svg": "c1def14fb4d047a7c8cccfaa5c3f40e275dcb5b38a6c3c43c1c79bd3e18ba39e",
+    "Logos/Team_Nexus_Forge/Source/TEAM_NEXUS_FORGE_Mark_light.svg": "0c275dc03f13bda0d9ff302844d0aec08b3a7c32530945456117c50d21976b58"
+  }
+}

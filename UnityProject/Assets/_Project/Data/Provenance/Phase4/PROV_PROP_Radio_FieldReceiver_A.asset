@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_PROP_Radio_FieldReceiver_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: CUSTOM_PROP_Radio_FieldReceiver_A
+  displayName: PROP_Radio_FieldReceiver_A
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Original in-house design authored procedurally in Blender 4.5 LTS by UnityProject/Tools/Blender/generate_radio.py.
+  originalArchive: Assets_Custom/Blender/Communication/PROP_Radio_FieldReceiver_A.blend
+  originalSha256: 4f2c4b6f67e0a5d35e272dba04dc7eb34647636d94906201ba5bf0859e41a577
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: PHASE4_FOLLOWUP_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Original LAST SIGNAL field receiver; not the GAMORA Fab Military Radio (official asset remains PAID_NOT_ACQUIRED). Category: Communication; 9224 / 3505 / 1291 triangles (LOD0/1/2); 4K hero textures with 1K LOD variants; 0.387 x 0.378 x 1.092 m.'

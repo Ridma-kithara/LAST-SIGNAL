@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M23
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M23
+  title: THE WITHDRAWAL
+  act: 4
+  regionId: tideline_camp
+  estimatedMinutes: 16
+  summary: Test the custody chain under attack.
+  location: Tideline approach / stash road
+  canonSource: "Story Bible v1.5 \xA7H.4 M23"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M24
+  objectives:
+  - {fileID: 11400000, guid: da0d80aec8f2341aeb7720b1c3ebd5a8, type: 2}
+  - {fileID: 11400000, guid: 4c8d04b8c5ef94f5899cfc166cd79e6d, type: 2}
+  - {fileID: 11400000, guid: c4b9d109a81a646adadafcbff107442d, type: 2}
+  - {fileID: 11400000, guid: 19fe36bff1b4b4989938649afa5527a4, type: 2}
+  - {fileID: 11400000, guid: 0f1a8e456fe684a1f8d427336c93e9ce, type: 2}
+  - {fileID: 11400000, guid: 901914c77bd794588b9d30694962a2dd, type: 2}
+  - {fileID: 11400000, guid: 1a03de95abf85497a9a02a14b22ede15, type: 2}
+  triggers:
+  - id: TR_M23_move_b_c_second_stash
+    type: 3
+    target: D23:M23:move_b_c_second_stash
+    effect: 0
+    effectTarget: M23_move_b_c_second_stash
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M23_survive_raid
+    type: 3
+    target: D23:M23:survive_raid
+    effect: 0
+    effectTarget: M23_survive_raid
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M23_clear_drainage_channel
+    type: 3
+    target: D23:M23:clear_drainage_channel
+    effect: 0
+    effectTarget: M23_clear_drainage_channel
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M23_hold_cave_mouth
+    type: 3
+    target: D23:M23:hold_cave_mouth
+    effect: 0
+    effectTarget: M23_hold_cave_mouth
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M23_save_first_stash_s_supplies
+    type: 3
+    target: D23:M23:save_first_stash_s_supplies
+    effect: 0
+    effectTarget: M23_save_first_stash_s_supplies
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M23_capture_warden_questioning
+    type: 3
+    target: D23:M23:capture_warden_questioning
+    effect: 0
+    effectTarget: M23_capture_warden_questioning
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M23_call_vask_delay
+    type: 3
+    target: D23:M23:call_vask_delay
+    effect: 0
+    effectTarget: M23_call_vask_delay
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M22
+  savePoints:
+  - id: SP_M23
+    label: Tideline approach / stash road
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M23_Playable
+  - D23_Mission_M23_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m23.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

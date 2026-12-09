@@ -1,0 +1,10 @@
+PHASE 6 macOS BUILD WARNING AUDIT
+Generated: 2026-12-04T06:36:39.1518410Z
+Result: Succeeded
+Summary warnings: 1
+Summary errors: 0
+
+[Warning] Prepare For Build: Intel (x86_64) architecture support for macOS is deprecated and will be removed in a future version of Unity.
+
+Audited warning entries: 1
+Audited error entries: 0

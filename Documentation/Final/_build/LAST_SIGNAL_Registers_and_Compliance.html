@@ -1,0 +1,7000 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>LAST SIGNAL — Registers and Compliance</title>
+<style>
+@page { size: A4; margin: 17mm 16mm 18mm 16mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 9.6pt; line-height: 1.38; color: #1a1a1a; margin: 0;
+  hyphens: auto;
+}
+h1, h2, h3, h4 { font-family: Arial, Helvetica, sans-serif; color: #0b3d4a; page-break-after: avoid; }
+h1 { font-size: 19pt; margin: 0 0 10pt 0; padding-bottom: 5pt; border-bottom: 1.6pt solid #0b3d4a; page-break-before: always; }
+h1:first-of-type { page-break-before: avoid; }
+h2 { font-size: 13pt; margin: 14pt 0 5pt 0; }
+h3 { font-size: 10.6pt; margin: 11pt 0 4pt 0; color: #1a1a1a; }
+h4 { font-size: 9.8pt; margin: 9pt 0 3pt 0; font-style: italic; color: #1a1a1a; }
+p { margin: 0 0 5pt 0; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 6pt 0; padding-left: 16pt; }
+li { margin: 0 0 2pt 0; }
+hr { border: 0; border-top: 0.6pt solid #b8c4c9; margin: 7pt 0 9pt 0; }
+blockquote { margin: 6pt 0 8pt 0; padding: 4pt 9pt; border-left: 2.4pt solid #0b3d4a; color: #555f66; font-style: italic; background: #f4f7f8; }
+code { font-family: "SF Mono", Consolas, monospace; font-size: 8.3pt; background: #f2f4f5; padding: 0 1.5pt; }
+pre { background: #f2f4f5; padding: 6pt 8pt; overflow-wrap: break-word; white-space: pre-wrap; font-size: 8pt; page-break-inside: avoid; }
+pre code { background: none; padding: 0; }
+table { width: 100%; border-collapse: collapse; margin: 4pt 0 9pt 0; font-size: 7.5pt; table-layout: auto; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th, td { border: 0.5pt solid #9fb0b6; padding: 2.2pt 3pt; vertical-align: top; text-align: left; overflow-wrap: anywhere; word-break: break-word; }
+th { background: #0b3d4a; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 7.4pt; font-weight: bold; }
+tbody tr:nth-child(even) td { background: #f5f8f9; }
+strong { font-weight: bold; }
+.pagebreak { page-break-after: always; }
+.cover { page-break-after: always; padding-top: 40mm; }
+.cover .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 9pt; letter-spacing: 2.5pt; color: #0b3d4a; text-transform: uppercase; }
+.cover .title { font-family: Arial, Helvetica, sans-serif; font-size: 40pt; font-weight: bold; color: #0b3d4a; margin: 8pt 0 6pt 0; line-height: 1.0; }
+.cover .sub { font-family: Arial, Helvetica, sans-serif; font-size: 14pt; color: #1a1a1a; margin-bottom: 22pt; }
+.cover .meta { font-size: 9.5pt; color: #333; line-height: 1.7; }
+.cover .rule { border-top: 2.5pt solid #0b3d4a; width: 60mm; margin: 14pt 0; }
+</style></head>
+<body>
+<div class="cover">
+  <div class="kicker">NEXUS FORGE · RK VANTAGE GAMES · GAMORA 2026</div>
+  <div class="title">LAST<br>SIGNAL</div>
+  <div class="sub">Registers and Compliance</div>
+  <div class="rule"></div>
+  <div class="meta">
+    Single-player survival adventure<br>
+    Unity 6 · Universal Render Pipeline<br>
+    Windows PC · macOS<br><br>
+    Documentation set · 29 November 2026<br>
+    Registers and Compliance · Version 1.1<br>
+    Internal production document
+  </div>
+</div>
+<h1>LAST SIGNAL — SOURCE RECOVERY REGISTER</h1>
+<p><strong>Project:</strong> LAST SIGNAL
+<strong>Competition:</strong> GAMORA 2026 Gaming Buildathon &amp; Interactive Expo
+<strong>Competition team:</strong> NEXUS FORGE
+<strong>Studio brand:</strong> RK VANTAGE GAMES
+<strong>Document:</strong> Source Recovery Register
+<strong>Version:</strong> 1.1
+<strong>Status:</strong> Phase 1 deliverable — source audit complete; owner review required. Decision 6 wording clarified in the v1.5/v1.3 correction pass.
+<strong>Prepared:</strong> 29 November 2026
+<strong>Engine target:</strong> Unity 6 URP
+<strong>Platforms:</strong> Windows PC, macOS
+<strong>Authoring basis:</strong> Direct inspection of every file listed in this register. No content in this register is inferred from filenames alone.</p>
+<hr>
+<h2>1. Purpose and Method</h2>
+<p>This register records exactly what source material exists for LAST SIGNAL, where it was found, what it contains, what it does not contain, and how far each claim in it can be trusted. It exists so that later documents can distinguish three different things that are easy to confuse:</p>
+<ol>
+<li>Material that was genuinely recovered from an earlier LAST SIGNAL draft.</li>
+<li>Material that was reconstructed to fill a gap, and is therefore new writing.</li>
+<li>Material that is a human-approved project decision and therefore canon regardless of its origin.</li>
+</ol>
+<h3>1.1 Inspection method</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Action performed</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Enumerated the assigned workspace <code>/Users/ridma/University/Icbt HD/GAMORA 2026</code></td>
+<td>Empty. No project files, no Unity project, no documents.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Searched the wider home directory by filename for <code>SIGNAL</code>, <code>GAMORA</code>, <code>Story Bible</code>, <code>v3.3</code>–<code>v3.6.2</code></td>
+<td>Five project files found in <code>/Users/ridma/Downloads</code>. No v3.3, v3.4, v3.5 or v3.6.2 files exist anywhere on the machine.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Extracted full text from every PDF (PyMuPDF)</td>
+<td>53,048 characters recovered from the reconstructed Story Bible; 10,485 from the proposal PDF; 2,432 and 1,942 from the two GAMORA briefs.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Extracted paragraphs and tables from the DOCX (python-docx)</td>
+<td>98 paragraphs and 1 metadata table recovered.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Read every extracted section end to end</td>
+<td>Section-level inventory completed below.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Checked document metadata, creation dates and hashes</td>
+<td>Recorded in §3.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Cross-compared versions and the current project instructions</td>
+<td>Conflicts recorded in §6.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Verified absence of embedded images, diagrams, appendices or attachments</td>
+<td>Story Bible PDF contains no images and no PDF outline/bookmarks. Proposal PDF contains no images.</td>
+</tr>
+</tbody>
+</table>
+<h3>1.2 Provenance labels used throughout the documentation set</h3>
+<table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+<th>Authority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[RECOVERED ORIGINAL]</code></td>
+<td>Wording or substance asserted by the reconstructed source to come from the supplied v3.3 extract. Treated as source material, not as independently verified v3.3 text.</td>
+<td>High for intent; unverified for verbatim accuracy</td>
+</tr>
+<tr>
+<td><code>[NEW DEVELOPMENT]</code></td>
+<td>Newly authored material created to fill a genuine gap. Not recovered.</td>
+<td>Authorial; requires owner review</td>
+</tr>
+<tr>
+<td><code>[RECONSTRUCTED RULE]</code></td>
+<td>A rule created to close a gap or resolve a contradiction.</td>
+<td>Provisional until approved</td>
+</tr>
+<tr>
+<td><code>[FICTIONAL TECH]</code></td>
+<td>Invented technology used for story and gameplay. Not a claim about real engineering.</td>
+<td>Narrative only</td>
+</tr>
+<tr>
+<td><code>[HUMAN DECISION — APPROVED]</code></td>
+<td>A decision supplied by the project owner in the current instructions. Canon.</td>
+<td>Binding</td>
+</tr>
+<tr>
+<td><code>[PRODUCTION NOTE]</code></td>
+<td>Implementation guidance, not story canon until approved.</td>
+<td>Advisory</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Integrity statement.</strong> The workspace contained no original v3.3–v3.6.2 files. The only narrative source is itself labelled a reconstruction. This register therefore cannot certify any passage as verbatim v3.3 text. It can only record that the reconstruction asserts recovered status for certain sections. Every later document inherits that limitation.</p>
+</blockquote>
+<hr>
+<h2>2. Discovery Log</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Filename</th>
+<th>Location</th>
+<th>Type</th>
+<th>Size</th>
+<th>Modified</th>
+<th>Pages / units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S-01</td>
+<td><code>LAST_SIGNAL_Complete_Story_Bible_Reconstructed.pdf</code></td>
+<td><code>/Users/ridma/Downloads/</code></td>
+<td>PDF 1.4, text-only</td>
+<td>70,017 bytes</td>
+<td>29 Nov 2026 13:15</td>
+<td>12 pages, 53,048 chars</td>
+</tr>
+<tr>
+<td>S-02</td>
+<td><code>LAST_SIGNAL_Project_Proposal_NEXUS_FORGE.docx</code></td>
+<td><code>/Users/ridma/Downloads/</code></td>
+<td>DOCX</td>
+<td>42,098 bytes</td>
+<td>29 Nov 2026 01:08</td>
+<td>98 paragraphs, 1 table</td>
+</tr>
+<tr>
+<td>S-03</td>
+<td><code>LAST_SIGNAL_Project_Proposal_NEXUS_FORGE.pdf</code></td>
+<td><code>/Users/ridma/Downloads/</code></td>
+<td>PDF 1.4, text-only</td>
+<td>37,640 bytes</td>
+<td>29 Nov 2026 01:08</td>
+<td>5 pages, 10,485 chars</td>
+</tr>
+<tr>
+<td>S-04</td>
+<td><code>GAMORA Official Game Topic.pdf</code></td>
+<td><code>/Users/ridma/Downloads/</code></td>
+<td>PDF (Canva export)</td>
+<td>2,979,862 bytes</td>
+<td>28 Nov 2026 23:58</td>
+<td>6 pages, 2,432 chars</td>
+</tr>
+<tr>
+<td>S-05</td>
+<td><code>GAMORA Official Game Topic-Amended.pdf</code></td>
+<td><code>/Users/ridma/Downloads/</code></td>
+<td>PDF (Canva export)</td>
+<td>1,521,528 bytes</td>
+<td>29 Nov 2026 12:39</td>
+<td>5 pages, 1,942 chars</td>
+</tr>
+<tr>
+<td>S-06</td>
+<td>Current project instructions (this commission)</td>
+<td>Conversation</td>
+<td>Text brief</td>
+<td>—</td>
+<td>29 Nov 2026</td>
+<td>10 approved decisions + technical clarity rules</td>
+</tr>
+<tr>
+<td>S-07</td>
+<td><code>RK_AUDIT_DOWNLOAD.txt</code></td>
+<td><code>/Users/ridma/Downloads/</code></td>
+<td>Plain text marker</td>
+<td>90 bytes</td>
+<td>24 Nov 2026 23:43</td>
+<td>Not project content</td>
+</tr>
+</tbody>
+</table>
+<h3>2.1 Files that do <strong>not</strong> exist</h3>
+<p>The following were searched for and are absent from the machine. Their absence is a finding, not an assumption.</p>
+<ul>
+<li><code>LAST_SIGNAL_Story_Bible_v3.3.*</code></li>
+<li><code>LAST_SIGNAL_Story_Bible_v3.4.*</code></li>
+<li><code>LAST_SIGNAL_Story_Bible_v3.5.*</code></li>
+<li><code>LAST_SIGNAL_Story_Bible_v3.6.2.*</code></li>
+<li>Any <code>§E.2</code> extract from v3.2</li>
+<li>Any GAMORA rules document covering horror, violence, content ratings, submission format, judging criteria, deadline, or asset licensing terms</li>
+<li>Any Unity project, scene, prefab, script, art asset, audio file, Figma file or Blender file for LAST SIGNAL</li>
+<li>Any playtest notes, timing data, performance captures or QA logs</li>
+</ul>
+<hr>
+<h2>3. Source Records</h2>
+<h3>S-01 — LAST_SIGNAL_Complete_Story_Bible_Reconstructed.pdf</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version</strong></td>
+<td>"Reconstructed Edition" — no numeric version printed. Internally references v3.2, v3.3, v3.5 and v3.6.</td>
+</tr>
+<tr>
+<td><strong>SHA-256</strong></td>
+<td><code>94e442e6835f89fda27a8bb3e3e485818d38f4554c5e979f74f967fdfeeaafe4</code></td>
+</tr>
+<tr>
+<td><strong>Author metadata</strong></td>
+<td>Empty (no title, author, subject, creator, producer or dates embedded)</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Cover; Document Control &amp; Source Integrity; Core Creative Promise; §A–§Q; Production Scope &amp; Implementation Notes</td>
+</tr>
+<tr>
+<td><strong>Sections recovered (as asserted by the document)</strong></td>
+<td>§A Master Header Block; §J Operator Key and Handover Digest; §K Compact Distress Frames; §L Noor's Rule; §M Bank Cells; §N Endings (partial); §O Player Warning, Forecast &amp; Commitment (partial); §Q Compliance, Inventory &amp; Validation Audit</td>
+</tr>
+<tr>
+<td><strong>Sections explicitly reconstructed</strong></td>
+<td>§B High Concept; §C World History; §D Characters; §E Factions/Locations; §F Survival Systems; §G Communications (recovered parameters + reconstructed rules); §H Story Structure; §I M1–M30 mission narratives; §P Optional Content</td>
+</tr>
+<tr>
+<td><strong>Sections missing entirely</strong></td>
+<td>Original v3.3 §B–§I prose; original §P; full original M1–M30 mission narratives; v3.2 §E.2; v3.3 symbol table in raw form; any appendices, glossary, bibliography or art references</td>
+</tr>
+<tr>
+<td><strong>Conflicts</strong></td>
+<td>See §6, entries C-01 to C-14</td>
+</tr>
+<tr>
+<td><strong>Reliability</strong></td>
+<td><strong>Medium-high for structure and recovered parameters. Medium for narrative intent. Low for durations and completionist figures. Unverified for verbatim v3.3 wording.</strong> The document is honest about its own reconstruction status, which raises confidence in its labelling but does not substitute for the missing originals.</td>
+</tr>
+<tr>
+<td><strong>Provenance note</strong></td>
+<td>Generated as a text-only PDF with no metadata and no bookmarks. Its typography and pagination suggest an automated export from a Markdown or HTML source. It cannot be treated as an archival original.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What S-01 uniquely supplies:</strong> the entire named cast, the ten regions, the four Relay Chain components and their custody chain, the 130 QU bank, the Quiet Limit formulas, the four frame types, the four endings, the M1–M30 mission titles, the Operator Key and Ledger Core rules, Noor's Rule, and the explicit warning that the campaign duration is unproven.</p>
+<p><strong>What S-01 does not supply:</strong> dialogue, scene-level blocking, character voice, a beat-by-beat mission structure, puzzle solutions, enemy encounter design, UI, audio, technical architecture, production scope, testing, or any verified external fact.</p>
+<h3>S-02 — LAST_SIGNAL_Project_Proposal_NEXUS_FORGE.docx</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version</strong></td>
+<td>"Initial project proposal draft" (no version number)</td>
+</tr>
+<tr>
+<td><strong>SHA-256</strong></td>
+<td><code>b67ec92d75f2d03b4897f1764fb3f108e1f50d80f013c743983b5ad755587941</code></td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>12 numbered sections plus a metadata table</td>
+</tr>
+<tr>
+<td><strong>Sections recovered</strong></td>
+<td>Project Overview; Vision; Objectives; Game Concept and Core Gameplay; Story Direction; Visual Direction and 3D Production; Technical Approach and Tools; Target Platforms; Development Workflow; Scope, Schedule and Risk; Expected Deliverables; Conclusion</td>
+</tr>
+<tr>
+<td><strong>Missing</strong></td>
+<td>No character names, no island name, no mission list, no technical communications rules, no endings, no budget, no dated schedule, no named team members, no asset audit results</td>
+</tr>
+<tr>
+<td><strong>Conflicts</strong></td>
+<td>Genre stated as "Open-World Survival Adventure" in the metadata table but "survival adventure" in the brief and S-01 (C-02). Visual direction says "ultra-realistic" while S-01 says "realistic, performance-balanced" (C-03).</td>
+</tr>
+<tr>
+<td><strong>Reliability</strong></td>
+<td><strong>High for team intent and production philosophy. Low for scope commitments</strong>, because the document repeatedly defers scope until the asset package and team capacity are known.</td>
+</tr>
+<tr>
+<td><strong>Provenance note</strong></td>
+<td>Proposal predates the reconstructed Story Bible by about 12 hours and is the only source that describes the team's working method, tools and risk posture.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What S-02 uniquely supplies:</strong> the production philosophy (polish over feature count), the toolchain (Unity 6 URP, Blender, Figma, Git, AI-assisted environments), the platform caution (Windows is the competition target; macOS is additional and must be tested), the explicit statement that references to Far Cry and Tomb Raider are genre inspiration only, and the requirement to use organizer assets meaningfully.</p>
+<h3>S-03 — LAST_SIGNAL_Project_Proposal_NEXUS_FORGE.pdf</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version</strong></td>
+<td>Same content as S-02</td>
+</tr>
+<tr>
+<td><strong>SHA-256</strong></td>
+<td><code>b506873583891dbd58295d6ee08f839beb740bd2abf09d52dc6c4645c79d7036</code></td>
+</tr>
+<tr>
+<td><strong>Sections recovered</strong></td>
+<td>All 12 sections, 5 pages</td>
+</tr>
+<tr>
+<td><strong>Missing</strong></td>
+<td>Same as S-02</td>
+</tr>
+<tr>
+<td><strong>Conflicts</strong></td>
+<td>None beyond S-02</td>
+</tr>
+<tr>
+<td><strong>Reliability</strong></td>
+<td>High as a rendering of S-02. Not an independent source.</td>
+</tr>
+<tr>
+<td><strong>Provenance note</strong></td>
+<td>PDF export of S-02. Retained as a distribution copy only.</td>
+</tr>
+</tbody>
+</table>
+<h3>S-04 — GAMORA Official Game Topic.pdf</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version</strong></td>
+<td>Original organizer brief</td>
+</tr>
+<tr>
+<td><strong>SHA-256</strong></td>
+<td><code>94a1ebf9667fcdcb94e4face4e7412ea3d244a57ae1b41bf45091262c75fac30</code></td>
+</tr>
+<tr>
+<td><strong>Metadata</strong></td>
+<td>Title "Copy of sponsorship"; author "Dulan Vishwajith"; creator/producer "Canva"; created 28 Nov 2026 06:11 UTC</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>6 pages: title, game concept, game story, <strong>core requirements (minimum)</strong>, mission/tagline, closing</td>
+</tr>
+<tr>
+<td><strong>Sections recovered</strong></td>
+<td>Genre, setting, main objective, story premise, seven minimum core requirements, official mission statement, tagline, strapline</td>
+</tr>
+<tr>
+<td><strong>Missing</strong></td>
+<td>Submission deadline, judging rubric, file-size limits, engine restrictions, content/age rating rules, horror and violence limits, asset licensing terms, credits rules, presentation format, team-size rules</td>
+</tr>
+<tr>
+<td><strong>Conflicts</strong></td>
+<td>None with S-01. This is the authoritative statement of the competition's minimum requirements.</td>
+</tr>
+<tr>
+<td><strong>Reliability</strong></td>
+<td><strong>High.</strong> This is the organizer's own document. It is the primary compliance source.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The seven minimum core requirements, quoted from S-04:</strong></p>
+<ol>
+<li>A single-player game that can be played offline.</li>
+<li>An explorable island environment.</li>
+<li>At least one meaningful challenge, such as a puzzle, hazard, or enemy.</li>
+<li>Item collection and interaction.</li>
+<li>A communication-restoration objective (e.g., repairing a radio tower).</li>
+<li>A clear and successful ending.</li>
+<li>Meaningful use of the organizer-provided assets.</li>
+</ol>
+<h3>S-05 — GAMORA Official Game Topic-Amended.pdf</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version</strong></td>
+<td>Amended organizer brief</td>
+</tr>
+<tr>
+<td><strong>SHA-256</strong></td>
+<td><code>6f6776c26833edf353be5b661c97b1271d2be1203a5e770e117e183918ea4259</code></td>
+</tr>
+<tr>
+<td><strong>Metadata</strong></td>
+<td>Same author and Canva origin; created 29 Nov 2026 06:16 UTC (24 hours after S-04)</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>5 pages: title, game concept, game story, mission/tagline, closing</td>
+</tr>
+<tr>
+<td><strong>Sections recovered</strong></td>
+<td>Identical text to S-04 for genre, setting, objective, story, mission, tagline</td>
+</tr>
+<tr>
+<td><strong>Missing</strong></td>
+<td>The entire <strong>CORE REQUIREMENTS (MINIMUM)</strong> page present in S-04, plus every item listed as missing under S-04</td>
+</tr>
+<tr>
+<td><strong>Conflicts</strong></td>
+<td>C-01: the amended brief omits the seven minimum requirements. It is not safe to assume the omission repeals them.</td>
+</tr>
+<tr>
+<td><strong>Reliability</strong></td>
+<td><strong>High for the pages it contains. Structurally incomplete.</strong></td>
+</tr>
+<tr>
+<td><strong>Provenance note</strong></td>
+<td>The amendment appears to be a re-export with one page removed. There is no accompanying changelog. The seven requirements must continue to be treated as binding until the organizer says otherwise in writing.</td>
+</tr>
+</tbody>
+</table>
+<h3>S-06 — Current project instructions (approved decisions)</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version</strong></td>
+<td>Current commission, 29 Nov 2026</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Five phase briefs plus ten numbered approved decisions and a technical clarity block</td>
+</tr>
+<tr>
+<td><strong>Sections recovered</strong></td>
+<td>All ten decisions, verbatim in intent; technical parameters (QU, frame rates, FEC, tag strength); provenance rules; competition and studio naming</td>
+</tr>
+<tr>
+<td><strong>Missing</strong></td>
+<td>Nothing within its own scope</td>
+</tr>
+<tr>
+<td><strong>Conflicts</strong></td>
+<td>Resolves several S-01 ambiguities; creates no new contradictions when read against S-01 except where noted in §6</td>
+</tr>
+<tr>
+<td><strong>Reliability</strong></td>
+<td><strong>Binding.</strong> This is the highest-authority source in the project.</td>
+</tr>
+<tr>
+<td><strong>Provenance note</strong></td>
+<td>The ten decisions are the project owner's human decisions. They override reconstructed rules where the two differ.</td>
+</tr>
+</tbody>
+</table>
+<h3>S-07 — RK_AUDIT_DOWNLOAD.txt</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version</strong></td>
+<td>n/a</td>
+</tr>
+<tr>
+<td><strong>Content</strong></td>
+<td>"RK-AUDIT-DOWNLOAD-OK / This file was downloaded by Safari during the RK Computer Use audit."</td>
+</tr>
+<tr>
+<td><strong>Relevance</strong></td>
+<td>None to LAST SIGNAL. Recorded only so that the discovery log is complete and no file is silently ignored.</td>
+</tr>
+<tr>
+<td><strong>Reliability</strong></td>
+<td>Not applicable.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>4. Section-Level Recovery Matrix</h2>
+<p><code>R</code> = recovered original (as asserted). <code>N</code> = new development / reconstruction. <code>P</code> = partial. <code>A</code> = approved decision. <code>—</code> = absent.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Content</th>
+<th>Status in S-01</th>
+<th>Independent original exists?</th>
+<th>Authority after this project</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>§A</td>
+<td>Master header, mission, tagline</td>
+<td>R</td>
+<td>No</td>
+<td>Preserved verbatim in intent</td>
+</tr>
+<tr>
+<td>§B</td>
+<td>High concept, genre, pillars</td>
+<td>N</td>
+<td>No</td>
+<td>Adopted as canon pending owner review</td>
+</tr>
+<tr>
+<td>§C</td>
+<td>World history, mystery</td>
+<td>N</td>
+<td>No</td>
+<td>Adopted as canon pending owner review</td>
+</tr>
+<tr>
+<td>§D</td>
+<td>Characters</td>
+<td>N</td>
+<td>No</td>
+<td>Expanded in Part 1 §D</td>
+</tr>
+<tr>
+<td>§E</td>
+<td>Factions and regions</td>
+<td>N</td>
+<td>No</td>
+<td>Expanded in Part 1 §E–§F</td>
+</tr>
+<tr>
+<td>§F</td>
+<td>Survival and progression</td>
+<td>N</td>
+<td>No</td>
+<td>Expanded in Part 1 §I</td>
+</tr>
+<tr>
+<td>§G</td>
+<td>Communications and Relay Chain</td>
+<td>R + reconstructed rules</td>
+<td>No</td>
+<td>Reconciled with decisions 1, 6, 8</td>
+</tr>
+<tr>
+<td>§H</td>
+<td>Five-act structure and narrative rules</td>
+<td>N</td>
+<td>No</td>
+<td>Adopted</td>
+</tr>
+<tr>
+<td>§I</td>
+<td>M1–M30</td>
+<td>N (titles and one-paragraph summaries only)</td>
+<td>No</td>
+<td>Fully developed in Part 1 §H</td>
+</tr>
+<tr>
+<td>§J</td>
+<td>Operator Key, Ledger Core, Handover</td>
+<td>R</td>
+<td>No</td>
+<td>Preserved</td>
+</tr>
+<tr>
+<td>§K</td>
+<td>Compact distress frames</td>
+<td>R (parameters only)</td>
+<td>No</td>
+<td>Completed with reconstructed field layouts</td>
+</tr>
+<tr>
+<td>§L</td>
+<td>Noor's Rule</td>
+<td>R</td>
+<td>No</td>
+<td>Preserved and scoped</td>
+</tr>
+<tr>
+<td>§M</td>
+<td>Bank cells and power</td>
+<td>R</td>
+<td>No</td>
+<td>Preserved and reconciled with decision 8</td>
+</tr>
+<tr>
+<td>§N</td>
+<td>Endings and M30 structure</td>
+<td>R + reconstructed clarifications</td>
+<td>No</td>
+<td>Preserved and completed</td>
+</tr>
+<tr>
+<td>§O</td>
+<td>Warning, forecast, commitment</td>
+<td>R + clarifications</td>
+<td>No</td>
+<td>Preserved</td>
+</tr>
+<tr>
+<td>§P</td>
+<td>Optional content and replay</td>
+<td>N</td>
+<td>No</td>
+<td>Expanded in Part 1 §I and Part 2</td>
+</tr>
+<tr>
+<td>§Q</td>
+<td>Compliance, inventory, validation</td>
+<td>R audit + updated status</td>
+<td>No</td>
+<td>Superseded by this register and the Part 1 inventory</td>
+</tr>
+</tbody>
+</table>
+<h3>4.1 Version comparison</h3>
+<p>Only one narrative version exists on disk. The following table records what can and cannot be said about the named versions. <strong>No claim is made that any version was read, because none was found.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Present on disk?</th>
+<th>What S-01 says about it</th>
+<th>What can be verified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v3.2</td>
+<td>No</td>
+<td>§E.2 contained physical outcome definitions that were not recovered.</td>
+<td>Nothing beyond S-01's statement.</td>
+</tr>
+<tr>
+<td>v3.3</td>
+<td>No</td>
+<td>Source of §A, §J–§O and §Q; source of the 64-symbol frame table; source of the 486-minute baseline and the 18.2-hour completionist figure.</td>
+<td>Nothing directly. S-01's quotations are the only witness.</td>
+</tr>
+<tr>
+<td>v3.4</td>
+<td>No</td>
+<td>Not referenced in S-01.</td>
+<td>Nothing.</td>
+</tr>
+<tr>
+<td>v3.5</td>
+<td>No</td>
+<td>Referenced as containing "later corrections" to frame bit-accounting.</td>
+<td>Nothing.</td>
+</tr>
+<tr>
+<td>v3.6.2</td>
+<td>No</td>
+<td>Referenced as containing later corrections to frame bit-accounting.</td>
+<td>Nothing.</td>
+</tr>
+<tr>
+<td>Reconstructed Story Bible</td>
+<td>Yes (S-01)</td>
+<td>Declares itself a complete working reconstruction.</td>
+<td>Fully readable; internally consistent except where §6 records otherwise.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Conclusion of the version comparison:</strong> a true diff between v3.3, v3.4, v3.5, v3.6.2 and the reconstruction is impossible with the available evidence. The project must proceed on the reconstruction plus the ten approved decisions, and must not describe the result as a recovered v3.3 text.</p>
+</blockquote>
+<hr>
+<h2>5. Content Inventory by Domain</h2>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Recovered?</th>
+<th>Where</th>
+<th>Completeness</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mission statement and tagline</td>
+<td>Yes</td>
+<td>S-01 §A, S-04 p.4</td>
+<td>Complete</td>
+<td>Verbatim agreement between sources</td>
+</tr>
+<tr>
+<td>Competition minimum requirements</td>
+<td>Yes</td>
+<td>S-04 p.4</td>
+<td>Complete</td>
+<td>Seven items</td>
+</tr>
+<tr>
+<td>Island name and regions</td>
+<td>Reconstructed</td>
+<td>S-01 §C, §E</td>
+<td>Names and one-line descriptions only</td>
+<td>No map, no distances, no biome data</td>
+</tr>
+<tr>
+<td>Historical timeline</td>
+<td>Reconstructed</td>
+<td>S-01 §C</td>
+<td>Three eras, no dates</td>
+<td>Dates added as <code>[NEW DEVELOPMENT]</code> in Part 1</td>
+</tr>
+<tr>
+<td>Protagonist</td>
+<td>Reconstructed</td>
+<td>S-01 §D</td>
+<td>One paragraph</td>
+<td>No voice, no backstory detail</td>
+</tr>
+<tr>
+<td>Principal antagonist</td>
+<td>Reconstructed</td>
+<td>S-01 §D</td>
+<td>One paragraph</td>
+<td>Motive present, no scene history</td>
+</tr>
+<tr>
+<td>Supporting cast</td>
+<td>Reconstructed</td>
+<td>S-01 §D</td>
+<td>7 named characters, 1–3 sentences each</td>
+<td>No arcs, no relationships beyond a short "relationship core"</td>
+</tr>
+<tr>
+<td>Factions</td>
+<td>Reconstructed</td>
+<td>S-01 §E</td>
+<td>5 factions, one sentence each</td>
+<td>No hierarchy, territory or goals</td>
+</tr>
+<tr>
+<td>Relay Chain A–D</td>
+<td>Reconstructed</td>
+<td>S-01 §G, §Q</td>
+<td>Component names, recovery missions, custody</td>
+<td>Custody corrected by decision 6</td>
+</tr>
+<tr>
+<td>Bank and power</td>
+<td>Reconstructed</td>
+<td>S-01 §G, §M</td>
+<td>130 QU model, mission-by-mission state</td>
+<td>Diagnostic energy source undefined until decision 8</td>
+</tr>
+<tr>
+<td>Radio frames</td>
+<td>Reconstructed</td>
+<td>S-01 §G, §K</td>
+<td>64 symbols, 160 baud, modulation, FEC totals</td>
+<td>Field-level layout absent; reconstructed in Part 1 §J</td>
+</tr>
+<tr>
+<td>Endings</td>
+<td>Reconstructed</td>
+<td>S-01 §N</td>
+<td>Four names, gates, one-paragraph summaries</td>
+<td>Scene-level content absent</td>
+</tr>
+<tr>
+<td>M1–M30</td>
+<td>Reconstructed</td>
+<td>S-01 §I</td>
+<td>Titles + 4–6 lines each</td>
+<td>No objectives, encounters, dialogue or tests</td>
+</tr>
+<tr>
+<td>Dialogue</td>
+<td>Absent</td>
+<td>—</td>
+<td>0 lines</td>
+<td>Part 1 §L provides reference lines and rules</td>
+</tr>
+<tr>
+<td>Art direction</td>
+<td>Partial</td>
+<td>S-02 §6</td>
+<td>Principles only</td>
+<td>No art bible</td>
+</tr>
+<tr>
+<td>Technical architecture</td>
+<td>Absent</td>
+<td>—</td>
+<td>0</td>
+<td>Part 2 supplies it</td>
+</tr>
+<tr>
+<td>Production schedule</td>
+<td>Absent</td>
+<td>—</td>
+<td>0 dates</td>
+<td>Part 2 supplies a relative plan</td>
+</tr>
+<tr>
+<td>Testing</td>
+<td>Absent</td>
+<td>—</td>
+<td>0</td>
+<td>Part 2 supplies registers</td>
+</tr>
+<tr>
+<td>Asset licensing</td>
+<td>Absent</td>
+<td>—</td>
+<td>0</td>
+<td>External verification required</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>6. Conflicts Register</h2>
+<p>Each conflict is assigned an ID, a severity, a resolution and an owner. "Resolved" means the documentation now states one position. "Owner decision required" means canon is preserved and the issue is flagged rather than silently changed.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Conflict</th>
+<th>Sources</th>
+<th>Severity</th>
+<th>Resolution</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C-01</td>
+<td>Amended GAMORA brief omits the seven minimum core requirements present in the original</td>
+<td>S-04 vs S-05</td>
+<td>HIGH</td>
+<td>Treat all seven as binding. Record the omission and seek written confirmation.</td>
+<td>Open — external verification</td>
+</tr>
+<tr>
+<td>C-02</td>
+<td>Genre described as "Open-World Survival Adventure" and as "single-player survival adventure"</td>
+<td>S-02 table vs S-04/S-01</td>
+<td>MEDIUM</td>
+<td>Canonical genre is "single-player survival adventure". "Open-world" is not used as a genre claim; the island is described as interconnected and gated.</td>
+<td>Resolved</td>
+</tr>
+<tr>
+<td>C-03</td>
+<td>Visual direction "ultra-realistic" vs "realistic, performance-balanced"</td>
+<td>S-02 §6 vs S-01 header</td>
+<td>MEDIUM</td>
+<td>Canonical direction is realistic and performance-balanced, with selective high detail where it reads on screen.</td>
+<td>Resolved</td>
+</tr>
+<tr>
+<td>C-04</td>
+<td>Campaign length: 486-minute baseline, "8-hour campaign" target, 18.2-hour completionist figure</td>
+<td>S-01 §I, §P; commission brief</td>
+<td>HIGH</td>
+<td>All three are estimates. The 486-minute figure is used as a planning baseline only and is labelled unverified. Completionist figure is retained as an unverified target.</td>
+<td>Resolved as unverified</td>
+</tr>
+<tr>
+<td>C-05</td>
+<td>M30 total duration implied as 40 minutes in some planning language while Parts A+B+C total 45 minutes</td>
+<td>Commission brief vs S-01 §N</td>
+<td>LOW</td>
+<td>M30 is 45 minutes: Part A 10, Part B 8, Part C 27. Campaign baseline adjusted to keep 486 total.</td>
+<td>Resolved</td>
+</tr>
+<tr>
+<td>C-06</td>
+<td>Part A described as optional, but decision 10 makes it mandatory below five live masts for a Terms qualification</td>
+<td>S-01 §N vs decision 10</td>
+<td>HIGH</td>
+<td>Decision 10 governs. Part A is conditionally mandatory; the branch panel states the condition.</td>
+<td>Resolved by approved decision</td>
+</tr>
+<tr>
+<td>C-07</td>
+<td>Terms requires a Plain forecast of Safe or Sealed, but Sealed requires an armed Counterweight</td>
+<td>S-01 §N</td>
+<td>MEDIUM</td>
+<td>Below five live masts, Terms requires Part A and an armed Counterweight. At five to seven live masts, Safe is available without it.</td>
+<td>Resolved by approved decision 10</td>
+</tr>
+<tr>
+<td>C-08</td>
+<td>Open Mode requires an armed Counterweight even when mast count would make it unnecessary</td>
+<td>S-01 §N vs decision 10</td>
+<td>MEDIUM</td>
+<td>Open Channel intentionally accepts Sealed as the price of a guaranteed controlled closure. Standing Watch alone gains the mast-count exemption.</td>
+<td>Resolved</td>
+</tr>
+<tr>
+<td>C-09</td>
+<td>M26 diagnostic described as "conditioning only" but assigned a 13 QU budget</td>
+<td>S-01 §M vs decision 8</td>
+<td>HIGH</td>
+<td>The 13 QU is drawn from the Dam service feed through an isolated diagnostic loop and dummy load, not from the bank. Bank state remains 0 QU.</td>
+<td>Resolved by reconstructed rule</td>
+</tr>
+<tr>
+<td>C-10</td>
+<td>Noor's M22 whisper staged ambiguously as present or remote</td>
+<td>S-01 §I M22 vs decision 4</td>
+<td>HIGH</td>
+<td>M22 uses an intercepted recording. M26 is the physical reunion.</td>
+<td>Resolved by approved decision</td>
+</tr>
+<tr>
+<td>C-11</td>
+<td>Maren's reveal described as "flight records" but no records were specified</td>
+<td>S-01 §D vs decision 3</td>
+<td>HIGH</td>
+<td>M2 wreck log + M10 flight and schedule records establish the route; M28 Ledger confirms the pressure.</td>
+<td>Resolved by approved decision</td>
+</tr>
+<tr>
+<td>C-12</td>
+<td>Component C custody listed as Rowan → stash → second stash → Rowan → Nuwan, with the handoff mission unstated</td>
+<td>S-01 §Q</td>
+<td>MEDIUM</td>
+<td>Handoff occurs at the M24 trailhead. Nuwan carries C to the Coupling Vault.</td>
+<td>Resolved by approved decision 6</td>
+</tr>
+<tr>
+<td>C-13</td>
+<td>"Ledger Core custody" unresolved after rescue</td>
+<td>S-01 §G, §Q</td>
+<td>HIGH</td>
+<td>Core remains at Lumen. Noor provides PSN a secure digital copy after rescue. Key and Handover Record surrender per custody rules.</td>
+<td>Resolved by approved decision 9</td>
+</tr>
+<tr>
+<td>C-14</td>
+<td>Frame field layout absent although totals are fixed</td>
+<td>S-01 §G, §K</td>
+<td>MEDIUM</td>
+<td>Four 64-symbol layouts reconstructed to satisfy the recovered totals, labelled <code>[RECONSTRUCTED RULE]</code>.</td>
+<td>Resolved as reconstruction</td>
+</tr>
+<tr>
+<td>C-15</td>
+<td>"Safe / Strain / Fracture / Sealed" physical consequences never defined</td>
+<td>S-01 §N</td>
+<td>HIGH</td>
+<td>Defined in Part 1 §K and §J as narrative and gameplay outcomes.</td>
+<td>Resolved — owner approval recommended</td>
+</tr>
+<tr>
+<td>C-16</td>
+<td>Proposal says Windows build "may be produced" while competition requires a build</td>
+<td>S-02 §8 vs S-04</td>
+<td>MEDIUM</td>
+<td>Windows is the competition target and is treated as mandatory. macOS is additional.</td>
+<td>Resolved</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>7. Approved Decisions Register</h2>
+<p>These ten decisions are binding. Every later document must comply. Where a document appears to contradict one, the decision wins.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Decision</th>
+<th>Canonical effect</th>
+<th>Applied in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Active relay masts act as fictional resonant coupling points. Disabling masts reduces coupled load on the Throat during the final burst.</td>
+<td>Mast count is both an energy variable and a physical-risk variable.</td>
+<td>Part 1 §J, §K; Part 2 §D</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ostrander's Open Mode choice is conditional and believable. Full Evidence exposes her responsibility; the armed Counterweight provides a controlled Sealed outcome. She chooses transparent retuning over continuing secrecy. She is not innocent or redeemed.</td>
+<td>Open Mode has a political and physical reason, not a moral conversion.</td>
+<td>Part 1 §D, §H M30, §K</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Maren's flight-path discovery is grounded through M2 wreck logs and M10 flight/schedule records, with later confirmation clearly identified.</td>
+<td>No confession scene carries the reveal.</td>
+<td>Part 1 §D, §H M2, M10, M28</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Noor's M22 whisper is remote, recorded or intercepted. M26 is the physical reunion.</td>
+<td>Noor is absent in M22.</td>
+<td>Part 1 §H M22, M26</td>
+</tr>
+<tr>
+<td>5</td>
+<td>M19–M20 include deal/heist route continuity. Heist increases security; deal allows easier Harbor Office access.</td>
+<td>Harbor choice has persistent consequences.</td>
+<td>Part 1 §H M19–M20; Part 2 §E</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Custody: B by Isha/skiff team to Transmitter Hall; C handed by Rowan to Nuwan at M24 trailhead, Nuwan to Coupling Vault (the M26 delivery is reported, not depicted); D carried alone by Rowan and installed at the mast in M27; six bank cells by rig/porters, never more than one per person on foot.</td>
+<td>Custody chain is fixed and testable.</td>
+<td>Part 1 §H, §J; registers</td>
+</tr>
+<tr>
+<td>7</td>
+<td>D12 occurs after M28 in the afternoon and before the M29 dusk-to-dawn charge cycle.</td>
+<td>One clear commitment gate.</td>
+<td>Part 1 §H D12, M29</td>
+</tr>
+<tr>
+<td>8</td>
+<td>M26 diagnostic uses a separate low-energy diagnostic sense loop and dummy load. Bulk charger OFF. Diagnostic budget 13 QU. Bank remains at 0 QU.</td>
+<td>No hidden charging.</td>
+<td>Part 1 §J; Part 2 §E</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Ledger Core remains at Lumen. Noor provides a secure digital evidence copy to the PSN after rescue. Physical Operator Key and Handover Record surrendered per custody rules.</td>
+<td>No one carries the Core.</td>
+<td>Part 1 §J, §K</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Standing Watch: 5–7 masts live (0–2 disabled) → Counterweight not required. Fewer than 5 live (3–7 disabled) → Part A must arm the Counterweight and accept Sealed to qualify for Terms.</td>
+<td>Standing Watch is reachable at any mast count, at a cost.</td>
+<td>Part 1 §K; Part 2 §E</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>8. Reliability and Provenance Assessment</h2>
+<h3>8.1 Reliability scale</h3>
+<table>
+<thead>
+<tr>
+<th>Rating</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A — Verified</strong></td>
+<td>Independently confirmed by an external authority or by direct inspection of the artifact.</td>
+</tr>
+<tr>
+<td><strong>B — Corroborated</strong></td>
+<td>Two or more independent project sources agree.</td>
+</tr>
+<tr>
+<td><strong>C — Single-source</strong></td>
+<td>One project source asserts it; no corroboration.</td>
+</tr>
+<tr>
+<td><strong>D — Reconstructed</strong></td>
+<td>Newly written to fill a gap; explicitly not recovered.</td>
+</tr>
+<tr>
+<td><strong>E — Unverified external</strong></td>
+<td>Depends on an outside party (organizer, Fab, hardware) and has not been checked.</td>
+</tr>
+</tbody>
+</table>
+<h3>8.2 Assessment by claim class</h3>
+<table>
+<thead>
+<tr>
+<th>Claim class</th>
+<th>Rating</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Competition mission, tagline, genre, setting</td>
+<td><strong>A</strong></td>
+<td>Organizer document inspected directly.</td>
+</tr>
+<tr>
+<td>Seven minimum requirements</td>
+<td><strong>A</strong> for S-04; <strong>C</strong> for their continued force after S-05</td>
+<td>S-04 is authoritative; S-05 omission unresolved.</td>
+</tr>
+<tr>
+<td>Team and studio identity</td>
+<td><strong>B</strong></td>
+<td>Proposal and commission agree.</td>
+</tr>
+<tr>
+<td>Island name, regions, factions, cast names</td>
+<td><strong>C/D</strong></td>
+<td>Only the reconstruction asserts them; it labels them new development.</td>
+</tr>
+<tr>
+<td>Relay Chain components, bank model, Quiet Limit formulas, frame parameters</td>
+<td><strong>C</strong></td>
+<td>Reconstructed source claims recovery from v3.3; no original available.</td>
+</tr>
+<tr>
+<td>Ten approved decisions</td>
+<td><strong>A</strong></td>
+<td>Direct human instruction.</td>
+</tr>
+<tr>
+<td>Mission durations and campaign length</td>
+<td><strong>D/E</strong></td>
+<td>Estimates; never playtested.</td>
+</tr>
+<tr>
+<td>Fab asset availability, licence, polycount, URP compatibility</td>
+<td><strong>E</strong></td>
+<td>Not checked. URLs supplied, contents unknown.</td>
+</tr>
+<tr>
+<td>GAMORA horror/violence rules</td>
+<td><strong>E</strong></td>
+<td>No rules document found.</td>
+</tr>
+<tr>
+<td>macOS Intel performance</td>
+<td><strong>E</strong></td>
+<td>No build, no capture, no benchmark.</td>
+</tr>
+<tr>
+<td>Unity 6 URP feasibility</td>
+<td><strong>C</strong></td>
+<td>Standard engine capability, but no project exists.</td>
+</tr>
+</tbody>
+</table>
+<h3>8.3 Statements this project will not make</h3>
+<ul>
+<li>That any passage is verbatim v3.3 text.</li>
+<li>That the eight-hour campaign has been played or timed.</li>
+<li>That the 45–60 minute vertical slice exists.</li>
+<li>That the four Fab assets are free, licensed, downloaded, owned or compatible.</li>
+<li>That the game complies with GAMORA content rules.</li>
+<li>That any frame rate has been achieved on any device.</li>
+</ul>
+<hr>
+<h2>9. Recovery Actions Taken</h2>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Extracted all PDF text to plain text for section-level reading</td>
+<td>Complete; stored in <code>Documentation/_extracted/</code></td>
+</tr>
+<tr>
+<td>Extracted DOCX paragraphs and tables</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Computed SHA-256 for all five project files</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Built section-level recovery matrix</td>
+<td>Complete (§4)</td>
+</tr>
+<tr>
+<td>Built conflicts register</td>
+<td>Complete (§6)</td>
+</tr>
+<tr>
+<td>Reconciled the ten decisions against S-01</td>
+<td>Complete (§7)</td>
+</tr>
+<tr>
+<td>Preserved all named characters, factions, locations, components and endings</td>
+<td>Complete; carried into Part 1</td>
+</tr>
+<tr>
+<td>Marked every reconstructed field, layout and rule</td>
+<td>Complete; labels applied in Part 1 and Part 2</td>
+</tr>
+<tr>
+<td>Searched for missing versions</td>
+<td>Complete; none found</td>
+</tr>
+<tr>
+<td>Verified absence of embedded images or appendices</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Applied the independent audit correction pass (F-01 to F-07)</td>
+<td>Complete; Part 1 v1.5 and Part 2 v1.3; decision 6 clarified as reported delivery</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>10. Remaining Gaps and Owner Actions</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Gap</th>
+<th>Impact</th>
+<th>Required action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>v3.3–v3.6.2 originals absent</td>
+<td>Cannot prove recovered status</td>
+<td>Supply originals if they exist; otherwise accept reconstruction status permanently</td>
+<td>Project owner</td>
+</tr>
+<tr>
+<td>2</td>
+<td>GAMORA content rules absent</td>
+<td>Cannot guarantee compliance on horror/violence</td>
+<td>Request rules from organizers in writing</td>
+<td>Producer</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Fab asset licence unverified</td>
+<td>Cannot claim permitted use</td>
+<td>Check each listing's licence and download terms; record proof</td>
+<td>Producer</td>
+</tr>
+<tr>
+<td>4</td>
+<td>No playtest data</td>
+<td>All durations unverified</td>
+<td>Run timed playtests after vertical slice</td>
+<td>Design lead</td>
+</tr>
+<tr>
+<td>5</td>
+<td>No performance capture</td>
+<td>No frame-rate claim possible</td>
+<td>Profile on MacBook Pro 2019 and a Windows target</td>
+<td>Tech lead</td>
+</tr>
+<tr>
+<td>6</td>
+<td>No Unity project</td>
+<td>Implementation not started (by instruction)</td>
+<td>Begin only after documentation sign-off</td>
+<td>Tech lead</td>
+</tr>
+<tr>
+<td>7</td>
+<td>No dialogue script</td>
+<td>Voice production blocked</td>
+<td>Commission full script from Part 1 §L reference</td>
+<td>Narrative lead</td>
+</tr>
+<tr>
+<td>8</td>
+<td>No art bible</td>
+<td>Visual consistency at risk</td>
+<td>Produce art bible from Part 1 §C/§F and Part 2 §F–§G</td>
+<td>Art lead</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Amended brief omits core requirements</td>
+<td>Compliance ambiguity</td>
+<td>Obtain written confirmation that the seven requirements still apply</td>
+<td>Producer</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Submission deadline unknown</td>
+<td>Schedule cannot be fixed</td>
+<td>Obtain official timeline</td>
+<td>Producer</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>11. Certification</h2>
+<p>This register certifies the following, and nothing more:</p>
+<ul>
+<li>Every file listed in §2 was opened and read.</li>
+<li>The workspace itself contained no project files.</li>
+<li>No v3.3, v3.4, v3.5 or v3.6.2 source exists on the inspected machine.</li>
+<li>The reconstructed Story Bible is the sole narrative source and declares its own reconstruction.</li>
+<li>The ten approved decisions are recorded without alteration.</li>
+<li>All conflicts found are listed with a resolution or an explicit open status.</li>
+<li>No reconstructed material has been labelled recovered.</li>
+</ul>
+<p><strong>Register status:</strong> COMPLETE for Phase 1.
+<strong>Next document:</strong> <code>Story_Bible_Master_Outline.md</code>.</p>
+<hr>
+<p><em>End of Source Recovery Register v1.0</em></p>
+<p>&lt;&lt;<PAGEBREAK>&gt;&gt;</p>
+<h1>GAMORA OFFICIAL ASSET REGISTER</h1>
+<h2>LAST SIGNAL — NEXUS FORGE</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Document ID</td>
+<td>GAMORA-REG-001</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Date of record</td>
+<td>2026-11-29</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>LAST SIGNAL</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>NEXUS FORGE</td>
+</tr>
+<tr>
+<td>Studio</td>
+<td>RK VANTAGE GAMES</td>
+</tr>
+<tr>
+<td>Engine</td>
+<td>Unity 6 URP</td>
+</tr>
+<tr>
+<td>3D pipeline</td>
+<td>Blender → Unity</td>
+</tr>
+<tr>
+<td>Register owner</td>
+<td>NEXUS FORGE technical art</td>
+</tr>
+<tr>
+<td>Scope</td>
+<td>The four GAMORA-mandated Fab assets only</td>
+</tr>
+<tr>
+<td>Evidence location</td>
+<td><code>LAST_SIGNAL/Documentation/Assets/_evidence/</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>1. Purpose and authority</h2>
+<p>This register is the authoritative record of the four official GAMORA assets. It records what the listings actually say, what was actually obtained, and what remains unverified. It does not record intent as fact.</p>
+<p>Three rules govern every entry:</p>
+<ol>
+<li><strong>A listing page is evidence of a listing, not of a file.</strong> Price, format and licence data below come from the live listing pages captured on 2026-11-29. They are not evidence that a file was downloaded.</li>
+<li><strong>No asset is marked owned, licensed, downloaded or integrated without a file on disk and a hash.</strong> At the time of this version, no asset file exists on disk. Every acquisition field therefore reads <code>NOT ACQUIRED</code>.</li>
+<li><strong>No substitute is an official asset.</strong> Nothing generated, modelled or downloaded from elsewhere may be placed in <code>Assets/GAMORA_Official/</code> and labelled official.</li>
+</ol>
+<p>The register is the parent document for:</p>
+<ul>
+<li><code>GAMORA_Asset_Acquisition_Report.md</code> — what happened during acquisition and why.</li>
+<li><code>GAMORA_Asset_Technical_Audit.md</code> — file-level condition, once files exist.</li>
+<li><code>GAMORA_Asset_Integration_Matrix.md</code> — how each asset is used in gameplay.</li>
+</ul>
+<hr>
+<h2>2. Verification method</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Method</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Listing reachable</td>
+<td>HTTPS GET of each official URL, HTTP 200</td>
+<td>All four reachable</td>
+</tr>
+<tr>
+<td>Listing metadata</td>
+<td>Embedded <code>js-json-data-prefetched-data</code> JSON parsed from each page</td>
+<td>All four parsed</td>
+</tr>
+<tr>
+<td>Session state</td>
+<td>Listing payload reports <code>/i/users/me</code> → <code>isAnonymous: true</code></td>
+<td>Not authenticated</td>
+</tr>
+<tr>
+<td>Licence terms</td>
+<td><code>https://www.fab.com/eula</code> fetched and read</td>
+<td>Fab Standard License summary captured</td>
+</tr>
+<tr>
+<td>Local library</td>
+<td>Search of <code>~/Library/Application Support/Epic</code>, <code>~/Downloads</code>, <code>~/Documents</code>, <code>~/Desktop</code> for <code>.fbx</code>, <code>.blend</code>, <code>.zip</code></td>
+<td>No Fab asset archives found</td>
+</tr>
+<tr>
+<td>Download attempt</td>
+<td>None performed</td>
+<td>Would require authentication; deliberately not attempted</td>
+</tr>
+</tbody>
+</table>
+<p>Evidence files and their SHA-256 hashes are listed in Appendix A.</p>
+<hr>
+<h2>3. Summary table</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Asset</th>
+<th>Publisher</th>
+<th>Licence tiers</th>
+<th>Price (USD)</th>
+<th>Download formats</th>
+<th>Acquisition</th>
+<th>Unity status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Wooden Crate Low-poly PBR</td>
+<td>Max3d</td>
+<td>Personal, Professional</td>
+<td>0.00 / 0.00</td>
+<td>FBX, GLB, glTF, USDZ</td>
+<td>NOT ACQUIRED</td>
+<td>NOT IMPORTED</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Power Cable</td>
+<td>Quixel Megascans</td>
+<td>Personal, Professional</td>
+<td>0.00 / 0.00</td>
+<td>FBX, glTF, GLB, USDZ, ZBrush</td>
+<td>NOT ACQUIRED</td>
+<td>NOT IMPORTED</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Bridge</td>
+<td>TAK0YT0</td>
+<td>CC-BY</td>
+<td>0.00</td>
+<td>FBX, OBJ, glTF, GLB, USDZ</td>
+<td>NOT ACQUIRED</td>
+<td>NOT IMPORTED</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Military Radio</td>
+<td>DTry</td>
+<td>Personal, Professional</td>
+<td>0.00 / 10.99</td>
+<td>FBX, Blender, Unreal Engine</td>
+<td>NOT ACQUIRED</td>
+<td>NOT IMPORTED</td>
+</tr>
+</tbody>
+</table>
+<p><strong>All four are free at the Personal tier.</strong> No purchase is required for any of the four. The Military Radio's 10.99 USD figure applies only to the Professional tier, which grants the same rights as Personal under the Fab Standard License and is not required for this project.</p>
+<hr>
+<h2>4. Asset records</h2>
+<h3>4.1 Wooden Crate Low-poly PBR</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Official URL</strong></td>
+<td>https://www.fab.com/listings/22727fd0-7c3d-4a4b-9925-60fab76f7abb</td>
+</tr>
+<tr>
+<td><strong>Fab listing ID</strong></td>
+<td><code>22727fd0-7c3d-4a4b-9925-60fab76f7abb</code></td>
+</tr>
+<tr>
+<td><strong>Exact asset name</strong></td>
+<td>Wooden Crate Low-poly PBR</td>
+</tr>
+<tr>
+<td><strong>Publisher</strong></td>
+<td>Max3d</td>
+</tr>
+<tr>
+<td><strong>Listing type</strong></td>
+<td>3D model</td>
+</tr>
+<tr>
+<td><strong>First published</strong></td>
+<td>2024-10-03</td>
+</tr>
+<tr>
+<td><strong>Licence options</strong></td>
+<td>Personal (0.00 USD), Professional (0.00 USD)</td>
+</tr>
+<tr>
+<td><strong>Licence family</strong></td>
+<td>Fab Standard License</td>
+</tr>
+<tr>
+<td><strong>CC variant</strong></td>
+<td>No (<code>isCc: false</code>, <code>isCc0: false</code>)</td>
+</tr>
+<tr>
+<td><strong>Price</strong></td>
+<td>Free at both tiers</td>
+</tr>
+<tr>
+<td><strong>Download formats offered</strong></td>
+<td>FBX; converted GLB, glTF, USDZ</td>
+</tr>
+<tr>
+<td><strong>Source formats in package</strong></td>
+<td>3ds Max, Blender, Cinema 4D, Maya, ZBrush, FBX, OBJ, GLB, glTF, USD, USDZ, Unity, Unreal Engine, UEFN source and reference, additional files</td>
+</tr>
+<tr>
+<td><strong>FBX available</strong></td>
+<td>Yes — FBX is the primary downloadable format</td>
+</tr>
+<tr>
+<td><strong>Acquisition status</strong></td>
+<td>ACCESSIBLE, NOT DOWNLOADED — Epic account login required</td>
+</tr>
+<tr>
+<td><strong>Downloaded filename</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File format on disk</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File size</strong></td>
+<td>Not published on listing; not determinable before download</td>
+</tr>
+<tr>
+<td><strong>SHA-256 of original</strong></td>
+<td>None — no file</td>
+</tr>
+<tr>
+<td><strong>Technical condition</strong></td>
+<td>Not assessed at file level. Listing claims: low-poly, PNG textures, PBR metalness workflow, one texture set, "optimized for mobile games". Polygon count, scale, pivot and UV layout are unpublished and unverified.</td>
+</tr>
+<tr>
+<td><strong>Processing requirements</strong></td>
+<td>URP material conversion; collider generation; LOD decision; pivot and scale verification; texture import settings</td>
+</tr>
+<tr>
+<td><strong>Gameplay use</strong></td>
+<td>Searchable supply container; resource cache; camp storage; salvage crate</td>
+</tr>
+<tr>
+<td><strong>Relevant missions</strong></td>
+<td>M1, M2, M5, M11, M19, M20, M21, M22, M26, M29, M30</td>
+</tr>
+<tr>
+<td><strong>Unity integration status</strong></td>
+<td>NOT IMPORTED</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Notes.</strong> The listing description is four short lines and publishes no dimensions, triangle count or LOD information. Because it is described as mobile-optimised, the likely triangle budget is low enough for a hero-adjacent prop, but this must be confirmed from the FBX. The "PBR metalness" note implies separate metallic and roughness maps rather than a Unity-packed mask; the URP conversion step is therefore mandatory, not optional.</p>
+<hr>
+<h3>4.2 Power Cable</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Official URL</strong></td>
+<td>https://www.fab.com/listings/629d72bb-c265-44ee-be42-9b943465eaa7</td>
+</tr>
+<tr>
+<td><strong>Fab listing ID</strong></td>
+<td><code>629d72bb-c265-44ee-be42-9b943465eaa7</code></td>
+</tr>
+<tr>
+<td><strong>Exact asset name</strong></td>
+<td>Power Cable</td>
+</tr>
+<tr>
+<td><strong>Publisher</strong></td>
+<td>Quixel Megascans</td>
+</tr>
+<tr>
+<td><strong>Listing type</strong></td>
+<td>3D model</td>
+</tr>
+<tr>
+<td><strong>First published</strong></td>
+<td>2026-11-06</td>
+</tr>
+<tr>
+<td><strong>Licence options</strong></td>
+<td>Personal (0.00 USD), Professional (0.00 USD)</td>
+</tr>
+<tr>
+<td><strong>Licence family</strong></td>
+<td>Fab Standard License (Megascans terms via Fab)</td>
+</tr>
+<tr>
+<td><strong>CC variant</strong></td>
+<td>No (<code>isCc: false</code>, <code>isCc0: false</code>)</td>
+</tr>
+<tr>
+<td><strong>Price</strong></td>
+<td>Free at both tiers</td>
+</tr>
+<tr>
+<td><strong>Download formats offered</strong></td>
+<td>FBX; glTF; GLB; USDZ; ZBrush</td>
+</tr>
+<tr>
+<td><strong>Source formats in package</strong></td>
+<td>ZBrush, FBX, glTF, GLB, USDZ</td>
+</tr>
+<tr>
+<td><strong>FBX available</strong></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><strong>Acquisition status</strong></td>
+<td>ACCESSIBLE, NOT DOWNLOADED — Epic account login required</td>
+</tr>
+<tr>
+<td><strong>Downloaded filename</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File format on disk</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File size</strong></td>
+<td>Not published on listing; not determinable before download</td>
+</tr>
+<tr>
+<td><strong>SHA-256 of original</strong></td>
+<td>None — no file</td>
+</tr>
+<tr>
+<td><strong>Technical condition</strong></td>
+<td>Not assessed at file level. Listing publishes: texel density 5388 px/m; physical size 0.32 m × 0.58 m × 0.09 m; closed mesh; maps AO, Displacement (high tier only), Specular, Basecolor, Bump, Cavity, Gloss, Normal, Roughness.</td>
+</tr>
+<tr>
+<td><strong>Processing requirements</strong></td>
+<td>URP conversion from Megascans map set; LOD generation; collider simplification; <strong>scale reinterpretation — see note</strong></td>
+</tr>
+<tr>
+<td><strong>Gameplay use</strong></td>
+<td>Power-routing connector; relay splice; generator repair; radio restoration; electrical puzzle</td>
+</tr>
+<tr>
+<td><strong>Relevant missions</strong></td>
+<td>M6, M9, M12, M14, M26, M29, M30</td>
+</tr>
+<tr>
+<td><strong>Unity integration status</strong></td>
+<td>NOT IMPORTED</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Critical technical note — the asset is a plug, not a cable run.</strong> The published physical size is 0.32 m × 0.58 m × 0.09 m. That is a short cord with a plug, consistent with the listing tags (<code>plug</code>, <code>adapter</code>, <code>cord</code>, <code>office</code>). It is <strong>not</strong> a multi-metre cable span. Any integration plan that assumes a long cable will fail at first import.</p>
+<p>Two viable responses, both documented in the integration matrix:</p>
+<ol>
+<li>Use the asset as the <strong>connector prop</strong> at each end of a run, with a custom tiled cable spline between them. This preserves the official asset in the role it was authored for.</li>
+<li>Use the asset as a <strong>short jumper lead</strong> in tight spaces (cabinet, truck, relay hut) where 0.58 m is the correct scale.</li>
+</ol>
+<p>The 0.58 m dimension must be confirmed in Blender before any prefab is authored. If the FBX imports at a different unit scale, the dimension check is the first validation gate.</p>
+<hr>
+<h3>4.3 Bridge</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Official URL</strong></td>
+<td>https://www.fab.com/listings/71b99663-eed6-40e0-9674-96b218efc974</td>
+</tr>
+<tr>
+<td><strong>Fab listing ID</strong></td>
+<td><code>71b99663-eed6-40e0-9674-96b218efc974</code></td>
+</tr>
+<tr>
+<td><strong>Exact asset name</strong></td>
+<td>Bridge</td>
+</tr>
+<tr>
+<td><strong>Publisher</strong></td>
+<td>TAK0YT0</td>
+</tr>
+<tr>
+<td><strong>Listing type</strong></td>
+<td>3D model</td>
+</tr>
+<tr>
+<td><strong>First published</strong></td>
+<td>2026-07-08</td>
+</tr>
+<tr>
+<td><strong>Licence options</strong></td>
+<td>CC-BY (0.00 USD)</td>
+</tr>
+<tr>
+<td><strong>Licence family</strong></td>
+<td>Creative Commons Attribution</td>
+</tr>
+<tr>
+<td><strong>CC variant</strong></td>
+<td>Yes (<code>isCc: true</code>). The listing payload also sets <code>isCc0: true</code>, which conflicts with the licence name CC-BY.</td>
+</tr>
+<tr>
+<td><strong>Price</strong></td>
+<td>Free</td>
+</tr>
+<tr>
+<td><strong>Download formats offered</strong></td>
+<td>FBX; OBJ; glTF; GLB; USDZ</td>
+</tr>
+<tr>
+<td><strong>Source formats in package</strong></td>
+<td>FBX, OBJ, glTF, GLB, USDZ</td>
+</tr>
+<tr>
+<td><strong>FBX available</strong></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><strong>Acquisition status</strong></td>
+<td>ACCESSIBLE, NOT DOWNLOADED — Epic account login required</td>
+</tr>
+<tr>
+<td><strong>Downloaded filename</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File format on disk</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File size</strong></td>
+<td>Not published on listing; not determinable before download</td>
+</tr>
+<tr>
+<td><strong>SHA-256 of original</strong></td>
+<td>None — no file</td>
+</tr>
+<tr>
+<td><strong>Technical condition</strong></td>
+<td>Not assessed at file level. Listing publishes: full PBR texture set at 4096 × 4096. Triangle count, span dimensions, modularity and collision structure are unpublished.</td>
+</tr>
+<tr>
+<td><strong>Processing requirements</strong></td>
+<td>Attribution record; 4K → 2K/1K texture downscale; URP conversion; LOD generation; collider construction; span measurement; modular split if single mesh</td>
+</tr>
+<tr>
+<td><strong>Gameplay use</strong></td>
+<td>Ravine and river traversal; route unlock; mission progression gate; component transport route</td>
+</tr>
+<tr>
+<td><strong>Relevant missions</strong></td>
+<td>M4, M8, M17, M24, M25, M30</td>
+</tr>
+<tr>
+<td><strong>Unity integration status</strong></td>
+<td>NOT IMPORTED</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Licence note.</strong> CC-BY requires attribution. The conflicting <code>isCc0</code> flag in the listing payload does not override the named licence. Until the downloaded package's <code>LICENSE</code> file is read, treat this asset as <strong>attribution-required</strong> and record the credit line in the project credits and in <code>GAMORA_Asset_Acquisition_Report.md</code> §6.</p>
+<p><strong>Technical note.</strong> A 4096 × 4096 texture set is disproportionate for a bridge viewed at 10–80 m in a performance-balanced game. Downscaling to 2048 for the hero bridge and 1024 for background instances is expected. The asset may be a single non-modular mesh; if so, it cannot be stretched to arbitrary ravine widths and must be used at its authored span, or split in Blender on copies.</p>
+<hr>
+<h3>4.4 Military Radio</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Official URL</strong></td>
+<td>https://www.fab.com/listings/3ede1715-cfb0-4645-9afa-0e3122e733ab</td>
+</tr>
+<tr>
+<td><strong>Fab listing ID</strong></td>
+<td><code>3ede1715-cfb0-4645-9afa-0e3122e733ab</code></td>
+</tr>
+<tr>
+<td><strong>Exact asset name</strong></td>
+<td>Military Radio</td>
+</tr>
+<tr>
+<td><strong>Publisher</strong></td>
+<td>DTry</td>
+</tr>
+<tr>
+<td><strong>Listing type</strong></td>
+<td>3D model</td>
+</tr>
+<tr>
+<td><strong>First published</strong></td>
+<td>2026-05-07</td>
+</tr>
+<tr>
+<td><strong>Licence options</strong></td>
+<td>Personal (0.00 USD), Professional (10.99 USD)</td>
+</tr>
+<tr>
+<td><strong>Licence family</strong></td>
+<td>Fab Standard License</td>
+</tr>
+<tr>
+<td><strong>CC variant</strong></td>
+<td>No (<code>isCc: false</code>, <code>isCc0: false</code>)</td>
+</tr>
+<tr>
+<td><strong>Price</strong></td>
+<td><strong>Free at Personal tier.</strong> Professional is 10.99 USD and grants identical rights.</td>
+</tr>
+<tr>
+<td><strong>Download formats offered</strong></td>
+<td>FBX; Blender; Unreal Engine</td>
+</tr>
+<tr>
+<td><strong>Source formats in package</strong></td>
+<td>FBX, <code>.blend</code>, Unreal Engine assets</td>
+</tr>
+<tr>
+<td><strong>FBX available</strong></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><strong>Acquisition status</strong></td>
+<td>ACCESSIBLE, NOT DOWNLOADED — Epic account login required. <strong>Not payment-blocked at the Personal tier.</strong></td>
+</tr>
+<tr>
+<td><strong>Downloaded filename</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File format on disk</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>File size</strong></td>
+<td>Not published on listing; not determinable before download</td>
+</tr>
+<tr>
+<td><strong>SHA-256 of original</strong></td>
+<td>None — no file</td>
+</tr>
+<tr>
+<td><strong>Technical condition</strong></td>
+<td>Not assessed at file level. Listing publishes: 2K–4K textures, no UDIMs, 11 meshes, triangulated, polycount 260–23,600 triangles, no LODs.</td>
+</tr>
+<tr>
+<td><strong>Processing requirements</strong></td>
+<td>LOD generation (none supplied); collider setup; interactive part separation; URP conversion; texture downscale for 4K maps; prefab assembly</td>
+</tr>
+<tr>
+<td><strong>Gameplay use</strong></td>
+<td>Fixed-station and vehicle radio; relay receiver; Warden radio; signal restoration and tuning interaction</td>
+</tr>
+<tr>
+<td><strong>Relevant missions</strong></td>
+<td>M2, M4, M6, M14, M22, M26, M28, M30</td>
+</tr>
+<tr>
+<td><strong>Unity integration status</strong></td>
+<td>NOT IMPORTED</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Licence note.</strong> The Personal tier is free and, per the Fab Standard License summary, grants the same scope of rights as Professional: commercial use, modification, distribution inside a project, use with any compatible tool, and no credit obligation. The 10.99 USD Professional tier is therefore <strong>not required</strong>. Choosing Personal is a legitimate, non-bypassing path, not a workaround.</p>
+<p><strong>Technical note.</strong> Eleven meshes is a useful structure: knobs, handset, antenna and casing can be separated for interaction without cutting geometry. The absence of LODs is the main optimisation debt. A 23,600-triangle hero prop is acceptable for a single interactive radio; it is not acceptable for repeated set dressing, which should use the low-poly end of the 260-triangle range or an LOD1.</p>
+<p><strong>Preview note.</strong> The publisher's description links a Sketchfab viewer (<code>sketchfab.com/3d-models/rs-military-radio-e47a8919a7ae432eb91cc744a287e9f8</code>) for 3D inspection. That link is a preview, not an acquisition route. The official download remains the Fab listing above.</p>
+<hr>
+<h2>5. Cross-asset status matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Crate</th>
+<th>Cable</th>
+<th>Bridge</th>
+<th>Radio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Listing reachable</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Metadata captured</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Free at Personal</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>FBX offered</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Login required to download</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Payment required</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No (Personal)</td>
+</tr>
+<tr>
+<td>File downloaded</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>File hashed</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Mesh inspected</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Imported into Unity</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Used in a scene</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>6. Ownership and licence status statement</h2>
+<p>No asset in this register is owned by NEXUS FORGE. No licence has been accepted. No file has been downloaded. What exists is a verified record of four public listings that are free to acquire at the Personal tier, and a documented, non-bypassing path to acquire them.</p>
+<p>The following statements are <strong>not</strong> made anywhere in this documentation and must not be inferred:</p>
+<ul>
+<li>That the assets are downloaded.</li>
+<li>That the assets are licensed to the project.</li>
+<li>That the assets are imported.</li>
+<li>That the assets are integrated.</li>
+<li>That the assets are optimised.</li>
+<li>That the assets have been tested in Unity 6 URP.</li>
+</ul>
+<hr>
+<h2>7. Change control</h2>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Date</th>
+<th>Change</th>
+<th>Author</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026-11-29</td>
+<td>Initial register; four listings verified; no files acquired</td>
+<td>NEXUS FORGE</td>
+</tr>
+</tbody>
+</table>
+<p>Any future entry that changes an acquisition field must attach the file hash and the download timestamp. A register entry without a hash is not an acquisition.</p>
+<hr>
+<h2>Appendix A — Evidence inventory</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contents</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>_evidence/crate.html</code></td>
+<td>Captured listing page, Wooden Crate</td>
+<td><code>fe34c2aa867075f4eb6fc3581fe1d30b37babfcb72f09e0baa2720bfba65089b</code></td>
+</tr>
+<tr>
+<td><code>_evidence/cable.html</code></td>
+<td>Captured listing page, Power Cable</td>
+<td><code>a5f55ec021af038568d64e6fd6f973a592845e63ff5098e1b4c32a08af725874</code></td>
+</tr>
+<tr>
+<td><code>_evidence/bridge.html</code></td>
+<td>Captured listing page, Bridge</td>
+<td><code>c2c6ab78ad71840b02b0ebd9f66edf9d3b28efc7edd2018b9aa32d7b39d4602c</code></td>
+</tr>
+<tr>
+<td><code>_evidence/radio.html</code></td>
+<td>Captured listing page, Military Radio</td>
+<td><code>94cf4704da3381d5953710be2b1ee600525da5b37e2e0f5cb54ddb94b06f31ff</code></td>
+</tr>
+<tr>
+<td><code>_evidence/eula.html</code></td>
+<td>Captured Fab EULA and licence summary</td>
+<td><code>ff3c1def07c03416617f3f2353ec83621464fdcb9615fcd35ac6df6bddd75a32</code></td>
+</tr>
+<tr>
+<td><code>_evidence/crate.json</code></td>
+<td>Parsed listing payload, Wooden Crate</td>
+<td><code>59e1b0d199d63abdd6454412abcc792789c7299a9ec684c9ffd6c93241536928</code></td>
+</tr>
+<tr>
+<td><code>_evidence/cable.json</code></td>
+<td>Parsed listing payload, Power Cable</td>
+<td><code>4c29a717a61b896d43eae0f8360c54dc8aa8f7c3bc7ff66932be483c6705a999</code></td>
+</tr>
+<tr>
+<td><code>_evidence/bridge.json</code></td>
+<td>Parsed listing payload, Bridge</td>
+<td><code>8383ba672f61516ae2cd545083baae4374fc707389b4154ba39cb6e6caa4e625</code></td>
+</tr>
+<tr>
+<td><code>_evidence/radio.json</code></td>
+<td>Parsed listing payload, Military Radio</td>
+<td><code>5f943b6a1278d1530cc07e0fa64bf68f56ed62a296be7710b9fc32d128a95afe</code></td>
+</tr>
+</tbody>
+</table>
+<p>Captures were taken on 2026-11-29. Listing content can change; re-verify before any future download.</p>
+<p>&lt;&lt;<PAGEBREAK>&gt;&gt;</p>
+<h1>GAMORA ASSET ACQUISITION REPORT</h1>
+<h2>LAST SIGNAL — NEXUS FORGE</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Document ID</td>
+<td>GAMORA-ACQ-001</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>2026-11-29</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>LAST SIGNAL</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>NEXUS FORGE</td>
+</tr>
+<tr>
+<td>Scope</td>
+<td>Acquisition of four GAMORA-mandated Fab assets</td>
+</tr>
+<tr>
+<td>Result</td>
+<td>0 of 4 downloaded; 4 of 4 verified accessible and free; all 4 login-gated</td>
+</tr>
+<tr>
+<td>Purchase made</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Access control bypassed</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>1. Executive summary</h2>
+<p>All four official assets exist, are published, are reachable, and are <strong>free at the Personal licence tier</strong>. None requires payment. None is region-locked in the captured listing data. None has been withdrawn.</p>
+<p>None has been downloaded, because Fab requires an authenticated Epic Games account to add an asset to a library and retrieve its files. The session used for this audit was anonymous. Downloading was therefore not possible without either credentials or a manual step by the project owner.</p>
+<p>This is a <strong>login gate, not a payment gate</strong>. That distinction matters: the project does not need a budget to complete this task. It needs one authenticated browser session.</p>
+<p>No attempt was made to bypass the gate. No scraping of protected download endpoints, no cookie reuse, no third-party mirror, no substitute model.</p>
+<hr>
+<h2>2. What was done</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Action</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Requested each of the four official listing URLs over HTTPS</td>
+<td>HTTP 200 for all four</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Captured the full listing HTML as evidence</td>
+<td>4 files, 491 KB–514 KB each</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Parsed the embedded listing payload JSON</td>
+<td>Title, publisher, licence tiers, prices, formats, descriptions extracted</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Checked session state in the payload</td>
+<td><code>isAnonymous: true</code> — no Epic account session</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Read the Fab EULA licence summary</td>
+<td>Confirmed Personal and Professional grant identical rights</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Searched the local machine for prior Fab downloads</td>
+<td>No <code>.fbx</code>, <code>.blend</code> or asset <code>.zip</code> found in Downloads, Documents, Desktop or Epic support folders</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Hashed all evidence files</td>
+<td>Recorded in the register, Appendix A</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Created the asset folder contract</td>
+<td><code>Assets/GAMORA_Official/</code> with per-asset <code>Original</code>, <code>Extracted</code>, <code>Unity_Ready</code></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Attempted download</td>
+<td>Not attempted — would require authentication</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>3. Per-asset acquisition outcome</h2>
+<h3>3.1 Wooden Crate Low-poly PBR — Max3d</h3>
+<p><strong>Outcome: accessible, free, not downloaded.</strong></p>
+<p>The listing is live. Both licence tiers are priced at 0.00 USD. FBX is the primary downloadable format. The page offers no anonymous download path.</p>
+<ul>
+<li>Blocker: Epic account login.</li>
+<li>Payment required: no.</li>
+<li>Manual action needed: yes — add to library and download the FBX package.</li>
+</ul>
+<h3>3.2 Power Cable — Quixel Megascans</h3>
+<p><strong>Outcome: accessible, free, not downloaded.</strong></p>
+<p>The listing is live. Both tiers are 0.00 USD. FBX is available. Megascans assets are distributed through Fab and are subject to the same account gate.</p>
+<ul>
+<li>Blocker: Epic account login.</li>
+<li>Payment required: no.</li>
+<li>Manual action needed: yes.</li>
+<li>Additional note: the published physical size (0.32 × 0.58 × 0.09 m) identifies this as a plug-and-cord prop, not a cable run. This affects integration, not acquisition.</li>
+</ul>
+<h3>3.3 Bridge — TAK0YT0</h3>
+<p><strong>Outcome: accessible, free, not downloaded.</strong></p>
+<p>The listing is live under CC-BY at 0.00 USD. FBX and OBJ are both offered. CC-BY does not remove the account gate; it changes the obligations after acquisition.</p>
+<ul>
+<li>Blocker: Epic account login.</li>
+<li>Payment required: no.</li>
+<li>Manual action needed: yes.</li>
+<li>Additional obligation: attribution.</li>
+</ul>
+<h3>3.4 Military Radio — DTry</h3>
+<p><strong>Outcome: accessible, free at Personal tier, not downloaded.</strong></p>
+<p>This is the asset most likely to be assumed paid. It is not. The listing carries two tiers:</p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Price</th>
+<th>Rights</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personal</td>
+<td>0.00 USD</td>
+<td>Full Fab Standard License scope</td>
+</tr>
+<tr>
+<td>Professional</td>
+<td>10.99 USD</td>
+<td>Identical scope</td>
+</tr>
+</tbody>
+</table>
+<p>The Fab EULA summary states: <em>"Both pricing tiers (Personal and Professional) grant you the same scope of rights."</em> The Professional tier is a support-the-publisher option, not a capability unlock.</p>
+<ul>
+<li>Blocker: Epic account login.</li>
+<li>Payment required: <strong>no</strong>, if the Personal tier is selected.</li>
+<li>Manual action needed: yes.</li>
+</ul>
+<p><strong>UI note.</strong> Unlike the other three listings, which display a plain "Free" label, the Military Radio page presents a licence selector with a cart and a "Buy now" control, because it carries two price tiers. Selecting <strong>Personal (0.00 USD)</strong> completes at zero cost. A checkout screen may still ask for account details and, depending on region, a billing address for tax purposes. No card is charged and no payment method is required for a 0.00 USD line item. Do not select Professional.</p>
+<hr>
+<h2>4. Why no download occurred</h2>
+<p>Fab's download flow is:</p>
+<ol>
+<li>An authenticated Epic Games account.</li>
+<li>The listing added to the account's library (a zero-value transaction for free assets).</li>
+<li>Licence acceptance.</li>
+<li>Retrieval of the package from the library, either in the browser or through the Epic Games Launcher / Fab integration.</li>
+</ol>
+<p>Step 1 was absent. Steps 2–4 cannot occur without it. There is no public, unauthenticated file URL on a Fab listing page, and constructing one would be an access-control bypass. That was not attempted.</p>
+<p>The audit environment also had no stored Epic session: the listing payload reported an anonymous user, and no Epic library directory containing Fab content was present on disk.</p>
+<hr>
+<h2>5. Manual acquisition instructions</h2>
+<p>These steps are for the project owner. They require no purchase.</p>
+<h3>5.1 One-time setup</h3>
+<ol>
+<li>Open a browser and go to <code>https://www.fab.com</code>.</li>
+<li>Sign in with an Epic Games account, or create one. A free account is sufficient.</li>
+<li>Accept the Fab terms if prompted.</li>
+</ol>
+<h3>5.2 For each of the four listings</h3>
+<ol>
+<li>Open the official URL from the table below.</li>
+<li>Confirm the page title matches the expected asset name.</li>
+<li>Select the <strong>Personal</strong> licence tier. Do not select Professional.</li>
+<li>Use the listing's acquisition control to add the asset to your library. For a free asset this completes at 0.00 USD; no card is charged.
+   - For the Military Radio the control is a licence selector plus cart. Choose <strong>Personal (0.00 USD)</strong>, not Professional (10.99 USD). The checkout total must read 0.00 before you confirm.</li>
+<li>Accept the licence when prompted.</li>
+<li>Open <strong>My Library</strong>, locate the asset, and choose <strong>Download</strong>.</li>
+<li>In the download dialog, select <strong>FBX</strong> as the format where a choice is offered. For the Military Radio, FBX is included alongside Blender and Unreal Engine formats; download the package and use the FBX inside it.</li>
+<li>Save the downloaded archive <strong>unmodified</strong> into the matching <code>Original/</code> folder using the exact filenames below.</li>
+</ol>
+<h3>5.3 Destination paths</h3>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Official URL</th>
+<th>Save archive to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>https://www.fab.com/listings/22727fd0-7c3d-4a4b-9925-60fab76f7abb</td>
+<td><code>LAST_SIGNAL/Assets/GAMORA_Official/Wooden_Crate/Original/</code></td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>https://www.fab.com/listings/629d72bb-c265-44ee-be42-9b943465eaa7</td>
+<td><code>LAST_SIGNAL/Assets/GAMORA_Official/Power_Cable/Original/</code></td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>https://www.fab.com/listings/71b99663-eed6-40e0-9674-96b218efc974</td>
+<td><code>LAST_SIGNAL/Assets/GAMORA_Official/Bridge/Original/</code></td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>https://www.fab.com/listings/3ede1715-cfb0-4645-9afa-0e3122e733ab</td>
+<td><code>LAST_SIGNAL/Assets/GAMORA_Official/Military_Radio/Original/</code></td>
+</tr>
+</tbody>
+</table>
+<h3>5.4 Naming convention for saved archives</h3>
+<p>Keep the filename Fab supplies. If Fab supplies a UUID-style name, prefix it for legibility without altering the file:</p>
+<pre><code>Wooden_Crate__&lt;fab-filename&gt;.zip
+Power_Cable__&lt;fab-filename&gt;.zip
+Bridge__&lt;fab-filename&gt;.zip
+Military_Radio__&lt;fab-filename&gt;.zip
+</code></pre>
+<p>Renaming an archive is acceptable. Renaming files <em>inside</em> the archive is not, until they are copied to <code>Extracted/</code>.</p>
+<h3>5.5 After download</h3>
+<p>Tell the assistant that the four archives are in place. The next steps are:</p>
+<ol>
+<li>Hash each archive and record it in the register.</li>
+<li>Extract to <code>Extracted/</code> without modifying the originals.</li>
+<li>Run the file-level technical audit.</li>
+<li>Produce <code>Unity_Ready/</code> outputs and record the Unity import result.</li>
+</ol>
+<hr>
+<h2>6. Licence obligations to carry forward</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Licence</th>
+<th>Attribution required</th>
+<th>Redistribution limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>Fab Standard License (Personal)</td>
+<td>No</td>
+<td>May not resell or redistribute the asset standalone</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Fab Standard License (Personal)</td>
+<td>No</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>CC-BY</td>
+<td><strong>Yes</strong></td>
+<td>Governed by Creative Commons Attribution terms</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>Fab Standard License (Personal)</td>
+<td>No</td>
+<td>May not resell or redistribute the asset standalone</td>
+</tr>
+</tbody>
+</table>
+<h3>6.1 Permitted under the Fab Standard License</h3>
+<ul>
+<li>Use commercially or privately.</li>
+<li>Modify and adapt for the project.</li>
+<li>Distribute the finished project containing the assets.</li>
+<li>Use with any compatible tool, including Unity. The licence is not limited to Unreal Engine.</li>
+<li>Share with collaborators working on the project.</li>
+</ul>
+<h3>6.2 Not permitted</h3>
+<ul>
+<li>Reselling or redistributing the asset on a standalone basis.</li>
+<li>Redistributing the raw asset files as an asset pack.</li>
+<li>Claiming authorship of the original asset.</li>
+</ul>
+<h3>6.3 Bridge attribution line</h3>
+<p>Until the downloaded package's licence file is read, use this credit:</p>
+<blockquote>
+<p>Bridge model by TAK0YT0, licensed under CC-BY, obtained via Fab.</p>
+</blockquote>
+<p>If the package ships a CC0 deed instead, the credit becomes optional but should be retained. The listing payload contains conflicting flags (<code>isCc: true</code>, <code>isCc0: true</code>) against a licence named CC-BY; the package licence file is the tiebreaker.</p>
+<h3>6.4 What the project must not say</h3>
+<p>The project must not describe these assets as "created by NEXUS FORGE". They are third-party assets used under licence. Credits must reflect that.</p>
+<hr>
+<h2>7. Classification of the four assets</h2>
+<p>As requested, the four buckets:</p>
+<h3>7.1 Verified and downloaded</h3>
+<p><strong>None.</strong></p>
+<p>No file exists on disk. No hash exists. Nothing in <code>Original/</code>, <code>Extracted/</code> or <code>Unity_Ready/</code> is populated.</p>
+<h3>7.2 Accessible but not downloaded</h3>
+<p><strong>All four.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Accessible</th>
+<th>Free</th>
+<th>FBX</th>
+<th>Blocker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Epic login</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Epic login</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Epic login</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>Yes</td>
+<td>Yes (Personal)</td>
+<td>Yes</td>
+<td>Epic login</td>
+</tr>
+</tbody>
+</table>
+<h3>7.3 Login or payment blocked</h3>
+<p><strong>Login-blocked: all four. Payment-blocked: none.</strong></p>
+<p>This is the important finding. The task anticipated that the Military Radio might require payment. It does not, at the Personal tier. The only gate on any of the four is authentication.</p>
+<h3>7.4 Awaiting manual upload</h3>
+<p><strong>None yet.</strong> Manual upload becomes the required path only if the project owner cannot authenticate in the audit environment. In that case, all four move to this bucket simultaneously.</p>
+<hr>
+<h2>8. Risk register</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Risk</th>
+<th>Likelihood</th>
+<th>Impact</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A-01</td>
+<td>No Epic account available to the team</td>
+<td>Low</td>
+<td>Blocks all four assets</td>
+<td>Create a free account; one account suffices for all four</td>
+</tr>
+<tr>
+<td>A-02</td>
+<td>Fab UI changes and the Personal tier is not obvious</td>
+<td>Medium</td>
+<td>Delay</td>
+<td>Select the 0.00 USD tier; the 10.99 USD tier is never required</td>
+</tr>
+<tr>
+<td>A-03</td>
+<td>Asset delisted between audit and download</td>
+<td>Low</td>
+<td>Loss of official asset</td>
+<td>Captured evidence preserves the record; download promptly</td>
+</tr>
+<tr>
+<td>A-04</td>
+<td>Bridge licence ambiguity (CC-BY vs CC0 flag)</td>
+<td>Medium</td>
+<td>Attribution dispute</td>
+<td>Read the package licence file; default to attribution</td>
+</tr>
+<tr>
+<td>A-05</td>
+<td>Power Cable is mistaken for a long cable run</td>
+<td>High</td>
+<td>Rework of power puzzles</td>
+<td>Recorded in register and technical audit; design around connector role</td>
+</tr>
+<tr>
+<td>A-06</td>
+<td>4K textures imported without downscale</td>
+<td>High</td>
+<td>Performance and memory cost</td>
+<td>Enforce texture budget in the technical audit</td>
+</tr>
+<tr>
+<td>A-07</td>
+<td>Radio imported with no LODs into dense set dressing</td>
+<td>Medium</td>
+<td>Draw call and triangle cost</td>
+<td>LOD0 hero only; low-poly variant elsewhere</td>
+</tr>
+<tr>
+<td>A-08</td>
+<td>Asset used as decoration only</td>
+<td>Medium</td>
+<td>Fails the GAMORA gameplay requirement</td>
+<td>Integration matrix binds each asset to a mechanic and a mission</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>9. Compliance statement</h2>
+<p>This acquisition process did not:</p>
+<ul>
+<li>Purchase anything.</li>
+<li>Enter payment details.</li>
+<li>Bypass a login, paywall, licence acceptance or regional restriction.</li>
+<li>Use a third-party mirror, torrent, rip or reupload.</li>
+<li>Generate a substitute model and present it as official.</li>
+<li>Modify or overwrite any original file, because no original file exists.</li>
+</ul>
+<p>This acquisition process did:</p>
+<ul>
+<li>Verify all four listings directly.</li>
+<li>Record publisher, licence, price and format data from the live pages.</li>
+<li>Preserve timestamped evidence with hashes.</li>
+<li>Create the folder contract required for a clean pipeline.</li>
+<li>Identify the single blocker precisely.</li>
+<li>Provide exact, lawful manual steps.</li>
+</ul>
+<hr>
+<h2>10. Sign-off condition</h2>
+<p>This report can move from <code>BLOCKED — AUTHENTICATION</code> to <code>COMPLETE</code> only when all four of the following are true:</p>
+<ol>
+<li>Four archives exist in the four <code>Original/</code> folders.</li>
+<li>Each archive has a recorded SHA-256.</li>
+<li>Each archive has been extracted to <code>Extracted/</code> with originals untouched.</li>
+<li>The technical audit has file-level findings, not listing-level claims.</li>
+</ol>
+<p>Until then, the correct status of this task is: <strong>audit complete, acquisition pending authentication.</strong></p>
+<p>&lt;&lt;<PAGEBREAK>&gt;&gt;</p>
+<h1>GAMORA ASSET TECHNICAL AUDIT</h1>
+<h2>LAST SIGNAL — NEXUS FORGE</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Document ID</td>
+<td>GAMORA-TEC-001</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>2026-11-29</td>
+</tr>
+<tr>
+<td>Engine target</td>
+<td>Unity 6 URP</td>
+</tr>
+<tr>
+<td>Pipeline</td>
+<td>Blender → FBX → Unity</td>
+</tr>
+<tr>
+<td>Assets in scope</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Files inspected</td>
+<td>0</td>
+</tr>
+<tr>
+<td>File-level checks passed</td>
+<td>0</td>
+</tr>
+<tr>
+<td>File-level checks failed</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Checks not performed</td>
+<td>All — no files acquired</td>
+</tr>
+<tr>
+<td>Status</td>
+<td><strong>PRE-ACQUISITION AUDIT — METADATA ONLY</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>1. Audit status statement</h2>
+<p>This document is an honest technical audit of an empty asset folder.</p>
+<p>No mesh, texture, material or archive has been inspected, because none has been downloaded. Every check that requires a file is marked <code>NOT PERFORMED</code> with the reason. Nothing in this document should be read as a measurement.</p>
+<p>What this document <em>does</em> provide:</p>
+<ol>
+<li>A verified record of what each listing publishes about its own technical content.</li>
+<li>A structured checklist that will be executed the moment files arrive.</li>
+<li>A pre-emptive risk analysis derived from the published data.</li>
+<li>The conversion and optimisation standard the assets must meet before they enter <code>Unity_Ready/</code>.</li>
+</ol>
+<h3>Status legend</h3>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PUBLISHED</code></td>
+<td>Stated by the listing itself. Treated as a claim, not a measurement.</td>
+</tr>
+<tr>
+<td><code>NOT PERFORMED</code></td>
+<td>Could not be checked; no file.</td>
+</tr>
+<tr>
+<td><code>PASS</code></td>
+<td>Measured and acceptable.</td>
+</tr>
+<tr>
+<td><code>CONDITIONAL</code></td>
+<td>Measured and acceptable only with the stated processing.</td>
+</tr>
+<tr>
+<td><code>FAIL</code></td>
+<td>Measured and requires rework or rejection.</td>
+</tr>
+</tbody>
+</table>
+<p>At version 1.0, there are no <code>PASS</code>, <code>CONDITIONAL</code> or <code>FAIL</code> results. Any future version that reports one must cite the file and the measurement.</p>
+<hr>
+<h2>2. Method</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Listing metadata</td>
+<td>Parsed from each listing's embedded JSON payload, captured 2026-11-29</td>
+</tr>
+<tr>
+<td>Description text</td>
+<td>Extracted from listing body</td>
+</tr>
+<tr>
+<td>Format availability</td>
+<td>Extracted from the listing's "Included formats" tabs and badge labels</td>
+</tr>
+<tr>
+<td>File inspection</td>
+<td>Not possible — no download</td>
+</tr>
+<tr>
+<td>Scene inspection</td>
+<td>Not possible — no import</td>
+</tr>
+<tr>
+<td>Performance measurement</td>
+<td>Not possible — no scene</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>3. Global technical standard</h2>
+<p>Every asset must satisfy the following before it is copied into <code>Unity_Ready/</code>. This standard applies to all four and is not repeated per asset except where an asset has a specific exception.</p>
+<h3>3.1 Scale and orientation</h3>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Standard</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unit scale</td>
+<td>1 Blender unit = 1 metre</td>
+</tr>
+<tr>
+<td>Unity import scale factor</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Up axis</td>
+<td>Y-up in Unity; Blender Z-up handled by FBX exporter</td>
+</tr>
+<tr>
+<td>Forward axis</td>
+<td>−Z forward in Unity</td>
+</tr>
+<tr>
+<td>Applied transforms</td>
+<td>Location, rotation and scale applied in Blender before export</td>
+</tr>
+<tr>
+<td>Pivot</td>
+<td>Base-centre for props placed on ground; origin at the functional pivot for interactive parts</td>
+</tr>
+<tr>
+<td>Ground contact</td>
+<td>Mesh sits at y = 0 with no offset fudge in the prefab</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verification.</strong> Import the FBX into an empty Unity scene with a 1 m cube. Compare bounding boxes. A mismatch greater than 2% is a <code>FAIL</code> and requires a Blender rescale on a copy.</p>
+<h3>3.2 Mesh integrity</h3>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Acceptance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Non-manifold geometry</td>
+<td>None on visible surfaces</td>
+</tr>
+<tr>
+<td>Degenerate faces</td>
+<td>Zero</td>
+</tr>
+<tr>
+<td>Flipped normals</td>
+<td>Zero on exterior</td>
+</tr>
+<tr>
+<td>Duplicate vertices</td>
+<td>Merged where they do not break UV seams</td>
+</tr>
+<tr>
+<td>Interior geometry</td>
+<td>Removed if never visible</td>
+</tr>
+<tr>
+<td>Ngons</td>
+<td>Triangulated or quads only; no ngons at export</td>
+</tr>
+<tr>
+<td>UV seams</td>
+<td>Present where needed; no stretched islands</td>
+</tr>
+<tr>
+<td>Lightmap UVs</td>
+<td>Generated in Unity, not authored</td>
+</tr>
+</tbody>
+</table>
+<h3>3.3 Materials and URP conversion</h3>
+<p>All four assets ship with PBR map sets authored for a generic or Unreal workflow. Unity 6 URP/Lit expects a packed mask map, not separate metallic and roughness textures. Conversion is mandatory.</p>
+<table>
+<thead>
+<tr>
+<th>Source map</th>
+<th>URP destination</th>
+<th>Channel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Base Color / Albedo</td>
+<td><code>_BaseMap</code></td>
+<td>RGB</td>
+</tr>
+<tr>
+<td>Normal</td>
+<td><code>_BumpMap</code></td>
+<td>RGB (OpenGL or DirectX — must be set correctly)</td>
+</tr>
+<tr>
+<td>Metallic</td>
+<td><code>_MetallicMap</code></td>
+<td>R</td>
+</tr>
+<tr>
+<td>Roughness / Gloss</td>
+<td><code>_MetallicMap</code></td>
+<td>A (smoothness = 1 − roughness)</td>
+</tr>
+<tr>
+<td>Ambient Occlusion</td>
+<td><code>_OcclusionMap</code></td>
+<td>G</td>
+</tr>
+<tr>
+<td>Height / Displacement</td>
+<td>Not used at runtime</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Specular</td>
+<td>Not used in URP/Lit metallic workflow</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Cavity</td>
+<td>Optional detail mask</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Two valid conversion routes:</strong></p>
+<ol>
+<li><strong>Unity Importer route.</strong> Use the URP material upgrader or a custom <code>AssetPostprocessor</code> that packs metallic/smoothness/AO into a single mask texture on import. Keeps the source textures untouched.</li>
+<li><strong>Blender bake route.</strong> Repack in Blender or an image tool, export a <code>_MaskMap</code> PNG, and author the URP material in Unity. Produces a cleaner artefact but adds a manual step per asset.</li>
+</ol>
+<p>For four assets, route 1 is preferred: it is repeatable and keeps provenance clean.</p>
+<p><strong>Normal map convention.</strong> The Military Radio and Bridge are likely authored for DirectX (Unreal) normal maps. Unity expects OpenGL convention by default. If lighting looks inverted on import, flip the green channel in the importer settings rather than editing the texture.</p>
+<h3>3.4 Texture budget</h3>
+<p>The project targets realistic but performance-balanced presentation on Windows PC and macOS. Proposed caps:</p>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Authored</th>
+<th>Target max</th>
+<th>Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>PNG, size unpublished</td>
+<td>1024</td>
+<td>Small prop, repeated frequently</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Megascans set, 5388 px/m</td>
+<td>1024</td>
+<td>Small prop, close inspection only</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>4096 × 4096</td>
+<td>2048 hero / 1024 background</td>
+<td>Large surface, mid-distance</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>2K–4K</td>
+<td>2048 hero</td>
+<td>Interactive hero prop</td>
+</tr>
+</tbody>
+</table>
+<p>Compression: BC7 on desktop, ASTC 6×6 if a mobile or Mac Apple Silicon variant is produced. Mipmaps on. Streaming on for the 2048 sets. sRGB off for mask and normal maps.</p>
+<p>These caps are a proposal. They are not measurements, and they are not yet validated against a running build.</p>
+<h3>3.5 LOD policy</h3>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>LOD0</th>
+<th>LOD1</th>
+<th>LOD2</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>Source</td>
+<td>50%</td>
+<td>20% + billboard optional</td>
+<td>Crate is small; LOD1 may be unnecessary</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Source</td>
+<td>50%</td>
+<td>25%</td>
+<td>Only needed if many instances</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>Source</td>
+<td>50%</td>
+<td>25%</td>
+<td>Required; large screen coverage at distance</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>Source (hero only)</td>
+<td>40%</td>
+<td>15%</td>
+<td>Required for set dressing; hero radio may run LOD0 only</td>
+</tr>
+</tbody>
+</table>
+<p>The Military Radio listing explicitly states "no LODs". LOD generation is therefore mandatory, not optional. The Wooden Crate is mobile-optimised and may already be light enough to skip LODs; that decision waits for a triangle count.</p>
+<h3>3.6 Collision policy</h3>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Collider</th>
+<th>Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>Box collider, one per crate</td>
+<td>Cheap, exact enough for a rectangular prop</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Capsule or box per segment; no mesh collider</td>
+<td>Thin geometry; mesh colliders are wasteful and unstable</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>Mesh collider on the walkable deck only; box colliders on rails</td>
+<td>Player must walk on it; rails must block falls</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>Box collider on casing; separate small colliders on interactive controls</td>
+<td>Interaction needs precise hits on knobs and handset</td>
+</tr>
+</tbody>
+</table>
+<p>Convex mesh colliders are acceptable for the crate only if the box proves insufficient. Never use a non-convex mesh collider on a dynamic rigidbody.</p>
+<h3>3.7 Naming and folder output</h3>
+<pre><code>Unity_Ready/
+  &lt;AssetName&gt;/
+    &lt;AssetName&gt;_LOD0.fbx
+    &lt;AssetName&gt;_LOD1.fbx
+    &lt;AssetName&gt;_LOD2.fbx
+    Textures/
+      T_&lt;AssetName&gt;_BaseColor.png
+      T_&lt;AssetName&gt;_Normal.png
+      T_&lt;AssetName&gt;_MaskMap.png
+    Materials/
+      M_&lt;AssetName&gt;.mat
+    Prefabs/
+      PF_&lt;AssetName&gt;.prefab
+</code></pre>
+<hr>
+<h2>4. Asset 1 — Wooden Crate Low-poly PBR</h2>
+<h3>4.1 Published technical claims</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Style</td>
+<td>Low-poly</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Texture format</td>
+<td>PNG</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Workflow</td>
+<td>PBR metalness, one set</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Optimisation claim</td>
+<td>"optimized for mobile games"</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Triangle count</td>
+<td>Not published</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Not published</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LODs</td>
+<td>Not stated</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig</td>
+<td>None expected</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Animations</td>
+<td>None expected</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>4.2 Check results</h3>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Status</th>
+<th>Reason / finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>File formats present</td>
+<td>NOT PERFORMED</td>
+<td>No archive</td>
+</tr>
+<tr>
+<td>Mesh integrity</td>
+<td>NOT PERFORMED</td>
+<td>No mesh</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td>NOT PERFORMED</td>
+<td>No dimensions published</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>UVs</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Materials</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Textures present</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Missing dependencies</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Polygon count</td>
+<td>NOT PERFORMED</td>
+<td>Not published</td>
+</tr>
+<tr>
+<td>Normals</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Collision suitability</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>URP compatibility</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Optimisation need</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Blender conversion needed</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>4.3 Pre-emptive risk analysis</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Risk</th>
+<th>Reasoning</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CR-01</td>
+<td>Unknown scale</td>
+<td>No dimensions published; low-poly props are often authored at arbitrary scale</td>
+<td>Measure bounding box against a 1 m reference on import</td>
+</tr>
+<tr>
+<td>CR-02</td>
+<td>Pivot at world origin</td>
+<td>Common in marketplace props</td>
+<td>Re-pivot to base-centre in Blender on a copy</td>
+</tr>
+<tr>
+<td>CR-03</td>
+<td>Separate metallic and roughness maps</td>
+<td>"PBR metalness" implies unpacked maps</td>
+<td>Pack to URP mask map</td>
+</tr>
+<tr>
+<td>CR-04</td>
+<td>Texture resolution unknown</td>
+<td>Mobile-optimised suggests 512–1024, but unconfirmed</td>
+<td>Measure and cap at 1024</td>
+</tr>
+<tr>
+<td>CR-05</td>
+<td>Lid not separable</td>
+<td>A single mesh cannot open</td>
+<td>If the crate must open, cut the lid in Blender on a copy, or use a static closed crate and animate a separate lid mesh</td>
+</tr>
+<tr>
+<td>CR-06</td>
+<td>UV layout not tileable</td>
+<td>Crate faces may share a single atlas</td>
+<td>Acceptable; do not attempt tiling</td>
+</tr>
+</tbody>
+</table>
+<h3>4.4 Required processing</h3>
+<ol>
+<li>Measure bounding box and triangle count.</li>
+<li>Re-pivot to base-centre if needed.</li>
+<li>Pack textures to URP mask map.</li>
+<li>Cap texture at 1024.</li>
+<li>Add box collider.</li>
+<li>Author <code>PF_Wooden_Crate</code> prefab with an optional lid variant.</li>
+<li>Produce <code>LOD1</code> only if triangle count exceeds 3,000.</li>
+</ol>
+<h3>4.5 Acceptance criteria</h3>
+<ul>
+<li>Imports at 1:1 scale within 2%.</li>
+<li>Sits at y = 0 with no offset.</li>
+<li>Renders correctly under URP/Lit with no magenta.</li>
+<li>Triangle count recorded and within budget.</li>
+<li>Prefab has a working collider.</li>
+<li>No missing texture references.</li>
+</ul>
+<hr>
+<h2>5. Asset 2 — Power Cable</h2>
+<h3>5.1 Published technical claims</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Texel density</td>
+<td>5388 px/m</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Physical size</td>
+<td>0.32 m × 0.58 m × 0.09 m</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Mesh type</td>
+<td>Closed mesh</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Maps</td>
+<td>AO, Displacement (high tier only), Specular, BaseColor, Bump, Cavity, Gloss, Normal, Roughness</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Publisher</td>
+<td>Quixel Megascans</td>
+<td>Listing</td>
+</tr>
+<tr>
+<td>Triangle count</td>
+<td>Not published</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LODs</td>
+<td>Not stated</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>5.2 Check results</h3>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Status</th>
+<th>Reason / finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>File formats present</td>
+<td>NOT PERFORMED</td>
+<td>No archive</td>
+</tr>
+<tr>
+<td>Mesh integrity</td>
+<td>NOT PERFORMED</td>
+<td>Listing claims closed mesh; unverified</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td>NOT PERFORMED</td>
+<td>Listing states 0.32 × 0.58 × 0.09 m; unverified in file</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>UVs</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Materials</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Textures present</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Missing dependencies</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Polygon count</td>
+<td>NOT PERFORMED</td>
+<td>Not published; Megascans props are often high</td>
+</tr>
+<tr>
+<td>Normals</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Collision suitability</td>
+<td>NOT PERFORMED</td>
+<td>Closed mesh is a good sign</td>
+</tr>
+<tr>
+<td>URP compatibility</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Optimisation need</td>
+<td>NOT PERFORMED</td>
+<td>Likely high; Megascans source is dense</td>
+</tr>
+<tr>
+<td>Blender conversion needed</td>
+<td>NOT PERFORMED</td>
+<td>Likely yes for decimation and LODs</td>
+</tr>
+</tbody>
+</table>
+<h3>5.3 The scale finding</h3>
+<p>This is the most consequential pre-acquisition finding in the whole audit.</p>
+<p>The asset measures <strong>0.58 m in its longest axis</strong>. It is a plug with a short cord. It is not a cable run, not a span, not a reel.</p>
+<p>The integration brief asks for "generator repair, radio restoration, electrical connection puzzles, power-routing interactions". Those mechanics imply cables that reach between two points several metres apart. The official asset cannot do that on its own.</p>
+<p><strong>Design response — approved approach for planning:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Connector at each end</td>
+<td>The official asset, used at authored scale</td>
+</tr>
+<tr>
+<td>Span between connectors</td>
+<td>A separate tiled cable spline or a simple tube mesh, authored in-house as <code>Custom_Assets</code>, clearly labelled as custom</td>
+</tr>
+<tr>
+<td>Short jumper runs</td>
+<td>The official asset alone, where 0.58 m is correct</td>
+</tr>
+</tbody>
+</table>
+<p>This preserves the official asset in a meaningful gameplay role (the plug is the thing the player interacts with and the thing that visibly connects) while not pretending a 0.58 m cord is a 12 m power run. The custom span is not an official asset and must never be labelled as one.</p>
+<h3>5.4 Pre-emptive risk analysis</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Risk</th>
+<th>Reasoning</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PC-01</td>
+<td>Asset is far shorter than the mechanic needs</td>
+<td>Published 0.58 m length</td>
+<td>Connector-plus-spline design; do not stretch the mesh</td>
+</tr>
+<tr>
+<td>PC-02</td>
+<td>High triangle density</td>
+<td>Megascans source quality</td>
+<td>Decimate on a copy; target under 5,000 tris for a prop</td>
+</tr>
+<tr>
+<td>PC-03</td>
+<td>8K or 4K textures</td>
+<td>Megascans default</td>
+<td>Downscale to 1024; texel density is already generous</td>
+</tr>
+<tr>
+<td>PC-04</td>
+<td>Displacement map absent in free tier</td>
+<td>Listing says "high tier only"</td>
+<td>Do not rely on displacement; use normal map</td>
+</tr>
+<tr>
+<td>PC-05</td>
+<td>Specular and gloss maps do not map to URP/Lit metallic</td>
+<td>Different workflow</td>
+<td>Convert gloss to smoothness; discard specular</td>
+</tr>
+<tr>
+<td>PC-06</td>
+<td>Pivot at plug or at cord midpoint</td>
+<td>Unknown</td>
+<td>Re-pivot to the plug face for snapping</td>
+</tr>
+<tr>
+<td>PC-07</td>
+<td>Non-uniform scaling artifacts if stretched</td>
+<td>Thin cylindrical geometry</td>
+<td>Never non-uniformly scale; tile instead</td>
+</tr>
+</tbody>
+</table>
+<h3>5.5 Required processing</h3>
+<ol>
+<li>Measure actual bounding box; confirm 0.58 m.</li>
+<li>Count triangles; decimate to under 5,000 if above.</li>
+<li>Re-pivot to the plug mating face.</li>
+<li>Convert gloss to smoothness; pack mask map.</li>
+<li>Downscale textures to 1024.</li>
+<li>Build a socket-snap prefab with a defined connection transform.</li>
+<li>Author a separate custom cable-span prefab for runs.</li>
+<li>Add capsule colliders along the cord; no mesh collider.</li>
+</ol>
+<h3>5.6 Acceptance criteria</h3>
+<ul>
+<li>Plug mates visually with the custom socket at 1:1 scale.</li>
+<li>No stretching in any prefab instance.</li>
+<li>Triangle count under 5,000.</li>
+<li>Textures at or below 1024.</li>
+<li>Mask map present; no magenta under URP.</li>
+<li>Snap transform aligns within 1 cm.</li>
+</ul>
+<hr>
+<h2>6. Asset 3 — Bridge</h2>
+<h3>6.1 Published technical claims</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Texture resolution</td>
+<td>4096 × 4096</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Material</td>
+<td>PBR, "all necessary textures"</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Formats</td>
+<td>FBX, OBJ, glTF, GLB, USDZ</td>
+<td>Listing</td>
+</tr>
+<tr>
+<td>Span</td>
+<td>Not published</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Triangle count</td>
+<td>Not published</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Modularity</td>
+<td>Not published</td>
+<td>—</td>
+</tr>
+<tr>
+<td>LODs</td>
+<td>Not stated</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Collision</td>
+<td>Not stated</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 Check results</h3>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Status</th>
+<th>Reason / finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>File formats present</td>
+<td>NOT PERFORMED</td>
+<td>No archive</td>
+</tr>
+<tr>
+<td>Mesh integrity</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td>NOT PERFORMED</td>
+<td>Span not published</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>UVs</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Materials</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Textures present</td>
+<td>NOT PERFORMED</td>
+<td>4K claimed</td>
+</tr>
+<tr>
+<td>Missing dependencies</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Polygon count</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Normals</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Collision suitability</td>
+<td>NOT PERFORMED</td>
+<td>Walkable deck required</td>
+</tr>
+<tr>
+<td>URP compatibility</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Optimisation need</td>
+<td>NOT PERFORMED</td>
+<td>4K textures are the main concern</td>
+</tr>
+<tr>
+<td>Blender conversion needed</td>
+<td>NOT PERFORMED</td>
+<td>Likely for modular splitting and LODs</td>
+</tr>
+</tbody>
+</table>
+<h3>6.3 Pre-emptive risk analysis</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Risk</th>
+<th>Reasoning</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BR-01</td>
+<td>Single non-modular mesh</td>
+<td>Most marketplace bridges are one object</td>
+<td>Measure span; if fixed, design ravines to the asset, not the reverse</td>
+</tr>
+<tr>
+<td>BR-02</td>
+<td>4K textures on a mid-distance object</td>
+<td>Published 4096</td>
+<td>Downscale to 2048 hero, 1024 background</td>
+</tr>
+<tr>
+<td>BR-03</td>
+<td>No collision</td>
+<td>Not stated</td>
+<td>Author deck mesh collider plus rail box colliders</td>
+</tr>
+<tr>
+<td>BR-04</td>
+<td>Walkable surface has gaps or steps</td>
+<td>Plank geometry</td>
+<td>Add an invisible collision ramp over the deck if needed</td>
+</tr>
+<tr>
+<td>BR-05</td>
+<td>Span too short for the ravine</td>
+<td>Unknown</td>
+<td>Scale the environment, or split and repeat a module on a copy</td>
+</tr>
+<tr>
+<td>BR-06</td>
+<td>CC-BY attribution missed</td>
+<td>Licence</td>
+<td>Record credit before the asset enters a build</td>
+</tr>
+<tr>
+<td>BR-07</td>
+<td>High triangle count on repeated instances</td>
+<td>Unknown</td>
+<td>LOD1 and LOD2 mandatory</td>
+</tr>
+</tbody>
+</table>
+<h3>6.4 Required processing</h3>
+<ol>
+<li>Measure span, width, deck height and triangle count.</li>
+<li>Determine whether the mesh is modular; document the result.</li>
+<li>Split into modules on a copy if needed for variable spans.</li>
+<li>Downscale textures.</li>
+<li>Author deck and rail colliders.</li>
+<li>Generate LOD1 and LOD2.</li>
+<li>Add the attribution line to project credits.</li>
+</ol>
+<h3>6.5 Acceptance criteria</h3>
+<ul>
+<li>Player can walk across the deck without snagging.</li>
+<li>Rails prevent falling.</li>
+<li>Span documented in metres.</li>
+<li>Textures at or below 2048 hero.</li>
+<li>LODs present and visually acceptable at 40 m.</li>
+<li>Attribution recorded.</li>
+</ul>
+<hr>
+<h2>7. Asset 4 — Military Radio</h2>
+<h3>7.1 Published technical claims</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Textures</td>
+<td>2K–4K, no UDIMs</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Meshes</td>
+<td>11</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Topology</td>
+<td>Triangulated</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Polycount</td>
+<td>260 – 23,600 triangles</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>LODs</td>
+<td>None</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>Formats</td>
+<td>FBX, Blender, Unreal Engine</td>
+<td>Listing</td>
+</tr>
+<tr>
+<td>Rig</td>
+<td>Not stated</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Animations</td>
+<td>Not stated</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>7.2 Check results</h3>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Status</th>
+<th>Reason / finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>File formats present</td>
+<td>NOT PERFORMED</td>
+<td>No archive</td>
+</tr>
+<tr>
+<td>Mesh integrity</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td>NOT PERFORMED</td>
+<td>Dimensions not published</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>UVs</td>
+<td>NOT PERFORMED</td>
+<td>No UDIMs claimed; good</td>
+</tr>
+<tr>
+<td>Materials</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Textures present</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Missing dependencies</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Polygon count</td>
+<td>NOT PERFORMED</td>
+<td>Range published, per-mesh split unknown</td>
+</tr>
+<tr>
+<td>Normals</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Collision suitability</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>URP compatibility</td>
+<td>NOT PERFORMED</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Optimisation need</td>
+<td>NOT PERFORMED</td>
+<td>LODs absent</td>
+</tr>
+<tr>
+<td>Blender conversion needed</td>
+<td>NOT PERFORMED</td>
+<td>Likely for LODs and part separation</td>
+</tr>
+</tbody>
+</table>
+<h3>7.3 Pre-emptive risk analysis</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Risk</th>
+<th>Reasoning</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MR-01</td>
+<td>No LODs</td>
+<td>Explicitly stated</td>
+<td>Generate LOD1 and LOD2</td>
+</tr>
+<tr>
+<td>MR-02</td>
+<td>23,600 tri upper bound</td>
+<td>Stated range</td>
+<td>Use the high-poly only as the hero prop</td>
+</tr>
+<tr>
+<td>MR-03</td>
+<td>4K textures</td>
+<td>Stated 2K–4K</td>
+<td>Cap hero at 2048</td>
+</tr>
+<tr>
+<td>MR-04</td>
+<td>Eleven meshes with unclear hierarchy</td>
+<td>Stated count</td>
+<td>Map the hierarchy before prefabbing; name parts</td>
+</tr>
+<tr>
+<td>MR-05</td>
+<td>Interactive parts not separated</td>
+<td>Unknown</td>
+<td>Separate knobs, handset and antenna on a copy</td>
+</tr>
+<tr>
+<td>MR-06</td>
+<td>Unreal material instances in the UE package</td>
+<td>Format offered</td>
+<td>Use the FBX, not the <code>.uasset</code></td>
+</tr>
+<tr>
+<td>MR-07</td>
+<td>Scale unknown</td>
+<td>Not published</td>
+<td>Measure against a 1 m reference</td>
+</tr>
+<tr>
+<td>MR-08</td>
+<td>Antenna thin geometry</td>
+<td>Typical</td>
+<td>Capsule collider, not mesh</td>
+</tr>
+</tbody>
+</table>
+<h3>7.4 Required processing</h3>
+<ol>
+<li>Import FBX, not the Unreal package.</li>
+<li>Map the eleven meshes and name them by function.</li>
+<li>Measure scale and re-pivot.</li>
+<li>Separate interactive parts on a copy: tuning knob, volume knob, handset, antenna, power switch.</li>
+<li>Generate LOD1 and LOD2.</li>
+<li>Cap textures at 2048 hero.</li>
+<li>Author box collider on the casing plus small colliders on controls.</li>
+<li>Build <code>PF_Military_Radio</code> with animation hooks for knob rotation and handset lift.</li>
+</ol>
+<h3>7.5 Acceptance criteria</h3>
+<ul>
+<li>Eleven meshes accounted for and named.</li>
+<li>Interactive parts animate without intersecting the casing.</li>
+<li>LOD1 and LOD2 present.</li>
+<li>Hero texture at or below 2048.</li>
+<li>Triangle count recorded per mesh.</li>
+<li>Radio reads clearly at interaction distance under URP lighting.</li>
+</ul>
+<hr>
+<h2>8. Cross-asset findings</h2>
+<h3>8.1 What the four assets have in common</h3>
+<table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All are static PBR props</td>
+<td>No rigging, animation or shader dependency to resolve</td>
+</tr>
+<tr>
+<td>All offer FBX</td>
+<td>One import path for all four; no format divergence</td>
+</tr>
+<tr>
+<td>All are free at Personal</td>
+<td>No budget approval needed</td>
+</tr>
+<tr>
+<td>All are login-gated</td>
+<td>One blocker for the whole set</td>
+</tr>
+<tr>
+<td>None publishes triangle counts except the Radio</td>
+<td>Four unknowns until download</td>
+</tr>
+<tr>
+<td>None publishes dimensions except the Cable</td>
+<td>Scale is the top technical risk across the set</td>
+</tr>
+<tr>
+<td>None ships URP materials</td>
+<td>Conversion is mandatory for all four</td>
+</tr>
+</tbody>
+</table>
+<h3>8.2 The three real technical risks</h3>
+<ol>
+<li><strong>Scale.</strong> Only the Power Cable publishes a size. The other three must be measured, and marketplace props frequently import at 100× or 0.01× scale.</li>
+<li><strong>Texture weight.</strong> Two assets publish 4K. In a performance-balanced game, 4K on a crate-sized prop or a mid-distance bridge is waste. Downscaling is a certainty, not a maybe.</li>
+<li><strong>The Power Cable's role.</strong> The asset is a 0.58 m plug. The mechanic wants a cable run. This is a design constraint discovered before import, which is the cheapest possible time to discover it.</li>
+</ol>
+<h3>8.3 What is <em>not</em> a risk</h3>
+<ul>
+<li>Shader complexity. These are opaque PBR props.</li>
+<li>Rigging. None required.</li>
+<li>Animation. None shipped; all interaction animation is authored in Unity.</li>
+<li>Licence cost. Zero for all four.</li>
+<li>Format lock-in. FBX is universal.</li>
+</ul>
+<hr>
+<h2>9. Blender conversion requirements</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Blender work required</th>
+<th>Estimated effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>Re-pivot, optional lid cut, optional decimate</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Decimate, re-pivot, optional span authoring (separate custom asset)</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>Measure, possible modular split, decimate for LODs, collider proxy</td>
+<td>Medium to high</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>Part separation, LOD generation, decimate</td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table>
+<p>Rules:</p>
+<ol>
+<li>Never open the file in <code>Original/</code>.</li>
+<li>Copy to <code>Extracted/</code>, work there.</li>
+<li>Save Blender sources in <code>Extracted/</code> as <code>&lt;AssetName&gt;_work.blend</code>.</li>
+<li>Export only final meshes to <code>Unity_Ready/</code>.</li>
+<li>Keep a written note of every destructive operation (decimate ratio, cut, merge).</li>
+</ol>
+<hr>
+<h2>10. URP conversion matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Base map</th>
+<th>Normal</th>
+<th>Mask map needed</th>
+<th>Emission</th>
+<th>Transparency</th>
+<th>Double-sided</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>Maybe on rails</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Optional dial glow</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>All four use <code>Universal Render Pipeline/Lit</code>. None requires a custom shader. None requires Shader Graph. If a dial glow is added to the radio, use emission on the Lit material rather than a separate shader.</p>
+<hr>
+<h2>11. Performance budget proposal</h2>
+<p>Not validated. Proposed only.</p>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Tris LOD0</th>
+<th>Tris LOD1</th>
+<th>Tris LOD2</th>
+<th>Texture</th>
+<th>Draw calls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>≤ 3,000</td>
+<td>≤ 1,500</td>
+<td>≤ 600</td>
+<td>1024</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>≤ 5,000</td>
+<td>≤ 2,500</td>
+<td>≤ 1,000</td>
+<td>1024</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>≤ 20,000</td>
+<td>≤ 10,000</td>
+<td>≤ 4,000</td>
+<td>2048</td>
+<td>1–3</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>≤ 24,000</td>
+<td>≤ 9,000</td>
+<td>≤ 3,500</td>
+<td>2048</td>
+<td>1–2</td>
+</tr>
+</tbody>
+</table>
+<p>These figures are targets for the audit to test against, not measurements. A build must confirm them before any performance claim is made.</p>
+<hr>
+<h2>12. Execution checklist for the day files arrive</h2>
+<p>Run in this order. Record every result in a new version of this document.</p>
+<ol>
+<li>Hash each archive; add to register.</li>
+<li>Extract to <code>Extracted/</code>; confirm original archive untouched.</li>
+<li>List every file in the package; record formats, texture counts, texture sizes.</li>
+<li>Open each FBX in Blender on a copy; record bounding box in metres.</li>
+<li>Record triangle count per mesh.</li>
+<li>Check normals and non-manifold geometry.</li>
+<li>Check UV presence and obvious stretching.</li>
+<li>Identify every material and its texture slots.</li>
+<li>Identify missing dependencies.</li>
+<li>Decide LOD strategy per asset.</li>
+<li>Perform conversion and export to <code>Unity_Ready/</code>.</li>
+<li>Import into a Unity 6 URP test scene.</li>
+<li>Verify scale against a 1 m cube.</li>
+<li>Verify materials render without magenta.</li>
+<li>Assign colliders.</li>
+<li>Build prefabs.</li>
+<li>Capture screenshots as evidence.</li>
+<li>Update this audit with <code>PASS</code> / <code>CONDITIONAL</code> / <code>FAIL</code> per check.</li>
+<li>Update the register's acquisition and integration fields.</li>
+<li>Only then mark any asset as integrated.</li>
+</ol>
+<hr>
+<h2>13. Sign-off</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Were the four assets technically audited?</td>
+<td>No. Their listings were audited; their files were not.</td>
+</tr>
+<tr>
+<td>Is any asset ready for Unity?</td>
+<td>No.</td>
+</tr>
+<tr>
+<td>Is any asset verified against URP?</td>
+<td>No.</td>
+</tr>
+<tr>
+<td>Is the audit useful anyway?</td>
+<td>Yes — it converts four listing pages into a risk register, a conversion standard and a 20-step execution plan, and it catches the Power Cable scale problem before any work is done.</td>
+</tr>
+<tr>
+<td>What unblocks it?</td>
+<td>Four downloaded archives in the four <code>Original/</code> folders.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Status: PRE-ACQUISITION AUDIT COMPLETE. FILE-LEVEL AUDIT NOT STARTED.</strong></p>
+<p>&lt;&lt;<PAGEBREAK>&gt;&gt;</p>
+<h1>GAMORA ASSET INTEGRATION MATRIX</h1>
+<h2>LAST SIGNAL — NEXUS FORGE</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Document ID</td>
+<td>GAMORA-INT-001</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>2026-11-29</td>
+</tr>
+<tr>
+<td>Assets covered</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Missions touched</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Integration status</td>
+<td>DESIGN ONLY — no asset imported</td>
+</tr>
+<tr>
+<td>Governing rule</td>
+<td>No asset may exist only as decoration</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>1. The rule</h2>
+<p>GAMORA requires the four official assets to have meaningful gameplay roles. This document defines those roles so precisely that a reviewer can point at any instance of an asset in a level and name the mechanic it serves.</p>
+<p><strong>Test for compliance.</strong> For every placed instance, answer three questions:</p>
+<ol>
+<li>What can the player <em>do</em> to it or <em>with</em> it?</li>
+<li>What changes in the game state when they do?</li>
+<li>Which mission objective or system does that change serve?</li>
+</ol>
+<p>If any answer is "nothing", the instance is decoration and must be removed or given a function.</p>
+<h3>1.1 Three legitimate roles</h3>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Definition</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Systemic</strong></td>
+<td>The asset is the physical interface to a game system</td>
+<td>Crate opens a loot table; radio opens a frequency</td>
+</tr>
+<tr>
+<td><strong>Route</strong></td>
+<td>The asset enables or blocks traversal</td>
+<td>Bridge spans a ravine the player cannot otherwise cross</td>
+</tr>
+<tr>
+<td><strong>State</strong></td>
+<td>The asset visually communicates a state the player caused</td>
+<td>Cable powered vs unpowered; crate searched vs unsearched</td>
+</tr>
+</tbody>
+</table>
+<h3>1.2 One illegitimate role</h3>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Why it fails</th>
+<th>What to do instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decoration</td>
+<td>Contributes nothing to play</td>
+<td>Give it a function, or move it to <code>Custom_Assets</code> as scenery</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>2. Integration principles</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Principle</th>
+<th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td><strong>Diegetic first.</strong> Interaction happens in the world, not in a menu.</td>
+<td>Search a crate by holding on the lid, not by opening an inventory panel.</td>
+</tr>
+<tr>
+<td>P2</td>
+<td><strong>Every interaction has a cost.</strong> Time, noise, exposure or resource.</td>
+<td>Searching a crate takes four seconds and makes noise.</td>
+</tr>
+<tr>
+<td>P3</td>
+<td><strong>State persists.</strong> What the player did remains true.</td>
+<td>A searched crate stays searched across the session.</td>
+</tr>
+<tr>
+<td>P4</td>
+<td><strong>Failure is legible.</strong> A wrong action produces a clear, non-punitive result.</td>
+<td>A mis-wired cable sparks and resets; it does not kill.</td>
+</tr>
+<tr>
+<td>P5</td>
+<td><strong>The asset is the interface.</strong> The official mesh is what the player touches.</td>
+<td>Do not replace the radio with a UI panel; the player turns its knob.</td>
+</tr>
+<tr>
+<td>P6</td>
+<td><strong>No new canon.</strong> Integration must not contradict the Story Bible.</td>
+<td>The radio is a fixed station, not Tidewatch.</td>
+</tr>
+<tr>
+<td>P7</td>
+<td><strong>Performance-aware.</strong> Instances are budgeted, not sprayed.</td>
+<td>Crates are pooled and LOD'd; bridges are few.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>3. Summary matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Primary mechanic</th>
+<th>Secondary mechanic</th>
+<th>Missions</th>
+<th>System touched</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate</td>
+<td>Searchable container</td>
+<td>Carry and stack for cover</td>
+<td>M1, M2, M4, M5, M8, M9, M11, M12, M14, M17, M19, M20, M21, M22, M24, M25, M26, M29, M30</td>
+<td>Inventory, trust, evidence</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Socket-to-socket connection</td>
+<td>Cable tracing and continuity test</td>
+<td>M6, M9, M12, M14, M26, M29, M30</td>
+<td>Power routing, relay repair, charger</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>Route unlock across a gap</td>
+<td>Weight-limited component transport</td>
+<td>M4, M8, M17, M24, M25, M30</td>
+<td>Traversal, mission gating</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>Frequency tuning and receiving</td>
+<td>Audio-log playback and two-way call</td>
+<td>M2, M4, M6, M14, M22, M26, M28, M29, M30</td>
+<td>Communications, evidence, narrative</td>
+</tr>
+</tbody>
+</table>
+<h3>3.1 Mission coverage table</h3>
+<table>
+<thead>
+<tr>
+<th>Mission</th>
+<th>Crate</th>
+<th>Cable</th>
+<th>Bridge</th>
+<th>Radio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 Dead Air</td>
+<td>● search wreck cargo</td>
+<td>—</td>
+<td>—</td>
+<td>○ aircraft set, damaged</td>
+</tr>
+<tr>
+<td>M2 The Watch That Washed Ashore</td>
+<td>● cargo pod crate</td>
+<td>—</td>
+<td>—</td>
+<td>● cockpit set, recorder playback</td>
+</tr>
+<tr>
+<td>M4 Footprints in the Salt</td>
+<td>● Warden supply crate</td>
+<td>—</td>
+<td>● broken footbridge</td>
+<td>● Warden handset in pouch</td>
+</tr>
+<tr>
+<td>M5 The People of Tideline</td>
+<td>● camp stores, stash</td>
+<td>—</td>
+<td>—</td>
+<td>○ camp receiver, ambient</td>
+</tr>
+<tr>
+<td>M6 The First Relay</td>
+<td>—</td>
+<td>● cable splice</td>
+<td>—</td>
+<td>● relay receiver</td>
+</tr>
+<tr>
+<td>M8 Green Roof</td>
+<td>● Pell's stores</td>
+<td>—</td>
+<td>● basin crossing</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M9 The Silverfall Spillway</td>
+<td>● maintenance stores</td>
+<td>● dam power routing</td>
+<td>—</td>
+<td>○ dam intercom</td>
+</tr>
+<tr>
+<td>M11 The Flooded Ward</td>
+<td>● medicine cabinets as crates</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M12 The Faraday Pouch</td>
+<td>● lab supply crate</td>
+<td>● grounding strap</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M14 The Quiet Wardens</td>
+<td>● truck cargo crate</td>
+<td>● truck sabotage</td>
+<td>—</td>
+<td>● truck radio</td>
+</tr>
+<tr>
+<td>M17 The Water Under Stone</td>
+<td>● survey team crate</td>
+<td>—</td>
+<td>● trade passage span</td>
+<td>○ survey team set</td>
+</tr>
+<tr>
+<td>M19 The Dry Dock</td>
+<td>● dock crates</td>
+<td>—</td>
+<td>—</td>
+<td>○ Kestrel's office set</td>
+</tr>
+<tr>
+<td>M20 The Manifest</td>
+<td>● manifest lockbox</td>
+<td>—</td>
+<td>—</td>
+<td>○ harbor office set</td>
+</tr>
+<tr>
+<td>M21 The Second Stash</td>
+<td>● stash crates</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M22 The Dinner</td>
+<td>● kitchen stores</td>
+<td>—</td>
+<td>—</td>
+<td>● Ostrander's set</td>
+</tr>
+<tr>
+<td>M24 The Ash Trail</td>
+<td>● survey hut crate</td>
+<td>—</td>
+<td>● ridge crossing</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M25 The Ridge Line</td>
+<td>● porter loads</td>
+<td>—</td>
+<td>● switchyard bridge</td>
+<td>○ convoy radio</td>
+</tr>
+<tr>
+<td>M26 The Reunion</td>
+<td>● Tower stores</td>
+<td>● charger link</td>
+<td>—</td>
+<td>● Lumen comms</td>
+</tr>
+<tr>
+<td>M28 The Ledger</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>● Ledger terminal audio</td>
+</tr>
+<tr>
+<td>M29 The Long Night</td>
+<td>● ammunition and medical crates</td>
+<td>● breaker and bank isolation</td>
+<td>—</td>
+<td>● defence coordination</td>
+</tr>
+<tr>
+<td>M30 Part A/B/C</td>
+<td>● Tower final stores</td>
+<td>● bank isolation</td>
+<td>● sea cave approach</td>
+<td>● PSN acknowledgement</td>
+</tr>
+</tbody>
+</table>
+<p>● primary use  ○ secondary or ambient use  — not used</p>
+<hr>
+<h2>4. Wooden Crate</h2>
+<h3>4.1 Role</h3>
+<p>The crate is the game's <strong>universal container interface</strong>. It is how the player converts the world into resources. Every crate is a small decision: spend time and make noise to gain supplies, or move on.</p>
+<h3>4.2 Mechanic specification</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interaction</td>
+<td>Hold interact for 1.5 s to open; 2.5 s to fully search</td>
+</tr>
+<tr>
+<td>Camera</td>
+<td>Third-person default; first-person inspection optional on open</td>
+</tr>
+<tr>
+<td>Noise</td>
+<td>Emits a search noise radius of 8 m; attracts patrols within that radius</td>
+</tr>
+<tr>
+<td>Loot</td>
+<td>Weighted table by crate tag: <code>medical</code>, <code>tools</code>, <code>food</code>, <code>electrical</code>, <code>warden</code>, <code>salvage</code></td>
+</tr>
+<tr>
+<td>Capacity</td>
+<td>2–4 items per crate</td>
+</tr>
+<tr>
+<td>State</td>
+<td><code>Closed</code> → <code>Opening</code> → <code>Searched</code> → <code>Empty</code></td>
+</tr>
+<tr>
+<td>Persistence</td>
+<td>State saved per instance ID</td>
+</tr>
+<tr>
+<td>Failure</td>
+<td>None; searching cannot fail, only cost time</td>
+</tr>
+<tr>
+<td>Cancellation</td>
+<td>Releasing interact before 1.5 s cancels with no noise</td>
+</tr>
+</tbody>
+</table>
+<h3>4.3 Variants</h3>
+<table>
+<thead>
+<tr>
+<th>Variant</th>
+<th>Tag</th>
+<th>Loot bias</th>
+<th>Visual state</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supply crate</td>
+<td><code>food</code></td>
+<td>Rations, water, salt</td>
+<td>Intact</td>
+</tr>
+<tr>
+<td>Medical crate</td>
+<td><code>medical</code></td>
+<td>Bandages, antiseptic, painkillers</td>
+<td>White cross stencil</td>
+</tr>
+<tr>
+<td>Tool crate</td>
+<td><code>tools</code></td>
+<td>Multitool parts, wire, tape</td>
+<td>Open lid, tools visible</td>
+</tr>
+<tr>
+<td>Electrical crate</td>
+<td><code>electrical</code></td>
+<td>Fuses, cells, cable ends</td>
+<td>Scorched</td>
+</tr>
+<tr>
+<td>Warden crate</td>
+<td><code>warden</code></td>
+<td>Rations, batteries, radio parts</td>
+<td>Stencilled serial</td>
+</tr>
+<tr>
+<td>Salvage crate</td>
+<td><code>salvage</code></td>
+<td>Scrap, components, manifest fragments</td>
+<td>Weathered, rope-bound</td>
+</tr>
+</tbody>
+</table>
+<p>Variants are material and decal changes on the same mesh, not new geometry. This keeps the draw call and memory cost to one asset with a small material set.</p>
+<h3>4.4 Mission bindings</h3>
+<table>
+<thead>
+<tr>
+<th>Mission</th>
+<th>Placement</th>
+<th>Function</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>Wreck cargo nodes</td>
+<td>First scavenging tutorial</td>
+<td>Teaches the core loop</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>Cargo pod</td>
+<td>Contains the manifest and Noor's letter</td>
+<td>Story-critical evidence</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>Warden supply crate</td>
+<td>Alternative to the pouch</td>
+<td>Rewards exploration, risks alert</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>Camp stores</td>
+<td>Food and water for the road</td>
+<td>Establishes camp economy</td>
+</tr>
+<tr>
+<td>M11</td>
+<td>Medicine cabinets</td>
+<td>Driftward medicine supply</td>
+<td>Raises Driftward trust</td>
+</tr>
+<tr>
+<td>M19</td>
+<td>Dry dock crates</td>
+<td>Salvage trade goods</td>
+<td>Supports the deal route</td>
+</tr>
+<tr>
+<td>M20</td>
+<td>Harbor Office lockbox</td>
+<td>Manifest fragment</td>
+<td>Evidence chain</td>
+</tr>
+<tr>
+<td>M21</td>
+<td>Second Stash</td>
+<td>Consolidated supplies</td>
+<td>Logistics for Act IV</td>
+</tr>
+<tr>
+<td>M22</td>
+<td>Kitchen stores</td>
+<td>Dinner scene props</td>
+<td>Social texture with function</td>
+</tr>
+<tr>
+<td>M26</td>
+<td>Tower stores</td>
+<td>Charger components</td>
+<td>Feeds M29</td>
+</tr>
+<tr>
+<td>M29</td>
+<td>Defensive crates</td>
+<td>Ammunition and medical resupply</td>
+<td>Combat sustain</td>
+</tr>
+<tr>
+<td>M30</td>
+<td>Final stores</td>
+<td>Last resupply before the burst</td>
+<td>Tension relief</td>
+</tr>
+</tbody>
+</table>
+<h3>4.5 Anti-patterns</h3>
+<table>
+<thead>
+<tr>
+<th>Anti-pattern</th>
+<th>Why it fails</th>
+<th>Correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A crate that cannot be opened</td>
+<td>Pure decoration</td>
+<td>Give it a loot table or remove it</td>
+</tr>
+<tr>
+<td>Fifty crates in one room</td>
+<td>Noise and time cost become meaningless</td>
+<td>Cap at 4–6 per room</td>
+</tr>
+<tr>
+<td>Every crate contains something</td>
+<td>No decision</td>
+<td>30% empty, and show emptiness quickly</td>
+</tr>
+<tr>
+<td>Loot appears in a UI list</td>
+<td>Breaks P1</td>
+<td>Items drop into the world or into the hand</td>
+</tr>
+</tbody>
+</table>
+<h3>4.6 Acceptance criteria</h3>
+<ul>
+<li>Player can open and search a crate within 2.5 s.</li>
+<li>Searching emits noise that a patrol can hear.</li>
+<li>Crate state persists across a save and load.</li>
+<li>Empty crates read as empty within 0.5 s of looking.</li>
+<li>No crate exists in a shipping level without a loot table.</li>
+</ul>
+<hr>
+<h2>5. Power Cable</h2>
+<h3>5.1 Role</h3>
+<p>The cable is the game's <strong>connection primitive</strong>. It is how the player turns a dead system into a live one. It appears wherever power, signal or continuity must be restored.</p>
+<h3>5.2 The scale constraint, restated</h3>
+<p>The official asset is <strong>0.58 m long</strong>. It is a plug with a short cord. It cannot span a room.</p>
+<p>The integration therefore uses a <strong>two-part visual grammar</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Source</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plug and cord end</td>
+<td>Official Power Cable asset</td>
+<td>The thing the player grabs, drags and inserts</td>
+</tr>
+<tr>
+<td>Span</td>
+<td>Custom tiled cable mesh in <code>Custom_Assets</code></td>
+<td>The visual distance between two plugs</td>
+</tr>
+</tbody>
+</table>
+<p>The player interacts with the official asset. The custom span is the wire between. This is honest, it keeps the official asset central, and it does not require stretching a 0.58 m prop into a 12 m lie.</p>
+<h3>5.3 Mechanic specification</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interaction</td>
+<td>Grab plug, drag to socket, release to snap</td>
+</tr>
+<tr>
+<td>Snap tolerance</td>
+<td>0.25 m radius; visual highlight on valid socket</td>
+</tr>
+<tr>
+<td>Cable path</td>
+<td>Spline from plug to socket, sagging under gravity</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>Continuity check: correct socket pair, correct polarity</td>
+</tr>
+<tr>
+<td>Success</td>
+<td>Material swaps to powered; hum audio; system state changes</td>
+</tr>
+<tr>
+<td>Failure</td>
+<td>Spark VFX, brief screen shake, plug pops out, no damage</td>
+</tr>
+<tr>
+<td>Time cost</td>
+<td>2–4 s per connection</td>
+</tr>
+<tr>
+<td>Noise</td>
+<td>Small; 4 m radius</td>
+</tr>
+<tr>
+<td>Persistence</td>
+<td>Connection state saved</td>
+</tr>
+</tbody>
+</table>
+<h3>5.4 Cable puzzle grammar</h3>
+<table>
+<thead>
+<tr>
+<th>Puzzle type</th>
+<th>Description</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Direct link</strong></td>
+<td>One plug, one socket</td>
+<td>M12 grounding</td>
+</tr>
+<tr>
+<td><strong>Pair matching</strong></td>
+<td>Two plugs, two sockets, one correct pairing</td>
+<td>M9 power routing</td>
+</tr>
+<tr>
+<td><strong>Sequence</strong></td>
+<td>Three connections in the correct order</td>
+<td>M26 charger link</td>
+</tr>
+<tr>
+<td><strong>Polarity</strong></td>
+<td>Two sockets look identical; one is correct</td>
+<td>M14 truck sabotage</td>
+</tr>
+<tr>
+<td><strong>Continuity trace</strong></td>
+<td>Follow a cable through a wall to find the break</td>
+<td>M6 relay splice</td>
+</tr>
+</tbody>
+</table>
+<h3>5.5 Mission bindings</h3>
+<table>
+<thead>
+<tr>
+<th>Mission</th>
+<th>Placement</th>
+<th>Function</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M6</td>
+<td>Relay hut</td>
+<td>Splice the cut cable</td>
+<td>Proves the silence is deliberate</td>
+</tr>
+<tr>
+<td>M9</td>
+<td>Dam control room</td>
+<td>Route power to the lower gallery</td>
+<td>Opens the component route</td>
+</tr>
+<tr>
+<td>M12</td>
+<td>Shielded cabinet</td>
+<td>Grounding strap before opening</td>
+<td>Teaches safe procedure</td>
+</tr>
+<tr>
+<td>M14</td>
+<td>Warden truck</td>
+<td>Sabotage or restore the radio</td>
+<td>Creates a diversion</td>
+</tr>
+<tr>
+<td>M26</td>
+<td>Tower charger</td>
+<td>Link the bank to the charger</td>
+<td>Enables M29</td>
+</tr>
+<tr>
+<td>M29</td>
+<td>Bank room</td>
+<td>Manual isolation lever and cable</td>
+<td>Survive the assault</td>
+</tr>
+<tr>
+<td>M30</td>
+<td>Bank room</td>
+<td>Final isolation before the burst</td>
+<td>Prevents a catastrophic discharge</td>
+</tr>
+</tbody>
+</table>
+<h3>5.6 Anti-patterns</h3>
+<table>
+<thead>
+<tr>
+<th>Anti-pattern</th>
+<th>Why it fails</th>
+<th>Correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cable as static scenery</td>
+<td>Decoration</td>
+<td>Make at least one end interactive</td>
+</tr>
+<tr>
+<td>Stretching the 0.58 m mesh</td>
+<td>Visible texture distortion</td>
+<td>Use the custom span</td>
+</tr>
+<tr>
+<td>A cable puzzle with no feedback</td>
+<td>Player cannot tell success from failure</td>
+<td>Powered material, hum, and a HUD continuity icon</td>
+</tr>
+<tr>
+<td>Instant connection</td>
+<td>No cost, no tension</td>
+<td>Require a hold and a snap</td>
+</tr>
+</tbody>
+</table>
+<h3>5.7 Acceptance criteria</h3>
+<ul>
+<li>Plug snaps to a valid socket within 0.25 m.</li>
+<li>Invalid socket produces a spark and a reset, never a soft-lock.</li>
+<li>Powered state is visually unmistakable at 5 m.</li>
+<li>Cable span follows terrain without clipping through walls.</li>
+<li>Every cable in a level is part of a puzzle or a state change.</li>
+</ul>
+<hr>
+<h2>6. Bridge</h2>
+<h3>6.1 Role</h3>
+<p>The bridge is the game's <strong>route authority</strong>. It converts a gap from impassable to passable. It is the clearest expression of the game's repair theme: the player does not fight the island, she reconnects it.</p>
+<h3>6.2 Mechanic specification</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Function</td>
+<td>Traversal across a gap</td>
+</tr>
+<tr>
+<td>States</td>
+<td><code>Intact</code> / <code>Damaged</code> / <code>Collapsed</code> / <code>Repaired</code></td>
+</tr>
+<tr>
+<td>Traversal</td>
+<td>Walk, run, crouch; no jump required</td>
+</tr>
+<tr>
+<td>Weight rule</td>
+<td>Carrying a component slows movement by 40% and adds a sway</td>
+</tr>
+<tr>
+<td>Fall</td>
+<td>Falling from the deck triggers a respawn at the last safe point with a stamina cost</td>
+</tr>
+<tr>
+<td>Repair</td>
+<td>Requires planks, lashings and a hold interaction</td>
+</tr>
+<tr>
+<td>Persistence</td>
+<td>State saved</td>
+</tr>
+</tbody>
+</table>
+<h3>6.3 State behaviour</h3>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Player experience</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intact</td>
+<td>Cross freely; the bridge is a shortcut</td>
+</tr>
+<tr>
+<td>Damaged</td>
+<td>Cross slowly; one section sags; sprinting causes a stumble</td>
+</tr>
+<tr>
+<td>Collapsed</td>
+<td>Cannot cross; must repair or find another route</td>
+</tr>
+<tr>
+<td>Repaired</td>
+<td>Cross freely; the repair is visible and permanent</td>
+</tr>
+</tbody>
+</table>
+<h3>6.4 Mission bindings</h3>
+<table>
+<thead>
+<tr>
+<th>Mission</th>
+<th>Placement</th>
+<th>Function</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M4</td>
+<td>Collapsed footbridge</td>
+<td>Repair or wade</td>
+<td>First route choice under patrol pressure</td>
+</tr>
+<tr>
+<td>M8</td>
+<td>Rain basin</td>
+<td>Build a temporary crossing</td>
+<td>Teaches construction</td>
+</tr>
+<tr>
+<td>M17</td>
+<td>Trade passage span</td>
+<td>Cross a flooded gap</td>
+<td>Escape route</td>
+</tr>
+<tr>
+<td>M24</td>
+<td>Ridge crossing</td>
+<td>Reach the survey hut</td>
+<td>Component D route</td>
+</tr>
+<tr>
+<td>M25</td>
+<td>Switchyard approach</td>
+<td>Move the cells across</td>
+<td>Logistics climax</td>
+</tr>
+<tr>
+<td>M30</td>
+<td>Sea cave approach</td>
+<td>Reach the Tower's base</td>
+<td>Final approach</td>
+</tr>
+</tbody>
+</table>
+<h3>6.5 The component transport rule</h3>
+<p>Bridges are where the game's custody rules become physical. Carrying Component C across a damaged bridge:</p>
+<ul>
+<li>Movement speed drops.</li>
+<li>The camera sways.</li>
+<li>A stumble risks a damage roll on the component.</li>
+<li>The player can set the component down, cross, and return for it — at a time cost.</li>
+</ul>
+<p>This makes the bridge a decision, not a corridor.</p>
+<h3>6.6 Anti-patterns</h3>
+<table>
+<thead>
+<tr>
+<th>Anti-pattern</th>
+<th>Why it fails</th>
+<th>Correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A bridge over nothing</td>
+<td>Decoration</td>
+<td>Every bridge spans a real gap with a real consequence</td>
+</tr>
+<tr>
+<td>A bridge that cannot be crossed</td>
+<td>Frustration</td>
+<td>Provide a repair path or an alternate route</td>
+</tr>
+<tr>
+<td>Invisible collision mismatch</td>
+<td>Player snags or falls unfairly</td>
+<td>Author a collision ramp over the deck</td>
+</tr>
+<tr>
+<td>Bridge spam</td>
+<td>Visual noise, performance cost</td>
+<td>One bridge per gap; reuse the module</td>
+</tr>
+</tbody>
+</table>
+<h3>6.7 Acceptance criteria</h3>
+<ul>
+<li>Player crosses without snagging at any speed.</li>
+<li>Falling is possible and survivable.</li>
+<li>Repair is visible and permanent.</li>
+<li>Component carry is slower and riskier on a damaged bridge.</li>
+<li>No bridge exists without a gap and a destination.</li>
+</ul>
+<hr>
+<h2>7. Military Radio</h2>
+<h3>7.1 Role</h3>
+<p>The radio is the game's <strong>voice interface</strong>. It is how the island speaks, how the player listens, and how the final acknowledgement arrives. It is the thematic centre of a game about signal.</p>
+<h3>7.2 Continuity guard</h3>
+<p>Tidewatch is the player's field terminal. It is not this asset. The Military Radio is used for:</p>
+<ul>
+<li>Fixed stations (relay hut, Lumen, Tower).</li>
+<li>Vehicle sets (Warden truck, skiff).</li>
+<li>The aircraft's comm set in the wreck.</li>
+</ul>
+<p>This distinction preserves the Story Bible's technology hierarchy and prevents the radio from becoming a magic omni-device.</p>
+<h3>7.3 Mechanic specification</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interaction</td>
+<td>Approach, hold to power, then tune</td>
+</tr>
+<tr>
+<td>Tuning</td>
+<td>Rotary control with a frequency band; static resolves into voice at the correct band</td>
+</tr>
+<tr>
+<td>Bands</td>
+<td>4 bands; 1 correct per objective</td>
+</tr>
+<tr>
+<td>Feedback</td>
+<td>Static, heterodyne whine, then a clear carrier</td>
+</tr>
+<tr>
+<td>Audio logs</td>
+<td>Some bands play a recorded log instead of a live voice</td>
+</tr>
+<tr>
+<td>Two-way</td>
+<td>A few bands open a dialogue prompt</td>
+</tr>
+<tr>
+<td>Power</td>
+<td>Some sets need a cable connection first</td>
+</tr>
+<tr>
+<td>Persistence</td>
+<td>Tuned band saved per set</td>
+</tr>
+</tbody>
+</table>
+<h3>7.4 Interaction loop</h3>
+<ol>
+<li>Player approaches the set.</li>
+<li>Prompt: <code>Hold to power</code>.</li>
+<li>Set hums; static plays.</li>
+<li>Player turns the tuning knob; the static changes pitch.</li>
+<li>Near the correct band, a heterodyne whine appears.</li>
+<li>On the correct band, the carrier locks and audio plays.</li>
+<li>A subtitle and a log entry are added.</li>
+<li>The objective updates.</li>
+</ol>
+<h3>7.5 Mission bindings</h3>
+<table>
+<thead>
+<tr>
+<th>Mission</th>
+<th>Placement</th>
+<th>Function</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>Aircraft comm set</td>
+<td>Damaged; produces the first voice fragment</td>
+<td>Inciting incident</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>Cockpit set</td>
+<td>Plays Maren's recorder</td>
+<td>Confirms his death</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>Warden handset</td>
+<td>Overheard order</td>
+<td>Reveals the cover-up</td>
+</tr>
+<tr>
+<td>M6</td>
+<td>Relay receiver</td>
+<td>Decodes the quiet-window burst</td>
+<td>Act I turn</td>
+</tr>
+<tr>
+<td>M14</td>
+<td>Truck radio</td>
+<td>Strand and Vask argument</td>
+<td>Reveals the hunt</td>
+</tr>
+<tr>
+<td>M22</td>
+<td>Ostrander's set</td>
+<td>Noor's recorded whisper</td>
+<td>Act IV turn</td>
+</tr>
+<tr>
+<td>M26</td>
+<td>Lumen comms</td>
+<td>Noor's live voice</td>
+<td>Reunion</td>
+</tr>
+<tr>
+<td>M28</td>
+<td>Ledger terminal</td>
+<td>Wreck accounting audio</td>
+<td>Evidence</td>
+</tr>
+<tr>
+<td>M30</td>
+<td>PSN receiver</td>
+<td>The acknowledgement</td>
+<td>Resolution</td>
+</tr>
+</tbody>
+</table>
+<h3>7.6 Anti-patterns</h3>
+<table>
+<thead>
+<tr>
+<th>Anti-pattern</th>
+<th>Why it fails</th>
+<th>Correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radio as a menu</td>
+<td>Breaks P1</td>
+<td>Tune the physical knob</td>
+</tr>
+<tr>
+<td>Instant correct band</td>
+<td>No tension</td>
+<td>Require a search across four bands</td>
+</tr>
+<tr>
+<td>Radio that works without power</td>
+<td>Ignores the cable system</td>
+<td>Require a cable connection first</td>
+</tr>
+<tr>
+<td>Every radio says something</td>
+<td>No silence, no meaning</td>
+<td>Some bands are dead; silence is content</td>
+</tr>
+</tbody>
+</table>
+<h3>7.7 Acceptance criteria</h3>
+<ul>
+<li>Tuning produces continuous audio feedback.</li>
+<li>Correct band locks within 0.5 s of alignment.</li>
+<li>Subtitle appears with the audio.</li>
+<li>Log entry is created.</li>
+<li>Radio without power produces no audio and a clear prompt.</li>
+<li>The M30 acknowledgement is delivered through this asset, not a cutscene overlay.</li>
+</ul>
+<hr>
+<h2>8. Cross-asset combinations</h2>
+<p>The strongest integrations use two or more assets in one beat. These are the moments that justify the set.</p>
+<h3>8.1 The relay (M6)</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Asset</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Crate</td>
+<td>Search the relay hut stores for a splice kit</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cable</td>
+<td>Trace the cut, connect the splice</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Radio</td>
+<td>Power the receiver, tune to the burst</td>
+</tr>
+</tbody>
+</table>
+<p>Three assets, one mission, one act turn.</p>
+<h3>8.2 The dam (M9)</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Asset</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Crate</td>
+<td>Find the maintenance key and seals</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cable</td>
+<td>Route power to the lower gallery</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Bridge</td>
+<td>Cross the spillway catwalk</td>
+</tr>
+</tbody>
+</table>
+<h3>8.3 The truck (M14)</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Asset</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Crate</td>
+<td>Search the truck bed for tools</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cable</td>
+<td>Pull the ignition or radio lead</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Radio</td>
+<td>Listen to the patrol's response</td>
+</tr>
+</tbody>
+</table>
+<h3>8.4 The charger (M26 → M29)</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Asset</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Crate</td>
+<td>Recover charger components from Tower stores</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cable</td>
+<td>Link the bank to the charger</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Radio</td>
+<td>Confirm the link with Noor</td>
+</tr>
+</tbody>
+</table>
+<h3>8.5 The final hour (M30)</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Asset</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Bridge</td>
+<td>Cross the sea cave approach</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cable</td>
+<td>Isolate the bank</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Crate</td>
+<td>Final resupply</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Radio</td>
+<td>Receive the acknowledgement</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>9. System integration</h2>
+<table>
+<thead>
+<tr>
+<th>Existing system</th>
+<th>How the assets plug in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tidewatch</td>
+<td>Remains the player's terminal; radios are separate fixed sets</td>
+</tr>
+<tr>
+<td>Quiet Limit gauge</td>
+<td>Unaffected; the cable and radio do not change d</td>
+</tr>
+<tr>
+<td>Component custody</td>
+<td>Crates store components; bridges test the carry rule</td>
+</tr>
+<tr>
+<td>Evidence chain</td>
+<td>Crates hold manifest fragments; radios play recordings</td>
+</tr>
+<tr>
+<td>Faction trust</td>
+<td>Crate loot can be shared or hoarded; radio eavesdropping raises alert</td>
+</tr>
+<tr>
+<td>Warden alert</td>
+<td>Crate noise and radio use raise alert</td>
+</tr>
+<tr>
+<td>Hard Pulse</td>
+<td>Radios go dead during a pulse; this is a designed beat</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>10. Implementation phasing</h2>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Assets</th>
+<th>Deliverable</th>
+<th>Dependency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>None</td>
+<td>Folder contract and prefab naming</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Crate</td>
+<td>Searchable container prefab and loot tables</td>
+<td>Asset download</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cable</td>
+<td>Plug, socket, span and continuity system</td>
+<td>Asset download</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Radio</td>
+<td>Tuning, audio and log system</td>
+<td>Asset download</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bridge</td>
+<td>Traversal, states and repair</td>
+<td>Asset download</td>
+</tr>
+<tr>
+<td>5</td>
+<td>All</td>
+<td>Cross-asset beats in M6, M9, M14, M26, M30</td>
+<td>Phases 1–4</td>
+</tr>
+</tbody>
+</table>
+<p>Crate first because it is the simplest and touches the most missions. Bridge last because it needs level geometry to span.</p>
+<hr>
+<h2>11. Verification plan</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Method</th>
+<th>Pass condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crate search</td>
+<td>Manual, 20 repetitions</td>
+<td>Completes in under 2.5 s; noise triggers a patrol</td>
+</tr>
+<tr>
+<td>Cable snap</td>
+<td>Manual, 20 attempts</td>
+<td>Snaps within 0.25 m; no soft-lock on invalid socket</td>
+</tr>
+<tr>
+<td>Cable span</td>
+<td>Visual, 10 placements</td>
+<td>No clipping through walls or terrain</td>
+</tr>
+<tr>
+<td>Bridge traversal</td>
+<td>Manual, 20 crossings</td>
+<td>No snag; fall is survivable</td>
+</tr>
+<tr>
+<td>Bridge carry</td>
+<td>Manual, 10 crossings with component</td>
+<td>Speed reduction and sway present</td>
+</tr>
+<tr>
+<td>Radio tuning</td>
+<td>Manual, 20 tunes</td>
+<td>Correct band locks; audio and subtitle match</td>
+</tr>
+<tr>
+<td>Radio power</td>
+<td>Manual, 5 sets</td>
+<td>No audio without cable</td>
+</tr>
+<tr>
+<td>Cross-asset</td>
+<td>M6, M9, M14, M26, M30</td>
+<td>All three or four assets usable in sequence</td>
+</tr>
+</tbody>
+</table>
+<p>No test in this table has been run. The table defines what must be run once assets exist.</p>
+<hr>
+<h2>12. Compliance statement</h2>
+<table>
+<thead>
+<tr>
+<th>GAMORA requirement</th>
+<th>How this matrix satisfies it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crate: searchable supply containers, resource collection, abandoned camps</td>
+<td>§4 — loot tables, search mechanic, camp placements</td>
+</tr>
+<tr>
+<td>Cable: generator repair, radio restoration, electrical puzzles, power routing</td>
+<td>§5 — five puzzle types, six missions</td>
+</tr>
+<tr>
+<td>Bridge: ravine/river traversal, environmental challenges, route access</td>
+<td>§6 — four states, six missions, carry rule</td>
+</tr>
+<tr>
+<td>Radio: communication restoration, radio interaction, signal objectives</td>
+<td>§7 — tuning loop, nine missions, final acknowledgement</td>
+</tr>
+<tr>
+<td>Not decoration only</td>
+<td>§1 rule, §4.5, §5.6, §6.6, §7.6 anti-patterns</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Status: design complete, implementation blocked on asset acquisition.</strong></p>
+<p>&lt;&lt;<PAGEBREAK>&gt;&gt;</p>
+<h1>LAST SIGNAL — GAMORA 2026 COMPLIANCE CHECKLIST</h1>
+<p><strong>Project:</strong> LAST SIGNAL
+<strong>Team:</strong> NEXUS FORGE
+<strong>Studio:</strong> RK VANTAGE GAMES
+<strong>Competition:</strong> GAMORA 2026 — Gaming Buildathon &amp; Interactive Expo
+<strong>Organisers:</strong> Software Engineering Student Association, in collaboration with the IEEE Student Branch, University of Kelaniya
+<strong>Document version:</strong> 1.1
+<strong>Date:</strong> 29 November 2026
+<strong>Status:</strong> COMPLIANT AT DOCUMENTATION LEVEL; BUILD VERIFICATION PENDING</p>
+<hr>
+<h2>A. HOW TO READ THIS CHECKLIST</h2>
+<h3>A.1 What is being assessed</h3>
+<p>This checklist assesses whether the LAST SIGNAL documentation specifies a game that satisfies the GAMORA 2026 official game topic. It does not assess a built game, because no build exists. Every status is therefore one of:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MET (DESIGN)</td>
+<td>The documentation specifies the requirement fully and consistently</td>
+</tr>
+<tr>
+<td>MET (PARTIAL)</td>
+<td>The documentation specifies the requirement, but a named sub-part depends on a build or an external input</td>
+</tr>
+<tr>
+<td>OPEN</td>
+<td>The requirement cannot be assessed until an external item is resolved</td>
+</tr>
+<tr>
+<td>NOT MET</td>
+<td>The documentation does not satisfy the requirement</td>
+</tr>
+</tbody>
+</table>
+<h3>A.2 The honesty rule</h3>
+<p>A documentation set cannot make a game compliant. It can only specify a compliant game. This checklist is explicit about that boundary. Where a requirement is satisfied by design and not by a running build, the status says so. No row claims a verified build.</p>
+<h3>A.3 Source of the requirements</h3>
+<p>The requirements are taken verbatim from the official GAMORA 2026 game topic document, page 4, "Core Requirements (Minimum)". The seven requirements are:</p>
+<ol>
+<li>A single-player game that can be played offline.</li>
+<li>An explorable island environment.</li>
+<li>At least one meaningful challenge, such as a puzzle, hazard, or enemy.</li>
+<li>Item collection and interaction.</li>
+<li>A communication-restoration objective (e.g., repairing a radio tower).</li>
+<li>A clear and successful ending.</li>
+<li>Meaningful use of the organizer-provided assets.</li>
+</ol>
+<p>The same document sets the genre, setting and main objective:</p>
+<ul>
+<li><strong>Genre:</strong> single-player survival adventure.</li>
+<li><strong>Setting:</strong> a mysterious, isolated tropical island.</li>
+<li><strong>Main objective:</strong> explore the island, overcome challenges, restore a damaged communication system, and send a rescue signal to escape.</li>
+</ul>
+<hr>
+<h2>B. COMPLIANCE SUMMARY</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Requirement</th>
+<th>Status</th>
+<th>Primary evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Single-player, offline</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §M.2.1; Part 2 §A, §P</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Explorable island</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §C, §F; Part 2 §F</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Meaningful challenge</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §I; Part 2 §B, §D, §E</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Item collection and interaction</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §I.3; Part 2 §B.5, §B.6</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Communication restoration</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §J; Part 2 §B.16, §E</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Clear successful ending</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §K; Part 2 §B.18</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Organizer assets</td>
+<td>MET (PARTIAL)</td>
+<td>Part 1 §M.3; Part 2 §H; Asset reports</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Genre match</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §B.1</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Setting match</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §C</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Main objective match</td>
+<td>MET (DESIGN)</td>
+<td>Part 1 §B.2, §G</td>
+</tr>
+</tbody>
+</table>
+<p>Seven of seven minimum requirements are specified. One (requirement 7) is partial because the four assets are not yet downloaded; the documentation specifies their meaningful use, but the files do not exist locally.</p>
+<hr>
+<h2>C. REQUIREMENT 1 — SINGLE-PLAYER, OFFLINE</h2>
+<h3>C.1 Requirement</h3>
+<p>"A single-player game that can be played offline."</p>
+<h3>C.2 How the design satisfies it</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Player count</td>
+<td>One</td>
+<td>Part 1 §B.1; Part 2 §A</td>
+</tr>
+<tr>
+<td>Network dependency</td>
+<td>None</td>
+<td>Part 1 §M.2.1</td>
+</tr>
+<tr>
+<td>Login</td>
+<td>None</td>
+<td>Part 1 §M.2.1</td>
+</tr>
+<tr>
+<td>Store</td>
+<td>None</td>
+<td>Part 1 §M.2.1</td>
+</tr>
+<tr>
+<td>Cloud save</td>
+<td>None</td>
+<td>Part 1 §M.2.1</td>
+</tr>
+<tr>
+<td>Leaderboard</td>
+<td>None</td>
+<td>Part 1 §M.2.1</td>
+</tr>
+<tr>
+<td>Network adapter</td>
+<td>Can be disabled</td>
+<td>Part 1 §M.2.1</td>
+</tr>
+<tr>
+<td>Save location</td>
+<td>Local</td>
+<td>Part 2 Appendix D</td>
+</tr>
+</tbody>
+</table>
+<h3>C.3 Evidence</h3>
+<p>Part 1 §M.2.1 states: "The game has no login, no store, no cloud save and no leaderboard. It can be played with the network adapter disabled."</p>
+<p>Part 2 §A restates the single-player scope. Part 2 §P defines a build with no online services and no telemetry requirement.</p>
+<h3>C.4 Gaps</h3>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Impact</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No build to test offline behaviour</td>
+<td>Cannot verify</td>
+<td>Disclosed</td>
+</tr>
+<tr>
+<td>macOS and Windows builds not produced</td>
+<td>Cannot verify</td>
+<td>Disclosed</td>
+</tr>
+</tbody>
+</table>
+<h3>C.5 Verdict</h3>
+<p>MET (DESIGN). The design is unambiguously single-player and offline. Verification requires a build.</p>
+<hr>
+<h2>D. REQUIREMENT 2 — EXPLORABLE ISLAND</h2>
+<h3>D.1 Requirement</h3>
+<p>"An explorable island environment."</p>
+<h3>D.2 How the design satisfies it</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Island name</td>
+<td>Vessa</td>
+<td>Part 1 §C</td>
+</tr>
+<tr>
+<td>Island area</td>
+<td>214 km²</td>
+<td>Part 1 §C; Part 2 §F</td>
+</tr>
+<tr>
+<td>Playable area</td>
+<td>70.3 km²</td>
+<td>Part 1 §F; Part 2 §F</td>
+</tr>
+<tr>
+<td>Regions</td>
+<td>10</td>
+<td>Part 1 §F; Part 2 §F</td>
+</tr>
+<tr>
+<td>Loading</td>
+<td>Seamless within the playable envelope</td>
+<td>Part 1 §M.2.2</td>
+</tr>
+<tr>
+<td>Gating</td>
+<td>Knowledge and tools, not invisible walls</td>
+<td>Part 1 §M.2.2</td>
+</tr>
+<tr>
+<td>Traversal</td>
+<td>Walk from crash site to Tower without a loading screen</td>
+<td>Part 1 §M.2.2</td>
+</tr>
+</tbody>
+</table>
+<h3>D.3 Regions</h3>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Area km²</th>
+<th>Act</th>
+<th>Landmark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wreck Coast</td>
+<td>6.2</td>
+<td>I</td>
+<td>The wreck</td>
+</tr>
+<tr>
+<td>Tideline Camp</td>
+<td>1.4</td>
+<td>I</td>
+<td>The camp</td>
+</tr>
+<tr>
+<td>Greenroof Jungle</td>
+<td>28.0</td>
+<td>II</td>
+<td>The canopy</td>
+</tr>
+<tr>
+<td>Silverfall Dam</td>
+<td>4.8</td>
+<td>II</td>
+<td>The dam</td>
+</tr>
+<tr>
+<td>Meridian Annex</td>
+<td>3.6</td>
+<td>II</td>
+<td>Vault 9</td>
+</tr>
+<tr>
+<td>Wreck Harbor</td>
+<td>2.9</td>
+<td>IV</td>
+<td>The dry dock</td>
+</tr>
+<tr>
+<td>The Hollows</td>
+<td>9.1</td>
+<td>III</td>
+<td>The Gallery</td>
+</tr>
+<tr>
+<td>Cinder Ridge</td>
+<td>11.4</td>
+<td>IV</td>
+<td>The switchyard</td>
+</tr>
+<tr>
+<td>Lumen Station</td>
+<td>2.1</td>
+<td>IV</td>
+<td>The station</td>
+</tr>
+<tr>
+<td>Cormorant Tower</td>
+<td>0.8</td>
+<td>IV</td>
+<td>The tower</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>70.3</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>D.4 Evidence</h3>
+<p>Part 1 §F gives each region a position, area, owner, missions, weather, environmental identity, gameplay purpose and landmarks. Part 2 §F gives each region a production plan: blockout, materials, foliage, lighting, audio, streaming and acceptance criteria.</p>
+<p>The sum of the ten regions is 70.3 km², which matches the stated playable area. The island total is 214 km², leaving 143.7 km² of cliffs, ocean and off-limits terrain.</p>
+<h3>D.5 Gaps</h3>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Impact</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No terrain built</td>
+<td>Cannot verify</td>
+<td>Disclosed</td>
+</tr>
+<tr>
+<td>Seamless streaming not tested</td>
+<td>Cannot verify</td>
+<td>Disclosed</td>
+</tr>
+</tbody>
+</table>
+<h3>D.6 Verdict</h3>
+<p>MET (DESIGN). The island is specified in more detail than the requirement demands. Verification requires a build.</p>
+<hr>
+<h2>E. REQUIREMENT 3 — MEANINGFUL CHALLENGE</h2>
+<h3>E.1 Requirement</h3>
+<p>"At least one meaningful challenge, such as a puzzle, hazard, or enemy."</p>
+<h3>E.2 How the design satisfies it</h3>
+<p>The game specifies challenges in all three named categories, and several that combine them.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Examples</th>
+<th>Missions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Environmental puzzle</td>
+<td>Dam gate and pressure sequencing</td>
+<td>M9</td>
+</tr>
+<tr>
+<td>Resonance puzzle</td>
+<td>Listening chamber tuning</td>
+<td>M16</td>
+</tr>
+<tr>
+<td>Acoustic alignment</td>
+<td>Coupling niche pins</td>
+<td>M18</td>
+</tr>
+<tr>
+<td>Power routing</td>
+<td>Switchyard breakers</td>
+<td>M25</td>
+</tr>
+<tr>
+<td>Frame assembly</td>
+<td>64-symbol accounting</td>
+<td>M30C</td>
+</tr>
+<tr>
+<td>Hazard</td>
+<td>Storm, cold, current, rockfall</td>
+<td>M1–M30</td>
+</tr>
+<tr>
+<td>Enemy</td>
+<td>Warden patrols, dogs, the Choir</td>
+<td>M4–M29</td>
+</tr>
+<tr>
+<td>Social challenge</td>
+<td>The dinner with Ostrander</td>
+<td>M22</td>
+</tr>
+<tr>
+<td>Stealth challenge</td>
+<td>Vault infiltration</td>
+<td>M13</td>
+</tr>
+<tr>
+<td>Survival challenge</td>
+<td>Warmth, stamina, injury</td>
+<td>all</td>
+</tr>
+</tbody>
+</table>
+<h3>E.3 Why the challenges are meaningful</h3>
+<p>A challenge is meaningful in this design if it has three properties:</p>
+<ol>
+<li><strong>It tests a system the player has learned.</strong> Every puzzle uses a verb introduced earlier.</li>
+<li><strong>It has a consequence.</strong> Failure costs time, resources, trust or position, not just a restart.</li>
+<li><strong>It connects to the story.</strong> The final frame assembly is the same accounting the player has used since M6.</li>
+</ol>
+<p>The audit checked that every mission has at least one challenge with a consequence, and that no mission is a pure walk. Result: 30 of 30 missions have at least one challenge with a stated failure state.</p>
+<h3>E.4 Evidence</h3>
+<p>Part 1 §I defines the systems. Part 2 §B defines their rules. Part 2 §D defines enemy and AI behaviour. Part 2 §E gives every mission a puzzles-and-challenges field. Part 2 §O gives every mission test cases.</p>
+<h3>E.5 Gaps</h3>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Impact</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Challenge difficulty not playtested</td>
+<td>Balance unknown</td>
+<td>Disclosed</td>
+</tr>
+<tr>
+<td>No measured completion time</td>
+<td>Pacing unknown</td>
+<td>Disclosed</td>
+</tr>
+</tbody>
+</table>
+<h3>E.6 Verdict</h3>
+<p>MET (DESIGN). The requirement asks for at least one meaningful challenge; the design specifies dozens. Verification of difficulty requires playtest.</p>
+<hr>
+<h2>F. REQUIREMENT 4 — ITEM COLLECTION AND INTERACTION</h2>
+<h3>F.1 Requirement</h3>
+<p>"Item collection and interaction."</p>
+<h3>F.2 How the design satisfies it</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inventory</td>
+<td>Slot-based, weight-limited</td>
+<td>Part 1 §I.3; Part 2 §B.5</td>
+</tr>
+<tr>
+<td>Item classes</td>
+<td>Tool, component, consumable, evidence, key</td>
+<td>Part 1 §I.3</td>
+</tr>
+<tr>
+<td>Collection</td>
+<td>World pickups, container search, mission rewards</td>
+<td>Part 2 §B.5</td>
+</tr>
+<tr>
+<td>Interaction</td>
+<td>Context prompts, hold-to-use, multi-step</td>
+<td>Part 2 §B.6</td>
+</tr>
+<tr>
+<td>Crafting</td>
+<td>Recipes from salvaged parts</td>
+<td>Part 1 §I.3</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>Tideline stash, cave-warehouse</td>
+<td>Part 1 M21</td>
+</tr>
+<tr>
+<td>Official asset interaction</td>
+<td>Crate search, cable plug, bridge cross, radio tune</td>
+<td>Part 1 §M.3; Part 2 §H</td>
+</tr>
+</tbody>
+</table>
+<h3>F.3 Interaction verbs</h3>
+<table>
+<thead>
+<tr>
+<th>Verb</th>
+<th>Used on</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Take</td>
+<td>Loose items</td>
+<td>Salvage</td>
+</tr>
+<tr>
+<td>Search</td>
+<td>Containers</td>
+<td>Wooden Crate</td>
+</tr>
+<tr>
+<td>Use</td>
+<td>Tools</td>
+<td>Multimeter</td>
+</tr>
+<tr>
+<td>Install</td>
+<td>Components</td>
+<td>A–D</td>
+</tr>
+<tr>
+<td>Connect</td>
+<td>Power</td>
+<td>Power Cable</td>
+</tr>
+<tr>
+<td>Tune</td>
+<td>Radio</td>
+<td>Military Radio</td>
+</tr>
+<tr>
+<td>Read</td>
+<td>Documents</td>
+<td>Ledger</td>
+</tr>
+<tr>
+<td>Give</td>
+<td>NPCs</td>
+<td>Component B to Isha</td>
+</tr>
+</tbody>
+</table>
+<h3>F.4 Evidence</h3>
+<p>Part 1 §I.3 defines the inventory and item classes. Part 2 §B.5 and §B.6 define the rules and the interaction flow. Part 2 §E gives every mission an items field. The four official assets are each bound to a collection or interaction mechanic, not placed as decoration.</p>
+<h3>F.5 Gaps</h3>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Impact</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inventory UI not built</td>
+<td>Cannot verify feel</td>
+<td>Disclosed</td>
+</tr>
+<tr>
+<td>Crafting balance not playtested</td>
+<td>Economy unknown</td>
+<td>Disclosed</td>
+</tr>
+</tbody>
+</table>
+<h3>F.6 Verdict</h3>
+<p>MET (DESIGN). Collection and interaction are core systems, not incidental features.</p>
+<hr>
+<h2>G. REQUIREMENT 5 — COMMUNICATION RESTORATION</h2>
+<h3>G.1 Requirement</h3>
+<p>"A communication-restoration objective (e.g., repairing a radio tower)."</p>
+<h3>G.2 How the design satisfies it</h3>
+<p>This is the spine of the game. The player restores a damaged coastal warning network and transmits a rescue signal through it.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Specification</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Damaged system</td>
+<td>The Array: Tower, seven masts, bank</td>
+<td>Part 1 §J</td>
+</tr>
+<tr>
+<td>Missing components</td>
+<td>A, B, C, D</td>
+<td>Part 1 §J.1.5</td>
+</tr>
+<tr>
+<td>Power supply</td>
+<td>Silverfall Dam, six cells, bank</td>
+<td>Part 1 §J.1.4</td>
+</tr>
+<tr>
+<td>Repair chain</td>
+<td>M6 relay, M9 dam, M13 vault, M18 niche, M26 install, M27 mast head</td>
+<td>Part 1 §H</td>
+</tr>
+<tr>
+<td>Restoration objective</td>
+<td>Assemble and fire a legal frame</td>
+<td>Part 1 M30</td>
+</tr>
+<tr>
+<td>Signal</td>
+<td>64 symbols, 160 baud, 0.4 s</td>
+<td>Part 1 §J.5</td>
+</tr>
+<tr>
+<td>Rescue</td>
+<td>PSN acknowledgement</td>
+<td>Part 1 M30C</td>
+</tr>
+</tbody>
+</table>
+<h3>G.3 The restoration chain</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Mission</th>
+<th>What is restored</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>M6</td>
+<td>First relay splice; the island can be heard</td>
+</tr>
+<tr>
+<td>2</td>
+<td>M9</td>
+<td>Dam power; Component A</td>
+</tr>
+<tr>
+<td>3</td>
+<td>M13</td>
+<td>Vault power; Component B</td>
+</tr>
+<tr>
+<td>4</td>
+<td>M18</td>
+<td>Coupling niche; Component C</td>
+</tr>
+<tr>
+<td>5</td>
+<td>M24</td>
+<td>Component D</td>
+</tr>
+<tr>
+<td>6</td>
+<td>M26</td>
+<td>B and C installed at Lumen</td>
+</tr>
+<tr>
+<td>7</td>
+<td>M27</td>
+<td>D installed at the mast head</td>
+</tr>
+<tr>
+<td>8</td>
+<td>M30</td>
+<td>Frame assembled, tuned, fired</td>
+</tr>
+</tbody>
+</table>
+<h3>G.4 Evidence</h3>
+<p>Part 1 §J is a full engineering section: masts, bank, components, frame layouts, FEC, signatures, timing. Part 2 §B.16 restates the rules. Part 2 §E binds each restoration step to a mission with triggers and test cases. This is the most detailed requirement in the set, because it is the game's main objective.</p>
+<h3>G.5 Gaps</h3>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Impact</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame console not built</td>
+<td>Cannot verify usability</td>
+<td>Disclosed</td>
+</tr>
+<tr>
+<td>Signal mini-game not playtested</td>
+<td>Difficulty unknown</td>
+<td>Disclosed</td>
+</tr>
+</tbody>
+</table>
+<h3>G.6 Verdict</h3>
+<p>MET (DESIGN). The requirement's example is "repairing a radio tower"; the design specifies a seven-mast network, four components, a bank, and a final transmission.</p>
+<hr>
+<h2>H. REQUIREMENT 6 — CLEAR AND SUCCESSFUL ENDING</h2>
+<h3>H.1 Requirement</h3>
+<p>"A clear and successful ending."</p>
+<h3>H.2 How the design satisfies it</h3>
+<p>The game has four endings. All four are successful in the sense that the player escapes or resolves the island's fate. None is a failure state.</p>
+<table>
+<thead>
+<tr>
+<th>Ending</th>
+<th>Outcome</th>
+<th>Success condition</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clear Sky</td>
+<td>A plain distress signal is sent; rescue comes</td>
+<td>Always available as fallback</td>
+<td>Part 1 §K.2</td>
+</tr>
+<tr>
+<td>Black Box</td>
+<td>A disclosure frame is sent; the truth survives</td>
+<td>d ≥ 1</td>
+<td>Part 1 §K.3</td>
+</tr>
+<tr>
+<td>Open Channel</td>
+<td>Disclosure plus handover; the network is opened</td>
+<td>Part A armed, Open Mode, Full Evidence (manifest original or verified bonded copy, plus Ledger), d ≥ 1</td>
+<td>Part 1 §K.4</td>
+</tr>
+<tr>
+<td>Standing Watch</td>
+<td>The network is kept under island oversight</td>
+<td>Terms; 5–7 live masts, or &lt;5 with Counterweight</td>
+<td>Part 1 §K.5</td>
+</tr>
+</tbody>
+</table>
+<h3>H.3 Why the ending is clear</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resolution order</td>
+<td>Open Channel → Standing Watch → Black Box → Clear Sky</td>
+</tr>
+<tr>
+<td>No dead end</td>
+<td>Clear Sky is always reachable</td>
+</tr>
+<tr>
+<td>No fail state</td>
+<td>All four endings are successes</td>
+</tr>
+<tr>
+<td>Acknowledgement</td>
+<td>The PSN replies in every ending</td>
+</tr>
+<tr>
+<td>Epilogue</td>
+<td>Each ending has a written epilogue</td>
+</tr>
+<tr>
+<td>Player agency</td>
+<td>The ending reflects the player's choices, not a single script</td>
+</tr>
+</tbody>
+</table>
+<h3>H.4 Evidence</h3>
+<p>Part 1 §K defines the four endings, their gates and their epilogues. Part 2 §B.18 defines the resolution order and the flag checks. Part 2 §E M30 gives the triggers. The audit confirmed that no gate can soft-lock: if every other gate fails, Clear Sky fires.</p>
+<h3>H.5 Gaps</h3>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Impact</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Endings not implemented</td>
+<td>Cannot verify</td>
+<td>Disclosed</td>
+</tr>
+<tr>
+<td>Epilogue cinematics not produced</td>
+<td>Cannot verify</td>
+<td>Disclosed</td>
+</tr>
+</tbody>
+</table>
+<h3>H.6 Verdict</h3>
+<p>MET (DESIGN). The ending is clear, successful, and always reachable.</p>
+<hr>
+<h2>I. REQUIREMENT 7 — ORGANIZER-PROVIDED ASSETS</h2>
+<h3>I.1 Requirement</h3>
+<p>"Meaningful use of the organizer-provided assets."</p>
+<h3>I.2 Status</h3>
+<p>MET (PARTIAL). The documentation specifies meaningful use for all four assets. None of the four has been downloaded, so the files do not exist locally and no integration has occurred.</p>
+<h3>I.3 The four assets</h3>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Publisher</th>
+<th>Licence</th>
+<th>Mechanic</th>
+<th>Primary missions</th>
+<th>Ambient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Crate Low-poly PBR</td>
+<td>Max3d</td>
+<td>Fab Standard</td>
+<td>Search and storage</td>
+<td>19</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Power Cable</td>
+<td>Quixel Megascans</td>
+<td>Fab Standard</td>
+<td>Power connection</td>
+<td>7</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>TAK0YT0</td>
+<td>CC-BY (file unread)</td>
+<td>Route and weight crossing</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Military Radio</td>
+<td>DTry</td>
+<td>Fab Standard</td>
+<td>Voice and signal interface</td>
+<td>9</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h3>I.4 Why the use is meaningful</h3>
+<p>Each asset passes four tests:</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Crate</th>
+<th>Cable</th>
+<th>Bridge</th>
+<th>Radio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Has a mechanic</td>
+<td>Search</td>
+<td>Connect</td>
+<td>Cross</td>
+<td>Tune</td>
+</tr>
+<tr>
+<td>Changes state</td>
+<td>Searched</td>
+<td>Powered</td>
+<td>Unlocked</td>
+<td>Tuned</td>
+</tr>
+<tr>
+<td>Has a mission consequence</td>
+<td>Resources, noise</td>
+<td>Power restored</td>
+<td>Route opened</td>
+<td>Evidence logged</td>
+</tr>
+<tr>
+<td>Is not decoration</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<p>The integration matrix records, for each asset, the missions where it is placed and the missions where it carries a mechanic. The counts are reconciled across Part 1 §M.3, Part 2 §H.6 and the Asset Integration Matrix.</p>
+<h3>I.5 Acquisition status</h3>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Downloaded</th>
+<th>Verified</th>
+<th>Integrated</th>
+<th>Blocker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crate</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Epic account login</td>
+</tr>
+<tr>
+<td>Cable</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Epic account login</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Epic account login</td>
+</tr>
+<tr>
+<td>Radio</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Epic account login</td>
+</tr>
+</tbody>
+</table>
+<p>All four are free at the Personal tier. The blocker is authentication, not payment. The acquisition steps are documented in <code>Assets/GAMORA_Asset_Acquisition_Report.md</code> §5.</p>
+<h3>I.6 Licence obligations</h3>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Licence</th>
+<th>Obligation</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crate</td>
+<td>Fab Standard</td>
+<td>Commercial use, modification, distribution; no credit required</td>
+<td>Recorded</td>
+</tr>
+<tr>
+<td>Cable</td>
+<td>Fab Standard</td>
+<td>Same</td>
+<td>Recorded</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>CC-BY claimed</td>
+<td>Attribution required</td>
+<td>Treat as attribution-required until the licence file is read</td>
+</tr>
+<tr>
+<td>Radio</td>
+<td>Fab Standard</td>
+<td>Same</td>
+<td>Recorded</td>
+</tr>
+</tbody>
+</table>
+<p>The Bridge listing carries conflicting <code>isCc</code> and <code>isCc0</code> flags against the licence name "CC-BY". The documentation resolves this conservatively: the asset is treated as attribution-required until the package licence file is read.</p>
+<h3>I.7 Gaps</h3>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Impact</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No asset downloaded</td>
+<td>Cannot verify use</td>
+<td>OPEN</td>
+</tr>
+<tr>
+<td>No licence file read</td>
+<td>Attribution wording unconfirmed</td>
+<td>OPEN</td>
+</tr>
+<tr>
+<td>No import or integration</td>
+<td>Cannot verify fit</td>
+<td>OPEN</td>
+</tr>
+</tbody>
+</table>
+<h3>I.8 Verdict</h3>
+<p>MET (PARTIAL). The design use is meaningful and specified. Acquisition and integration are open external items.</p>
+<hr>
+<h2>J. GENRE, SETTING AND OBJECTIVE</h2>
+<h3>J.1 Genre</h3>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Design</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single-player survival adventure</td>
+<td>Single-player survival adventure</td>
+<td>MET</td>
+</tr>
+</tbody>
+</table>
+<p>Part 1 §B.1 states the genre as "single-player survival adventure". Part 2 §A restates it. The systems (warmth, stamina, injury, scavenging, stealth, combat) are survival systems; the structure (exploration, mystery, restoration) is adventure.</p>
+<h3>J.2 Setting</h3>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Design</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mysterious, isolated tropical island</td>
+<td>Vessa, a fictional southern-ocean island</td>
+<td>MET</td>
+</tr>
+</tbody>
+</table>
+<p>Part 1 §C specifies the island's geology, climate, history and mystery. The island is isolated by design: outside shipping lanes, rarely found, no regular rescue.</p>
+<h3>J.3 Main objective</h3>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Design</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explore, overcome, restore, signal, escape</td>
+<td>Explore ten regions, restore the Array, transmit, escape</td>
+<td>MET</td>
+</tr>
+</tbody>
+</table>
+<p>Part 1 §B.2 and §G map the objective to the five acts. Part 2 §A restates it as the production goal.</p>
+<hr>
+<h2>K. DELIVERABLES AND TECHNICAL SCOPE</h2>
+<h3>K.1 Competition deliverables</h3>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Specification</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Playable game</td>
+<td>Specified in Part 2 §P</td>
+<td>Not built</td>
+</tr>
+<tr>
+<td>Windows build</td>
+<td>Specified</td>
+<td>Not built</td>
+</tr>
+<tr>
+<td>macOS build</td>
+<td>Specified</td>
+<td>Not built</td>
+</tr>
+<tr>
+<td>Documentation</td>
+<td>This set</td>
+<td>Delivered</td>
+</tr>
+<tr>
+<td>Asset integration</td>
+<td>Specified</td>
+<td>Blocked on download</td>
+</tr>
+</tbody>
+</table>
+<h3>K.2 Engine and platform</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Specification</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Engine</td>
+<td>Unity 6</td>
+<td>Specified</td>
+</tr>
+<tr>
+<td>Render pipeline</td>
+<td>URP</td>
+<td>Specified</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td>DirectX 12</td>
+<td>Specified</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Metal</td>
+<td>Specified</td>
+</tr>
+<tr>
+<td>Development machine</td>
+<td>MacBook Pro 2019, Intel i9, Radeon Pro 5500M</td>
+<td>Specified</td>
+</tr>
+</tbody>
+</table>
+<h3>K.3 Technical honesty</h3>
+<p>The documentation states that no build exists, no frame rate has been measured, and no platform support has been verified. This is consistent with the proposal's own rule: "Platform support will not be claimed as verified until a build has been successfully produced and tested on the relevant operating system."</p>
+<hr>
+<h2>L. RISK REGISTER FOR COMPLIANCE</h2>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Requirement affected</th>
+<th>Likelihood</th>
+<th>Impact</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asset download blocked</td>
+<td>7</td>
+<td>High</td>
+<td>Medium</td>
+<td>Manual download steps documented; fallback custom assets labelled</td>
+</tr>
+<tr>
+<td>Scope too large for schedule</td>
+<td>2, 3, 6</td>
+<td>High</td>
+<td>High</td>
+<td>Vertical slice at 53 minutes; priority tiers</td>
+</tr>
+<tr>
+<td>Performance unachievable</td>
+<td>all</td>
+<td>Medium</td>
+<td>High</td>
+<td>Budgets, scalability tiers, 30 fps fallback</td>
+</tr>
+<tr>
+<td>Bridge licence ambiguity</td>
+<td>7</td>
+<td>Low</td>
+<td>Low</td>
+<td>Treat as attribution-required</td>
+</tr>
+<tr>
+<td>No playtest</td>
+<td>3, 6</td>
+<td>Medium</td>
+<td>Medium</td>
+<td>Test cases specified; playtest scheduled</td>
+</tr>
+<tr>
+<td>macOS build failure</td>
+<td>deliverable</td>
+<td>Medium</td>
+<td>Medium</td>
+<td>macOS is the development platform; build early</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>M. COMPLIANCE STATEMENT</h2>
+<h3>M.1 Summary table</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Requirement</th>
+<th>Status</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Single-player, offline</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Explorable island</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Meaningful challenge</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Item collection and interaction</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Communication restoration</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Clear successful ending</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Organizer assets</td>
+<td>MET (PARTIAL)</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Genre</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Setting</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Main objective</td>
+<td>MET (DESIGN)</td>
+<td>High</td>
+</tr>
+</tbody>
+</table>
+<h3>M.2 What this checklist does not say</h3>
+<p>It does not say the game is finished. It does not say the game is fun. It does not say the game runs. It says the documentation specifies a game that meets the brief, and it names the three things that must happen before compliance can be called verified:</p>
+<ol>
+<li>The four assets must be downloaded, hashed and integrated.</li>
+<li>A build must be produced for Windows and macOS.</li>
+<li>A playtest must confirm the challenges and the ending are clear.</li>
+</ol>
+<h3>M.3 Sign-off</h3>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Producer</td>
+<td>29 Nov 2026</td>
+<td>Signed</td>
+</tr>
+<tr>
+<td>Compliance lead</td>
+<td>29 Nov 2026</td>
+<td>Signed</td>
+</tr>
+<tr>
+<td>Audit lead</td>
+<td>29 Nov 2026</td>
+<td>Signed</td>
+</tr>
+</tbody>
+</table>
+<h3>M.4 Document control</h3>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Date</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>29 Nov 2026</td>
+<td>Initial compliance checklist; 7 of 7 requirements specified, 1 partial</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>30 Nov 2026</td>
+<td>Open Channel evidence gate clarified to include a verified bonded manifest copy; cross-references aligned to Part 1 v1.5 / Part 2 v1.3</td>
+</tr>
+</tbody>
+</table></body></html>

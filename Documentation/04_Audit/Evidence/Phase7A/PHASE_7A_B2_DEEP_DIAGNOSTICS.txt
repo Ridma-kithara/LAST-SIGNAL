@@ -1,0 +1,68 @@
+PHASE7A_DEEP_DIAGNOSTICS
+sceneDirty=False
+roots=30980
+OBJECT P7A_MULTITOOL_TARGETS/P7A_Tool_PryPanel instance=29201:256
+  prefabStatus=NotAPrefab prefabAssetType=NotAPrefab
+  liveComponents=5
+    LIVE[0] UnityEngine.Transform name=P7A_Tool_PryPanel
+    LIVE[1] UnityEngine.MeshFilter name=P7A_Tool_PryPanel
+    LIVE[2] UnityEngine.MeshRenderer name=P7A_Tool_PryPanel
+    LIVE[3] UnityEngine.BoxCollider name=P7A_Tool_PryPanel
+    LIVE[4] LastSignal.Survival.MultitoolTarget name=P7A_Tool_PryPanel
+      target id=jammed_cockpit_panel function=Pry material=Wood complete=False
+  serializedComponents=5
+    COMP[0] entity=29200:256 ref=UnityEngine.Transform name=P7A_Tool_PryPanel
+    COMP[1] entity=29196:256 ref=UnityEngine.MeshFilter name=P7A_Tool_PryPanel
+    COMP[2] entity=29197:256 ref=UnityEngine.MeshRenderer name=P7A_Tool_PryPanel
+    COMP[3] entity=29198:256 ref=UnityEngine.BoxCollider name=P7A_Tool_PryPanel
+    COMP[4] entity=29199:256 ref=LastSignal.Survival.MultitoolTarget name=P7A_Tool_PryPanel
+      scriptEntity=15882:256 scriptRef=MultitoolTarget
+OBJECT P7A_MULTITOOL_TARGETS/P7A_Tool_Cable instance=54091:256
+  prefabStatus=NotAPrefab prefabAssetType=NotAPrefab
+  liveComponents=5
+    LIVE[0] UnityEngine.Transform name=P7A_Tool_Cable
+    LIVE[1] UnityEngine.MeshFilter name=P7A_Tool_Cable
+    LIVE[2] UnityEngine.MeshRenderer name=P7A_Tool_Cable
+    LIVE[3] UnityEngine.BoxCollider name=P7A_Tool_Cable
+    LIVE[4] LastSignal.Survival.MultitoolTarget name=P7A_Tool_Cable
+      target id=cockpit_cable function=Cut material=Cable complete=False
+  serializedComponents=5
+    COMP[0] entity=54090:256 ref=UnityEngine.Transform name=P7A_Tool_Cable
+    COMP[1] entity=54086:256 ref=UnityEngine.MeshFilter name=P7A_Tool_Cable
+    COMP[2] entity=54087:256 ref=UnityEngine.MeshRenderer name=P7A_Tool_Cable
+    COMP[3] entity=54088:256 ref=UnityEngine.BoxCollider name=P7A_Tool_Cable
+    COMP[4] entity=54089:256 ref=LastSignal.Survival.MultitoolTarget name=P7A_Tool_Cable
+      scriptEntity=15882:256 scriptRef=MultitoolTarget
+OBJECT P7A_MULTITOOL_TARGETS/P7A_Tool_ScrewPanel instance=38914:256
+  prefabStatus=NotAPrefab prefabAssetType=NotAPrefab
+  liveComponents=5
+    LIVE[0] UnityEngine.Transform name=P7A_Tool_ScrewPanel
+    LIVE[1] UnityEngine.MeshFilter name=P7A_Tool_ScrewPanel
+    LIVE[2] UnityEngine.MeshRenderer name=P7A_Tool_ScrewPanel
+    LIVE[3] UnityEngine.BoxCollider name=P7A_Tool_ScrewPanel
+    LIVE[4] LastSignal.Survival.MultitoolTarget name=P7A_Tool_ScrewPanel
+      target id=access_panel_screws function=Screw material=Fastener complete=False
+  serializedComponents=5
+    COMP[0] entity=38913:256 ref=UnityEngine.Transform name=P7A_Tool_ScrewPanel
+    COMP[1] entity=38909:256 ref=UnityEngine.MeshFilter name=P7A_Tool_ScrewPanel
+    COMP[2] entity=38910:256 ref=UnityEngine.MeshRenderer name=P7A_Tool_ScrewPanel
+    COMP[3] entity=38911:256 ref=UnityEngine.BoxCollider name=P7A_Tool_ScrewPanel
+    COMP[4] entity=38912:256 ref=LastSignal.Survival.MultitoolTarget name=P7A_Tool_ScrewPanel
+      scriptEntity=15882:256 scriptRef=MultitoolTarget
+OBJECT P7A_MULTITOOL_TARGETS/P7A_Tool_HullPlate instance=32672:256
+  prefabStatus=NotAPrefab prefabAssetType=NotAPrefab
+  liveComponents=5
+    LIVE[0] UnityEngine.Transform name=P7A_Tool_HullPlate
+    LIVE[1] UnityEngine.MeshFilter name=P7A_Tool_HullPlate
+    LIVE[2] UnityEngine.MeshRenderer name=P7A_Tool_HullPlate
+    LIVE[3] UnityEngine.BoxCollider name=P7A_Tool_HullPlate
+    LIVE[4] LastSignal.Survival.MultitoolTarget name=P7A_Tool_HullPlate
+      target id=hull_plate function=Pry material=MetalPlate complete=False
+  serializedComponents=5
+    COMP[0] entity=32671:256 ref=UnityEngine.Transform name=P7A_Tool_HullPlate
+    COMP[1] entity=32667:256 ref=UnityEngine.MeshFilter name=P7A_Tool_HullPlate
+    COMP[2] entity=32668:256 ref=UnityEngine.MeshRenderer name=P7A_Tool_HullPlate
+    COMP[3] entity=32669:256 ref=UnityEngine.BoxCollider name=P7A_Tool_HullPlate
+    COMP[4] entity=32670:256 ref=LastSignal.Survival.MultitoolTarget name=P7A_Tool_HullPlate
+      scriptEntity=15882:256 scriptRef=MultitoolTarget
+matches=4

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694886a25d3054342a8487dc218d03d2, type: 3}
+  m_Name: SPEC_LandCrab_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.World.SpeciesProfile
+  speciesId: SPEC_LandCrab_A
+  displayName: Land crab
+  scientificName: Cardisoma carnifex
+  commonNames: Land crab
+  origin: Indo-Pacific
+  habitat: beach fringe, mangrove and damp forest floor
+  diet: detritus, carrion, fruit, small invertebrates
+  conservationStatus: Least Concern (IUCN)
+  activity: 1
+  role: 3
+  bodyLength: 0.808
+  bodyHeight: 0.236
+  massKg: 0.35
+  scaleMin: 0.9
+  scaleMax: 1.1
+  walkSpeed: 0.5
+  runSpeed: 1.4
+  fleeSpeed: 1.9
+  turnSpeed: 360
+  canFly: 0
+  canSwim: 0
+  perches: 0
+  flightHeight: 0
+  sightRange: 8
+  sightAngle: 300
+  hearingRange: 6
+  fleeDistance: 4
+  defendDistance: 1
+  aggression: 0.12
+  groupMin: 1
+  groupMax: 3
+  groupRadius: 6
+  territoryRadius: 18
+  groupCohesion: 0.5
+  habitatMinHeight: 0.2
+  habitatMaxHeight: 32
+  maxSlope: 28
+  forestAffinity: 0.5
+  coastAffinity: 1
+  waterAffinity: 0.7
+  idleClip: Idle
+  walkClip: Scuttle
+  runClip: Scuttle
+  eatClip: Idle
+  fleeClip: Flee
+  lookClip: Idle
+  callClip: Claw
+  specialClip: 
+  callSfx: {fileID: 8300000, guid: dc62e37c34b0049a0911612e7bd7a35d, type: 3}
+  fleeSfx: {fileID: 8300000, guid: dc62e37c34b0049a0911612e7bd7a35d, type: 3}
+  callIntervalMin: 8
+  callIntervalMax: 22
+  uiTint: {r: 0.56, g: 0.72, b: 0.52, a: 1}
+  provenance: Original LAST SIGNAL procedural interpretation of Cardisoma carnifex; not a scan

@@ -1,0 +1,252 @@
+{
+  "generated_by": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+  "licence": "Original LAST SIGNAL procedural textures (project-owned)",
+  "textures": [
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Fur_Macaque_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1038126,
+      "sha256": "6ddff05cba484a30893806288943ded9c93c32097bedb11faf2d33877a55a021",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Fur_Macaque_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1790953,
+      "sha256": "c832c1738aff4ff2c1ba4cb84f5ed749b90f33b4b1c4ba1a2322c11835e356e6",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Fur_Boar_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 895453,
+      "sha256": "f5cdb0382d7ebb7b12ef4976531d912980fce17a7b5e47c2bf372b79d8ca515c",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Fur_Boar_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1980644,
+      "sha256": "73f938ab488760eb8cbccd97e00b698b2dfd31f115ce78b80f97fdf02621f344",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Fur_Deer_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1025119,
+      "sha256": "b06664ed96d5c06dcee70ca0bc8e51c1eda95404cd5f6dc2854db835e992a046",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Fur_Deer_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1807776,
+      "sha256": "e0f85590ef4f83bccc11364d4221f673510077d1b224d4c0a3bc8494b232825c",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Skin_Lizard_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 723065,
+      "sha256": "144ab1b841d8875a96bac0e5199bf4594f4b8542977447cd7d7ae722241c4b21",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Skin_Lizard_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1284019,
+      "sha256": "46542206d9573a498e0eb8bfb0ad7d97a53abb4489afc962f52be616fa44ebd1",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Feather_Junglefowl_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 924782,
+      "sha256": "4e14daff87a865aae72eaa1bc01733998cde42f8ec53a899beec974c36634639",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Feather_Junglefowl_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1343060,
+      "sha256": "3d20478e4e63c3e3bea224a10053cf929f19a659daf356377b214205ac8b5b29",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Feather_Hornbill_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1023822,
+      "sha256": "95aa90ccaea6b3f315a34718bedc9e00e59c0453b6e37122c4481c1f36862651",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Feather_Hornbill_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1253665,
+      "sha256": "f8f202cd2294052a3925b67a33912b2edeb747ddb11481f40db3a19ffd92f1bf",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Shell_Crab_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 714233,
+      "sha256": "eb51702d847db53f6beaaa7135f480a3d86c3162f009fc9c18dcd3e22a4de64e",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Shell_Crab_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1316567,
+      "sha256": "53e2ac420941cdafa156e8f768c4d4c910ff849af7b1a8c951817f7e87b89cc2",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Wing_Butterfly_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 605676,
+      "sha256": "1ae502e75aed137d50677f23e51240d5de753cba429c7c8a40ea2441992be8bb",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)",
+      "alpha": true
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Creatures/TEX_Wing_Butterfly_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 223668,
+      "sha256": "1c6ee982007ff333a4cd8917103a975fcda7dda28526980e780d2571178ad48d",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)",
+      "alpha": false
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Skin_Rowan_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 904015,
+      "sha256": "09c51576f1977ce04289c6e4c5c4ebcea2746df06977694b7c2d451e641008eb",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Skin_Rowan_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1319830,
+      "sha256": "0a00bc9ec8ac87d5e45796cab16c7f1ea3dd30bd57d30c6ef251510a3214c672",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Shirt_Rowan_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 786748,
+      "sha256": "6ebb143794b7c57e0094665f13455fc544bc31f6d4a51c92b9727e6859de3499",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Shirt_Rowan_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1582912,
+      "sha256": "83e0e7c977ceab91fd4e15c7186141d0777502e0081d4cedf7e836cb4f865d36",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Trousers_Rowan_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 835813,
+      "sha256": "2e2634884eda9c50f3d7fd342e4f4a2ba71cbd01bba6cf22d10b04dff4a23a33",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Trousers_Rowan_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 2022312,
+      "sha256": "e4a8488ac3e767c95ddcab3620c04899a0f9893652b048e60ac726e4ffebf899",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Boots_Rowan_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 931496,
+      "sha256": "9ca368e6cfeee25f7945a381154d93edaa262e94898dad41a98e1bb4b5c9ca43",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Boots_Rowan_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1865623,
+      "sha256": "a451852b58a6067ded0f9b635c82f2d6194b856136f001b5af1f72e53e506fa8",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Pack_Rowan_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 834839,
+      "sha256": "95c5a5c50626e0d373fe2277fab44d22eeb74776bbe027b5a7a77721b6a11a6e",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Pack_Rowan_1K_Normal.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1671395,
+      "sha256": "34cf33c7a6267ef5524c8e2949ea0dc3eb15870654d888c6f53f47f80e9c20ea",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Character/TEX_Hair_Rowan_1K_Albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 275520,
+      "sha256": "f6b0328cea6ab065faecc7e4b0a945cee6f0e0751f3dfdb4785887c80daf884a",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_textures.py",
+      "licence": "Original LAST SIGNAL procedural texture (project-owned)",
+      "alpha": true
+    }
+  ]
+}

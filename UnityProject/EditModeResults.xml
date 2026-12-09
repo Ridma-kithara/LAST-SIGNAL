@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="45" result="Passed" total="45" passed="45" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:29Z" duration="0.2786833">
+  <test-suite type="TestSuite" id="1000" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="45" result="Passed" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:29Z" duration="0.278683" total="45" passed="45" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1054" name="LastSignal.Tests.EditMode.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/LastSignal.Tests.EditMode.dll" runstate="Runnable" testcasecount="45" result="Passed" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:29Z" duration="0.269410" total="45" passed="45" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="51614" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1055" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="45" result="Passed" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:29Z" duration="0.268438" total="45" passed="45" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1056" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="45" result="Passed" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:29Z" duration="0.267697" total="45" passed="45" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1057" name="EditMode" fullname="LastSignal.Tests.EditMode" runstate="Runnable" testcasecount="45" result="Passed" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:29Z" duration="0.266876" total="45" passed="45" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1021" name="CarryableCrateTests" fullname="LastSignal.Tests.EditMode.CarryableCrateTests" classname="LastSignal.Tests.EditMode.CarryableCrateTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:29Z" duration="0.053290" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1023" name="CarryingAttachesCrateAndBlocksSecondPickup" fullname="LastSignal.Tests.EditMode.CarryableCrateTests.CarryingAttachesCrateAndBlocksSecondPickup" methodname="CarryingAttachesCrateAndBlocksSecondPickup" classname="LastSignal.Tests.EditMode.CarryableCrateTests" runstate="Runnable" seed="1395925405" result="Passed" start-time="2026-11-30 16:44:28Z" end-time="2026-11-30 16:44:28Z" duration="0.024328" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1022" name="CrateStartsFreeWithLiftPrompt" fullname="LastSignal.Tests.EditMode.CarryableCrateTests.CrateStartsFreeWithLiftPrompt" methodname="CrateStartsFreeWithLiftPrompt" classname="LastSignal.Tests.EditMode.CarryableCrateTests" runstate="Runnable" seed="1178447095" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.003529" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="PlacingOnTopOfAnotherCrateStacks" fullname="LastSignal.Tests.EditMode.CarryableCrateTests.PlacingOnTopOfAnotherCrateStacks" methodname="PlacingOnTopOfAnotherCrateStacks" classname="LastSignal.Tests.EditMode.CarryableCrateTests" runstate="Runnable" seed="1241493799" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.006836" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="PlacingOverNothingIsRefused" fullname="LastSignal.Tests.EditMode.CarryableCrateTests.PlacingOverNothingIsRefused" methodname="PlacingOverNothingIsRefused" classname="LastSignal.Tests.EditMode.CarryableCrateTests" runstate="Runnable" seed="563352040" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000731" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1001" name="InteractionTests" fullname="LastSignal.Tests.EditMode.InteractionTests" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.014724" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="OneShotDisablesAfterInteraction" fullname="LastSignal.Tests.EditMode.InteractionTests.OneShotDisablesAfterInteraction" methodname="OneShotDisablesAfterInteraction" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" seed="2144453384" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.002201" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="PromptNamesObjectAndVerb" fullname="LastSignal.Tests.EditMode.InteractionTests.PromptNamesObjectAndVerb" methodname="PromptNamesObjectAndVerb" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" seed="1594081314" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.001344" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="SensorCyclesOverlappingTargets" fullname="LastSignal.Tests.EditMode.InteractionTests.SensorCyclesOverlappingTargets" methodname="SensorCyclesOverlappingTargets" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" seed="1313366934" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.006159" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="SensorFindsTargetInRange" fullname="LastSignal.Tests.EditMode.InteractionTests.SensorFindsTargetInRange" methodname="SensorFindsTargetInRange" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" seed="212234436" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000551" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="SensorPrefersHigherPriority" fullname="LastSignal.Tests.EditMode.InteractionTests.SensorPrefersHigherPriority" methodname="SensorPrefersHigherPriority" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" seed="1297501926" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000526" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="SensorRejectsTargetOutOfRange" fullname="LastSignal.Tests.EditMode.InteractionTests.SensorRejectsTargetOutOfRange" methodname="SensorRejectsTargetOutOfRange" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" seed="558694653" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000375" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="SensorRunsInteraction" fullname="LastSignal.Tests.EditMode.InteractionTests.SensorRunsInteraction" methodname="SensorRunsInteraction" classname="LastSignal.Tests.EditMode.InteractionTests" runstate="Runnable" seed="123296729" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000480" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1009" name="IslandLayoutTests" fullname="LastSignal.Tests.EditMode.IslandLayoutTests" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.008040" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1011" name="CoastFallsBelowSeaLevelAtTheMapEdge" fullname="LastSignal.Tests.EditMode.IslandLayoutTests.CoastFallsBelowSeaLevelAtTheMapEdge" methodname="CoastFallsBelowSeaLevelAtTheMapEdge" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" seed="2100859276" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.001891" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="HeightIsDeterministic" fullname="LastSignal.Tests.EditMode.IslandLayoutTests.HeightIsDeterministic" methodname="HeightIsDeterministic" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" seed="1373019859" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000356" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="NormalisedHeightIsMonotonicAndBounded" fullname="LastSignal.Tests.EditMode.IslandLayoutTests.NormalisedHeightIsMonotonicAndBounded" methodname="NormalisedHeightIsMonotonicAndBounded" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" seed="1058168097" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.001522" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="RelayPlateauIsFlatAndHigh" fullname="LastSignal.Tests.EditMode.IslandLayoutTests.RelayPlateauIsFlatAndHigh" methodname="RelayPlateauIsFlatAndHigh" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" seed="170209765" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000292" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="SlopeOfSeaFloorIsGentleButCliffsAreSteep" fullname="LastSignal.Tests.EditMode.IslandLayoutTests.SlopeOfSeaFloorIsGentleButCliffsAreSteep" methodname="SlopeOfSeaFloorIsGentleButCliffsAreSteep" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" seed="1018727095" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000577" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="SpawnAndCampAreAboveSeaLevel" fullname="LastSignal.Tests.EditMode.IslandLayoutTests.SpawnAndCampAreAboveSeaLevel" methodname="SpawnAndCampAreAboveSeaLevel" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" seed="1400875715" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000191" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="TrailClearsVegetation" fullname="LastSignal.Tests.EditMode.IslandLayoutTests.TrailClearsVegetation" methodname="TrailClearsVegetation" classname="LastSignal.Tests.EditMode.IslandLayoutTests" runstate="Runnable" seed="951555065" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000709" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1026" name="PrefabHardeningTests" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.181091" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1051" name="BridgeAttributionIsRecorded" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.BridgeAttributionIsRecorded" methodname="BridgeAttributionIsRecorded" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1240880137" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.001387" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="BridgeUsesNonConvexMeshColliderAndIsStatic" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.BridgeUsesNonConvexMeshColliderAndIsStatic" methodname="BridgeUsesNonConvexMeshColliderAndIsStatic" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1488761151" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.003260" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="CableMatchesDocumentedDimensions" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.CableMatchesDocumentedDimensions" methodname="CableMatchesDocumentedDimensions" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="409861484" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.004704" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="CableUsesSegmentedBoxColliders" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.CableUsesSegmentedBoxColliders" methodname="CableUsesSegmentedBoxColliders" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="882067449" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000987" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="CrateAndCableExposeCanonicalPrompts" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.CrateAndCableExposeCanonicalPrompts" methodname="CrateAndCableExposeCanonicalPrompts" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="786093572" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.001876" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="CrateCableBucketAndRadioUsePackedMetallicGloss" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.CrateCableBucketAndRadioUsePackedMetallicGloss" methodname="CrateCableBucketAndRadioUsePackedMetallicGloss" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="398175820" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.123095" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="CrateIsHalfMetreTallForStacking" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.CrateIsHalfMetreTallForStacking" methodname="CrateIsHalfMetreTallForStacking" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="892187625" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000438" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1034" name="CrateUsesBoxCollider" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.CrateUsesBoxCollider" methodname="CrateUsesBoxCollider" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="2038629573" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000264" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1050" name="GeneratedMapsAreLinear" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.GeneratedMapsAreLinear" methodname="GeneratedMapsAreLinear" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="762459772" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.001339" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1048" name="MaterialsAreUrpLitWithBaseMap" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.MaterialsAreUrpLitWithBaseMap" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.033688" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1044" name="MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab&quot;)" methodname="MaterialsAreUrpLitWithBaseMap" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="420428084" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000756" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1045" name="MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab&quot;)" methodname="MaterialsAreUrpLitWithBaseMap" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1845855016" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000127" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1046" name="MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab&quot;)" methodname="MaterialsAreUrpLitWithBaseMap" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="24367362" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.016595" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1047" name="MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.MaterialsAreUrpLitWithBaseMap(&quot;Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab&quot;)" methodname="MaterialsAreUrpLitWithBaseMap" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="627905961" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.014640" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1043" name="NoMissingScripts" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.NoMissingScripts" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.002858" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1039" name="NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab&quot;)" methodname="NoMissingScripts" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1228502709" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000678" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1040" name="NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab&quot;)" methodname="NoMissingScripts" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1843942070" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000327" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1041" name="NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab&quot;)" methodname="NoMissingScripts" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1919987075" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000210" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1042" name="NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.NoMissingScripts(&quot;Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab&quot;)" methodname="NoMissingScripts" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="9880511" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000589" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1037" name="RadioHasTwoLodLevels" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.RadioHasTwoLodLevels" methodname="RadioHasTwoLodLevels" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1939361077" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000739" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="RadioIsStillPrototypeOnly" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.RadioIsStillPrototypeOnly" methodname="RadioIsStillPrototypeOnly" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1950731249" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000342" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="SmallPropsDoNotCarryPointlessLods" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.SmallPropsDoNotCarryPointlessLods" methodname="SmallPropsDoNotCarryPointlessLods" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="114656312" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000296" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1031" name="WrapperHasCompleteProvenance" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.WrapperHasCompleteProvenance" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.001710" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1027" name="WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab&quot;)" methodname="WrapperHasCompleteProvenance" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="1879896854" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000428" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1028" name="WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab&quot;)" methodname="WrapperHasCompleteProvenance" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="283484045" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000101" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1029" name="WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab&quot;)" methodname="WrapperHasCompleteProvenance" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="2046233972" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000096" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1030" name="WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab&quot;)" fullname="LastSignal.Tests.EditMode.PrefabHardeningTests.WrapperHasCompleteProvenance(&quot;Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab&quot;)" methodname="WrapperHasCompleteProvenance" classname="LastSignal.Tests.EditMode.PrefabHardeningTests" runstate="Runnable" seed="377563988" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000098" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+            </test-suite>
+            <test-suite type="TestFixture" id="1017" name="ThirdPersonCameraRigTests" fullname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests" classname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.007011" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1019" name="CameraSitsBehindAndAboveThePivot" fullname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests.CameraSitsBehindAndAboveThePivot" methodname="CameraSitsBehindAndAboveThePivot" classname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests" runstate="Runnable" seed="284150683" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.004272" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="CompetingColliderShortensCameraDistance" fullname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests.CompetingColliderShortensCameraDistance" methodname="CompetingColliderShortensCameraDistance" classname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests" runstate="Runnable" seed="643875574" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000759" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="LookInputRotatesYawAndClampsPitch" fullname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests.LookInputRotatesYawAndClampsPitch" methodname="LookInputRotatesYawAndClampsPitch" classname="LastSignal.Tests.EditMode.ThirdPersonCameraRigTests" runstate="Runnable" seed="825322332" result="Passed" start-time="2026-11-30 16:44:29Z" end-time="2026-11-30 16:44:29Z" duration="0.000747" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/ridma/Library/Application Support/NEXUS FORGE/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

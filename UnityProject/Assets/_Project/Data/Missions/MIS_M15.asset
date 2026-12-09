@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M15
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M15
+  title: THE LISTENERS' PATH
+  act: 3
+  regionId: the_hollows
+  estimatedMinutes: 14
+  summary: Introduce the Hollows and the Choir, and teach sound-based navigation.
+  location: Hollows outer path
+  canonSource: "Story Bible v1.5 \xA7H.3 M15"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M16
+  objectives:
+  - {fileID: 11400000, guid: db82d99de24ee478eb0623482d3dbbaa, type: 2}
+  - {fileID: 11400000, guid: d85cab0eae5cd40459ca30cc10e617f3, type: 2}
+  - {fileID: 11400000, guid: 774b90317fdd442a086e9ae07cbeeff1, type: 2}
+  - {fileID: 11400000, guid: e9f87ae923352467c99e9b35df8688b6, type: 2}
+  - {fileID: 11400000, guid: 71b298cb6c2a349b5b1d374cf67c0580, type: 2}
+  - {fileID: 11400000, guid: 2ec78edd8876a429e8bb868152570931, type: 2}
+  - {fileID: 11400000, guid: c30c48a060ec34386b6181309895a55f, type: 2}
+  triggers:
+  - id: TR_M15_follow_tide_keeper_markers
+    type: 3
+    target: D23:M15:follow_tide_keeper_markers
+    effect: 0
+    effectTarget: M15_follow_tide_keeper_markers
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M15_interpret_sound_cues
+    type: 3
+    target: D23:M15:interpret_sound_cues
+    effect: 0
+    effectTarget: M15_interpret_sound_cues
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M15_avoid_resonant_pockets
+    type: 3
+    target: D23:M15:avoid_resonant_pockets
+    effect: 0
+    effectTarget: M15_avoid_resonant_pockets
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M15_reach_choir_settlement
+    type: 3
+    target: D23:M15:reach_choir_settlement
+    effect: 0
+    effectTarget: M15_reach_choir_settlement
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M15_light_route_markers
+    type: 3
+    target: D23:M15:light_route_markers
+    effect: 0
+    effectTarget: M15_light_route_markers
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M15_recover_fallen_lantern
+    type: 3
+    target: D23:M15:recover_fallen_lantern
+    effect: 0
+    effectTarget: M15_recover_fallen_lantern
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M15_map_outer_path
+    type: 3
+    target: D23:M15:map_outer_path
+    effect: 0
+    effectTarget: M15_map_outer_path
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M14
+  savePoints:
+  - id: SP_M15
+    label: Hollows outer path
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M15_Playable
+  - D23_Mission_M15_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m15.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-3
+  - d23-campaign

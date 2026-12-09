@@ -1,0 +1,22 @@
+{
+  "phase": "Phase 6",
+  "target": "StandaloneOSX",
+  "architecture": "x86_64",
+  "development": true,
+  "result": "Succeeded",
+  "outputPath": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/Phase6/macOS/LAST SIGNAL.app",
+  "totalSizeBytes": 735675722,
+  "totalTimeSeconds": 61.59,
+  "totalErrors": 0,
+  "totalWarnings": 1,
+  "auditedWarningEntries": 1,
+  "auditedErrorEntries": 0,
+  "wallClockSeconds": 61.85,
+  "bundleExists": true,
+  "dataFolderExists": true,
+  "executableExists": true,
+  "scene": "Assets/Scenes/Island_Phase6.unity",
+  "sceneSha256": "d32feab53082a889fef43f6d52aa175449286978360d59782280db4bd27632d2",
+  "scenes": ["Assets/Scenes/MainMenu.unity", "Assets/Scenes/Island_Phase6.unity", "Assets/Scenes/AssetVerification.unity"],
+  "notes": "macOS x86_64 development build only; Windows, RTX 5050 and true-4K profiling are not claimed"
+}

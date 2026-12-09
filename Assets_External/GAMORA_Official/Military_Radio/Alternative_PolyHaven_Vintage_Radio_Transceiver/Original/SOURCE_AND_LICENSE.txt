@@ -1,0 +1,56 @@
+SOURCE AND LICENCE RECORD
+=========================
+
+Asset            : Vintage Radio Transceiver
+Author           : Mateusz Sadek
+Publisher        : Poly Haven
+Source page      : https://polyhaven.com/a/vintage_radio_transceiver
+File API         : https://api.polyhaven.com/files/vintage_radio_transceiver
+Info API         : https://api.polyhaven.com/info/vintage_radio_transceiver
+Licence          : CC0 1.0 Universal (public domain dedication)
+Licence evidence : https://polyhaven.com/license (captured 2026-11-30)
+Retrieved (UTC)  : 2026-11-30T04:03:45Z
+Retrieved by     : automated HTTPS GET of the public Poly Haven file API
+
+Status
+------
+ALTERNATIVE_FOR_PROTOTYPE_ONLY.
+
+This model is NOT a GAMORA official asset. It is NOT the Fab "Military Radio"
+by DTry. It does not satisfy the organiser-asset requirement and must never be
+recorded or presented as an official GAMORA asset, as a licensed copy of the
+Fab listing, or as a completed acquisition of that listing.
+
+Purpose
+-------
+Provides a stand-in radio prop so prototype work can continue while the official
+Fab Military Radio remains PAID_NOT_ACQUIRED. If the official asset is later
+licensed, this alternative is replaced, not merged.
+
+Files
+-----
+vintage_radio_transceiver_2k.fbx              FBX, 2k texture tier, 42,350 tris
+textures/..._diff_2k.jpg                      base colour (radio body)
+textures/..._nor_gl_2k.png                    normal, OpenGL convention
+textures/..._rough_2k.png                     roughness
+textures/..._metal_2k.png                     metalness
+textures/..._accessories_*_2k.*               base colour / normal / roughness /
+                                              metalness for the accessory set
+
+All nine files match the MD5 and byte size published by the Poly Haven file API.
+SHA-256 values are in HASHES.sha256 in this folder.
+
+Known dependency note
+---------------------
+The FBX embeds texture references to sibling/absolute authoring paths, not to
+this staging layout. Unity will not resolve them automatically. Reassign the
+supplied 2k maps to the imported materials in Unity (or Blender) before use.
+The FBX references some maps as .exr while this staging set supplies .png; the
+PNG set is complete for base colour, normal, roughness and metalness and is the
+set to use.
+
+Licence note
+------------
+CC0 places the work in the public domain; attribution is not required. Credit is
+retained voluntarily: "Vintage Radio Transceiver by Mateusz Sadek, Poly Haven,
+CC0." This record is not a legal opinion.

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV23_CHR_Hal
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: D23_CHR_Hal
+  displayName: CHR_Hal
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original procedural asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Authored in Blender 4.5 LTS by the LAST SIGNAL D23 tools.
+  originalArchive: Assets_Custom/Blender/D24/Characters/CHR_Hal.blend
+  originalSha256: aef534d2d2253109b8b238d1c52dba16683c58b2dd30017c5373cf4285c0141a
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: D23_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Original LAST SIGNAL procedural character on the project-owned P01 humanoid skeleton and texture set. D24 authored a distinct face profile, hairstyle, garment set, accessories and eleven-slot palette per named role. No scanned likeness, downloaded costume or third-party character asset. Category: CHARACTER. Original in-house interpretation; not a scan.'

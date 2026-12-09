@@ -1,0 +1,142 @@
+{
+  "document": "LAST SIGNAL Phase 7A GOV-10 / GOV-11 controlled dataset reissue change report",
+  "documentId": "GAMORA-7A-GOV-REISSUE-001",
+  "generatedUtc": "2026-12-04T11:54:20Z",
+  "authority": "Owner decision D16, 4 December 2026",
+  "scope": "Controlled reissue of GOV-10 and GOV-11 only",
+  "dataset": {
+    "previousVersion": "1.3",
+    "newVersion": "1.4",
+    "rows": 329,
+    "previousJsonSha256": "6256c0ed1b044f71a58eb62886769ec4e90cac2522191cf9517b46568bff0356",
+    "previousCsvSha256": "bd2fb69afe38b73138f8770973ab1752c283dff572ca6193059f2a4df3cb01a2",
+    "newJsonSha256": "562f130ab5ccc33cb38d495303ab8623737a9e91da72e9804d70c8efb0a2b27f",
+    "newCsvSha256": "7504cb9842280f9a49dcc241feaefc341add4fe6470d5f1e2a2bd3792482e333",
+    "newJsonBytes": 238026,
+    "newCsvBytes": 137938,
+    "archiveJson": "Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.3_20261204.json",
+    "archiveCsv": "Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.3_20261204.csv"
+  },
+  "evidenceGate": {
+    "GOV-10": {
+      "result": "PASS",
+      "basis": [
+        "D9 signed owner approval",
+        "PB v1.4 section A.6.2 corrected",
+        "CH-005 change-log entry",
+        "PB v1.3 byte-identical"
+      ]
+    },
+    "GOV-11": {
+      "result": "PASS",
+      "basis": [
+        "D10 signed owner approval",
+        "register v1.1 reissued",
+        "3 acquired + 1 blocked",
+        "hashes and licences reconcile",
+        "v1.0 byte-identical"
+      ]
+    },
+    "combinedResult": "BOTH PASS"
+  },
+  "changes": [
+    {
+      "id": "GOV-10",
+      "beforeStatus": "REQUIRES_OWNER_APPROVAL",
+      "afterStatus": "VERIFIED_COMPLETE",
+      "fieldsChanged": [
+        "status",
+        "evidence",
+        "gap",
+        "history",
+        "reissued",
+        "reissueAuthority"
+      ]
+    },
+    {
+      "id": "GOV-11",
+      "beforeStatus": "REQUIRES_OWNER_APPROVAL",
+      "afterStatus": "VERIFIED_COMPLETE",
+      "fieldsChanged": [
+        "status",
+        "evidence",
+        "gap",
+        "history",
+        "reissued",
+        "reissueAuthority"
+      ]
+    }
+  ],
+  "proof": {
+    "changedRows": [
+      "GOV-10",
+      "GOV-11"
+    ],
+    "changedRowCount": 2,
+    "unchangedRowCount": 327,
+    "rowOrderPreserved": true,
+    "unauthorizedChangedRows": [],
+    "preservedFields": [
+      "id",
+      "domain",
+      "title",
+      "phase",
+      "priority",
+      "deps",
+      "ac",
+      "test",
+      "tags",
+      "current",
+      "target",
+      "severity"
+    ]
+  },
+  "validation": {
+    "jsonRows": 329,
+    "csvRows": 329,
+    "uniqueIds": 329,
+    "csvFields": 15,
+    "csvRegeneratedByteIdentical": true,
+    "parityCells": 4935,
+    "parityMismatches": 0,
+    "overallVerifiedComplete": 49,
+    "requiresOwnerApproval": 1,
+    "phase7aVerifiedComplete": 11,
+    "phase7aTotal": 45,
+    "phase7aIncomplete": true
+  },
+  "dependencies": {
+    "GOV-11": {
+      "dependsOn": "GOV-10",
+      "state": "satisfied by this reissue"
+    },
+    "GOV-08": {
+      "dependsOn": "GOV-11",
+      "state": "GOV-11 now VERIFIED_COMPLETE; D15 exception retained in GOV-08 record"
+    },
+    "GOV-09": {
+      "state": "BLOCKED; official set remains 3/4"
+    }
+  },
+  "protectedState": {
+    "storyBible": "unchanged",
+    "productionBibleV13": "unchanged",
+    "productionBibleV14": "unchanged",
+    "registerV10": "unchanged",
+    "registerV11": "unchanged",
+    "gameplay": "unchanged",
+    "scenes": "unchanged",
+    "prefabs": "unchanged",
+    "assets": "unchanged",
+    "materials": "unchanged",
+    "saveSchema": "unchanged"
+  },
+  "rollback": {
+    "archive": "_backups/phase7a_gov_reissue_pre_20261204_172420.tar.gz",
+    "sha256": "140eeef89a1a254feb233ffc5c7089557c02c04aec293e2f5095a177bbf7619b",
+    "bytes": 160261515,
+    "entries": 350,
+    "gzipTest": "PASS"
+  },
+  "result": "PASS - exactly two authorized rows changed; 327 rows unchanged; all validations passed"
+}

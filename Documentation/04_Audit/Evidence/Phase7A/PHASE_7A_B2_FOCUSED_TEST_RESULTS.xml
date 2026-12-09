@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.0860026">
+  <test-suite type="TestSuite" id="1000" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.086003" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1095" name="NexusForge.Tests.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/NexusForge.Tests.dll" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.075523" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20444" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1096" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.073561" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1097" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.072073" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1098" name="EditMode" fullname="LastSignal.Tests.EditMode" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.067394" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1056" name="Phase7AB2EventBusTests" fullname="LastSignal.Tests.EditMode.Phase7AB2EventBusTests" classname="LastSignal.Tests.EditMode.Phase7AB2EventBusTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.057647" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1061" name="EventBus_InventoryEventDrivesMissionObjectiveWithoutDirectReference" fullname="LastSignal.Tests.EditMode.Phase7AB2EventBusTests.EventBus_InventoryEventDrivesMissionObjectiveWithoutDirectReference" methodname="EventBus_InventoryEventDrivesMissionObjectiveWithoutDirectReference" classname="LastSignal.Tests.EditMode.Phase7AB2EventBusTests" runstate="Runnable" seed="1306925806" result="Passed" start-time="2026-12-04 02:21:56Z" end-time="2026-12-04 02:21:56Z" duration="0.040995" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/ridma/Library/Application Support/RK VANTAGE GAMES/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

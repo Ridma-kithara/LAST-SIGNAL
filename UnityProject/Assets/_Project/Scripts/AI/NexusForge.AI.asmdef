@@ -1,0 +1,18 @@
+{
+    "name": "NexusForge.AI",
+    "rootNamespace": "LastSignal.AI",
+    "references": [
+        "NexusForge.Core",
+        "NexusForge.Data",
+        "NexusForge.Gameplay"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

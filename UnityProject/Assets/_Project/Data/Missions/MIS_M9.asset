@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M9
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M9
+  title: THE SILVERFALL SPILLWAY
+  act: 2
+  regionId: silverfall_dam
+  estimatedMinutes: 18
+  summary: 'Deliver the first Relay Chain component and teach the game''s core repair fantasy: drain, route, install, restore.'
+  location: Silverfall Dam
+  canonSource: "Story Bible v1.5 \xA7H.2 M9"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M10
+  objectives:
+  - {fileID: 11400000, guid: 4c041b74ce27e4f7ba00c6b538419a99, type: 2}
+  - {fileID: 11400000, guid: 79f5194f250214c898127e843987bb86, type: 2}
+  - {fileID: 11400000, guid: 5fea397dcff9e42deb3acf68ab931bd2, type: 2}
+  - {fileID: 11400000, guid: e45587b0253734ed0aed53ef32063d37, type: 2}
+  - {fileID: 11400000, guid: db3e4d417f69a4003954857fd5708118, type: 2}
+  - {fileID: 11400000, guid: e5d75716079114e949a886a77de90f30, type: 2}
+  - {fileID: 11400000, guid: 3dcb7cdd6b19d4231acaf6f6bdef4608, type: 2}
+  - {fileID: 11400000, guid: ac55fc30f1186407e8dede45f2a2b280, type: 2}
+  triggers:
+  - id: TR_M9_enter_dam_service_area
+    type: 3
+    target: D23:M9:enter_dam_service_area
+    effect: 0
+    effectTarget: M9_enter_dam_service_area
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M9_drain_flooded_service_passage
+    type: 3
+    target: D23:M9:drain_flooded_service_passage
+    effect: 0
+    effectTarget: M9_drain_flooded_service_passage
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M9_recover_component
+    type: 3
+    target: D23:M9:recover_component
+    effect: 0
+    effectTarget: M9_recover_component
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M9_install_dam_relay
+    type: 3
+    target: D23:M9:install_dam_relay
+    effect: 0
+    effectTarget: M9_install_dam_relay
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M9_open_lower_gallery_gate
+    type: 3
+    target: D23:M9:open_lower_gallery_gate
+    effect: 0
+    effectTarget: M9_open_lower_gallery_gate
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M9_stabilise_pressure
+    type: 3
+    target: D23:M9:stabilise_pressure
+    effect: 0
+    effectTarget: M9_stabilise_pressure
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M9_disable_silverfall_mast
+    type: 3
+    target: D23:M9:disable_silverfall_mast
+    effect: 0
+    effectTarget: M9_disable_silverfall_mast
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M9_read_maintenance_log
+    type: 3
+    target: D23:M9:read_maintenance_log
+    effect: 0
+    effectTarget: M9_read_maintenance_log
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M8
+  savePoints:
+  - id: SP_M9
+    label: Silverfall Dam
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M9_Playable
+  - D23_Mission_M9_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m9.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-2
+  - d23-campaign

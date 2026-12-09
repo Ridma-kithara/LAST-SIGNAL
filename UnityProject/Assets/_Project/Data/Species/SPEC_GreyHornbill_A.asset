@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694886a25d3054342a8487dc218d03d2, type: 3}
+  m_Name: SPEC_GreyHornbill_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.World.SpeciesProfile
+  speciesId: SPEC_GreyHornbill_A
+  displayName: Sri Lanka grey hornbill
+  scientificName: Ocyceros gingalensis
+  commonNames: Sri Lanka grey hornbill
+  origin: Sri Lanka
+  habitat: canopy of dry and wet forest
+  diet: figs, fruit, insects, small vertebrates
+  conservationStatus: Least Concern (IUCN)
+  activity: 0
+  role: 5
+  bodyLength: 0.838
+  bodyHeight: 0.489
+  massKg: 0.3
+  scaleMin: 0.9
+  scaleMax: 1.1
+  walkSpeed: 0.4
+  runSpeed: 1
+  fleeSpeed: 3.8
+  turnSpeed: 280
+  canFly: 1
+  canSwim: 0
+  perches: 1
+  flightHeight: 7
+  sightRange: 26
+  sightAngle: 180
+  hearingRange: 14
+  fleeDistance: 11
+  defendDistance: 0.8
+  aggression: 0.03
+  groupMin: 2
+  groupMax: 5
+  groupRadius: 18
+  territoryRadius: 45
+  groupCohesion: 0.5
+  habitatMinHeight: 0.2
+  habitatMaxHeight: 32
+  maxSlope: 28
+  forestAffinity: 0.9
+  coastAffinity: 0
+  waterAffinity: 0
+  idleClip: PerchIdle
+  walkClip: Walk
+  runClip: Run
+  eatClip: Peck
+  fleeClip: Fly
+  lookClip: Look
+  callClip: Call
+  specialClip: Fly
+  callSfx: {fileID: 8300000, guid: 06697ba4cde734d8ebc02da987632168, type: 3}
+  fleeSfx: {fileID: 8300000, guid: d2ad0dfe28351420f8a6ba133061b71c, type: 3}
+  callIntervalMin: 8
+  callIntervalMax: 22
+  uiTint: {r: 0.56, g: 0.72, b: 0.52, a: 1}
+  provenance: Original LAST SIGNAL procedural interpretation of Ocyceros gingalensis; not a scan

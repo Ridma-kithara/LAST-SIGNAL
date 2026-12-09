@@ -1,0 +1,52 @@
+{
+  "identity": "Studio_RK_Vantage",
+  "files": [
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Logo_dark.svg",
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Mark_dark.svg",
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Logo_light.svg",
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Mark_light.svg"
+  ],
+  "palettes": {
+    "dark": {
+      "metal": "#C8A24A",
+      "metal_hi": "#F2D891",
+      "metal_lo": "#8A6722",
+      "light": "#F2EDE2",
+      "light2": "#F2EDE2",
+      "accent": "#E8C46A",
+      "deep": "#0B1A24",
+      "muted": "#9FA9AC"
+    },
+    "light": {
+      "metal": "#A67C1E",
+      "metal_hi": "#D8B25A",
+      "metal_lo": "#6F4E12",
+      "light": "#0B1A24",
+      "light2": "#0B1A24",
+      "accent": "#8A6722",
+      "deep": "#F2EDE2",
+      "muted": "#4A5A63"
+    }
+  },
+  "sha256": {
+    "Logos/Studio_RK_Vantage/Animations/RK_VANTAGE_LogoReveal.blend": "b97930125f9ea2d22d9df07687d017d2652fa38fc269a27eb1569fa4ebdafae6",
+    "Logos/Studio_RK_Vantage/Animations/RK_VANTAGE_LogoReveal.mp4": "66a303be013312049dc4ebcc12632fdb5143c2a412fa606b840a80a457005fdb",
+    "Logos/Studio_RK_Vantage/Animations/RK_VANTAGE_LogoReveal_Poster.png": "e89e530b3411cc43839e5b165420b3f3c464381ee9ec2c53cfa63f1c9b0c678f",
+    "Logos/Studio_RK_Vantage/Animations/RK_VANTAGE_LogoReveal_preview.gif": "2779cc5488998bbb74595f894a05647a26096cd4f6cea7d2fe9e9be9a1d01049",
+    "Logos/Studio_RK_Vantage/Exports/RK_VANTAGE_Cinematic_Still_4K.png": "6ade7ba6ba11b4318ff04b1a8bdc14afee0056aaa36d864fbcb69e8e0ac29fc1",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Logo_dark_1080p.png": "b6bb968ca9e52db6bcc0c6a9c3c671292de3f5e83338f74076cd25a1ab74df6d",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Logo_dark_4K.png": "89f3e638282fc46a7f952a6b94a3405c178efe5905b79429b6a37e8054899ab8",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Logo_dark_Transparent.png": "2f92d4e1260b00d07ed51dd1351f531b164d4088ffe36d39ab6b11d202a308ff",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Logo_light_1080p.png": "cc97df149898d118838ae056568b6d91dd913a123d9c1533045ea5ee97495d1f",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Logo_light_4K.png": "467bdccbde70ddd44e7e65745eda2dae19f4343418a21e964b7189674791b1be",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Logo_light_Transparent.png": "05ce40757e00105a965a496df0ec15c3f8c638d43503cb318dbb8ceac939038d",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Mark_dark_1024.png": "b4836db939f2d046c27d42ca8913d58e0692ff34c807b5bdd04d44c4fef45645",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Mark_dark_Transparent.png": "54dc896c4eba26e69ba855f3987116e6aa4fad361797246dca9b20fbe110b9db",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Mark_light_1024.png": "d949bf6fc8059ac7dc91f812f6f1210e5786f3420f01e49abd054e0118709ef1",
+    "Logos/Studio_RK_Vantage/Exports/STUDIO_RK_VANTAGE_Mark_light_Transparent.png": "78848baeefc0d8d279b2f8d3f62c6eeccf2da0eec61d15606f7dcf7f3c92d737",
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Logo_dark.svg": "23bf8c5063428f368fc8495c7d6fd6cd7ae74b862706ceb8e6347eefa82c4c86",
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Logo_light.svg": "6fbc505f4c6ad5fb5d8e270213ef1ee8c44015a393eba1083ba4de75c84a27b1",
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Mark_dark.svg": "624011cbb2c66525e42bd99fc8cc8cd28217e47087d08162e2eddcaf0f698054",
+    "Logos/Studio_RK_Vantage/Source/STUDIO_RK_VANTAGE_Mark_light.svg": "9bf01f775e3460efb69827bd627a333cd7b4603ce8f357f98db80a26a0097a2a"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asset": "PROP_Radio_FieldReceiver_A",
+  "display_name": "Field Receiver RX-7",
+  "author": "LAST SIGNAL internal art pipeline",
+  "method": "Procedural Blender geometry and generated PBR textures",
+  "original_work": true,
+  "official_fab_asset": false,
+  "official_asset_status": "PAID_NOT_ACQUIRED",
+  "note": "Original equipment design created for LAST SIGNAL environmental storytelling. It is not the GAMORA-mandated Fab Military Radio and must never be labelled or delivered as that asset.",
+  "textures": [
+    "TEX_Radio_Paint_4K",
+    "TEX_Radio_Metal_4K",
+    "TEX_Radio_Rubber_4K",
+    "TEX_Radio_Label_4K"
+  ]
+}

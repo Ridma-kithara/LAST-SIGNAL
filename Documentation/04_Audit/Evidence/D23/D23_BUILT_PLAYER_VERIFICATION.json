@@ -1,0 +1,14 @@
+{
+  "phase": "D23",
+  "passes": 110,
+  "failures": 0,
+  "result": "PASS",
+  "built_player": true,
+  "campaign_missions": 30,
+  "d23_objectives": 192,
+  "limitations": [
+    "Provisional runtime set pieces, not hero art",
+    "No approved voice cast, score or final mix",
+    "Windows and Apple Silicon runtime not tested on this host"
+  ]
+}

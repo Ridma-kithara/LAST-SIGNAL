@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M22
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M22
+  title: THE DINNER
+  act: 4
+  regionId: tideline_camp
+  estimatedMinutes: 16
+  summary: Put the antagonist across a table.
+  location: Tideline Camp safehouse
+  canonSource: "Story Bible v1.5 \xA7H.4 M22"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M23
+  objectives:
+  - {fileID: 11400000, guid: 0a95c773490e54cf7a12d6c86ef00171, type: 2}
+  - {fileID: 11400000, guid: 5def60c82cd154dd1ba4b54d60f30856, type: 2}
+  - {fileID: 11400000, guid: 7d92b982e350f444fbf337a23ceedee4, type: 2}
+  - {fileID: 11400000, guid: 6f52773e1d8974d7e961b13d517c669d, type: 2}
+  - {fileID: 11400000, guid: 6d755f0f41a8a4f8490db743b99ddf43, type: 2}
+  - {fileID: 11400000, guid: 1c87b43f8b1614f58912a94ef6328656, type: 2}
+  - {fileID: 11400000, guid: cd9cd171e9a074407b579d2696eae36b, type: 2}
+  - {fileID: 11400000, guid: c37b1ae544737419daba29414c37cff6, type: 2}
+  - {fileID: 11400000, guid: 711da0f983b374d70ad6370652cd6ea0, type: 2}
+  - {fileID: 11400000, guid: 741d13993f6c84b71bbfb555ccd47427, type: 2}
+  triggers:
+  - id: TR_M22_attend_dinner
+    type: 3
+    target: D23:M22:attend_dinner
+    effect: 0
+    effectTarget: M22_attend_dinner
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_hear_ostrander_s_offer
+    type: 3
+    target: D23:M22:hear_ostrander_s_offer
+    effect: 0
+    effectTarget: M22_hear_ostrander_s_offer
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_inspect_operator_key
+    type: 3
+    target: D23:M22:inspect_operator_key
+    effect: 0
+    effectTarget: M22_inspect_operator_key
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_hear_noor_s_transmission
+    type: 3
+    target: D23:M22:hear_noor_s_transmission
+    effect: 0
+    effectTarget: M22_hear_noor_s_transmission
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_keep_peace_table
+    type: 3
+    target: D23:M22:keep_peace_table
+    effect: 0
+    effectTarget: M22_keep_peace_table
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_learn_key_s_custody
+    type: 3
+    target: D23:M22:learn_key_s_custody
+    effect: 0
+    effectTarget: M22_learn_key_s_custody
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_question_vask_outside
+    type: 3
+    target: D23:M22:question_vask_outside
+    effect: 0
+    effectTarget: M22_question_vask_outside
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_record_dinner_tidewatch
+    type: 3
+    target: D23:M22:record_dinner_tidewatch
+    effect: 0
+    effectTarget: M22_record_dinner_tidewatch
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_refuse_truce_publicly
+    type: 3
+    target: D23:M22:refuse_truce_publicly
+    effect: 0
+    effectTarget: M22_refuse_truce_publicly
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M22_ask_ostrander_bonded_manifest_copy_only_m20_mani
+    type: 3
+    target: D23:M22:ask_ostrander_bonded_manifest_copy_only_m20_mani
+    effect: 0
+    effectTarget: M22_ask_ostrander_bonded_manifest_copy_only_m20_mani
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M21
+  savePoints:
+  - id: SP_M22
+    label: Tideline Camp safehouse
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M22_Playable
+  - D23_Mission_M22_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m22.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

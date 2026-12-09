@@ -1,0 +1,39 @@
+LAST SIGNAL - PHASE 7A B3 CONTROLLED REISSUE FILE CHANGE RECORD
+Authority: D15, 4 December 2026
+Reference: pre-reissue archive _backups/phase7a_b3_reissue_pre_20261204_153114.tar.gz
+Generated UTC: 2026-12-04
+
+Scope note: this record lists changed and added files under Documentation/04_Audit.
+The current-state manifest and this record are generated after the record data and
+are listed in the manifest, which excludes only itself.
+
+CHANGED FILES
+path                                                                               pre_sha256                                                       pre_bytes post_sha256                                                      post_bytes
+Evidence/Master/REQUIREMENT_DATASET.csv                                            86ab815af9c9e703a939c4c8a32f4e1405e11b73343c4e09c99f13ac17fdb627    133415 bd2fb69afe38b73138f8770973ab1752c283dff572ca6193059f2a4df3cb01a2     136339
+Evidence/Master/REQUIREMENT_DATASET.json                                           7ee2232471278e46f078bb74cfea846112e1701a5fe0d95b4530e5e74bfc4bea    229210 6256c0ed1b044f71a58eb62886769ec4e90cac2522191cf9517b46568bff0356     235219
+PHASE_7A_B3_DATASET_STATUS_CHANGE_PROPOSAL.md                                      51c4f05ffb3272bd61ee0e9f05fef1a11be82c047d694d00cdb355e5f8e5c46d     13952 e96d4af217b36fdb7efb90606785551995ab02447ff132ce5c797955fa3bd774      16398
+PHASE_7A_B3_EVIDENCE_INDEX.md                                                      9f194c77c66128f84bd7dba83e22bd60a9fda3a2a66817998b39d941b399678e     13633 4bbb6da59723f1408739ff5dc3324def33c82aae4e20a1fc35313eefc6a9f028      19713
+PHASE_7A_DATASET_VERSION_AND_HASH_RECORD.md                                        cae91d0450da4ad8eaa381cb96e2cc969394b32db794580eaa9b4bb28f093f3c      6067 b05499aafbf1e012772942230aacff14918c13e8227314d34d352c1be12dad75       9722
+PHASE_7A_GATE_STATUS.md                                                            b673efd682e78a08a2b17d3465e49fdbf9a7676e21a9517a23ad2db4013ed8cf     16966 c0a9e583e118294a6b89e8dc31a01ce7dd101b84fff5315686eb510771bc65f2      18691
+PHASE_7A_OWNER_REVIEW_STOP.md                                                      c19b8070e21a0d0e0915afc5b82745a27ac7094ba3372f79100d5fb97b591d9d     12184 acafb676b65b774d2fe7d9aecba0036caef4249e1f890eb174803a82cf16c87e      13348
+PHASE_7A_PROGRESS_SUMMARY.md                                                       acfcd0132818021bfc516595b5845b38a943a33bf1b4af118fbaf1a6f3cccdb1     15130 872d56abad98eb1b022c5ad316f10ae7c19d2aa148fd4a7771bf23afb5b07e5e      15808
+
+ADDED FILES
+path                                                                               pre_sha256                                                       pre_bytes post_sha256                                                      post_bytes
+Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.csv                      —                                                                        — 86ab815af9c9e703a939c4c8a32f4e1405e11b73343c4e09c99f13ac17fdb627     133415
+Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.json                     —                                                                        — 7ee2232471278e46f078bb74cfea846112e1701a5fe0d95b4530e5e74bfc4bea     229210
+Evidence/Phase7A/PHASE_7A_B3_REISSUE_CHANGE_REPORT.json                            —                                                                        — cb491b40cceb453612976e8f2ff350e7451f23ea84ecfadae7049494aae46cf9      17118
+Evidence/Phase7A/PHASE_7A_B3_REISSUE_PROTECTED_SOURCE_VERIFICATION.txt             —                                                                        — b17814afcf30e35fe7a9bb1bea18fc06aa48416bd7a1925a99fac062c7e8ea6f       4448
+Evidence/Phase7A/PHASE_7A_B3_REISSUE_VALIDATION.txt                                —                                                                        — a7bcfe09d13ae5d072bc89b2ec9b164414a52a1aec0c77ceef7e69a8a9f6d964       2226
+PHASE_7A_B3_REISSUE_REPORT.md                                                      —                                                                        — b2fb53b9c75ffda74b8ba5450522fa7a58a5bdf4c558675a467e50cbe4968cdc      15587
+PHASE_7A_GOV_10_GOV_11_PUBLICATION_RECOMMENDATION.md                               —                                                                        — 9cbb454c89d37d8992970259b6dc05e1b23b5c25317a7a537928a912adc14a56       7413
+PHASE_7A_OWNER_DECISION_RECORD_v1.3_D15.md                                         —                                                                        — 99ee115a1e7d2a3323ecf5730abb5d6c900c569282594691ff22e514ca9d6e30       5211
+_superseded/PHASE_7A_GATE_STATUS_v1.3_B3.md                                        —                                                                        — b673efd682e78a08a2b17d3465e49fdbf9a7676e21a9517a23ad2db4013ed8cf      16966
+_superseded/PHASE_7A_OWNER_REVIEW_STOP_v1.3_B3.md                                  —                                                                        — c19b8070e21a0d0e0915afc5b82745a27ac7094ba3372f79100d5fb97b591d9d      12184
+_superseded/PHASE_7A_PROGRESS_SUMMARY_v1.3_B3.md                                   —                                                                        — acfcd0132818021bfc516595b5845b38a943a33bf1b4af118fbaf1a6f3cccdb1      15130
+
+Changed files: 8
+Added files (excluding diff evidence, this record and the manifest): 11
+Removed files: 0
+
+RESULT: PASS - every pre-existing changed file was backed up in the verified pre-reissue archive.

@@ -1,0 +1,42 @@
+LAST SIGNAL - PHASE 3 ASSET HARDENING LOG
+Generated UTC: 2026-11-30 06:26:13Z
+Unity: 6000.6.7f1 (OSXEditor)
+Project: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject
+Scene: Assets/Scenes/AssetVerification.unity
+
+Warnings: 0
+
+---- LOG ----
+LAST SIGNAL Phase 3 hardening started 2026-11-30 06:26:10Z
+Unity 6000.6.7f1 | OSXEditor
+Generated texture configured linear: Assets/_Project/Art/Textures/Generated/TEX_Bucket_Metal_MetallicGloss_2K.png
+Generated texture configured linear: Assets/_Project/Art/Textures/Generated/TEX_Cable_Power_MetallicGloss_2K.png
+Generated texture configured linear: Assets/_Project/Art/Textures/Generated/TEX_Crate_MetallicGloss_512.png
+Generated texture configured linear: Assets/_Project/Art/Textures/Generated/TEX_Radio_Accessories_MetallicGloss_2K.png
+Generated texture configured linear: Assets/_Project/Art/Textures/Generated/TEX_Radio_Prototype_LOD_1x1.png
+Generated texture configured linear: Assets/_Project/Art/Textures/Generated/TEX_Radio_Vintage_MetallicGloss_2K.png
+Packed metallic-gloss assigned: M_Crate <- Assets/_Project/Art/Textures/Generated/TEX_Crate_MetallicGloss_512.png
+Packed metallic-gloss assigned: M_PowerCable <- Assets/_Project/Art/Textures/Generated/TEX_Cable_Power_MetallicGloss_2K.png
+Packed metallic-gloss assigned: M_Bucket <- Assets/_Project/Art/Textures/Generated/TEX_Bucket_Metal_MetallicGloss_2K.png
+Packed metallic-gloss assigned: M_Radio_Prototype <- Assets/_Project/Art/Textures/Generated/TEX_Radio_Vintage_MetallicGloss_2K.png
+Packed metallic-gloss assigned: M_Radio_Accessories <- Assets/_Project/Art/Textures/Generated/TEX_Radio_Accessories_MetallicGloss_2K.png
+Scalar material configured: M_Bridge
+Scalar material configured: M_Ground
+LOD proxy material configured: Assets/ThirdParty/GAMORA_Official/Materials/M_Radio_Prototype_LOD.mat
+Model readable=True: Assets/ThirdParty/GAMORA_Official/Power_Cable/Power_Cable_vgyiea1aw_Mid.fbx
+  scaled crate by 2.4982 (0.240 m -> 0.600 m)
+  box collider crate size=(0.600, 0.600, 0.600)
+Wrapper Assets/_Project/Prefabs/Official/PRP_Crate_Wooden_A.prefab: renderers=1, triangles=268, colliders=1, LODs=0, bounds=0.600 x 0.600 x 0.600 m
+  segmented box colliders on Power_Cable (3 segments)
+Wrapper Assets/_Project/Prefabs/Official/PRP_Cable_Power_A.prefab: renderers=1, triangles=4,962, colliders=3, LODs=0, bounds=0.584 x 0.093 x 0.321 m
+  non-convex mesh collider on Bridge
+  box collider on decorative Bucket
+  static flags applied to bridge wrapper
+Wrapper Assets/_Project/Prefabs/Official/STR_Bridge_Kakoyto_A.prefab: renderers=2, triangles=5,036, colliders=2, LODs=0, bounds=1.988 x 2.190 x 8.597 m
+  box collider radio size=(0.618, 0.434, 0.418)
+  radio LOD group: LOD0=15 renderers, LOD1=1 box proxy
+Wrapper Assets/_Project/Prefabs/Official/PRP_Radio_Vintage_Prototype_A.prefab: renderers=16, triangles=42,362, colliders=1, LODs=2, bounds=0.618 x 0.434 x 0.418 m
+Model readable=False: Assets/ThirdParty/GAMORA_Official/Power_Cable/Power_Cable_vgyiea1aw_Mid.fbx
+Saved Phase 3 scene: Assets/Scenes/AssetVerification.unity
+Performance baseline written.
+Preview captured: /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/phase3_asset_hardening_scene.png (142,819 B)

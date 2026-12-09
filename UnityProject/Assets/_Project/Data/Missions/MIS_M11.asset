@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M11
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M11
+  title: THE FLOODED WARD
+  act: 2
+  regionId: meridian_annex
+  estimatedMinutes: 12
+  summary: Make Noor's presence concrete.
+  location: Meridian Annex outskirts
+  canonSource: "Story Bible v1.5 \xA7H.2 M11"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M12
+  objectives:
+  - {fileID: 11400000, guid: 28daca969708f467aaf61acb6d9ab706, type: 2}
+  - {fileID: 11400000, guid: 3fffe275290184dee843036d8180742d, type: 2}
+  - {fileID: 11400000, guid: f79bac7f077a14e5b838bac251564442, type: 2}
+  - {fileID: 11400000, guid: f63ec957ac6d24826bb411876045baad, type: 2}
+  - {fileID: 11400000, guid: 4d663f3960c8548aeb8604b631ac6526, type: 2}
+  - {fileID: 11400000, guid: 7cb11ad7b6af047eda3cdfd9345df45d, type: 2}
+  - {fileID: 11400000, guid: 6974e13c8214a43db92d9aea9c34bc88, type: 2}
+  triggers:
+  - id: TR_M11_enter_medical_wing
+    type: 3
+    target: D23:M11:enter_medical_wing
+    effect: 0
+    effectTarget: M11_enter_medical_wing
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M11_restore_emergency_lighting
+    type: 3
+    target: D23:M11:restore_emergency_lighting
+    effect: 0
+    effectTarget: M11_restore_emergency_lighting
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M11_gather_medicine_driftward
+    type: 3
+    target: D23:M11:gather_medicine_driftward
+    effect: 0
+    effectTarget: M11_gather_medicine_driftward
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M11_open_patient_archive
+    type: 3
+    target: D23:M11:open_patient_archive
+    effect: 0
+    effectTarget: M11_open_patient_archive
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M11_drain_ward
+    type: 3
+    target: D23:M11:drain_ward
+    effect: 0
+    effectTarget: M11_drain_ward
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M11_recover_ward_log_which_carries_rusk_s_1997_objec
+    type: 3
+    target: D23:M11:recover_ward_log_which_carries_rusk_s_1997_objec
+    effect: 0
+    effectTarget: M11_recover_ward_log_which_carries_rusk_s_1997_objec
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M11_find_children_s_ward
+    type: 3
+    target: D23:M11:find_children_s_ward
+    effect: 0
+    effectTarget: M11_find_children_s_ward
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M10
+  savePoints:
+  - id: SP_M11
+    label: Meridian Annex outskirts
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M11_Playable
+  - D23_Mission_M11_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m11.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-2
+  - d23-campaign

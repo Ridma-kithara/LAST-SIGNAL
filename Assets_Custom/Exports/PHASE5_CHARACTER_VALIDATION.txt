@@ -1,0 +1,13 @@
+LAST SIGNAL PHASE 5 CHARACTER VALIDATION
+
+PASS  height 1.720 m
+PASS  30 finger bones (5 fingers x 3 joints x 2 hands)
+PASS  total bones 53
+PASS  all 9 required actions authored
+INFO  LOD0 4812 triangles
+INFO  LOD1 3372 triangles
+INFO  LOD2 2758 triangles
+PASS  LOD triangle counts descend LOD0 > LOD1 > LOD2
+
+SUMMARY: 0 failures
+RESULT: PASS

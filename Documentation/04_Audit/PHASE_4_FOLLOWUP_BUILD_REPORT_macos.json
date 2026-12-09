@@ -1,0 +1,14 @@
+{
+  "target": "StandaloneOSX",
+  "development": true,
+  "result": "Succeeded",
+  "outputPath": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/macOS/LAST SIGNAL.app",
+  "totalSizeBytes": 439707062,
+  "totalTimeSeconds": 10.97,
+  "totalErrors": 0,
+  "totalWarnings": 5,
+  "scenes": ["Assets/Scenes/MainMenu.unity", "Assets/Scenes/Island_Phase4.unity", "Assets/Scenes/AssetVerification.unity"],
+  "wallClockSeconds": 11.19,
+  "icon": {"bundleExists": true, "infoPlistExists": true, "playerIconIcnsExists": true, "CFBundleIconFile": "PlayerIcon.icns", "dataFolderExists": true},
+  "errors": []
+}

@@ -1,0 +1,583 @@
+{
+  "generated_by": "UnityProject/Tools/Blender/generate_environment_assets.py",
+  "blender": "4.5.17 LTS",
+  "units": "metres",
+  "assets": [
+    {
+      "name": "VEG_Palm_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Palm_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Palm_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Palm_A_LOD1.fbx",
+      "width_m": 4.203,
+      "depth_m": 4.163,
+      "height_m": 7.556,
+      "triangles": 1428,
+      "lod1_triangles": 498,
+      "materials": [
+        "MAT_Bark",
+        "MAT_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_Palm_B",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Palm_B.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Palm_B.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Palm_B_LOD1.fbx",
+      "width_m": 5.146,
+      "depth_m": 7.721,
+      "height_m": 11.55,
+      "triangles": 1636,
+      "lod1_triangles": 572,
+      "materials": [
+        "MAT_Bark",
+        "MAT_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_Banyan_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Banyan_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Banyan_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Banyan_A_LOD1.fbx",
+      "width_m": 8.824,
+      "depth_m": 8.61,
+      "height_m": 10.232,
+      "triangles": 804,
+      "lod1_triangles": 240,
+      "materials": [
+        "MAT_Bark",
+        "MAT_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_FernTree_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_FernTree_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_FernTree_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_FernTree_A_LOD1.fbx",
+      "width_m": 3.263,
+      "depth_m": 2.479,
+      "height_m": 2.411,
+      "triangles": 964,
+      "lod1_triangles": 336,
+      "materials": [
+        "MAT_Bark",
+        "MAT_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_Fern_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Fern_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Fern_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.248,
+      "depth_m": 1.212,
+      "height_m": 0.661,
+      "triangles": 1144,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_Bush_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Bush_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Bush_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.818,
+      "depth_m": 1.552,
+      "height_m": 1.115,
+      "triangles": 480,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_GrassClump_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_GrassClump_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_GrassClump_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.126,
+      "depth_m": 1.058,
+      "height_m": 0.367,
+      "triangles": 704,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Grass"
+      ]
+    },
+    {
+      "name": "VEG_Mangrove_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Mangrove_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Mangrove_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Mangrove_A_LOD1.fbx",
+      "width_m": 4.225,
+      "depth_m": 3.9,
+      "height_m": 4.503,
+      "triangles": 492,
+      "lod1_triangles": 172,
+      "materials": [
+        "MAT_Bark",
+        "MAT_Leaf"
+      ]
+    },
+    {
+      "name": "ROCK_Basalt_A",
+      "category": "Rocks",
+      "blend": "Assets_Custom/Blender/Rocks/ROCK_Basalt_A.blend",
+      "fbx": "Assets_Custom/Exports/Rocks/ROCK_Basalt_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.782,
+      "depth_m": 2.285,
+      "height_m": 1.735,
+      "triangles": 80,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Rock_Basalt"
+      ]
+    },
+    {
+      "name": "ROCK_Basalt_B",
+      "category": "Rocks",
+      "blend": "Assets_Custom/Blender/Rocks/ROCK_Basalt_B.blend",
+      "fbx": "Assets_Custom/Exports/Rocks/ROCK_Basalt_B.fbx",
+      "lod1_fbx": null,
+      "width_m": 5.161,
+      "depth_m": 3.318,
+      "height_m": 3.478,
+      "triangles": 80,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Rock_Basalt"
+      ]
+    },
+    {
+      "name": "ROCK_Coastal_A",
+      "category": "Rocks",
+      "blend": "Assets_Custom/Blender/Rocks/ROCK_Coastal_A.blend",
+      "fbx": "Assets_Custom/Exports/Rocks/ROCK_Coastal_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.442,
+      "depth_m": 1.351,
+      "height_m": 0.975,
+      "triangles": 80,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Rock_Basalt"
+      ]
+    },
+    {
+      "name": "CLIFF_Basalt_A",
+      "category": "Rocks",
+      "blend": "Assets_Custom/Blender/Rocks/CLIFF_Basalt_A.blend",
+      "fbx": "Assets_Custom/Exports/Rocks/CLIFF_Basalt_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 3.692,
+      "depth_m": 4.021,
+      "height_m": 6.817,
+      "triangles": 144,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Rock_Basalt"
+      ]
+    },
+    {
+      "name": "ENV_DistantRidge_A",
+      "category": "Environment",
+      "blend": "Assets_Custom/Blender/Environment/ENV_DistantRidge_A.blend",
+      "fbx": "Assets_Custom/Exports/Environment/ENV_DistantRidge_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 88.0,
+      "depth_m": 18.0,
+      "height_m": 17.645,
+      "triangles": 548,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Rock_Basalt"
+      ]
+    },
+    {
+      "name": "PROP_Driftwood_Log_A",
+      "category": "Props",
+      "blend": "Assets_Custom/Blender/Props/PROP_Driftwood_Log_A.blend",
+      "fbx": "Assets_Custom/Exports/Props/PROP_Driftwood_Log_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 4.0,
+      "depth_m": 0.759,
+      "height_m": 0.724,
+      "triangles": 92,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Driftwood"
+      ]
+    },
+    {
+      "name": "PROP_Driftwood_Branch_A",
+      "category": "Props",
+      "blend": "Assets_Custom/Blender/Props/PROP_Driftwood_Branch_A.blend",
+      "fbx": "Assets_Custom/Exports/Props/PROP_Driftwood_Branch_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.675,
+      "depth_m": 0.608,
+      "height_m": 0.899,
+      "triangles": 92,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Driftwood"
+      ]
+    },
+    {
+      "name": "PROP_Beach_Marker_A",
+      "category": "BeachProps",
+      "blend": "Assets_Custom/Blender/BeachProps/PROP_Beach_Marker_A.blend",
+      "fbx": "Assets_Custom/Exports/BeachProps/PROP_Beach_Marker_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 0.56,
+      "depth_m": 0.22,
+      "height_m": 1.91,
+      "triangles": 276,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Driftwood",
+        "MAT_Metal_Rust",
+        "MAT_Metal_Painted"
+      ]
+    },
+    {
+      "name": "PROP_Beach_Planks_A",
+      "category": "BeachProps",
+      "blend": "Assets_Custom/Blender/BeachProps/PROP_Beach_Planks_A.blend",
+      "fbx": "Assets_Custom/Exports/BeachProps/PROP_Beach_Planks_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.739,
+      "depth_m": 0.383,
+      "height_m": 0.449,
+      "triangles": 80,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Driftwood",
+        "MAT_Metal_Rust"
+      ]
+    },
+    {
+      "name": "PROP_Beach_Buoy_A",
+      "category": "BeachProps",
+      "blend": "Assets_Custom/Blender/BeachProps/PROP_Beach_Buoy_A.blend",
+      "fbx": "Assets_Custom/Exports/BeachProps/PROP_Beach_Buoy_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 0.78,
+      "depth_m": 0.768,
+      "height_m": 0.951,
+      "triangles": 548,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Metal_Painted",
+        "MAT_Metal_Rust"
+      ]
+    },
+    {
+      "name": "STR_Timber_Stilt_A",
+      "category": "Structures",
+      "blend": "Assets_Custom/Blender/Structures/STR_Timber_Stilt_A.blend",
+      "fbx": "Assets_Custom/Exports/Structures/STR_Timber_Stilt_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 4.74,
+      "depth_m": 4.679,
+      "height_m": 4.46,
+      "triangles": 352,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Wood_Timber",
+        "MAT_Thatch"
+      ]
+    },
+    {
+      "name": "STR_Timber_Walkway_A",
+      "category": "Structures",
+      "blend": "Assets_Custom/Blender/Structures/STR_Timber_Walkway_A.blend",
+      "fbx": "Assets_Custom/Exports/Structures/STR_Timber_Walkway_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.407,
+      "depth_m": 4.0,
+      "height_m": 0.96,
+      "triangles": 236,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Wood_Timber"
+      ]
+    },
+    {
+      "name": "STR_Timber_WaterTower_A",
+      "category": "Structures",
+      "blend": "Assets_Custom/Blender/Structures/STR_Timber_WaterTower_A.blend",
+      "fbx": "Assets_Custom/Exports/Structures/STR_Timber_WaterTower_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 2.59,
+      "depth_m": 2.618,
+      "height_m": 5.844,
+      "triangles": 424,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Wood_Timber",
+        "MAT_Thatch",
+        "MAT_Metal_Rust"
+      ]
+    },
+    {
+      "name": "STR_Meridian_Wall_A",
+      "category": "Structures",
+      "blend": "Assets_Custom/Blender/Structures/STR_Meridian_Wall_A.blend",
+      "fbx": "Assets_Custom/Exports/Structures/STR_Meridian_Wall_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 4.2,
+      "depth_m": 0.5,
+      "height_m": 3.0,
+      "triangles": 756,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Concrete",
+        "MAT_Metal_Rust"
+      ]
+    },
+    {
+      "name": "STR_Meridian_Floor_A",
+      "category": "Structures",
+      "blend": "Assets_Custom/Blender/Structures/STR_Meridian_Floor_A.blend",
+      "fbx": "Assets_Custom/Exports/Structures/STR_Meridian_Floor_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 4.0,
+      "depth_m": 4.0,
+      "height_m": 0.29,
+      "triangles": 48,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Concrete",
+        "MAT_Metal_Rust"
+      ]
+    },
+    {
+      "name": "COM_Relay_Mast_A",
+      "category": "Communication",
+      "blend": "Assets_Custom/Blender/Communication/COM_Relay_Mast_A.blend",
+      "fbx": "Assets_Custom/Exports/Communication/COM_Relay_Mast_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.974,
+      "depth_m": 1.79,
+      "height_m": 13.004,
+      "triangles": 596,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Metal_Painted",
+        "MAT_Metal_Rust",
+        "MAT_Emissive_Red"
+      ]
+    },
+    {
+      "name": "COM_Equipment_Cabinet_A",
+      "category": "Communication",
+      "blend": "Assets_Custom/Blender/Communication/COM_Equipment_Cabinet_A.blend",
+      "fbx": "Assets_Custom/Exports/Communication/COM_Equipment_Cabinet_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.4,
+      "depth_m": 0.8,
+      "height_m": 1.65,
+      "triangles": 176,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Metal_Painted",
+        "MAT_Metal_Rust",
+        "MAT_Concrete"
+      ]
+    },
+    {
+      "name": "COM_Cable_Spool_A",
+      "category": "Communication",
+      "blend": "Assets_Custom/Blender/Communication/COM_Cable_Spool_A.blend",
+      "fbx": "Assets_Custom/Exports/Communication/COM_Cable_Spool_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.084,
+      "depth_m": 1.24,
+      "height_m": 1.242,
+      "triangles": 876,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Wood_Timber",
+        "MAT_Metal_Rust"
+      ]
+    },
+    {
+      "name": "COM_Antenna_Dish_A",
+      "category": "Communication",
+      "blend": "Assets_Custom/Blender/Communication/COM_Antenna_Dish_A.blend",
+      "fbx": "Assets_Custom/Exports/Communication/COM_Antenna_Dish_A.fbx",
+      "lod1_fbx": null,
+      "width_m": 1.84,
+      "depth_m": 1.35,
+      "height_m": 2.412,
+      "triangles": 180,
+      "lod1_triangles": 0,
+      "materials": [
+        "MAT_Concrete",
+        "MAT_Metal_Painted",
+        "MAT_Metal_Rust"
+      ]
+    },
+    {
+      "name": "PROP_Radio_FieldReceiver_A",
+      "category": "Communication",
+      "blend": "Assets_Custom/Blender/Communication/PROP_Radio_FieldReceiver_A.blend",
+      "fbx": "Assets_Custom/Exports/Communication/PROP_Radio_FieldReceiver_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Communication/PROP_Radio_FieldReceiver_A_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Communication/PROP_Radio_FieldReceiver_A_LOD2.fbx",
+      "width_m": 0.387,
+      "depth_m": 0.378,
+      "height_m": 1.092,
+      "triangles": 9224,
+      "lod1_triangles": 3505,
+      "lod2_triangles": 1291,
+      "materials": [
+        "MAT_Radio_Paint_4K",
+        "MAT_Radio_DarkPlastic",
+        "MAT_Radio_Rubber_4K",
+        "MAT_Radio_Metal_4K",
+        "MAT_Radio_Screen",
+        "MAT_Radio_DisplayInk",
+        "MAT_Radio_Label_4K"
+      ],
+      "preview": "Assets_Custom/Previews/PROP_Radio_FieldReceiver_A.png",
+      "origin": "Original LAST SIGNAL procedural asset (not the GAMORA Fab Military Radio)"
+    },
+    {
+      "name": "VEG_JungleTree_HD_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_JungleTree_HD_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_JungleTree_HD_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_JungleTree_HD_A_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Vegetation/VEG_JungleTree_HD_A_LOD2.fbx",
+      "width_m": 10.59,
+      "depth_m": 9.975,
+      "height_m": 12.571,
+      "triangles": 492,
+      "lod1_triangles": 296,
+      "lod2_triangles": 44,
+      "materials": [
+        "MAT_Bark_Jungle",
+        "MAT_Foliage_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_JungleTree_HD_B",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_JungleTree_HD_B.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_JungleTree_HD_B.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_JungleTree_HD_B_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Vegetation/VEG_JungleTree_HD_B_LOD2.fbx",
+      "width_m": 12.587,
+      "depth_m": 9.322,
+      "height_m": 13.603,
+      "triangles": 492,
+      "lod1_triangles": 296,
+      "lod2_triangles": 44,
+      "materials": [
+        "MAT_Bark_Jungle",
+        "MAT_Foliage_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_Palm_HD_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Palm_HD_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Palm_HD_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Palm_HD_A_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Vegetation/VEG_Palm_HD_A_LOD2.fbx",
+      "width_m": 7.185,
+      "depth_m": 7.539,
+      "height_m": 7.508,
+      "triangles": 472,
+      "lod1_triangles": 208,
+      "lod2_triangles": 60,
+      "materials": [
+        "MAT_Bark_Palm",
+        "MAT_Foliage_Palm",
+        "MAT_Foliage_PalmDead"
+      ]
+    },
+    {
+      "name": "VEG_Mangrove_HD_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Mangrove_HD_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Mangrove_HD_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Mangrove_HD_A_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Vegetation/VEG_Mangrove_HD_A_LOD2.fbx",
+      "width_m": 4.796,
+      "depth_m": 4.66,
+      "height_m": 6.188,
+      "triangles": 344,
+      "lod1_triangles": 224,
+      "lod2_triangles": 104,
+      "materials": [
+        "MAT_Bark_Jungle",
+        "MAT_Foliage_Leaf"
+      ]
+    },
+    {
+      "name": "VEG_Bush_HD_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Bush_HD_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Bush_HD_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Bush_HD_A_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Vegetation/VEG_Bush_HD_A_LOD2.fbx",
+      "width_m": 2.381,
+      "depth_m": 2.978,
+      "height_m": 2.436,
+      "triangles": 52,
+      "lod1_triangles": 22,
+      "lod2_triangles": 6,
+      "materials": [
+        "MAT_Foliage_Bush"
+      ]
+    },
+    {
+      "name": "VEG_Fern_HD_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_Fern_HD_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_Fern_HD_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_Fern_HD_A_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Vegetation/VEG_Fern_HD_A_LOD2.fbx",
+      "width_m": 1.166,
+      "depth_m": 1.174,
+      "height_m": 0.856,
+      "triangles": 66,
+      "lod1_triangles": 24,
+      "lod2_triangles": 12,
+      "materials": [
+        "MAT_Foliage_Fern"
+      ]
+    },
+    {
+      "name": "VEG_GrassClump_HD_A",
+      "category": "Vegetation",
+      "blend": "Assets_Custom/Blender/Vegetation/VEG_GrassClump_HD_A.blend",
+      "fbx": "Assets_Custom/Exports/Vegetation/VEG_GrassClump_HD_A.fbx",
+      "lod1_fbx": "Assets_Custom/Exports/Vegetation/VEG_GrassClump_HD_A_LOD1.fbx",
+      "lod2_fbx": "Assets_Custom/Exports/Vegetation/VEG_GrassClump_HD_A_LOD2.fbx",
+      "width_m": 1.117,
+      "depth_m": 1.043,
+      "height_m": 0.9,
+      "triangles": 12,
+      "lod1_triangles": 8,
+      "lod2_triangles": 2,
+      "materials": [
+        "MAT_Foliage_Grass"
+      ]
+    }
+  ],
+  "quality_pass": "PHASE4_FINAL_QUALITY_UPGRADE"
+}

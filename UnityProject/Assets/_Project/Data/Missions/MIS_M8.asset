@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M8
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M8
+  title: GREEN ROOF
+  act: 2
+  regionId: greenroof_jungle
+  estimatedMinutes: 14
+  summary: Teach route reading and temporary construction; deepen the Tide Keeper history; introduce Old Pell and the idea that the island's dead ends are connected.
+  location: Greenroof Jungle
+  canonSource: "Story Bible v1.5 \xA7H.2 M8"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M9
+  objectives:
+  - {fileID: 11400000, guid: 2a942366b1fc44a05970c0727b91e51a, type: 2}
+  - {fileID: 11400000, guid: 7699688c6fb0e437e8712bfef591b8ba, type: 2}
+  - {fileID: 11400000, guid: dac219fef1fbd4bf6bea8784437dcde4, type: 2}
+  - {fileID: 11400000, guid: 23cad2187211e4d5383ea6b7b0e71ebd, type: 2}
+  - {fileID: 11400000, guid: b863b9e52c48047929c2107b2ee9320e, type: 2}
+  - {fileID: 11400000, guid: 730b7740054e7415e8c33f62ce2747df, type: 2}
+  - {fileID: 11400000, guid: a16a6b0f101c9408c9b8ada483d235b1, type: 2}
+  triggers:
+  - id: TR_M8_cross_rain_basin
+    type: 3
+    target: D23:M8:cross_rain_basin
+    effect: 0
+    effectTarget: M8_cross_rain_basin
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M8_build_temporary_crossing
+    type: 3
+    target: D23:M8:build_temporary_crossing
+    effect: 0
+    effectTarget: M8_build_temporary_crossing
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M8_reach_northern_rim
+    type: 3
+    target: D23:M8:reach_northern_rim
+    effect: 0
+    effectTarget: M8_reach_northern_rim
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M8_collect_medicinal_plants
+    type: 3
+    target: D23:M8:collect_medicinal_plants
+    effect: 0
+    effectTarget: M8_collect_medicinal_plants
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M8_avoid_wildlife_trail
+    type: 3
+    target: D23:M8:avoid_wildlife_trail
+    effect: 0
+    effectTarget: M8_avoid_wildlife_trail
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M8_find_listening_post
+    type: 3
+    target: D23:M8:find_listening_post
+    effect: 0
+    effectTarget: M8_find_listening_post
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M8_meet_old_pell
+    type: 3
+    target: D23:M8:meet_old_pell
+    effect: 0
+    effectTarget: M8_meet_old_pell
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M7
+  savePoints:
+  - id: SP_M8
+    label: Greenroof Jungle
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M8_Playable
+  - D23_Mission_M8_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m8.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-2
+  - d23-campaign

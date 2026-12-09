@@ -1,0 +1,138 @@
+{
+  "generated_by": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+  "licence": "Original LAST SIGNAL procedural artwork (project-owned)",
+  "atlases": [
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Hora_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "simple",
+      "bytes": 49819,
+      "sha256": "423bb016dfa80ef2b4be2bba66daeeb7d493b7bbe4f22d4f7e49b44a98eaa89d",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Na_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "lance",
+      "bytes": 62974,
+      "sha256": "aff9517eb23ddc488cb35e2e054e1f2dbac523a34739cda95970a497fa841d9f",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Jakfruit_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "simple",
+      "bytes": 49857,
+      "sha256": "6d94c625acf30ae416bd8a24f55d3180507cb7069d23b40f53ceaf4b15d5ec2a",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Coconut_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "palm",
+      "bytes": 136081,
+      "sha256": "18ce4086cc6c229d7051c13eb9ce583390c38871397ac3e0ab666367a9f7e7af",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_FishtailPalm_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "fishtail",
+      "bytes": 337623,
+      "sha256": "ddbbb6aa363f90ce274ad5f512166ce0de5c26a23e77201ad693cc0224b57760",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Kapok_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "compound",
+      "bytes": 72399,
+      "sha256": "d7dc0152083ee481b54eb70659d5b7171a3e54b42fb34546d599f47c6085f4ca",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Mangrove_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "lance",
+      "bytes": 64115,
+      "sha256": "34477b9e8302fe823c9cc401ab3f535375fb2f090ec33042835f6a9f193354ff",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_TreeFern_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "single_frond",
+      "bytes": 104404,
+      "sha256": "ddef6374c156beef7f4f4a3c7e95935bc150380185a820c387c30133006b1e84",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Understory_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "simple",
+      "bytes": 51367,
+      "sha256": "fa42e84242808b79caa6f054b007e4d45ecb12ea6a3fa0c55a5b1a4da2abec1f",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_KingFern_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "single_frond",
+      "bytes": 108110,
+      "sha256": "3a5e59c4fd76cf0adda4eda010cd0e6ab23a64777119627aa417e5bac611c060",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_SeaHibiscus_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "heart",
+      "bytes": 53152,
+      "sha256": "b6e05d50cfc0838b2c6bd7a76a722c470a0672527097b524b40d2ad76b04228c",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    },
+    {
+      "file": "UnityProject/Assets/_Project/Art/Textures/Phase5/Vegetation/TEX_Leaf_Liana_1K.png",
+      "width": 1024,
+      "height": 1024,
+      "cells": "2x2",
+      "style": "liana",
+      "bytes": 77977,
+      "sha256": "3c4ca3c5579bd283374e3d7593bdab1e2c2cd4d30685c2f2c5b49d8a1580cf0f",
+      "generator": "UnityProject/Tools/Phase5/generate_phase5_leaf_atlases.py",
+      "licence": "Original LAST SIGNAL procedural artwork (project-owned)"
+    }
+  ]
+}

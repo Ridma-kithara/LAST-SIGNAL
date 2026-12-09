@@ -1,0 +1,148 @@
+PHASE 7A B2 - PROTECTED SOURCE AND ASSET VERIFICATION
+Generated UTC: 2026-12-04 04:29:17Z
+Verifier: Phase 7A master controller
+Scope: TEC-02 / TEC-06 implementation; pre-B2 archive vs current working tree
+Result: PASS - no unauthorized protected-source content change
+
+1. PROTECTED DOCUMENTS
+------------------------------
+Story Bible v1.5
+  path: Documentation/02_Story_Bible/LAST_SIGNAL_Story_Bible_Part_1_v1.5.md
+  sha256: c38b8ba64ab0a75b5b8351bfeddba93c13d599885582109ecc2644c225d726b5
+  B1 manifest: MATCH
+  result: PASS - unchanged
+
+Production Bible v1.3
+  path: Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.3.md
+  sha256: 9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624
+  B1 manifest: MATCH
+  result: PASS - unchanged
+
+Official asset register
+  path: Documentation/Assets/GAMORA_Official_Asset_Register.md
+  sha256: a24ffa477b799a4e0addf4303d6013694db47f3c00284b5f1a4a4b694357ad5e
+  baseline: matches the 30 November 2026 pre-F01-F07 backup
+  result: PASS - unchanged
+
+Requirement dataset
+  path: Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json
+  version: 1.1
+  sha256: 52af6583c28aad7811d53a12fe76a7e749bc0bc4c74831246002951fb649dc2b
+  CSV sha256: 47f9fc9f36baaab0a055803d4ab32e24a5675c3fb634c403d5e155f7c56dccf8
+  rows: 329 total; 45 Phase 7A
+  Phase 7A statuses: 4 VERIFIED_COMPLETE, 15 PARTIALLY_IMPLEMENTED, 26 NOT_IMPLEMENTED
+  baseline: v1.0 hash fec114d19cb127f83f0ec2a6a74e03c95ec9505673a048bb2728c22a516fbb59
+  authorized change: D2 four-row reissue only; recorded in
+    PHASE_7A_B1_ACCEPTANCE_AND_REISSUE_REPORT.md and
+    PHASE_7A_DATASET_VERSION_AND_HASH_RECORD.md
+  B2 reissue: NONE
+  result: PASS - only the authorized D2 reissue differs from the B1 baseline
+
+Canon: Mount Vessa 780 m
+  source: Story Bible v1.5, line 516 ("rising to 780 metres at Mount Vessa")
+  Story Bible hash: unchanged (see above)
+  terrain/canon edits: none
+  C-02: deferred by D6; Production Bible 480/520 m conflict remains recorded
+  result: PASS - 780 m story canon preserved
+
+2. UNITY GUID PRESERVATION
+------------------------------
+Pre-B2 prefab GUIDs: 68
+Current prefab GUIDs: 68
+Intersection: 68; missing: 0
+Project prefabs (excluding ThirdParty): 64/64 GUIDs preserved
+  - 60 moved byte-identically (Phase4 39, Phase5 20, Phase7A 1)
+  - 4 already under Prefabs/Official, unchanged
+
+Pre-B2 .cs GUIDs: 106
+Current .cs GUIDs: 113
+Intersection: 106; missing: 0; added: 7
+  - 5 new project scripts: GameEventBus, GameEvents, MultitoolTarget,
+    IInteractionHud, AudioService
+  - 2 new EditMode test files: Phase7AB2EventBusTests,
+    Phase7AB2FolderAuditTests
+Project runtime/editor script GUIDs: 93 before, 98 after; 93/93 preserved
+Editor script GUIDs: 22/22 preserved
+
+Assembly definitions
+  removed intentionally by TEC-06 (replaced, not lost):
+    Assets/_Project/Scripts/LastSignal.Runtime.asmdef
+    Assets/_Project/Tests/EditMode/LastSignal.Tests.EditMode.asmdef
+    Assets/_Project/Tests/PlayMode/LastSignal.Tests.PlayMode.asmdef
+  created:
+    NexusForge.Core, NexusForge.Data, NexusForge.Gameplay, NexusForge.AI,
+    NexusForge.UI, NexusForge.Audio, NexusForge.Editor,
+    NexusForge.Tests, NexusForge.Tests.PlayMode
+  result: PASS - intentional TEC-06 boundary change, no orphaned script GUID
+
+3. GUID-MAPPED CONTENT COMPARISON (pre-B2 archive -> current)
+------------------------------
+asset       133 unchanged    0 changed    0 missing
+mat         131 unchanged    0 changed    0 missing
+prefab       68 unchanged    0 changed    0 missing
+controller    9 unchanged    0 changed    0 missing
+json          5 unchanged    0 changed    0 missing
+shader        4 unchanged    0 changed    0 missing
+txt           1 unchanged    0 changed    0 missing
+unity         5 unchanged    1 changed    0 missing
+cs           70 unchanged   36 changed    0 missing
+asmdef        0 unchanged    0 changed    3 missing (intentional replacement)
+
+Changed .cs files (36) are classified in the B2 implementation report:
+  - 20 editor scripts: §L.1.1 path constants only
+  - 9 runtime systems: TEC-02 typed event producer/consumer migration
+  - 2 interaction/UI scripts: IInteractionHud decoupling
+  - 1 built-player smoke harness: assembly-safe type lookup, same thresholds
+  - 3 EditMode tests: path constants only
+  - 1 PlayMode test: evidence capture filename only
+No test assertion was removed or weakened.
+
+4. SCENE RESULT
+------------------------------
+Scene: UnityProject/Assets/_Project/Scenes/Island_Phase6.unity
+Pre-B2 sha256:  d32feab53082a889fef43f6d52aa175449286978360d59782280db4bd27632d2
+Post-B2 sha256: e03b6160af6dea2acc64833a4a6e2a64a67a0a0d0f7b1517dff43a4519ca9b9c
+Scene GUID: 08c812a5cdea347e881733bd12a5e396 (preserved)
+Non-target objects: 116,333; digest identical before/after
+Repaired objects: 4 multitool target leaves only
+Repaired fields: MultitoolTarget script reference only; transforms, meshes,
+  materials, colliders and interaction settings matched before/after
+Missing-script scan: 0 missing in all five scenes
+Deep diagnostics: 4/4 targets valid; 5 live and 5 serialized components each
+Result: PASS - authorized repair, no unrelated scene content change
+
+5. RUNTIME-TEST SIDE EFFECTS (RESTORED)
+------------------------------
+Phase4_Sky.mat
+  pre-B2 / restored sha256: dafe266986f33534fd397895d373f55caab7c4d50b4f0396eddc8fc614f57a65
+  drifted during PlayMode: 5df01f2c... (runtime day/night serialization)
+  action: restored to pre-B2 bytes before the final build and smoke
+  final build and final smoke: hash unchanged at dafe2669...f57a65
+  result: PASS - no residual visual/canon change
+
+B1 PlayMode capture
+  path: Documentation/04_Audit/Evidence/Phase7A/tul01_multitool_interaction.png
+  restored sha256: be87ddb8bf24c0c3de6e68ed616e0c6503eea6a9aee4f33107313b654c20c08f
+  B2 capture is separate:
+    PHASE_7A_B2_MULTITOOL_INTERACTION.png
+    sha256 5dc42e16ab76048673997227b51df39c8703856da2fba49c027bf39a3e5bcb4b
+  result: PASS - B1 evidence restored; B2 evidence separately named
+
+6. DATASET STATE
+------------------------------
+TEC-02: PARTIALLY_IMPLEMENTED (unchanged)
+TEC-06: PARTIALLY_IMPLEMENTED (unchanged)
+B1 rows: TUL-01, TEC-04, MIS-32, TEC-01 remain VERIFIED_COMPLETE (authoritative)
+Phase 7A: 4/45 VERIFIED_COMPLETE; 41/45 open
+B2 reissue: not performed (D3 authorized implementation only)
+
+7. FINAL VERIFICATION STATEMENT
+------------------------------
+The Story Bible v1.5, Production Bible v1.3, official asset register and
+Mount Vessa 780 m canon are unchanged. The only dataset difference from the
+B1 baseline is the owner-authorized D2 four-row reissue. All pre-B2 prefab and
+script GUIDs survive. The only scene content change is the authorized repair of
+four target script references. The sky-material and B1-capture side effects
+were restored and re-verified. No B2 dataset reissue occurred.
+
+RESULT: PASS

@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ec3cb81022e745148a1fda0838686c0, type: 3}
+  m_Name: FRM_PLAIN
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.FrameDefinition
+  id: FRM_PLAIN
+  displayName: Plain
+  frameTypeCode: 0x01
+  symbolCount: 64
+  bitCount: 384
+  demand: 1
+  canonSource: "Story Bible v1.5 \xA7J.5 (Clear Sky ending; any unauthorised but intact distress transmission.)"
+  fields:
+  - name: Sync
+    symbols: 4
+    bits: 24
+    notes: Correlator preamble
+  - name: Frame type
+    symbols: 2
+    bits: 12
+    notes: Plain = 0x01
+  - name: Station ID
+    symbols: 4
+    bits: 24
+    notes: 16.7M stations
+  - name: Position
+    symbols: 5
+    bits: 30
+    notes: Lat/long at ~1 km resolution
+  - name: Nature
+    symbols: 2
+    bits: 12
+    notes: Distress class
+  - name: Time
+    symbols: 3
+    bits: 18
+    notes: Seconds since epoch, 3-day rollover
+  - name: Sequence
+    symbols: 2
+    bits: 12
+    notes: Frame counter
+  - name: Signature
+    symbols: 5
+    bits: 30
+    notes: 28-bit signature + 2 pad
+  - name: 'Critical block: message word'
+    symbols: 3
+    bits: 18
+    notes: Codebook entry
+  - name: 'Critical block: FEC'
+    symbols: 6
+    bits: 36
+    notes: 18 info + 18 parity, rate 1/2
+  - name: Repeat of block 9-10
+    symbols: 27
+    bits: 162
+    notes: Three copies
+  - name: Reserved
+    symbols: 1
+    bits: 6
+    notes: Zero fill
+  gates:
+  - id: clear_sky
+    description: Clear Sky
+    condition: Plain frame transmitted without oversight

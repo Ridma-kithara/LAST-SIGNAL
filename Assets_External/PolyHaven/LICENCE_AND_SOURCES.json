@@ -1,0 +1,747 @@
+{
+  "provider": "Poly Haven",
+  "licence": "CC0 1.0 Universal",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": [
+    {
+      "target": "TEX_Bark_Jungle_2K",
+      "slug": "bark_brown_02",
+      "name": "Bark Brown 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "wood",
+        "outdoor",
+        "natural",
+        "bark"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/bark_brown_02/bark_brown_02_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Bark_Jungle_2K.png",
+      "sha256": "cf5e2b377f6e990a29183bfb3071512062f948a10a593016f8d7857d35551d8d",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Bark_Jungle_2K_N",
+      "slug": "bark_brown_02",
+      "name": "Bark Brown 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "wood",
+        "outdoor",
+        "natural",
+        "bark"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/bark_brown_02/bark_brown_02_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Bark_Jungle_2K_N.png",
+      "sha256": "faaa0bcc628a115e715626982e9ac449f612beac039bd94c170ac016dffecc5f",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Mud_2K",
+      "slug": "brown_mud_02",
+      "name": "Brown Mud 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "terrain",
+        "natural",
+        "outdoor"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/brown_mud_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/brown_mud_02/brown_mud_02_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Mud_2K.png",
+      "sha256": "9a93e8be4b135e661670069558d4bfd84889afa96a41934aa2ebf6cb1ab23a56",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Mud_2K_N",
+      "slug": "brown_mud_02",
+      "name": "Brown Mud 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "terrain",
+        "natural",
+        "outdoor"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/brown_mud_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/brown_mud_02/brown_mud_02_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Mud_2K_N.png",
+      "sha256": "2591f814550a4a96141473d02e8d34a87658b3e810d1ef514487807ebd6ea3e0",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Wood_Planks_1K",
+      "slug": "brown_planks_07",
+      "name": "Brown Planks 07",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "wood",
+        "outdoor",
+        "indoor",
+        "clean",
+        "wall",
+        "man made"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/brown_planks_07",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_07/brown_planks_07_diff_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/brown_planks_07/brown_planks_07_diff_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Wood_Planks_1K.png",
+      "sha256": "c3518ca1328e4176765cbb6c4b226382733a4553d135dc1c0f4281d179edbb45",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Wood_Planks_1K_N",
+      "slug": "brown_planks_07",
+      "name": "Brown Planks 07",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "wood",
+        "outdoor",
+        "indoor",
+        "clean",
+        "wall",
+        "man made"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/brown_planks_07",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_07/brown_planks_07_nor_gl_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/brown_planks_07/brown_planks_07_nor_gl_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Wood_Planks_1K_N.png",
+      "sha256": "6b406ced9d3e9cf3e23f309ad059ef3db802d984aca515f700225ce5b508a903",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Cliff_2K",
+      "slug": "cliff_side",
+      "name": "Cliff Side",
+      "authors": {
+        "James Ray Cock": "Photography",
+        "Jenelle van Heerden": "Processing",
+        "Dario Barresi": "Photography"
+      },
+      "categories": [
+        "outdoor",
+        "rock",
+        "natural",
+        "collection: namaqualand"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/cliff_side",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/cliff_side/cliff_side_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Cliff_2K.png",
+      "sha256": "e02a2b48a2ec50d66dedeb0ceba4bf66c73ae2cee675179c65b4bf2940901436",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Cliff_2K_N",
+      "slug": "cliff_side",
+      "name": "Cliff Side",
+      "authors": {
+        "James Ray Cock": "Photography",
+        "Jenelle van Heerden": "Processing",
+        "Dario Barresi": "Photography"
+      },
+      "categories": [
+        "outdoor",
+        "rock",
+        "natural",
+        "collection: namaqualand"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/cliff_side",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/cliff_side/cliff_side_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Cliff_2K_N.png",
+      "sha256": "24dbef0baa2d4ec6b4b9d245fb9acbf629da5c736a25afcb07bc47513e9c674d",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Sand_2K",
+      "slug": "coast_sand_01",
+      "name": "Coast Sand 01",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "outdoor",
+        "terrain",
+        "sand",
+        "natural",
+        "aerial",
+        "collection: smugglers_cove",
+        "collection: verdant_trail"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/coast_sand_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_01/coast_sand_01_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/coast_sand_01/coast_sand_01_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Sand_2K.png",
+      "sha256": "f96283b20fce1296b3228fbf75c9e5ae1b73624446716c639d75ee14530d36c2",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Sand_2K_N",
+      "slug": "coast_sand_01",
+      "name": "Coast Sand 01",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "outdoor",
+        "terrain",
+        "sand",
+        "natural",
+        "aerial",
+        "collection: smugglers_cove",
+        "collection: verdant_trail"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/coast_sand_01",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_01/coast_sand_01_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/coast_sand_01/coast_sand_01_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Sand_2K_N.png",
+      "sha256": "15f816dc202248d12ce665cecb1947905ad85161d2f922345c77afa51b08957d",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Concrete_1K",
+      "slug": "concrete_floor_02",
+      "name": "Concrete Floor 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "concrete",
+        "plaster-concrete",
+        "dirty",
+        "man made",
+        "outdoor",
+        "indoor",
+        "wall",
+        "floor"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/concrete_floor_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Concrete_1K.png",
+      "sha256": "d030075a388ba8035243d572f4afee59cc9a3d7ffe9b5ae65f77a9480ba3d6c2",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Concrete_1K_N",
+      "slug": "concrete_floor_02",
+      "name": "Concrete Floor 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "concrete",
+        "plaster-concrete",
+        "dirty",
+        "man made",
+        "outdoor",
+        "indoor",
+        "wall",
+        "floor"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/concrete_floor_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Concrete_1K_N.png",
+      "sha256": "105a61420ee379556d965ee515605a92348736ce39283c849e01ad156d9c2471",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Forest_2K",
+      "slug": "forest_ground_04",
+      "name": "Forest Ground 04",
+      "authors": {
+        "Rob Tuytel": "Photography, Processing",
+        "Rico Cilliers": "Minor adjustment"
+      },
+      "categories": [
+        "outdoor",
+        "natural",
+        "terrain",
+        "rock",
+        "collection: pine_forest",
+        "collection: verdant_trail"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/forest_ground_04",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/forest_ground_04/forest_ground_04_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Forest_2K.png",
+      "sha256": "56c6c71605c8c0b2bc346b674b377fb7becd75367f023e0ac24e447ce6e3fad7",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Forest_2K_N",
+      "slug": "forest_ground_04",
+      "name": "Forest Ground 04",
+      "authors": {
+        "Rob Tuytel": "Photography, Processing",
+        "Rico Cilliers": "Minor adjustment"
+      },
+      "categories": [
+        "outdoor",
+        "natural",
+        "terrain",
+        "rock",
+        "collection: pine_forest",
+        "collection: verdant_trail"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/forest_ground_04",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/forest_ground_04/forest_ground_04_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Forest_2K_N.png",
+      "sha256": "a038aa15bd1d987f653f012c8c0891727261686fe42e76096a9643c6a92d0829",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Grass_2K",
+      "slug": "grass_ground",
+      "name": "Grass Ground",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "categories": [
+        "outdoor",
+        "natural",
+        "terrain",
+        "dirty"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/grass_ground",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/grass_ground/grass_ground_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Grass_2K.png",
+      "sha256": "f3cf8e581dc8be8083f261d636986e6c258ba3d5579defb9bc3e4075d8cb4b81",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Grass_2K_N",
+      "slug": "grass_ground",
+      "name": "Grass Ground",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "categories": [
+        "outdoor",
+        "natural",
+        "terrain",
+        "dirty"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/grass_ground",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/grass_ground/grass_ground_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Grass_2K_N.png",
+      "sha256": "87eee56340226f39ec205dfbbfd38abedaae2b58a4a87ce2f552d596cee9fe58",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Metal_Plate_1K",
+      "slug": "metal_plate_02",
+      "name": "Metal Plate 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "man made",
+        "metal"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/metal_plate_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/metal_plate_02/metal_plate_02_diff_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Metal_Plate_1K.png",
+      "sha256": "9b73696e00c71ecf28c9ebbda1673d09a71a8314f2982d1d441f020001d597b2",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Metal_Plate_1K_N",
+      "slug": "metal_plate_02",
+      "name": "Metal Plate 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "man made",
+        "metal"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/metal_plate_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_gl_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/metal_plate_02/metal_plate_02_nor_gl_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Metal_Plate_1K_N.png",
+      "sha256": "70000499f7b749715b5c62d7cc1f8b1111fa1d964491bc000eb8a37f55653032",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Bark_Palm_2K",
+      "slug": "palm_tree_bark",
+      "name": "Palm Tree Bark",
+      "authors": {
+        "Dimitrios Savva": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "categories": [
+        "outdoor",
+        "bark",
+        "wood",
+        "natural"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/palm_tree_bark",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/palm_tree_bark/palm_tree_bark_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/palm_tree_bark/palm_tree_bark_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Bark_Palm_2K.png",
+      "sha256": "4dd6ce09003b98e6e09b6cb7b3b4c39d9a9a7cb965caca131a5f65f350700900",
+      "resolution": [
+        2048,
+        4096
+      ]
+    },
+    {
+      "target": "TEX_Bark_Palm_2K_N",
+      "slug": "palm_tree_bark",
+      "name": "Palm Tree Bark",
+      "authors": {
+        "Dimitrios Savva": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "categories": [
+        "outdoor",
+        "bark",
+        "wood",
+        "natural"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/palm_tree_bark",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/palm_tree_bark/palm_tree_bark_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/palm_tree_bark/palm_tree_bark_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Bark_Palm_2K_N.png",
+      "sha256": "98f25de8990518f4ae44d3989b4dd698f0c607724a7972a17ff8bdd22fc0a6a2",
+      "resolution": [
+        2048,
+        4096
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Rock_2K",
+      "slug": "rock_05",
+      "name": "Rock 05",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "rock",
+        "outdoor",
+        "terrain",
+        "natural"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/rock_05",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_05/rock_05_diff_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/rock_05/rock_05_diff_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Rock_2K.png",
+      "sha256": "fd9dd917528075eace661fdee062750f7731403eaaa77a8a8e34bd7a32552971",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Rock_2K_N",
+      "slug": "rock_05",
+      "name": "Rock 05",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "rock",
+        "outdoor",
+        "terrain",
+        "natural"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/rock_05",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_05/rock_05_nor_gl_2k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/rock_05/rock_05_nor_gl_2k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Rock_2K_N.png",
+      "sha256": "2f9fabde72d666b26ef0fb1892683ae148fe6ed649a54389d0b97a73a49bc748",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Metal_Rust_1K",
+      "slug": "rusty_metal_02",
+      "name": "Rusty Metal 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "metal",
+        "man made",
+        "dirty",
+        "wall",
+        "indoor",
+        "outdoor"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/rusty_metal_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_diff_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/rusty_metal_02/rusty_metal_02_diff_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Metal_Rust_1K.png",
+      "sha256": "eb648823cb81a366da973e930fe5134e5253e8beab9baf9003f9d0408f265141",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Metal_Rust_1K_N",
+      "slug": "rusty_metal_02",
+      "name": "Rusty Metal 02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "categories": [
+        "metal",
+        "man made",
+        "dirty",
+        "wall",
+        "indoor",
+        "outdoor"
+      ],
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/rusty_metal_02",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_nor_gl_1k.jpg",
+      "rawFile": "Assets_External/PolyHaven/Textures/rusty_metal_02/rusty_metal_02_nor_gl_1k.jpg",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Metal_Rust_1K_N.png",
+      "sha256": "1a2f0f34bfd61e5d109e61f3df41dad2cb220b6715c8f05c8279f6b3d2d91329",
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "target": "TEX_Terrain_WetSand_2K",
+      "slug": "coast_sand_01",
+      "name": "Wet sand derivative",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/coast_sand_01",
+      "note": "Project-owned derivative: 58% brightness, 84% saturation of the CC0 sand albedo.",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_WetSand_2K.png",
+      "sha256": "d78a6bacc7ab8ac6fc57993924c48e1c98aac2ea9157482aa0e8832d3e3aa586",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Moss_2K",
+      "slug": "forest_ground_04",
+      "name": "Moss shelf derivative",
+      "authors": {
+        "Rob Tuytel": "Photography, Processing",
+        "Rico Cilliers": "Minor adjustment"
+      },
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/forest_ground_04",
+      "note": "Project-owned derivative: 72% saturation, 92% brightness, 28% blend with a muted green.",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Moss_2K.png",
+      "sha256": "83bc0a7746e6c2d722b5e6914e6d8f997fbe05dffaaa7eea957e9bf082415746",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_Moss_2K_N",
+      "slug": "forest_ground_04",
+      "name": "Moss shelf normal derivative",
+      "authors": {
+        "Rob Tuytel": "Photography, Processing",
+        "Rico Cilliers": "Minor adjustment"
+      },
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/forest_ground_04",
+      "note": "Normal map copied from the CC0 forest floor texture.",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_Moss_2K_N.png",
+      "sha256": "a038aa15bd1d987f653f012c8c0891727261686fe42e76096a9643c6a92d0829",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_WetSand_2K_N",
+      "slug": "coast_sand_01",
+      "name": "Wet sand normal derivative",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/coast_sand_01",
+      "note": "Normal map copied from the CC0 sand texture.",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_WetSand_2K_N.png",
+      "sha256": "15f816dc202248d12ce665cecb1947905ad85161d2f922345c77afa51b08957d",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_GrassLush_2K",
+      "slug": "grass_ground",
+      "name": "Lush grass derivative",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/grass_ground",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+      "note": "Project-owned derivative of the CC0 grass albedo: green-shifted, local-contrast enhanced and fine-grain sharpened for the tropical meadow terrain layer. Source pixels remain CC0.",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_GrassLush_2K.png",
+      "sha256": "bf0a8c9c06deeec8a63dd49c32160a38db0ca9b53ac0c11c5afc592ab6577459",
+      "resolution": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "target": "TEX_Terrain_GrassLush_2K_N",
+      "slug": "grass_ground",
+      "name": "Lush grass normal derivative",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "licence": "CC0 1.0 Universal",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://polyhaven.com/a/grass_ground",
+      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_gl_2k.jpg",
+      "note": "Normal map copied from the CC0 grass texture for the lush meadow derivative.",
+      "unityFile": "UnityProject/Assets/_Project/Art/Textures/Custom/TEX_Terrain_GrassLush_2K_N.png",
+      "sha256": "87eee56340226f39ec205dfbbfd38abedaae2b58a4a87ce2f552d596cee9fe58",
+      "resolution": [
+        2048,
+        2048
+      ]
+    }
+  ]
+}

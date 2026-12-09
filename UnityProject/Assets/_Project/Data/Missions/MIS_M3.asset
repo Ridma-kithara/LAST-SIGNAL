@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M3
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.MissionDefinition
+  id: M3
+  title: A PLACE TO BREATHE
+  act: 1
+  regionId: wreck_coast
+  estimatedMinutes: 12
+  summary: Secure water, food, repair the shelter roof and rest until morning.
+  location: Coastal shelter
+  canonSource: "Story Bible v1.5 \xA7H.1 M3"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M4
+  objectives:
+  - {fileID: 11400000, guid: 427ef876128534e5bb9e3632483ce134, type: 2}
+  - {fileID: 11400000, guid: a6a5038d7fd63448480a04ed28b69958, type: 2}
+  - {fileID: 11400000, guid: 32efd4b3cb98648cab8ab22a998548b6, type: 2}
+  - {fileID: 11400000, guid: 3b86e9167827b434193bbd4edcb3a681, type: 2}
+  triggers:
+  - id: m3_water
+    type: 3
+    target: water_secured
+    effect: 1
+    effectTarget: m3_water_secured
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M2
+  savePoints:
+  - id: SP_M3_SHELTER
+    label: Coastal shelter
+    autosave: 1
+  testCaseIds:
+  - Data_MissionsAreLockedUntilTheirContentExists
+  dialogue: {fileID: 0}
+  rewards: []
+  tags:
+  - act-1
+  - vertical-slice
+  - d23-campaign

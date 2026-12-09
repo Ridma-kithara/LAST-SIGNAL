@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_PROP_Beach_Planks_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: CUSTOM_PROP_Beach_Planks_A
+  displayName: PROP_Beach_Planks_A
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Authored procedurally in Blender 4.5 LTS by UnityProject/Tools/Blender/generate_environment_assets.py.
+  originalArchive: Assets_Custom/Blender/BeachProps/PROP_Beach_Planks_A.blend
+  originalSha256: 579f7dd2d5a97984b3b1c22af67288422015411c9edfe0a2c18c723abbb5728b
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: PHASE4_FOLLOWUP_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Category: BeachProps; 80 / 0 / 0 triangles (LOD0/1/2); 1.739 x 0.383 x 0.449 m; textures from the custom procedural library.'

@@ -1,0 +1,42 @@
+{
+  "phase": "D24",
+  "built_player": true,
+  "scene": "Island_Phase6",
+  "warmup_seconds": 3,
+  "sample_seconds": 30,
+  "frames": 1042,
+  "average_fps": 39.3,
+  "average_frame_ms": 25.46,
+  "p50_frame_ms": 25.00,
+  "p95_frame_ms": 31.94,
+  "p99_frame_ms": 34.09,
+  "longest_frame_ms": 37.39,
+  "player_loop_ms": 25.45,
+  "scripts_update_ms": 9.65,
+  "gfx_wait_present_ms": 0.00,
+  "canvas_update_ms": -1.00,
+  "diagnostic_trim": "none",
+  "wildlife": 51,
+  "player_present": true,
+  "managed_memory_mb": 9.4,
+  "hardware": {
+    "os": "Mac OS X 26.7.3",
+    "cpu": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+    "cpu_cores": 16,
+    "ram_mb": 65536,
+    "gpu": "AMD Radeon Pro 5500M",
+    "gpu_memory_mb": 8176,
+    "gpu_api": "Metal"
+  },
+  "settings": {
+    "quality_tier": 0,
+    "quality_tier_name": "Low",
+    "unity_quality_level": 5,
+    "resolution": "1280x720",
+    "fullscreen": false,
+    "vSync": 0,
+    "display_refresh_hz": 60.0,
+    "target_frame_rate": 1000,
+    "render_pipeline": "URP_AssetTest_Pipeline"
+  }
+}

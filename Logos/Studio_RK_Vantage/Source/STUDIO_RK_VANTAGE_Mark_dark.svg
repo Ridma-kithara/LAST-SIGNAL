@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="620"
+     viewBox="70 90 400 440" role="img" aria-label="RK VANTAGE GAMES">
+  <title>RK VANTAGE GAMES</title>
+  <desc>Original LAST SIGNAL RK VANTAGE GAMES identity. Vector source.</desc>
+  <defs>
+  <linearGradient id="rkgold" x1="0" y1="0" x2="0.15" y2="1">
+    <stop offset="0" stop-color="#F2D891"/><stop offset="0.42" stop-color="#C8A24A"/>
+    <stop offset="1" stop-color="#8A6722"/>
+  </linearGradient>
+  </defs>
+  <path id="MARK_hex_outer" d="M 270.00 108.00 L 456.00 205.00 L 456.00 415.00 L 270.00 512.00 L 84.00 415.00 L 84.00 205.00 Z" fill="none" stroke="url(#rkgold)" stroke-width="11"/><path id="MARK_hex_inner" d="M 270.00 146.00 L 423.00 228.00 L 423.00 392.00 L 270.00 474.00 L 117.00 392.00 L 117.00 228.00 Z" fill="none" stroke="url(#rkgold)" stroke-width="3" opacity="0.72"/><path id="MARK_horizon" d="M 132.00 352.00 L 408.00 352.00" fill="none" stroke="#F2EDE2" stroke-width="3.00" stroke-linecap="butt" opacity="0.650"/><path id="MARK_v" d="M 158.00 214.00 L 214.00 214.00 L 270.00 348.00 L 326.00 214.00 L 382.00 214.00 L 300.00 452.00 L 270.00 492.00 L 240.00 452.00 Z" fill="url(#rkgold)"/><path id="MARK_spine" d="M 270.00 206.00 L 270.00 330.00" fill="none" stroke="#F2EDE2" stroke-width="7.00" stroke-linecap="butt" opacity="1.000"/><path id="MARK_beacon" d="M 270.00 153.00 L 284.00 176.00 L 270.00 199.00 L 256.00 176.00 Z" fill="#E8C46A"/><path id="MARK_beacon_core" d="M 270.00 166.00 L 275.00 176.00 L 270.00 186.00 L 265.00 176.00 Z" fill="#F2EDE2"/>
+</svg>

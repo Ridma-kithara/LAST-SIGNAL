@@ -1,0 +1,340 @@
+{
+  "document": "PHASE 7A B3 CONTROLLED DATASET REISSUE CHANGE REPORT",
+  "documentId": "GAMORA-7A-B3-REISSUE-CHANGE-001",
+  "version": "1.0",
+  "generated": "2026-12-04",
+  "authority": "D15, 4 December 2026",
+  "scope": "GOV-08, TUL-13, TUL-14, TUL-15, TUL-06 only",
+  "before": {
+    "datasetVersion": "1.2",
+    "supersedes": "1.1",
+    "json": {
+      "path": "Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.json",
+      "sha256": "7ee2232471278e46f078bb74cfea846112e1701a5fe0d95b4530e5e74bfc4bea",
+      "bytes": 229210
+    },
+    "csv": {
+      "path": "Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.csv",
+      "sha256": "86ab815af9c9e703a939c4c8a32f4e1405e11b73343c4e09c99f13ac17fdb627",
+      "bytes": 133415
+    },
+    "rows": 329,
+    "counts": {
+      "VERIFIED_COMPLETE": 42,
+      "PARTIALLY_IMPLEMENTED": 94,
+      "BLOCKED": 4,
+      "REQUIRES_OWNER_APPROVAL": 3,
+      "SOURCE_NOT_AVAILABLE": 1,
+      "NOT_IMPLEMENTED": 159,
+      "REQUIRES_VISUAL_QUALITY_UPGRADE": 24,
+      "REQUIRES_FUNCTIONAL_VERIFICATION": 2
+    },
+    "phase7aVerified": 6
+  },
+  "after": {
+    "datasetVersion": "1.3",
+    "supersedes": "1.2",
+    "json": {
+      "path": "Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json",
+      "sha256": "6256c0ed1b044f71a58eb62886769ec4e90cac2522191cf9517b46568bff0356",
+      "bytes": 235219
+    },
+    "csv": {
+      "path": "Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.csv",
+      "sha256": "bd2fb69afe38b73138f8770973ab1752c283dff572ca6193059f2a4df3cb01a2",
+      "bytes": 136339
+    },
+    "rows": 329,
+    "counts": {
+      "VERIFIED_COMPLETE": 47,
+      "PARTIALLY_IMPLEMENTED": 89,
+      "BLOCKED": 4,
+      "REQUIRES_OWNER_APPROVAL": 3,
+      "SOURCE_NOT_AVAILABLE": 1,
+      "NOT_IMPLEMENTED": 159,
+      "REQUIRES_VISUAL_QUALITY_UPGRADE": 24,
+      "REQUIRES_FUNCTIONAL_VERIFICATION": 2
+    },
+    "phase7aVerified": 11,
+    "phase7aPartial": 8,
+    "phase7aNotImplemented": 26,
+    "phase7aTotal": 45
+  },
+  "rowsChanged": [
+    {
+      "id": "GOV-08",
+      "beforeStatus": "PARTIALLY_IMPLEMENTED",
+      "afterStatus": "VERIFIED_COMPLETE",
+      "beforeGap": "Acquisition and prefab hardening are verified; gameplay integration is not. The playable slice uses generated substitutes, not the official prefabs.",
+      "afterGap": "",
+      "beforeEvidence": "Wooden Crate, Power Cable and Bridge have `ACQUIRED_AND_VERIFIED` provenance, hashes and hardened wrapper prefabs (`PROV_Wooden_Crate`, `PROV_Power_Cable`, `PROV_Bridge`; Phase 1 completion report; Phase 3 91/91 validation). All four wrapper GUIDs resolve only in `AssetVerification.unity`; none appear in `Island_Phase4/5/6` or `MainMenu`, and no runtime script instantiates them.",
+      "afterEvidence": "B3: Wooden Crate, Power Cable and Bridge retain `ACQUIRED_AND_VERIFIED` provenance, hashes and hardened wrapper prefabs (`PROV_Wooden_Crate`, `PROV_Power_Cable`, `PROV_Bridge`; Phase 1 completion report; Phase 3 91/91 validation). The official wrappers are now connected instances in the playable `Island_Phase6` scene: `OFFICIAL_Crate_Camp` (`SearchableCrate`), `OFFICIAL_Cable_Camp` and relay cables A/B (`SpliceableCable`), and `STR_Bridge_Stream` (with `BridgeTraversal` on its `B3_BridgeTrigger` child). The B3 scene audit records `prefab=Connected` for each; PlayMode and built-player tests exercise all three assets; captures `PHASE_7A_B3_CRATE.png`, `PHASE_7A_B3_CABLE.png` and `PHASE_7A_B3_BRIDGE.png`; built-player smoke 117/117; scene SHA-256 `30cde905df7d0feab2985acd852c4c52e95043f4ec93dad7fd90e6b694397d0f`. Evidence: `PHASE_7A_B3_IMPLEMENTATION_REPORT.md`, `PHASE_7A_B3_TRACEABILITY.md`, `PHASE_7A_B3_TEST_MATRIX_AND_RESULTS.md`, `PHASE_7A_B3_SCENE_AUDIT.txt`, `PHASE_7A_B3_BUILT_PLAYER_SMOKE.log`.",
+      "beforeEvidenceSha256": "60c063c1aee57c3c8d279accd6403ea00a83efa2d2863d9d8ee753ee50d801dd",
+      "afterEvidenceSha256": "31dc710b0ddc8077c73427a33996730a76cb7c2c0bd8e86af9ff4ea4627ea964",
+      "changedFields": [
+        "status",
+        "evidence",
+        "gap",
+        "history",
+        "reissued",
+        "reissueAuthority"
+      ],
+      "preservedFields": [
+        "id",
+        "domain",
+        "title",
+        "phase",
+        "priority",
+        "deps",
+        "ac",
+        "test",
+        "tags",
+        "current",
+        "target",
+        "severity"
+      ],
+      "history": [
+        {
+          "datasetVersion": "1.2",
+          "status": "PARTIALLY_IMPLEMENTED",
+          "evidence": "Wooden Crate, Power Cable and Bridge have `ACQUIRED_AND_VERIFIED` provenance, hashes and hardened wrapper prefabs (`PROV_Wooden_Crate`, `PROV_Power_Cable`, `PROV_Bridge`; Phase 1 completion report; Phase 3 91/91 validation). All four wrapper GUIDs resolve only in `AssetVerification.unity`; none appear in `Island_Phase4/5/6` or `MainMenu`, and no runtime script instantiates them.",
+          "gap": "Acquisition and prefab hardening are verified; gameplay integration is not. The playable slice uses generated substitutes, not the official prefabs."
+        }
+      ],
+      "reissued": "2026-12-04",
+      "reissueAuthority": "D15 ACCEPT; controlled reissue of GOV-08, TUL-13, TUL-14, TUL-15 and TUL-06 (owner, 4 December 2026)"
+    },
+    {
+      "id": "TUL-13",
+      "beforeStatus": "PARTIALLY_IMPLEMENTED",
+      "afterStatus": "VERIFIED_COMPLETE",
+      "beforeGap": "Prefab is not placed in a playable scene; only AssetVerification uses it.",
+      "afterGap": "",
+      "beforeEvidence": "Hardened `PRP_Crate_Wooden_A` prefab and `Search crate` interaction exist only in `AssetVerification.unity`; no playable-scene placement.",
+      "afterEvidence": "B3: `OFFICIAL_Crate_Camp` is a connected instance of the hardened `PRP_Crate_Wooden_A` wrapper at `(-3.200, 2.050, -56.500)` in the playable `Island_Phase6` scene. `SearchableCrate` replaces the event-only `SimpleInteractable` and provides a one-shot `Search crate` interaction that grants `splice_kit x1`, `cloth x2` and `bandage x1`, refuses a full pack before granting anything, marks the crate searched and persists `b3.crate.camp.searched` through the existing campaign save block. EditMode `Crate_*` tests, PlayMode scene/save tests and built-player crate checks pass; capture `PHASE_7A_B3_CRATE.png`. Evidence: `PHASE_7A_B3_IMPLEMENTATION_REPORT.md`, `PHASE_7A_B3_TRACEABILITY.md`, `PHASE_7A_B3_TEST_MATRIX_AND_RESULTS.md`, `PHASE_7A_B3_EDITMODE_TEST_RESULTS.xml`, `PHASE_7A_B3_PLAYMODE_TEST_RESULTS.xml`, `PHASE_7A_B3_BUILT_PLAYER_SMOKE.log`.",
+      "beforeEvidenceSha256": "8842f7d2e5e4f1938237ee5d6bcfc65023581c9b09200ee89e2a9c8ff3d8df42",
+      "afterEvidenceSha256": "872810c364ada80f4cce7fde17a8716b2d20333c64083eca4299e0420c2edf25",
+      "changedFields": [
+        "status",
+        "evidence",
+        "gap",
+        "history",
+        "reissued",
+        "reissueAuthority"
+      ],
+      "preservedFields": [
+        "id",
+        "domain",
+        "title",
+        "phase",
+        "priority",
+        "deps",
+        "ac",
+        "test",
+        "tags",
+        "current",
+        "target",
+        "severity"
+      ],
+      "history": [
+        {
+          "datasetVersion": "1.2",
+          "status": "PARTIALLY_IMPLEMENTED",
+          "evidence": "Hardened `PRP_Crate_Wooden_A` prefab and `Search crate` interaction exist only in `AssetVerification.unity`; no playable-scene placement.",
+          "gap": "Prefab is not placed in a playable scene; only AssetVerification uses it."
+        }
+      ],
+      "reissued": "2026-12-04",
+      "reissueAuthority": "D15 ACCEPT; controlled reissue of GOV-08, TUL-13, TUL-14, TUL-15 and TUL-06 (owner, 4 December 2026)"
+    },
+    {
+      "id": "TUL-14",
+      "beforeStatus": "PARTIALLY_IMPLEMENTED",
+      "afterStatus": "VERIFIED_COMPLETE",
+      "beforeGap": "Prefab is not placed in a playable scene; only AssetVerification uses it.",
+      "afterGap": "",
+      "beforeEvidence": "Hardened `PRP_Cable_Power_A` prefab and `Splice cable` interaction exist only in `AssetVerification.unity`; no playable-scene placement.",
+      "afterEvidence": "B3: `OFFICIAL_Cable_Camp` and relay cables A/B are connected instances of the hardened `PRP_Cable_Power_A` wrapper in the playable `Island_Phase6` scene. `SpliceableCable` replaces the event-only `SimpleInteractable`; a splice requires an owned, unbroken multitool and one `splice_kit`, consumes the kit, applies a 6-condition cost at camp and 8 at each relay, refuses a second splice, and persists `b3.cable.camp.spliced`, `b3.cable.relay_a.spliced` and `b3.cable.relay_b.spliced`. EditMode `Cable_*` tests, PlayMode scene/save tests and built-player splice/kit/condition checks pass; capture `PHASE_7A_B3_CABLE.png`. Evidence: `PHASE_7A_B3_IMPLEMENTATION_REPORT.md`, `PHASE_7A_B3_TRACEABILITY.md`, `PHASE_7A_B3_TEST_MATRIX_AND_RESULTS.md`, `PHASE_7A_B3_EDITMODE_TEST_RESULTS.xml`, `PHASE_7A_B3_PLAYMODE_TEST_RESULTS.xml`, `PHASE_7A_B3_BUILT_PLAYER_SMOKE.log`.",
+      "beforeEvidenceSha256": "e7b4df0ee353f51a011a56a514695010c3633ce0acc26fbb4ea0691328c9b723",
+      "afterEvidenceSha256": "d471f24ad55a0447fb4419fe4e592c041d478ee32d0008903ae9e2ea5d2fdd7d",
+      "changedFields": [
+        "status",
+        "evidence",
+        "gap",
+        "history",
+        "reissued",
+        "reissueAuthority"
+      ],
+      "preservedFields": [
+        "id",
+        "domain",
+        "title",
+        "phase",
+        "priority",
+        "deps",
+        "ac",
+        "test",
+        "tags",
+        "current",
+        "target",
+        "severity"
+      ],
+      "history": [
+        {
+          "datasetVersion": "1.2",
+          "status": "PARTIALLY_IMPLEMENTED",
+          "evidence": "Hardened `PRP_Cable_Power_A` prefab and `Splice cable` interaction exist only in `AssetVerification.unity`; no playable-scene placement.",
+          "gap": "Prefab is not placed in a playable scene; only AssetVerification uses it."
+        }
+      ],
+      "reissued": "2026-12-04",
+      "reissueAuthority": "D15 ACCEPT; controlled reissue of GOV-08, TUL-13, TUL-14, TUL-15 and TUL-06 (owner, 4 December 2026)"
+    },
+    {
+      "id": "TUL-15",
+      "beforeStatus": "PARTIALLY_IMPLEMENTED",
+      "afterStatus": "VERIFIED_COMPLETE",
+      "beforeGap": "Prefab is not placed in a playable scene; only AssetVerification uses it.",
+      "afterGap": "",
+      "beforeEvidence": "Hardened `STR_Bridge_Kakoyto_A` prefab exists only in `AssetVerification.unity`; no playable-scene placement or traversal test.",
+      "afterEvidence": "B3: `STR_Bridge_Stream` is a connected instance of the hardened `STR_Bridge_Kakoyto_A` wrapper at `(0.000, 1.900, -46.000)` in the playable `Island_Phase6` scene. `BridgeTraversal` on the `B3_BridgeTrigger` child enforces a 35 kg load limit over the intact deck MeshCollider, refuses heavier loads with feedback, sets `b3.bridge.stream.crossed` on a legal crossing and requests an auto-save. The PlayMode physical-crossing test walks the real deck and the built-player smoke exercises the bridge; capture `PHASE_7A_B3_BRIDGE.png`. Evidence: `PHASE_7A_B3_IMPLEMENTATION_REPORT.md`, `PHASE_7A_B3_TRACEABILITY.md`, `PHASE_7A_B3_TEST_MATRIX_AND_RESULTS.md`, `PHASE_7A_B3_EDITMODE_TEST_RESULTS.xml`, `PHASE_7A_B3_PLAYMODE_TEST_RESULTS.xml`, `PHASE_7A_B3_BUILT_PLAYER_SMOKE.log`.",
+      "beforeEvidenceSha256": "550a5afd54b6099cd8e8336610de6937e29ff91b90641e76555717c9b45de247",
+      "afterEvidenceSha256": "e0535de774a442e98da028f922c907fab8fef22859c8443ee6aed8cfd60baefe",
+      "changedFields": [
+        "status",
+        "evidence",
+        "gap",
+        "history",
+        "reissued",
+        "reissueAuthority"
+      ],
+      "preservedFields": [
+        "id",
+        "domain",
+        "title",
+        "phase",
+        "priority",
+        "deps",
+        "ac",
+        "test",
+        "tags",
+        "current",
+        "target",
+        "severity"
+      ],
+      "history": [
+        {
+          "datasetVersion": "1.2",
+          "status": "PARTIALLY_IMPLEMENTED",
+          "evidence": "Hardened `STR_Bridge_Kakoyto_A` prefab exists only in `AssetVerification.unity`; no playable-scene placement or traversal test.",
+          "gap": "Prefab is not placed in a playable scene; only AssetVerification uses it."
+        }
+      ],
+      "reissued": "2026-12-04",
+      "reissueAuthority": "D15 ACCEPT; controlled reissue of GOV-08, TUL-13, TUL-14, TUL-15 and TUL-06 (owner, 4 December 2026)"
+    },
+    {
+      "id": "TUL-06",
+      "beforeStatus": "PARTIALLY_IMPLEMENTED",
+      "afterStatus": "VERIFIED_COMPLETE",
+      "beforeGap": "No splice-kit consumable, repair condition or gameplay relay use.",
+      "afterGap": "",
+      "beforeEvidence": "A `Splice cable` prompt and cable repair interaction exist in the Phase 3 verification scene; no splice-kit consumable, repair condition or gameplay relay use.",
+      "afterEvidence": "B3: `splice_kit` is an authored `Tool` item (display name `Splice kit`, stack cap 3, 0.3 kg, belt-eligible, droppable) in `Phase6Content` and the Phase 6 content catalogue. Two authored pickups (`P6_PICKUP_splice_kit_camp`, `P6_PICKUP_splice_kit_relay`) and one crate loot entry supply it. `SpliceableCable` consumes one kit and applies the multitool condition cost only after every precondition passes; a second splice cannot consume a second kit. EditMode content/cable tests, Phase 6 validation item/pickup checks and built-player kit-delivery/consumption checks pass. Evidence: `PHASE_7A_B3_IMPLEMENTATION_REPORT.md`, `PHASE_7A_B3_TRACEABILITY.md`, `PHASE_7A_B3_TEST_MATRIX_AND_RESULTS.md`, `PHASE_7A_B3_EDITMODE_TEST_RESULTS.xml`, `PHASE_7A_B3_BUILT_PLAYER_SMOKE.log`, `PHASE_7A_B3_PHASE6_VALIDATION_REPORT.txt`.",
+      "beforeEvidenceSha256": "61efe913e2ffb23fd94ee470ce55457ea33d4c615deada5cbf7449b250410505",
+      "afterEvidenceSha256": "5fdf8f9513c4033514740e8d48bc82a1d268dccfd3fbf4a67d767e82c3b4a56e",
+      "changedFields": [
+        "status",
+        "evidence",
+        "gap",
+        "history",
+        "reissued",
+        "reissueAuthority"
+      ],
+      "preservedFields": [
+        "id",
+        "domain",
+        "title",
+        "phase",
+        "priority",
+        "deps",
+        "ac",
+        "test",
+        "tags",
+        "current",
+        "target",
+        "severity"
+      ],
+      "history": [
+        {
+          "datasetVersion": "1.2",
+          "status": "PARTIALLY_IMPLEMENTED",
+          "evidence": "A `Splice cable` prompt and cable repair interaction exist in the Phase 3 verification scene; no splice-kit consumable, repair condition or gameplay relay use.",
+          "gap": "No splice-kit consumable, repair condition or gameplay relay use."
+        }
+      ],
+      "reissued": "2026-12-04",
+      "reissueAuthority": "D15 ACCEPT; controlled reissue of GOV-08, TUL-13, TUL-14, TUL-15 and TUL-06 (owner, 4 December 2026)"
+    }
+  ],
+  "rowsUnchanged": 324,
+  "rowOrderPreserved": true,
+  "parity": {
+    "fields": 15,
+    "cellsCompared": 4935,
+    "mismatches": 0
+  },
+  "validation": {
+    "jsonParse": "PASS",
+    "csvParse": "PASS",
+    "uniqueIdsJson": 329,
+    "uniqueIdsCsv": 329,
+    "rowsJson": 329,
+    "rowsCsv": 329,
+    "countsSum": 329,
+    "exactlyFiveAuthorizedRowsChanged": true,
+    "unauthorizedRowsChanged": 0,
+    "allOtherRowsFieldForFieldUnchanged": true,
+    "phase7aVerified": 11,
+    "phase7aRemainder": 34,
+    "artifact": "Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_B3_REISSUE_VALIDATION.txt",
+    "artifactSha256": "a7bcfe09d13ae5d072bc89b2ec9b164414a52a1aec0c77ceef7e69a8a9f6d964"
+  },
+  "protectedSources": {
+    "storyBibleV15": "c38b8ba64ab0a75b5b8351bfeddba93c13d599885582109ecc2644c225d726b5",
+    "productionBibleV13": "9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624",
+    "productionBibleV14": "bad103fc6622440c8441674783518501a3fa46da738e18e9700f6192908eaeb0",
+    "registerV10": "a24ffa477b799a4e0addf4303d6013694db47f3c00284b5f1a4a4b694357ad5e",
+    "registerV11": "d8489e58a14c21807361d4dbdbd3149c75ffae3072df5f914874f6fe1fcfdee8",
+    "scene": "30cde905df7d0feab2985acd852c4c52e95043f4ec93dad7fd90e6b694397d0f",
+    "catalogue": "4ce2220f64a21d2177c8d9f9d93d02eeeb5029b50cbd2b6bad918161715e821e",
+    "sky": "dafe266986f33534fd397895d373f55caab7c4d50b4f0396eddc8fc614f57a65",
+    "artifact": "Documentation/04_Audit/Evidence/Phase7A/PHASE_7A_B3_REISSUE_PROTECTED_SOURCE_VERIFICATION.txt",
+    "artifactSha256": "b17814afcf30e35fe7a9bb1bea18fc06aa48416bd7a1925a99fac062c7e8ea6f"
+  },
+  "backup": {
+    "archive": "_backups/phase7a_b3_reissue_pre_20261204_153114.tar.gz",
+    "sha256": "c41a07999037ffae485deaf93b73561a38bb888ac8bd5dc6d421e2349849510d",
+    "bytes": 160544522,
+    "gzipTest": "PASS",
+    "entries": 341
+  },
+  "notChanged": [
+    "GOV-10",
+    "GOV-11",
+    "all other 322 rows",
+    "Story Bible v1.5",
+    "Production Bible v1.3",
+    "Production Bible v1.4",
+    "official asset register v1.0",
+    "official asset register v1.1",
+    "gameplay code",
+    "scenes",
+    "prefabs",
+    "assets",
+    "materials",
+    "save schema"
+  ],
+  "phase7aState": "INCOMPLETE",
+  "stop": "STOP FOR OWNER REVIEW"
+}

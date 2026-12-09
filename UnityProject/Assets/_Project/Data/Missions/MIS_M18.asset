@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M18
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M18
+  title: THE COUPLING NICHE
+  act: 3
+  regionId: the_hollows
+  estimatedMinutes: 16
+  summary: Deliver Component C, close Act III, and make the Quiet Limit warning explicit in Noor's voice.
+  location: Hollows trade passage
+  canonSource: "Story Bible v1.5 \xA7H.3 M18"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M19
+  objectives:
+  - {fileID: 11400000, guid: 0de7b5f2b04044c6491e6e02721ed787, type: 2}
+  - {fileID: 11400000, guid: 8adf4a7e401ce48e284646eecb37f07a, type: 2}
+  - {fileID: 11400000, guid: e7fd1f51ea75e418ea1d70a6b2fb467e, type: 2}
+  - {fileID: 11400000, guid: 1bb5f670dba5d414bb4d7ae02ecc471a, type: 2}
+  - {fileID: 11400000, guid: 9384f878cadd64c4a8c273fb7577caf4, type: 2}
+  - {fileID: 11400000, guid: 9fafbab480b6c433693117ac8621eb7b, type: 2}
+  - {fileID: 11400000, guid: a21048bd1d2ab4a4e8003fd09e1671f1, type: 2}
+  - {fileID: 11400000, guid: a0667125720b5474d8fd54e929644655, type: 2}
+  triggers:
+  - id: TR_M18_reach_coupling_niche
+    type: 3
+    target: D23:M18:reach_coupling_niche
+    effect: 0
+    effectTarget: M18_reach_coupling_niche
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M18_solve_acoustic_alignment
+    type: 3
+    target: D23:M18:solve_acoustic_alignment
+    effect: 0
+    effectTarget: M18_solve_acoustic_alignment
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M18_recover_component_c
+    type: 3
+    target: D23:M18:recover_component_c
+    effect: 0
+    effectTarget: M18_recover_component_c
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M18_carry_c_tideline_stash
+    type: 3
+    target: D23:M18:carry_c_tideline_stash
+    effect: 0
+    effectTarget: M18_carry_c_tideline_stash
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M18_recover_lantern_page_c
+    type: 3
+    target: D23:M18:recover_lantern_page_c
+    effect: 0
+    effectTarget: M18_recover_lantern_page_c
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M18_avoid_carrying_another_component
+    type: 3
+    target: D23:M18:avoid_carrying_another_component
+    effect: 0
+    effectTarget: M18_avoid_carrying_another_component
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M18_trigger_noor_s_recording
+    type: 3
+    target: D23:M18:trigger_noor_s_recording
+    effect: 0
+    effectTarget: M18_trigger_noor_s_recording
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M18_map_trade_passage_exit
+    type: 3
+    target: D23:M18:map_trade_passage_exit
+    effect: 0
+    effectTarget: M18_map_trade_passage_exit
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M17
+  savePoints:
+  - id: SP_M18
+    label: Hollows trade passage
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M18_Playable
+  - D23_Mission_M18_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m18.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-3
+  - d23-campaign

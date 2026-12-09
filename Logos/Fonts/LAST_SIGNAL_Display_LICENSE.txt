@@ -1,0 +1,9 @@
+LAST SIGNAL Display (Bold)
+Copyright 2026 LAST SIGNAL. All rights reserved.
+
+This typeface was drawn from scratch by the project's own build
+script (UnityProject/Tools/Branding/custom_type.py). It is owned by
+the project and licensed for use in LAST SIGNAL marketing, the game
+client and the production documentation. It is not derived from any
+third-party font. Redistribution outside the project requires the
+owner's permission.

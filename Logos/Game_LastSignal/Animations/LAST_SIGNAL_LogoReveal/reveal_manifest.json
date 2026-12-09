@@ -1,0 +1,25 @@
+{
+  "name": "LAST_SIGNAL_LogoReveal",
+  "sourceLogo": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Logos/Game_LastSignal/Exports/LAST_SIGNAL_Logo_Transparent.png",
+  "frameCount": 96,
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "durationSeconds": 3.2,
+  "timing": {
+    "fadeIn": 0.9,
+    "hold": 1.6,
+    "fadeOut": 0.7
+  },
+  "motion": {
+    "startScale": 1.06,
+    "endScale": 1.0,
+    "glow": 0.55
+  },
+  "plate": "solid",
+  "framesDirectory": "frames",
+  "gif": "LAST_SIGNAL_LogoReveal.gif",
+  "note": "Parameterised pipeline. Re-run with --logo <path> for any studio or technology mark once the owner supplies it."
+}

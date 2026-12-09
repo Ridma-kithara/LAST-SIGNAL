@@ -1,0 +1,475 @@
+{
+  "generated_by": "UnityProject/Tools/D23/generate_d23_props.py",
+  "blender": "4.5.17 LTS",
+  "units": "meters",
+  "licence": "Original LAST SIGNAL procedural assets (project-owned)",
+  "assets": [
+    {
+      "name": "PROP_FieldCutter",
+      "title": "Field Cutter",
+      "category": "Weapon / field tool",
+      "purpose": "Primary cutting tool that opens jungle routes and clears Hum Zones.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_FieldCutter.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_FieldCutter.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_FieldCutter.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        708,
+        318,
+        127
+      ],
+      "width_m": 0.113,
+      "depth_m": 0.585,
+      "height_m": 0.259,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Metal_Dark",
+        "Metal_Steel",
+        "Plastic_Yellow",
+        "Rubber"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_FieldCutter.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_FieldCutter.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_CutterBattery",
+      "title": "Cutter Battery",
+      "category": "Quest component",
+      "purpose": "Sealed battery pack restored at the ranger station.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_CutterBattery.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_CutterBattery.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_CutterBattery.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        128,
+        56,
+        22
+      ],
+      "width_m": 0.11,
+      "depth_m": 0.171,
+      "height_m": 0.106,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Copper",
+        "Metal_Steel",
+        "Paper",
+        "Plastic_Black",
+        "Rubber"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_CutterBattery.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_CutterBattery.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_PowerRegulator",
+      "title": "Power Regulator",
+      "category": "Quest component",
+      "purpose": "Regulator recovered from the Silverfall dam works.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_PowerRegulator.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_PowerRegulator.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_PowerRegulator.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        980,
+        440,
+        176
+      ],
+      "width_m": 0.21,
+      "depth_m": 0.21,
+      "height_m": 0.304,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Ceramic",
+        "Copper",
+        "Metal_Brass",
+        "Metal_Dark",
+        "Metal_Steel",
+        "Paper",
+        "Plastic_Black"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_PowerRegulator.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_PowerRegulator.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_FinalAmplifierTetrode",
+      "title": "Final Amplifier Tetrode",
+      "category": "Quest component",
+      "purpose": "Final-stage valve for the Cormorant array.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_FinalAmplifierTetrode.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_FinalAmplifierTetrode.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_FinalAmplifierTetrode.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        664,
+        297,
+        118
+      ],
+      "width_m": 0.104,
+      "depth_m": 0.104,
+      "height_m": 0.22,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Copper",
+        "Glass_Valve",
+        "Metal_Brass",
+        "Metal_Steel",
+        "Plastic_Black"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_FinalAmplifierTetrode.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_FinalAmplifierTetrode.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_CouplingAssembly",
+      "title": "Coupling Assembly",
+      "category": "Quest component",
+      "purpose": "Machined waveguide coupling for the relay mast.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_CouplingAssembly.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_CouplingAssembly.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_CouplingAssembly.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        656,
+        294,
+        118
+      ],
+      "width_m": 0.15,
+      "depth_m": 0.148,
+      "height_m": 0.178,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Metal_Brass",
+        "Metal_Dark",
+        "Metal_Steel",
+        "Rubber"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_CouplingAssembly.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_CouplingAssembly.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_MastCoupling",
+      "title": "Mast Coupling",
+      "category": "Quest component",
+      "purpose": "Clamp that joins the replacement mast sections.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_MastCoupling.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_MastCoupling.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_MastCoupling.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        832,
+        374,
+        149
+      ],
+      "width_m": 0.25,
+      "depth_m": 0.26,
+      "height_m": 0.08,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Metal_Brass",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_MastCoupling.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_MastCoupling.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_BankCell",
+      "title": "Bank Cell",
+      "category": "Quest component",
+      "purpose": "Heavy storage cell for the Lumen Station bank.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_BankCell.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_BankCell.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_BankCell.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        164,
+        72,
+        29
+      ],
+      "width_m": 0.34,
+      "depth_m": 0.257,
+      "height_m": 0.325,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Copper",
+        "Metal_Dark",
+        "Metal_Steel",
+        "Paper",
+        "Plastic_Black",
+        "Plastic_Red"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_BankCell.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_BankCell.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_FaradayPouch",
+      "title": "Faraday Pouch",
+      "category": "Quest component",
+      "purpose": "Shielded pouch used to carry a live component through the Hum.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_FaradayPouch.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_FaradayPouch.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_FaradayPouch.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        72,
+        32,
+        12
+      ],
+      "width_m": 0.313,
+      "depth_m": 0.113,
+      "height_m": 0.3,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Canvas",
+        "Metal_Brass",
+        "Metal_Steel"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_FaradayPouch.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_FaradayPouch.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_GalleryPage",
+      "title": "Gallery Page",
+      "category": "Evidence",
+      "purpose": "Surviving page from the Meridian observation gallery log.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_GalleryPage.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_GalleryPage.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_GalleryPage.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        144,
+        64,
+        24
+      ],
+      "width_m": 0.22,
+      "depth_m": 0.006,
+      "height_m": 0.3,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Paper",
+        "Paper_Ink"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_GalleryPage.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_GalleryPage.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_RetuneModel",
+      "title": "Retune Model",
+      "category": "Evidence",
+      "purpose": "Mechanical model of the array retune sequence.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_RetuneModel.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_RetuneModel.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_RetuneModel.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        1152,
+        518,
+        207
+      ],
+      "width_m": 0.17,
+      "depth_m": 0.17,
+      "height_m": 0.225,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Copper",
+        "Metal_Brass",
+        "Metal_Steel"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_RetuneModel.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_RetuneModel.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_WardenRouteOrder",
+      "title": "Warden Route Order",
+      "category": "Evidence",
+      "purpose": "Warden patrol order that maps the Hollows route.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_WardenRouteOrder.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_WardenRouteOrder.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_WardenRouteOrder.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        132,
+        58,
+        22
+      ],
+      "width_m": 0.24,
+      "depth_m": 0.026,
+      "height_m": 0.325,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Canvas",
+        "Metal_Steel",
+        "Paper",
+        "Paper_Ink"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_WardenRouteOrder.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_WardenRouteOrder.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_OperatorKey",
+      "title": "Operator Key",
+      "category": "Quest component",
+      "purpose": "Brass key for the Cormorant tower operator panel.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_OperatorKey.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_OperatorKey.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_OperatorKey.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        284,
+        126,
+        51
+      ],
+      "width_m": 0.076,
+      "depth_m": 0.075,
+      "height_m": 0.135,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Metal_Brass"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_OperatorKey.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_OperatorKey.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_LedgerCopy",
+      "title": "Ledger Copy",
+      "category": "Evidence",
+      "purpose": "Copy of the Array Core requisition ledger.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_LedgerCopy.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_LedgerCopy.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_LedgerCopy.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        48,
+        20,
+        8
+      ],
+      "width_m": 0.25,
+      "depth_m": 0.072,
+      "height_m": 0.3,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Canvas",
+        "Metal_Brass",
+        "Paper",
+        "Rubber"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_LedgerCopy.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_LedgerCopy.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_SolventCan",
+      "title": "Solvent",
+      "category": "Quest component",
+      "purpose": "Industrial solvent for freeing the dam gate mechanism.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_SolventCan.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_SolventCan.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_SolventCan.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        116,
+        51,
+        20
+      ],
+      "width_m": 0.17,
+      "depth_m": 0.124,
+      "height_m": 0.322,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Paper",
+        "Plastic_Black",
+        "Plastic_Red",
+        "Plastic_Yellow"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_SolventCan.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_SolventCan.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    },
+    {
+      "name": "PROP_MilitaryRadio",
+      "title": "Military Radio",
+      "category": "Set dressing / tool",
+      "purpose": "Original in-house field receiver design; does not satisfy GOV-09.",
+      "blend": "Assets_Custom/Blender/D23/Props/PROP_MilitaryRadio.blend",
+      "fbx": "Assets_Custom/Exports/D23/Props/PROP_MilitaryRadio.fbx",
+      "unity_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_MilitaryRadio.fbx",
+      "lods": 3,
+      "lod_triangles": [
+        296,
+        133,
+        52
+      ],
+      "width_m": 0.36,
+      "depth_m": 0.22,
+      "height_m": 0.62,
+      "uvs": true,
+      "pbr": true,
+      "materials": [
+        "Canvas",
+        "Metal_Brass",
+        "Metal_Dark",
+        "Metal_Steel",
+        "Plastic_Black",
+        "Rubber"
+      ],
+      "animation": "Runtime equip/unequip and cutting motion in Unity",
+      "provenance": "Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object.",
+      "unity_source_model": "UnityProject/Assets/_Project/Art/D23/Models/Props/PROP_MilitaryRadio.fbx",
+      "unity_prefab": "UnityProject/Assets/_Project/Resources/D23/Props/PROP_MilitaryRadio.prefab",
+      "runtime_note": "Raw FBX in Resources was removed after the LOD prefab was authored; the prefab is the shipped asset."
+    }
+  ],
+  "traceability_note": "unity_source_model and unity_prefab record the final pipeline; the transient Resources FBX copy was deleted after prefab generation to prevent duplicate Resources paths."
+}

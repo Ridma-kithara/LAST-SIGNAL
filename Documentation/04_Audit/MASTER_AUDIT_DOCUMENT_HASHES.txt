@@ -1,0 +1,19 @@
+# LAST SIGNAL — MASTER AUDIT DOCUMENT HASHES
+# Generated 3 December 2026; SHA-256 of the final files.
+dcabdca3b7e8329324e1f44fd84d945da0ac983e1a00456a961c8d75074ac0aa  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/MASTER_CANON_IMPLEMENTATION_GAP_AUDIT.md
+79946bb48b6a00dd74227c754211443551113cf54ab0f42e6003f4c7caf9040a  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/MASTER_VISUAL_QUALITY_GAP_AUDIT.md
+383612d5d4fe022fadb7cc57832a0d48245ea4d6c1e2e73d725e10322f3c9d6c  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/05_Production/MASTER_FUTURE_PHASE_REQUIREMENTS_REGISTER.md
+92dda9dee7e8abc9dcff2b09c7423cfd47963cae504a5f0aee0a250f02de5ecb  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/MASTER_AUDIT_EVIDENCE_INDEX.md
+2bfc24b26c56a347132d711b1cef33a66982f8726b08075b23b1933029531754  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/MASTER_CANON_IMPLEMENTATION_GAP_AUDIT_COMPLETION_REPORT.md
+fec114d19cb127f83f0ec2a6a74e03c95ec9505673a048bb2728c22a516fbb59  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json
+8e65edc1cebbcf47272068aad4460812004ebd0fbe7c1f5754a927c30f5c1b40  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.csv
+
+# D19 addendum (6 December 2026) — current hashes after the Act I playable-content batch.
+# The 3 December block above is retained as history and is not rewritten.
+1d773cc84a1e3024c0301e05df05c327d7edb25c0a8027d9550568cc447e8bfa  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/MASTER_AUDIT_EVIDENCE_INDEX.md
+baeb2fe4a148a512ba983a0877c64a3448e6b29e1e3c6cdd4fff117191598484  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json
+eff3d56805daa8b1ea7e965fa543d1a441467e76dc949f4f6180f85388d034e7  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.csv
+b2fe0af3afab11dfc7d77c365b17378b87c149b8f4e23b936d1d30f93e1668f6  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/D19_CONSOLIDATED_EXECUTION_REPORT_v1.0.md
+534d061f1ff9c220bab705dd3c9b6a1fbc8507063a4cd08bba1375a9a47b93a6  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/D19_DEFECT_REGISTER_v1.0.md
+889ecadfe9dccb191acf53f28107e1033ebbb4b9e68382e284eb8de811edf5e1  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/STORY_TO_GAME_TRACEABILITY_MATRIX_v1.1.md
+dc2d257f14fbfd10feb39e65e5c2bca8694626dd7d9b660db87c70f1c20388b0  /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Documentation/04_Audit/STORY_TO_GAME_TRACEABILITY_MATRIX_v1.1.csv

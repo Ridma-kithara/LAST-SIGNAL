@@ -1,0 +1,176 @@
+
+===== PAGE 1 =====
+LAST SIGNAL  |  NEXUS FORGE  |  GAMORA 2026
+Page 1
+NEXUS FORGE
+LAST SIGNAL
+GAME DEVELOPMENT PROJECT PROPOSAL
+ONE ISLAND. ONE SURVIVOR. ONE LAST CHANCE TO BE HEARD.
+Competition
+GAMORA 2026
+Team
+NEXUS FORGE
+Genre
+Open-World Survival Adventure
+Themes
+Mystery · Survival · Action Thriller
+Engine
+Unity 6 (URP)
+3D Production
+Blender
+Design & Prototyping
+Figma
+Target Platforms
+Windows PC and macOS (subject to build testing)
+Game Mode
+Single-player Offline
+Prepared as an initial project proposal draft
+
+===== PAGE 2 =====
+LAST SIGNAL  |  NEXUS FORGE  |  GAMORA 2026
+Page 2
+Document Status
+This is an initial proposal draft based on the current LAST SIGNAL design discussions and the known official
+competition brief. The organizer-provided asset package has not yet been inspected. Asset-specific decisions, final
+feature scope, team member details, and platform verification will be updated after those details are confirmed.
+Proposal Contents
+• 1. Project Overview
+• 2. Project Vision
+• 3. Project Objectives
+• 4. Game Concept and Core Gameplay
+• 5. Story Direction
+• 6. Visual Direction and 3D Production
+• 7. Technical Approach and Tools
+• 8. Target Platforms and Compatibility
+• 9. Development Workflow
+• 10. Scope, Schedule, and Risk Management
+• 11. Expected Deliverables
+• 12. Conclusion
+1. Project Overview
+LAST SIGNAL is a 3D survival adventure game set on a mysterious and dangerous tropical island. Following an
+accident, the player is stranded with limited resources and no reliable communication.
+The player must explore the island, survive hostile environments, encounter dangerous wildlife and hostile human
+groups, uncover hidden secrets, and restore a damaged communication system to send a rescue signal.
+The experience combines exploration, survival, action, environmental challenges, puzzles, combat, and narrative
+discovery. The game’s central objective remains the restoration of communication and the player’s escape from the
+island.
+2. Project Vision
+Our vision is to create an immersive survival adventure that gives players a strong sense of exploration, danger,
+discovery, and progression.
+LAST SIGNAL will pursue a realistic, performance-balanced visual direction, with particular attention to ultra-realistic
+detail in characters, environments, materials, lighting, and animation. Visual ambition will be balanced against stable
+performance on the supported development and target hardware.
+The game will establish its own original identity. References to games such as Far Cry and Tomb Raider describe broad
+genre and presentation inspiration only; LAST SIGNAL will use original characters, locations, story, and content.
+3. Project Objectives
+Create an explorable tropical island with distinct locations and environmental challenges.
+Deliver a clear, engaging survival and mystery-driven story.
+Implement a playable character with a hybrid third-person and first-person camera approach.
+Provide meaningful item collection, interaction, resource use, and crafting opportunities.
+
+===== PAGE 3 =====
+LAST SIGNAL  |  NEXUS FORGE  |  GAMORA 2026
+Page 3
+Include at least one meaningful challenge through puzzles, hazards, or enemies.
+Develop combat and stealth encounters involving hostile humans and wildlife, subject to production scope.
+Provide character progression through skills and equipment upgrades.
+Restore a damaged communication system as the central objective and provide a clear successful ending.
+Integrate organizer-provided assets meaningfully in accordance with the official competition brief and asset terms.
+4. Game Concept and Core Gameplay
+Exploration: Players investigate island regions, abandoned locations, caves, camps, and hidden areas. Exploration
+rewards may include resources, clues, equipment, and story discoveries.
+Survival: Players gather supplies and use survival equipment to overcome the island’s conditions. Specific survival
+meters and crafting depth will be selected according to the final production scope.
+Combat and stealth: The intended direction combines tactical ranged combat, melee encounters, stealth, and
+environmental interactions. Weapon availability and enemy complexity will be finalized after the asset audit and
+schedule review.
+Threats: The island may feature hostile human groups, dangerous wildlife, and environmental hazards. These systems
+will be implemented in a prioritized, testable way.
+Progression: A skill tree and equipment upgrade system are planned, with progression focused on survival, combat,
+stealth, and exploration.
+Story and missions: The design direction includes main missions, side activities, optional discoveries, and multiple
+possible endings influenced by player discoveries or decisions. All endings must preserve a clear successful conclusion
+and the communication-restoration objective.
+5. Story Direction
+After an accident leaves the protagonist stranded on an isolated tropical island, the player must find shelter, gather
+resources, and search for a way to contact the outside world.
+During exploration, the player discovers abandoned camps, traces of earlier visitors, hidden research locations, and
+clues connected to the island’s history. The player gradually uncovers the reason the island is dangerous and why
+communication has failed.
+The main narrative progression leads the player toward a damaged communication system. Finding components,
+restoring power, solving obstacles, and reaching the transmission point form the central escape objective.
+Detailed character biographies, faction motivations, mission sequences, lore, and ending conditions will be developed in
+the Story Bible after the official asset package has been inspected.
+6. Visual Direction and 3D Production
+Visual target: realistic and performance-balanced, while giving strong attention to ultra-realistic detail where it
+contributes most to immersion.
+Character art: believable proportions, detailed clothing and equipment, facial presentation, rigging, and natural
+movement.
+Environment art: tropical vegetation, beaches, rock formations, caves, rivers, waterfalls, abandoned camps, and
+research structures.
+Materials: physically based materials and appropriately sized textures, with detail levels selected according to platform
+performance.
+Lighting and atmosphere: carefully tuned sunlight, shadows, fog, weather, and cinematic presentation, using
+techniques suitable for the chosen render pipeline.
+
+===== PAGE 4 =====
+LAST SIGNAL  |  NEXUS FORGE  |  GAMORA 2026
+Page 4
+Animation: natural locomotion, interaction, climbing, combat, and wildlife movement where supported by available
+assets and production time.
+Blender will be used for custom modelling, asset adjustments, rigging, and animation where needed. Existing
+organizer-provided assets will be assessed before creating replacements.
+7. Technical Approach and Tools
+Unity 6 with the Universal Render Pipeline (URP) is the proposed game engine and rendering foundation.
+Blender is proposed for 3D modelling, asset preparation, rigging, and animation.
+Figma is proposed for interface design, wireframes, and interactive UI prototypes.
+AI-assisted development environments, including Google Antigravity and RK AI Studio / RK AI Assistant, may support
+documentation, coding, asset workflows, and testing. Their use will be subject to verification and human review.
+Git will be used for version control and safe iteration where practical.
+The project will use a shared gameplay codebase where possible, with platform-specific input, graphics, build, and
+compatibility settings.
+8. Target Platforms and Compatibility
+Primary target: Windows PC, 64-bit.
+Additional target: macOS, subject to Unity build support, compatibility checks, and testing.
+The project will be developed on the available Mac hardware. A Windows build may be produced from the development
+environment if the required Unity build module is installed; final Windows testing should be performed on a Windows
+PC.
+The official competition submission requirements take priority over optional platform ambitions. Platform support will not
+be claimed as verified until a build has been successfully produced and tested on the relevant operating system.
+9. Development Workflow
+Project planning and proposal approval.
+Story Bible, Game Design Document, and visual direction.
+Figma UI/UX design and prototype.
+Official organizer asset-package audit and asset integration plan.
+Technical architecture and Unity project setup.
+Blender asset creation or modification where required.
+Core player controller, camera, interaction, and world implementation.
+Survival, combat, threat, mission, and progression implementation in prioritized increments.
+UI, audio, save/load, and presentation polish.
+Testing, optimization, compatibility checks, and final packaging.
+10. Scope, Schedule, and Risk Management
+The competition schedule is limited. The team will prioritize a complete, stable, and polished playable experience over a
+large number of unfinished features.
+Feature scope will be adjusted after reviewing the official asset package, team capacity, and available development
+days.
+
+===== PAGE 5 =====
+LAST SIGNAL  |  NEXUS FORGE  |  GAMORA 2026
+Page 5
+High-cost features such as a large seamless world, advanced wildlife ecosystems, extensive branching narratives, and
+complex cinematic animation may be simplified or staged if they threaten delivery of the required core experience.
+Key risks include asset compatibility, animation availability, performance on target hardware, cross-platform build
+issues, and time required for integration. These risks will be managed through early prototypes and regular testing.
+11. Expected Deliverables
+A playable single-player offline LAST SIGNAL game that addresses the official competition brief.
+An explorable island environment with meaningful challenges and item interactions.
+A working communication-restoration objective and a clear successful ending.
+Meaningful integration of organizer-provided assets.
+Project documentation, including the proposal, Story Bible, Game Design Document, visual direction, and technical
+notes.
+A Windows build and a macOS build if each can be produced and tested within the available schedule.
+12. Conclusion
+LAST SIGNAL aims to deliver an engaging survival adventure built around exploration, mystery, danger, and the
+struggle to escape an isolated island.
+Through structured planning, thoughtful use of official assets, focused 3D production, and iterative implementation in
+Unity, NEXUS FORGE aims to create a memorable and technically sound GAMORA 2026 competition project.

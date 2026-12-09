@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M30
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M30
+  title: ONE LAST CHANCE
+  act: 5
+  regionId: lumen_station
+  estimatedMinutes: 45
+  summary: 'Resolve the campaign in three movements: the physical choice at the Throat, the political choice at the Core, and the technical act of transmission.'
+  location: Hollows / Lumen / Cormorant Tower
+  canonSource: "Story Bible v1.5 \xA7H.5 M30"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: 
+  objectives:
+  - {fileID: 11400000, guid: 47291d16148694ea895c59f67c46814a, type: 2}
+  - {fileID: 11400000, guid: efe80a2c0952b4fba9a2a8b153ef187c, type: 2}
+  - {fileID: 11400000, guid: b896463e24ed74cefb8fe17a791d4bb1, type: 2}
+  - {fileID: 11400000, guid: 0e471991e61ba4961b2e9ad5517f4f2e, type: 2}
+  - {fileID: 11400000, guid: 29b8f0ef6ca7b44008df7956aa944bd2, type: 2}
+  - {fileID: 11400000, guid: 6560281eed97241ef86ff12e9ac138b7, type: 2}
+  - {fileID: 11400000, guid: 0aacbd4ed96ba426680a390b28be90cd, type: 2}
+  triggers:
+  - id: TR_M30_reach_listeners_gallery
+    type: 3
+    target: D23:M30:reach_listeners_gallery
+    effect: 0
+    effectTarget: M30_reach_listeners_gallery
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M30_arm_counterweight
+    type: 3
+    target: D23:M30:arm_counterweight
+    effect: 0
+    effectTarget: M30_arm_counterweight
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M30_keep_choir_calm
+    type: 3
+    target: D23:M30:keep_choir_calm
+    effect: 0
+    effectTarget: M30_keep_choir_calm
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M30_survive_throat_shaft
+    type: 3
+    target: D23:M30:survive_throat_shaft
+    effect: 0
+    effectTarget: M30_survive_throat_shaft
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M30_speak_cantor
+    type: 3
+    target: D23:M30:speak_cantor
+    effect: 0
+    effectTarget: M30_speak_cantor
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M30_evacuate_choir
+    type: 3
+    target: D23:M30:evacuate_choir
+    effect: 0
+    effectTarget: M30_evacuate_choir
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M30_recover_gallery_page_already_held
+    type: 3
+    target: D23:M30:recover_gallery_page_already_held
+    effect: 0
+    effectTarget: M30_recover_gallery_page_already_held
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M29
+  savePoints:
+  - id: SP_M30
+    label: Hollows / Lumen / Cormorant Tower
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M30_Playable
+  - D23_Mission_M30_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m30.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-5
+  - d23-campaign

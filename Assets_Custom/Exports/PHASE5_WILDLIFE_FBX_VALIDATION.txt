@@ -1,0 +1,29 @@
+LAST SIGNAL PHASE 5 WILDLIFE FBX ROUND-TRIP VALIDATION
+
+PASS  ANI_ToqueMacaque_A
+      armatures=1 bones=25 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Climb', 'ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Eat', 'ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Flee', 'ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Graze', 'ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Idle', 'ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Look', 'ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Run', 'ANI_ToqueMacaque_A_Rig|ANI_ToqueMacaque_A_Rig|Walk']
+PASS  ANI_WildBoar_A
+      armatures=1 bones=19 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_WildBoar_A_Rig|ANI_WildBoar_A_Rig|Eat', 'ANI_WildBoar_A_Rig|ANI_WildBoar_A_Rig|Flee', 'ANI_WildBoar_A_Rig|ANI_WildBoar_A_Rig|Graze', 'ANI_WildBoar_A_Rig|ANI_WildBoar_A_Rig|Idle', 'ANI_WildBoar_A_Rig|ANI_WildBoar_A_Rig|Look', 'ANI_WildBoar_A_Rig|ANI_WildBoar_A_Rig|Run', 'ANI_WildBoar_A_Rig|ANI_WildBoar_A_Rig|Walk']
+PASS  ANI_AxisDeer_A
+      armatures=1 bones=19 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_AxisDeer_A_Rig|ANI_AxisDeer_A_Rig|Eat', 'ANI_AxisDeer_A_Rig|ANI_AxisDeer_A_Rig|Flee', 'ANI_AxisDeer_A_Rig|ANI_AxisDeer_A_Rig|Graze', 'ANI_AxisDeer_A_Rig|ANI_AxisDeer_A_Rig|Idle', 'ANI_AxisDeer_A_Rig|ANI_AxisDeer_A_Rig|Look', 'ANI_AxisDeer_A_Rig|ANI_AxisDeer_A_Rig|Run', 'ANI_AxisDeer_A_Rig|ANI_AxisDeer_A_Rig|Walk']
+PASS  ANI_MonitorLizard_A
+      armatures=1 bones=21 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Eat', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Flee', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Graze', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Idle', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Look', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Run', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Swim', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|TongueFlick', 'ANI_MonitorLizard_A_Rig|ANI_MonitorLizard_A_Rig|Walk']
+PASS  ANI_Junglefowl_A
+      armatures=1 bones=12 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Call', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Flap', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Fly', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Idle', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Look', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Peck', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|PerchIdle', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Run', 'ANI_Junglefowl_A_Rig|ANI_Junglefowl_A_Rig|Walk']
+PASS  ANI_GreyHornbill_A
+      armatures=1 bones=12 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Call', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Flap', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Fly', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Idle', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Look', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Peck', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|PerchIdle', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Run', 'ANI_GreyHornbill_A_Rig|ANI_GreyHornbill_A_Rig|Walk']
+PASS  ANI_LandCrab_A
+      armatures=1 bones=22 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_LandCrab_A_Rig|ANI_LandCrab_A_Rig|Claw', 'ANI_LandCrab_A_Rig|ANI_LandCrab_A_Rig|Flee', 'ANI_LandCrab_A_Rig|ANI_LandCrab_A_Rig|Idle', 'ANI_LandCrab_A_Rig|ANI_LandCrab_A_Rig|Scuttle']
+PASS  ANI_BirdwingButterfly_A
+      armatures=1 bones=6 meshes=3 skinned=3 lods=['LOD0', 'LOD1', 'LOD2']
+      actions=['ANI_BirdwingButterfly_A_Rig|ANI_BirdwingButterfly_A_Rig|Flutter', 'ANI_BirdwingButterfly_A_Rig|ANI_BirdwingButterfly_A_Rig|Rest']
+
+SUMMARY: 0 failures
+RESULT: PASS

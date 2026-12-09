@@ -1,0 +1,12 @@
+{
+  "phase": "D23",
+  "platform": "macOS Intel",
+  "architecture": "x64",
+  "output": "/Users/ridma/Games/LAST_SIGNAL_BUILDS/D23/macOS/Intel/LAST_SIGNAL_D23_macOS_Intel.app",
+  "result": "SUCCESS",
+  "errors": 0,
+  "warnings": 1,
+  "size_bytes": 817374992,
+  "seconds": 31.6,
+  "runtime_tested": true
+}

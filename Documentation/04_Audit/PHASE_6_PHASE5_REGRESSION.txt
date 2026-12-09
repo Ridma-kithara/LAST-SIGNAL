@@ -1,0 +1,22 @@
+LAST SIGNAL — Phase 6 Phase 5 regression
+Date: 2026-12-02
+Command:
+  Unity -batchmode -nographics -projectPath UnityProject \
+    -executeMethod LastSignal.EditorTools.Phase5Validation.ValidateAll -quit
+
+Exit code: 0
+Report: Documentation/04_Audit/PHASE_5_VALIDATION_REPORT.txt
+Checks: 148 PASS / 0 FAIL
+
+The frozen Phase 5 scene still passes its full validation after Phase 6.
+Phase 5 scene SHA-256 after the run:
+  6efece1283c088f118e9be9923e59193cad941f18f9b69214673d64d5814d141
+Phase 5 completion report SHA-256:
+  45bd3842636b7163414bce71d3a52eef572eb34cfd4591aac08c60afd1f1bfb0
+
+Both hashes match the frozen Phase 5 values. The PARTIALLY COMPLETE Phase 5
+verdict and its report were not modified. Phase 6 is a separate scene.
+
+Final re-run: repeated after the last Phase 6 build refresh. Exit 0, same
+148/148 result. The Phase 5 scene and report hashes still match the frozen
+values above.

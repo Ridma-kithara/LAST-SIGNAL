@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ec3cb81022e745148a1fda0838686c0, type: 3}
+  m_Name: FRM_OVERSIGHT
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.FrameDefinition
+  id: FRM_OVERSIGHT
+  displayName: Plain + Oversight
+  frameTypeCode: 0x02
+  symbolCount: 64
+  bitCount: 384
+  demand: 1
+  canonSource: "Story Bible v1.5 \xA7J.5 (Standing Watch ending; a plain transmission under Meridian or PSN oversight.)"
+  fields:
+  - name: Sync
+    symbols: 4
+    bits: 24
+    notes: 
+  - name: Frame type
+    symbols: 2
+    bits: 12
+    notes: Oversight = 0x02
+  - name: Station ID
+    symbols: 4
+    bits: 24
+    notes: 
+  - name: Position
+    symbols: 5
+    bits: 30
+    notes: 
+  - name: Nature
+    symbols: 2
+    bits: 12
+    notes: 
+  - name: Time
+    symbols: 3
+    bits: 18
+    notes: 
+  - name: Sequence
+    symbols: 2
+    bits: 12
+    notes: 
+  - name: Oversight ID
+    symbols: 6
+    bits: 36
+    notes: 32-bit ID + 4 pad
+  - name: Signature
+    symbols: 10
+    bits: 60
+    notes: 56-bit signature + 4 pad
+  - name: 'Critical block: message word'
+    symbols: 3
+    bits: 18
+    notes: 
+  - name: 'Critical block: FEC'
+    symbols: 6
+    bits: 36
+    notes: 18 info + 18 parity
+  - name: Repeat of block 10-11
+    symbols: 6
+    bits: 36
+    notes: One copy
+  - name: Message body
+    symbols: 9
+    bits: 54
+    notes: Extended codebook and qualifiers
+  - name: Reserved
+    symbols: 2
+    bits: 12
+    notes: 
+  gates:
+  - id: standing_watch
+    description: Standing Watch
+    condition: Oversight ID and signature present; transmission supervised

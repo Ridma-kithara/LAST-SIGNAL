@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_Radio_Prototype
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: military_radio_prototype_alternative
+  displayName: Vintage Radio Transceiver (Poly Haven) - PROTOTYPE ONLY
+  publisher: Poly Haven (Mateusz Sadek)
+  licence: CC0 1.0
+  licenceUrl: https://polyhaven.com/license
+  sourceUrl: https://polyhaven.com/a/vintage_radio_transceiver
+  attribution: 'CC0 1.0; credit retained voluntarily: Vintage Radio Transceiver by Mateusz Sadek, Poly Haven.'
+  originalArchive: vintage_radio_transceiver_2k.fbx
+  originalSha256: 739abdfe223e8e7250b4f67ef70d23af04d929e274e17bd537adc2831069e9b4
+  acquisitionStatus: ALTERNATIVE_FOR_PROTOTYPE_ONLY
+  integrationStatus: IMPORTED_AS_PROTOTYPE_ONLY
+  isOfficialGamoraAsset: 0
+  notes: NOT an official GAMORA asset and does not satisfy requirement 7. It is a prototype stand-in only. LOD0 is the full 42,350-triangle model; LOD1 is a single box impostor for distance. The official Military Radio remains PAID_NOT_ACQUIRED.

@@ -1,0 +1,27 @@
+BRIDGE - ATTRIBUTION NOTICE
+===========================
+
+Asset:  Bridge
+Author: kakoyto
+Source: https://www.fab.com/listings/71b99663-eed6-40e0-9674-96b218efc974
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence deed: https://creativecommons.org/licenses/by/4.0/
+Downloaded: 2026-11-30 via the authenticated Fab My Library session.
+
+Required credit line:
+  "Bridge" by kakoyto, licensed under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/)
+
+Changes made for LAST SIGNAL:
+  - Imported into Unity 6 (6000.6.7f1) as an FBX.
+  - Textures resized to a 2048 maximum on import for Intel Mac performance.
+  - URP Lit materials authored in Unity (original textures unchanged in Original/).
+  - The converted FBX contains a small diorama; the Earth and Water environment
+    meshes were excluded from the Unity prefab. The Bridge mesh itself is intact.
+  - The prefab is normalised only for the verification scene; gameplay scale is
+    not yet decided.
+
+Evidence of the licence:
+  Documentation/Assets/_evidence/phase2_20261130/cc_by_4_0_deed.html
+  Documentation/Assets/_evidence/phase2_20261130/cc_licenses_list.html
+  Documentation/Assets/_evidence/phase1_20261130/bridge.html

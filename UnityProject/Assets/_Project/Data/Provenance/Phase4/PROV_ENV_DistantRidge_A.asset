@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV_ENV_DistantRidge_A
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: CUSTOM_ENV_DistantRidge_A
+  displayName: ENV_DistantRidge_A
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Authored procedurally in Blender 4.5 LTS by UnityProject/Tools/Blender/generate_environment_assets.py.
+  originalArchive: Assets_Custom/Blender/Environment/ENV_DistantRidge_A.blend
+  originalSha256: c76246e077d0fe70a6d614cfe43755c2fae553f1a163515827f1a62e99d14d2c
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: PHASE4_FOLLOWUP_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Category: Environment; 548 / 0 / 0 triangles (LOD0/1/2); 88 x 18 x 17.645 m; textures from the custom procedural library.'

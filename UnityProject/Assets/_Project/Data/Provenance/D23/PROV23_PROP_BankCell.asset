@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d2654c761b2546a0accddf0b18e02ef, type: 3}
+  m_Name: PROV23_PROP_BankCell
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Provenance.AssetProvenanceRecord
+  assetKey: D23_PROP_BankCell
+  displayName: PROP_BankCell
+  publisher: LAST SIGNAL (in-house)
+  licence: Project-owned original procedural asset
+  licenceUrl: 
+  sourceUrl: 
+  attribution: Authored in Blender 4.5 LTS by the LAST SIGNAL D23 tools.
+  originalArchive: Assets_Custom/Blender/D23/Props/PROP_BankCell.blend
+  originalSha256: 381f89e1d22df5a90d8170e6a57f95b196a6fb49ec500e276adf251b64ff69b4
+  acquisitionStatus: CREATED_IN_HOUSE
+  integrationStatus: D23_INTEGRATED
+  isOfficialGamoraAsset: 0
+  notes: 'Original LAST SIGNAL in-house Blender design built from project-owned primitives and material parameters. No downloaded or third-party model, no scanned object. Category: PROP. Original in-house interpretation; not a scan.'

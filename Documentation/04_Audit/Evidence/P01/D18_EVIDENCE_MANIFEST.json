@@ -1,0 +1,119 @@
+{
+  "generated": "2026-12-06T08:28:18.196483+00:00",
+  "files": [
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/Audio/AudioDirector.cs",
+      "bytes": 11412,
+      "sha256": "d51db4f874239ad480988fa5067fdd9866a009e79cf315a71949ae0163380a80"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/NarrativeModels.cs",
+      "bytes": 12013,
+      "sha256": "ad8b9f85847199c1798eb0187c0c357350414c88207c75bc4e4fb95d361ba3fb"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/NarrativeUIKit.cs",
+      "bytes": 8196,
+      "sha256": "6e6555d267a8cad9181976fe63a1d8b55bf08585f599c00d70e62a25a1d75242"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/DialogueRunner.cs",
+      "bytes": 25259,
+      "sha256": "40f1d218d748b54040fb1549f3f4b8c1a9de21a26cc09f588142262557404413"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/RadioSystem.cs",
+      "bytes": 32564,
+      "sha256": "ebac0ea3d55bc4beef77489cdde614035d237290c0775670a12e3fbbaa5b82be"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/FrameConsole.cs",
+      "bytes": 22845,
+      "sha256": "5e44cb3fb60fa03ca8dca3caf2539532921c15301066b60cec130f30b683d8b2"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/CampaignArchive.cs",
+      "bytes": 23568,
+      "sha256": "9d944958cfd08702678972b8451a2d90bbb4b282ad463aa6854913885faa13e7"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/NarrativeRuntime.cs",
+      "bytes": 9798,
+      "sha256": "e3be450b3ce74704ebc8c100d08f45edd88e0cac247e57fcf1b27ead88d636e8"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Scripts/UI/PlayerFootstepAudio.cs",
+      "bytes": 4446,
+      "sha256": "68fcb61dce0f64b2cb9efe9949ce984e854b49515d9bac3826a66a4e4f72ef3d"
+    },
+    {
+      "path": "UnityProject/Assets/_Project/Resources/Data/campaign_manifest.json",
+      "bytes": 64568,
+      "sha256": "3e008f5bbbcf6b3a7a27c6025596723f0ebe741e276c88afa8e70d5e5d356328"
+    },
+    {
+      "path": "UnityProject/Tools/Audio/generate_d18_audio.py",
+      "bytes": 15093,
+      "sha256": "63e2b51e7ab4ad8165e940aa5154e9ff48c9d2cc25196b9514e8ddadcb4faa7e"
+    },
+    {
+      "path": "UnityProject/Tools/Content/build_campaign_manifest.py",
+      "bytes": 8158,
+      "sha256": "bca2d01668187d1e069e7dd2c5debbe55dc91820bab06e1198a2b6f644c6e2f6"
+    },
+    {
+      "path": "UnityProject/Tools/Content/build_traceability_matrix.py",
+      "bytes": 14991,
+      "sha256": "79723692e92a7e5da436ed7e04c2ef70bdff14a233052165135bd14f54091289"
+    },
+    {
+      "path": "Documentation/04_Audit/STORY_TO_GAME_TRACEABILITY_MATRIX_v1.0.md",
+      "bytes": 181015,
+      "sha256": "9367f1cf962c5445d8e3b7039b7f0f51300f1a6ef3b41f54577ee197601d9079"
+    },
+    {
+      "path": "Documentation/04_Audit/STORY_TO_GAME_TRACEABILITY_MATRIX_v1.0.csv",
+      "bytes": 170313,
+      "sha256": "f7fefc18f58c1de11704860046db3dcc1caedf49077c1d67c8afb71643209285"
+    },
+    {
+      "path": "Documentation/04_Audit/D18_CONSOLIDATED_EXECUTION_REPORT_v1.0.md",
+      "bytes": 16440,
+      "sha256": "1ddd782341bbb965f41bf1e108f2e3be196b972a806d73cb024f4a1d56ed5652"
+    },
+    {
+      "path": "Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json",
+      "bytes": 247565,
+      "sha256": "7a557c0912b06879b1502e7522da1adde83233f2fce35e6737a97ccd6bd18962"
+    },
+    {
+      "path": "Documentation/04_Audit/Evidence/P01/D18_EDITMODE_RESULTS.xml",
+      "bytes": 80390,
+      "sha256": "78a5b3df6cd9601066ebcf9eda4e72603c21162fe7616cb54bb776ecc693c3dd"
+    },
+    {
+      "path": "Documentation/04_Audit/Evidence/P01/D18_PLAYMODE_RESULTS.xml",
+      "bytes": 152963,
+      "sha256": "301f49be17b23abf733bcb6d31833a2cba105459e4a72d7d1e910a5fc37a334f"
+    },
+    {
+      "path": "Documentation/04_Audit/Evidence/P01/D18_BUILT_PLAYER_STARTUP_VERIFY.log",
+      "bytes": 24957,
+      "sha256": "b58a884b85534fa0b9f234c0eb7bccc0c16747fb9e884a2ec5e96b0b3eb79ce1"
+    },
+    {
+      "path": "Documentation/04_Audit/Evidence/P01/D18_BUILT_PLAYER_SMOKE_FINAL.log",
+      "bytes": 180474,
+      "sha256": "7cd0f3c3df4744772022f51122253c77e7c2bfd7a291783f3bcbd892dc86a0b9"
+    },
+    {
+      "path": "Documentation/04_Audit/P01_BUILD_REPORT.json",
+      "bytes": 902,
+      "sha256": "5dacd899be9b78f6b7e68d2f9de26777fae3459b501f1746a62faef2e98cd15c"
+    }
+  ],
+  "audio": {
+    "count": 48,
+    "bytes": 25765316
+  }
+}

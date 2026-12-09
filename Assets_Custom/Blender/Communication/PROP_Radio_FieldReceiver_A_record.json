@@ -1,0 +1,25 @@
+{
+  "name": "PROP_Radio_FieldReceiver_A",
+  "category": "Communication",
+  "blend": "Assets_Custom/Blender/Communication/PROP_Radio_FieldReceiver_A.blend",
+  "fbx": "Assets_Custom/Exports/Communication/PROP_Radio_FieldReceiver_A.fbx",
+  "lod1_fbx": "Assets_Custom/Exports/Communication/PROP_Radio_FieldReceiver_A_LOD1.fbx",
+  "lod2_fbx": "Assets_Custom/Exports/Communication/PROP_Radio_FieldReceiver_A_LOD2.fbx",
+  "width_m": 0.387,
+  "depth_m": 0.378,
+  "height_m": 1.092,
+  "triangles": 9224,
+  "lod1_triangles": 3505,
+  "lod2_triangles": 1291,
+  "materials": [
+    "MAT_Radio_Paint_4K",
+    "MAT_Radio_DarkPlastic",
+    "MAT_Radio_Rubber_4K",
+    "MAT_Radio_Metal_4K",
+    "MAT_Radio_Screen",
+    "MAT_Radio_DisplayInk",
+    "MAT_Radio_Label_4K"
+  ],
+  "preview": "Assets_Custom/Previews/PROP_Radio_FieldReceiver_A.png",
+  "origin": "Original LAST SIGNAL procedural asset (not the GAMORA Fab Military Radio)"
+}

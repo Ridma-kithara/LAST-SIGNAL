@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M24
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M24
+  title: THE ASH TRAIL
+  act: 4
+  regionId: cinder_ridge
+  estimatedMinutes: 16
+  summary: Recover the final component and hand C to someone else.
+  location: Cinder Ridge
+  canonSource: "Story Bible v1.5 \xA7H.4 M24"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M25
+  objectives:
+  - {fileID: 11400000, guid: 63440b1c09c4841c68456ce1039a3c88, type: 2}
+  - {fileID: 11400000, guid: 939fb651921224655b3545f2926a8350, type: 2}
+  - {fileID: 11400000, guid: 4d0b86934bc0a416bbf79b4cba8e55e4, type: 2}
+  - {fileID: 11400000, guid: 35c509cbca7a0413eb91c93c7e183792, type: 2}
+  - {fileID: 11400000, guid: ed9d358315e324c7190b0b5190ff2727, type: 2}
+  - {fileID: 11400000, guid: 690cd4ab344584df7bc1e188f7794dbd, type: 2}
+  - {fileID: 11400000, guid: dd9a5f19b2eed45c2b6aa4bba91dd60d, type: 2}
+  - {fileID: 11400000, guid: 02b6c187b73aa45fda8628bd71b27e6e, type: 2}
+  - {fileID: 11400000, guid: 6e6951a4b72b24d63b9500d061661f04, type: 2}
+  triggers:
+  - id: TR_M24_climb_ash_trail
+    type: 3
+    target: D23:M24:climb_ash_trail
+    effect: 0
+    effectTarget: M24_climb_ash_trail
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_open_survey_cache
+    type: 3
+    target: D23:M24:open_survey_cache
+    effect: 0
+    effectTarget: M24_open_survey_cache
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_recover_component_d
+    type: 3
+    target: D23:M24:recover_component_d
+    effect: 0
+    effectTarget: M24_recover_component_d
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_hand_c_nuwan
+    type: 3
+    target: D23:M24:hand_c_nuwan
+    effect: 0
+    effectTarget: M24_hand_c_nuwan
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_avoid_observation_post
+    type: 3
+    target: D23:M24:avoid_observation_post
+    effect: 0
+    effectTarget: M24_avoid_observation_post
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_secure_d_descent
+    type: 3
+    target: D23:M24:secure_d_descent
+    effect: 0
+    effectTarget: M24_secure_d_descent
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_read_survey_log
+    type: 3
+    target: D23:M24:read_survey_log
+    effect: 0
+    effectTarget: M24_read_survey_log
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_mark_safe_route_porters
+    type: 3
+    target: D23:M24:mark_safe_route_porters
+    effect: 0
+    effectTarget: M24_mark_safe_route_porters
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M24_disable_ridge_mast
+    type: 3
+    target: D23:M24:disable_ridge_mast
+    effect: 0
+    effectTarget: M24_disable_ridge_mast
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M23
+  savePoints:
+  - id: SP_M24
+    label: Cinder Ridge
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M24_Playable
+  - D23_Mission_M24_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m24.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-4
+  - d23-campaign

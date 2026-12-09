@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.9697556">
+  <test-suite type="TestSuite" id="1047" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="33" result="Failed" site="Child" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.969756" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1041" name="NexusForge.Tests.PlayMode.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/NexusForge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="33" result="Failed" site="Child" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.958723" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="26382" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1042" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="33" result="Failed" site="Child" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.957352" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1043" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="33" result="Failed" site="Child" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.956326" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1044" name="PlayMode" fullname="LastSignal.Tests.PlayMode" runstate="Runnable" testcasecount="33" result="Failed" site="Child" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.955185" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1035" name="Phase7AB3PlayModeTests" fullname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" classname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.952947" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1038" name="Bridge_PhysicalCrossingSetsTheCrossedFlag" fullname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests.Bridge_PhysicalCrossingSetsTheCrossedFlag" methodname="Bridge_PhysicalCrossingSetsTheCrossedFlag" classname="LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests" runstate="Runnable" seed="77996846" result="Failed" start-time="2026-12-04 06:05:54Z" end-time="2026-12-04 06:06:04Z" duration="9.935846" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Walking the physical deck did not record a legal crossing.
+  Expected: True
+  But was:  False
+]]></message>
+                  <stack-trace><![CDATA[at LastSignal.Tests.PlayMode.Phase7AB3PlayModeTests+<Bridge_PhysicalCrossingSetsTheCrossedFlag>d__11.MoveNext () [0x004b6] in /Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Assets/Tests/PlayMode/Phase7AB3PlayModeTests.cs:236
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@ee3fe9477490/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[[QUALITY] preset 3 (Ultra); GPU AMD Radeon Pro 5500M, 8176 MB, screen 640x480
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] trigger center=(0.00, 3.60, -46.00) size=(1.90, 1.00, 8.00) start=(0.00, 3.22, -55.00) cameraForward=(-0.10, -0.24, 0.97) motorForward=(0.00, 0.00, 1.00)
+[B3TEST] i=0 pos=(0.00, 3.22, -54.99) ccBounds=Center: (0.00, 4.08, -54.99), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=30 pos=(-0.13, 3.22, -53.74) ccBounds=Center: (-0.13, 4.08, -53.74), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=60 pos=(-0.27, 3.22, -52.39) ccBounds=Center: (-0.27, 4.08, -52.39), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=90 pos=(-0.41, 3.20, -51.04) ccBounds=Center: (-0.41, 4.06, -51.04), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=120 pos=(-0.43, 3.22, -49.93) ccBounds=Center: (-0.43, 4.08, -49.93), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=150 pos=(-0.45, 4.08, -48.66) ccBounds=Center: (-0.45, 4.94, -48.66), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=180 pos=(-0.59, 4.08, -47.30) ccBounds=Center: (-0.59, 4.94, -47.30), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=210 pos=(-0.74, 4.08, -45.95) ccBounds=Center: (-0.74, 4.94, -45.95), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=240 pos=(-0.89, 4.06, -44.59) ccBounds=Center: (-0.89, 4.92, -44.59), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=270 pos=(-1.04, 3.85, -43.24) ccBounds=Center: (-1.04, 4.71, -43.24), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=300 pos=(-1.19, 2.74, -41.89) ccBounds=Center: (-1.19, 3.60, -41.89), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=330 pos=(-1.37, 2.73, -40.54) ccBounds=Center: (-1.37, 3.59, -40.54), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=360 pos=(-1.52, 4.13, -39.19) ccBounds=Center: (-1.52, 4.99, -39.19), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] i=390 pos=(-1.68, 5.14, -37.84) ccBounds=Center: (-1.68, 6.00, -37.84), Extents: (0.30, 0.86, 0.30)
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[B3TEST] end=(-1.84, 5.47, -36.48) lowest=(-1.33, 2.40, -40.90) furthest=(-1.83, 5.47, -36.53) crossings=0 refusals=0 hasCrossed=False
+Saving results to: /Users/ridma/Library/Application Support/RK VANTAGE GAMES/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,1772 @@
+{
+  "schema": "last-signal.campaign-manifest/1",
+  "generatedFrom": {
+    "storyBible": "LAST_SIGNAL_Story_Bible_Part_1_v1.5.md",
+    "productionBible": "LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.4.md"
+  },
+  "canon": {
+    "islandKm2": 214.0,
+    "playableKm2": 70.3,
+    "scenicKm2": 143.7,
+    "mountVessaMetres": 780,
+    "campaignMinutes": 486,
+    "d12Minutes": 12
+  },
+  "missions": [
+    {
+      "id": "M1",
+      "title": "DEAD AIR",
+      "act": "I",
+      "location": "Wreck Coast",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan Hale; Captain Idris Maren (recording)",
+      "factions": "None",
+      "purpose": "Establish Rowan, her competence, her injury and her reason to move inland. Introduce the hybrid camera, the interaction grammar and the first mystery: a voice in the static and a tower light that answers.",
+      "summary": "Northway Survey 7 comes down in a squall off the southwest coast. Rowan wakes in a flooding cockpit with broken ribs and a lacerated forearm. Maren, the pilot, gets her out and goes back for the beacon. The aircraft breaks apart. Rowan reaches the beach, treats her injuries and climbs to high ground, where she sees a light blink once on a distant tower. Her emergency beacon cannot acquire a channel. In the static she hears a fragment of a voice she thinks she knows.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Escape the cockpit."
+        },
+        {
+          "kind": "primary",
+          "text": "Reach the beach."
+        },
+        {
+          "kind": "primary",
+          "text": "Treat the forearm wound and stabilise the ribs."
+        },
+        {
+          "kind": "primary",
+          "text": "Find shelter before nightfall."
+        },
+        {
+          "kind": "sub",
+          "text": "Recover the emergency flare."
+        },
+        {
+          "kind": "sub",
+          "text": "Recover the multitool from the seat pocket."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the aircraft safety card (tutorial for inspection)."
+        }
+      ],
+      "playable": true,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M1"
+    },
+    {
+      "id": "M2",
+      "title": "THE WATCH THAT WASHED ASHORE",
+      "act": "I",
+      "location": "Wreck Coast",
+      "minutes": "10 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Maren (recording)",
+      "factions": "Harrow Salvage (implied)",
+      "purpose": "Give Rowan Tidewatch, confirm Maren's death, and plant the first hard evidence that the crash was connected to something on the island. Establish the cargo pod and Noor's letter.",
+      "summary": "At dawn Rowan returns to the wreck. The tide has shifted the fuselage. She bypasses a fuse to power the cockpit recorder, hears Maren's last two minutes, and finds his body still strapped in the pilot seat. In the tail section she finds a cargo pod that does not belong to the survey company: Harrow Salvage markings, an unlisted manifest, and a sealed packet addressed to her in Noor's handwriting. Tidewatch, the aircraft's rugged field terminal, survives in a shock case. Its first scan shows a repeating interference pattern from inland.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Return to the wreck."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover Tidewatch."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover Maren's flight log."
+        },
+        {
+          "kind": "primary",
+          "text": "Open the cargo pod."
+        },
+        {
+          "kind": "sub",
+          "text": "Power the cockpit recorder."
+        },
+        {
+          "kind": "sub",
+          "text": "Recover the emergency beacon for spare parts."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the aircraft's first-aid kit."
+        }
+      ],
+      "playable": true,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M2"
+    },
+    {
+      "id": "M3",
+      "title": "A PLACE TO BREATHE",
+      "act": "I",
+      "location": "Coastal shelter",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan",
+      "factions": "None",
+      "purpose": "Teach the survival loop and establish the island's older human history. Give the player a safe rest point and the first Tide Keeper symbol.",
+      "summary": "Rowan secures the dune shelter. She collects water, builds a filter, finds food, repairs the roof and sleeps. In the shelter's lintel she finds a carved wave and three short lines: a Tide Keeper route marker. Tidewatch records a second interference pattern, this one rhythmic, like a pulse.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Secure drinking water."
+        },
+        {
+          "kind": "primary",
+          "text": "Secure food."
+        },
+        {
+          "kind": "primary",
+          "text": "Repair the shelter roof."
+        },
+        {
+          "kind": "primary",
+          "text": "Rest until morning."
+        },
+        {
+          "kind": "sub",
+          "text": "Build a water filter."
+        },
+        {
+          "kind": "sub",
+          "text": "Build a fire."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the shelter's carvings."
+        }
+      ],
+      "playable": true,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M3"
+    },
+    {
+      "id": "M4",
+      "title": "FOOTPRINTS IN THE SALT",
+      "act": "I",
+      "location": "Wreck Coast to Tideline approach",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Isha Wren; Lieutenant Soren Vask (voice)",
+      "factions": "Warden Corps; Driftward",
+      "purpose": "Reveal that the island is inhabited, that the crash is being watched, and that the Warden Corps is not a rescue party. Introduce Isha and Vask's dissent.",
+      "summary": "Fresh footprints lead away from the wreck. Rowan follows them north, avoiding a Warden patrol, and finds a dropped supply pouch with Warden rations and a radio. The radio carries a voice warning an unseen person not to approach the wreck. The footprints belong to Isha, who has been watching the crash site for Driftward. She does not reveal herself unless Rowan proves she is not Warden.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Follow the footprints."
+        },
+        {
+          "kind": "primary",
+          "text": "Avoid the Warden patrol."
+        },
+        {
+          "kind": "primary",
+          "text": "Cross the broken footbridge."
+        },
+        {
+          "kind": "primary",
+          "text": "Reach the Tideline approach."
+        },
+        {
+          "kind": "sub",
+          "text": "Recover the supply pouch."
+        },
+        {
+          "kind": "optional",
+          "text": "Listen to the full radio warning."
+        },
+        {
+          "kind": "optional",
+          "text": "Leave the pouch undisturbed."
+        }
+      ],
+      "playable": true,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M4"
+    },
+    {
+      "id": "M5",
+      "title": "THE PEOPLE OF TIDELINE",
+      "act": "I",
+      "location": "Tideline Camp",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Nuwan Karunaratne; Isha Wren; Miri Tal",
+      "factions": "Driftward",
+      "purpose": "Establish the social hub, the missing-persons wall, and the cost of the island's silence. Earn Nuwan's trust and the camp map.",
+      "summary": "Isha brings Rowan into Tideline. The camp is wary. Nuwan refuses to help until Rowan proves the crash was not followed by Warden patrols. Rowan repairs the water collector, brings medicine from the clinic stores and eats with the community. On the missing wall she sees Noor's photograph, dated two years ago. Nuwan admits the island has been \"quiet\" whenever ships disappear.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Gain entry to the camp."
+        },
+        {
+          "kind": "primary",
+          "text": "Repair the water collector."
+        },
+        {
+          "kind": "primary",
+          "text": "Bring medical supplies to Miri."
+        },
+        {
+          "kind": "primary",
+          "text": "Earn Nuwan's trust."
+        },
+        {
+          "kind": "sub",
+          "text": "Attend the communal meal."
+        },
+        {
+          "kind": "sub",
+          "text": "Examine the missing wall."
+        },
+        {
+          "kind": "optional",
+          "text": "Help Miri with a patient."
+        },
+        {
+          "kind": "optional",
+          "text": "Trade for a better water bottle."
+        }
+      ],
+      "playable": true,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M5"
+    },
+    {
+      "id": "M6",
+      "title": "THE FIRST RELAY",
+      "act": "I",
+      "location": "Tideline ridge",
+      "minutes": "14 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Isha Wren; Warden search team",
+      "factions": "Driftward; Warden Corps",
+      "purpose": "Prove the silence is deliberate, unlock the wider island map, and close Act I on a note of sabotage.",
+      "summary": "A local Driftward relay can receive but not transmit. Rowan climbs the ridge to inspect it and finds the cable cut cleanly, not torn by weather. She splices it, aligns the antenna and survives a Warden search. The relay picks up a burst containing the words \"quiet window\" and a timestamp. The island is being deliberately silenced.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Climb to the relay."
+        },
+        {
+          "kind": "primary",
+          "text": "Repair the cable splice."
+        },
+        {
+          "kind": "primary",
+          "text": "Align the antenna."
+        },
+        {
+          "kind": "primary",
+          "text": "Survive the Warden search."
+        },
+        {
+          "kind": "sub",
+          "text": "Decode the burst."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the relay's maintenance log."
+        },
+        {
+          "kind": "optional",
+          "text": "Send a test transmission."
+        }
+      ],
+      "playable": true,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M6"
+    },
+    {
+      "id": "M7",
+      "title": "THE CUTTER",
+      "act": "II",
+      "location": "Greenroof Jungle",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Isha (radio)",
+      "factions": "Driftward",
+      "purpose": "Unlock the Field Cutter, open the jungle routes, and introduce the Quiet Limit gauge as a persistent interface element.",
+      "summary": "A blocked route into the Greenroof basin forces Rowan to detour to an abandoned ranger station. The station's tool case holds a Field Cutter, but its battery is dead and its blade is seized. Rowan restores both, clears the marked Hum Zones and opens a shortcut. From this mission onward, Tidewatch displays the Quiet Limit gauge: a live estimate of the final burst's energy demand against the bank's capacity.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Reach the ranger station."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover the Field Cutter."
+        },
+        {
+          "kind": "primary",
+          "text": "Restore the cutter's battery."
+        },
+        {
+          "kind": "primary",
+          "text": "Clear the marked Hum Zones."
+        },
+        {
+          "kind": "sub",
+          "text": "Free the seized blade."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the ranger log."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the station's medical cache."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M7"
+    },
+    {
+      "id": "M8",
+      "title": "GREEN ROOF",
+      "act": "II",
+      "location": "Greenroof Jungle",
+      "minutes": "14 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Old Pell (optional)",
+      "factions": "None",
+      "purpose": "Teach route reading and temporary construction; deepen the Tide Keeper history; introduce Old Pell and the idea that the island's dead ends are connected.",
+      "summary": "Rowan crosses a dense basin where rain channels and unstable ground make the direct route unsafe. She builds a temporary crossing, collects medicinal plants and avoids a wildlife encounter. A field recording in an old listening post mentions the Tide Keepers and their listening practices. On the rim she may find Old Pell's hut.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Cross the rain basin."
+        },
+        {
+          "kind": "primary",
+          "text": "Build a temporary crossing."
+        },
+        {
+          "kind": "primary",
+          "text": "Reach the northern rim."
+        },
+        {
+          "kind": "sub",
+          "text": "Collect medicinal plants."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid the wildlife trail."
+        },
+        {
+          "kind": "optional",
+          "text": "Find the listening post."
+        },
+        {
+          "kind": "optional",
+          "text": "Meet Old Pell."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M8"
+    },
+    {
+      "id": "M9",
+      "title": "THE SILVERFALL SPILLWAY",
+      "act": "II",
+      "location": "Silverfall Dam",
+      "minutes": "18 minutes (estimated, unverified)",
+      "components": "A \u2014 Power Regulator",
+      "characters": "Rowan; Warden patrol (optional)",
+      "factions": "Warden Corps",
+      "purpose": "Deliver the first Relay Chain component and teach the game's core repair fantasy: drain, route, install, restore.",
+      "summary": "Rowan reaches the dam and finds the spillway dry, the reservoir low and the service chamber flooded. Component A, the Power Regulator, sits in a sealed cradle in the lower gallery. Rowan drains the service passage, solves a gate and pressure puzzle, recovers A and installs it at the dam relay. The Lantern Page with A describes the regulator as \"the first breath\" of the chain.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Enter the dam service area."
+        },
+        {
+          "kind": "primary",
+          "text": "Drain the flooded service passage."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover Component A."
+        },
+        {
+          "kind": "primary",
+          "text": "Install A at the dam relay."
+        },
+        {
+          "kind": "sub",
+          "text": "Open the lower gallery gate."
+        },
+        {
+          "kind": "sub",
+          "text": "Stabilise the pressure."
+        },
+        {
+          "kind": "optional",
+          "text": "Disable the Silverfall Mast."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the maintenance log."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M9"
+    },
+    {
+      "id": "M10",
+      "title": "THE HARD PULSE",
+      "act": "II",
+      "location": "Dam control annex",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Warden sweep",
+      "factions": "Warden Corps; Harrow Salvage (records)",
+      "purpose": "Turn the interference into a timetable and connect Maren's flight to the quiet-window system. This is the act's evidentiary turn.",
+      "summary": "A scheduled power pulse threatens to overload the route. Rowan enters the control annex, decodes a timing chart, bypasses a locked cabinet and copies the Hard Pulse schedule to Tidewatch. In the same cabinet she finds the flight and schedule records for Northway Survey 7: two diversion requests, an approved northern lane, and a cargo manifest that does not match the survey contract.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Enter the control annex."
+        },
+        {
+          "kind": "primary",
+          "text": "Decode the timing chart."
+        },
+        {
+          "kind": "primary",
+          "text": "Bypass the locked cabinet."
+        },
+        {
+          "kind": "primary",
+          "text": "Copy the Hard Pulse schedule."
+        },
+        {
+          "kind": "sub",
+          "text": "Evade the Warden sweep."
+        },
+        {
+          "kind": "optional",
+          "text": "Copy the flight records."
+        },
+        {
+          "kind": "optional",
+          "text": "Restore the annex lights."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M10"
+    },
+    {
+      "id": "M11",
+      "title": "THE FLOODED WARD",
+      "act": "II",
+      "location": "Meridian Annex outskirts",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Miri (radio)",
+      "factions": "Meridian Remnants (records)",
+      "purpose": "Make Noor's presence concrete. Show the human cost of the station's secrecy and give the player a reason to enter the Annex proper.",
+      "summary": "Rowan searches a partially flooded medical wing for supplies and finds signs that survivors were detained there. She restores emergency lighting, gathers medicine and opens a sealed patient archive. A patient log refers to a marine geophysicist transferred to Lumen two years earlier. The initials are N.H.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Enter the medical wing."
+        },
+        {
+          "kind": "primary",
+          "text": "Restore emergency lighting."
+        },
+        {
+          "kind": "primary",
+          "text": "Gather medicine for Driftward."
+        },
+        {
+          "kind": "primary",
+          "text": "Open the patient archive."
+        },
+        {
+          "kind": "sub",
+          "text": "Drain the ward."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the ward log, which carries Rusk's 1997 objection."
+        },
+        {
+          "kind": "optional",
+          "text": "Find the children's ward."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M11"
+    },
+    {
+      "id": "M12",
+      "title": "THE FARADAY POUCH",
+      "act": "II",
+      "location": "Meridian Annex laboratory",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Warden lockdown",
+      "factions": "Warden Corps; Meridian Remnants",
+      "purpose": "Give the player protection against the Hard Pulse and confirm that the Silence Field is powered and directional. This is the story's midpoint.",
+      "summary": "Rowan enters the laboratory block and finds a Faraday pouch in a shielded cabinet. A lab note explains that the field is selective, powered and directional \u2014 not an island-wide natural phenomenon. Rowan tests the pouch against a pulse source, triggers a security lockdown and escapes.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Enter the laboratory."
+        },
+        {
+          "kind": "primary",
+          "text": "Open the shielded cabinet."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover the Faraday pouch."
+        },
+        {
+          "kind": "primary",
+          "text": "Test the pouch against a pulse source."
+        },
+        {
+          "kind": "primary",
+          "text": "Escape the lockdown."
+        },
+        {
+          "kind": "sub",
+          "text": "Read the lab note."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the emitter schematic."
+        },
+        {
+          "kind": "optional",
+          "text": "Wipe the security log."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M12"
+    },
+    {
+      "id": "M13",
+      "title": "VAULT 9",
+      "act": "III",
+      "location": "Meridian Annex",
+      "minutes": "18 minutes (estimated, unverified)",
+      "components": "B \u2014 Final-Amplifier Tetrode",
+      "characters": "Rowan; Isha Wren; Warden patrols",
+      "factions": "Warden Corps; Driftward",
+      "purpose": "Deliver the second component, establish its fragility, and show that the chain now requires other people's hands.",
+      "summary": "Rowan infiltrates the Annex to reach Vault 9. She restores vault power, solves a mechanical lock and recovers Component B, the Final-Amplifier Tetrode, from a foam cradle. Isha arrives with a skiff team to take custody. A service log shows B was removed from the Tower chain after an unexplained overload. Isha carries B toward the Tideline Stash.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Infiltrate the Annex."
+        },
+        {
+          "kind": "primary",
+          "text": "Restore Vault 9 power."
+        },
+        {
+          "kind": "primary",
+          "text": "Open the vault."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover Component B."
+        },
+        {
+          "kind": "primary",
+          "text": "Hand B to Isha."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid the patrol sweep."
+        },
+        {
+          "kind": "sub",
+          "text": "Read the service log."
+        },
+        {
+          "kind": "optional",
+          "text": "Disable the Annex Mast."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the vault manifest."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M13"
+    },
+    {
+      "id": "M14",
+      "title": "THE QUIET WARDENS",
+      "act": "III",
+      "location": "Annex service road",
+      "minutes": "12 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Strand (radio); Vask (radio)",
+      "factions": "Warden Corps",
+      "purpose": "Reveal the Warden Corps' operational role in the cover-up and open the route to the Hollows.",
+      "summary": "Rowan intercepts a Warden patrol carrying a route order that contradicts the official evacuation story. The order directs patrols to keep civilians away from the Hollows during scheduled quiet windows. Rowan can steal or copy the order, avoid or confront the patrol, and escape. The order includes a map of the eastern Hollows approach.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Observe the patrol."
+        },
+        {
+          "kind": "primary",
+          "text": "Obtain the route order."
+        },
+        {
+          "kind": "primary",
+          "text": "Escape the service road."
+        },
+        {
+          "kind": "sub",
+          "text": "Copy the order without being seen."
+        },
+        {
+          "kind": "sub",
+          "text": "Learn the Hollows approach."
+        },
+        {
+          "kind": "optional",
+          "text": "Sabotage the truck."
+        },
+        {
+          "kind": "optional",
+          "text": "Disable the Annex Mast (if not already)."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M14"
+    },
+    {
+      "id": "M15",
+      "title": "THE LISTENERS' PATH",
+      "act": "III",
+      "location": "Hollows outer path",
+      "minutes": "14 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Hollow Choir; the Cantor (glimpsed)",
+      "factions": "Hollow Choir; Warden Corps",
+      "purpose": "Introduce the Hollows and the Choir, and teach sound-based navigation.",
+      "summary": "Rowan follows Tide Keeper markers toward the caves and is challenged by the Hollow Choir. She must interpret environmental sound cues, follow safe markers and avoid unstable resonant pockets. The Choir believes the caves are warning the island. Their fear is based on real acoustic changes.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Follow the Tide Keeper markers."
+        },
+        {
+          "kind": "primary",
+          "text": "Interpret the sound cues."
+        },
+        {
+          "kind": "primary",
+          "text": "Avoid the resonant pockets."
+        },
+        {
+          "kind": "primary",
+          "text": "Reach the Choir settlement."
+        },
+        {
+          "kind": "sub",
+          "text": "Light the route markers."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the fallen lantern."
+        },
+        {
+          "kind": "optional",
+          "text": "Map the outer path."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M15"
+    },
+    {
+      "id": "M16",
+      "title": "THE CANTOR'S TERMS",
+      "act": "III",
+      "location": "Hollow Choir settlement",
+      "minutes": "18 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Elan Ward / the Cantor; Nuwan (radio)",
+      "factions": "Hollow Choir",
+      "purpose": "Establish the Counterweight, the Sealed outcome and the Choir's conditional alliance.",
+      "summary": "The Cantor offers passage if Rowan helps stabilise a damaged listening chamber and returns a stolen page. Rowan repairs a resonant marker, retrieves the page and chooses dialogue that respects or dismisses the Choir. The Cantor reveals that a counterweight mechanism can reduce the final strain, but activating it will seal the Throat.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Speak with the Cantor."
+        },
+        {
+          "kind": "primary",
+          "text": "Stabilise the listening chamber."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover the stolen Gallery Page."
+        },
+        {
+          "kind": "primary",
+          "text": "Decide whether to accept the Choir's terms."
+        },
+        {
+          "kind": "sub",
+          "text": "Learn the Counterweight's location."
+        },
+        {
+          "kind": "optional",
+          "text": "Attend a listening ritual."
+        },
+        {
+          "kind": "optional",
+          "text": "Trade for cave supplies."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M16"
+    },
+    {
+      "id": "M17",
+      "title": "THE WATER UNDER STONE",
+      "act": "III",
+      "location": "Hollows lower passage",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Warden survey team; the Cantor (radio)",
+      "factions": "Warden Corps; Hollow Choir",
+      "purpose": "Reveal the Throat's fragility and recover the Gallery Page. Deepen the Safe/Sealed foreshadowing.",
+      "summary": "Rowan discovers an old route connecting the Hollows to the Meridian trade passage. A recent Warden team has disturbed the chamber. She navigates a cave traversal puzzle, manages light and sound, recovers the Gallery Page and escapes a rising-water event. A carved record describes the Throat as fragile, not divine: too much force can close it.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Enter the lower passage."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover the Gallery Page."
+        },
+        {
+          "kind": "primary",
+          "text": "Escape the rising water."
+        },
+        {
+          "kind": "sub",
+          "text": "Read the carved record."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid the Warden survey team."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover Rusk's instrument."
+        },
+        {
+          "kind": "optional",
+          "text": "Map the trade passage."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M17"
+    },
+    {
+      "id": "M18",
+      "title": "THE COUPLING NICHE",
+      "act": "III",
+      "location": "Hollows trade passage",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "C \u2014 Coupling Assembly",
+      "characters": "Rowan; Noor (recording); Nuwan (radio)",
+      "factions": "Hollow Choir; Driftward",
+      "purpose": "Deliver Component C, close Act III, and make the Quiet Limit warning explicit in Noor's voice.",
+      "summary": "Rowan recovers Component C, the Coupling Assembly, from a concealed niche and carries it to the Tideline Stash. The niche is protected by an acoustic alignment puzzle. Lantern Page C reads: \"The Throat has a limit.\" A small speaker in the niche triggers Noor's recorded voice: \"Don't shout, Rowan.\"",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Reach the coupling niche."
+        },
+        {
+          "kind": "primary",
+          "text": "Solve the acoustic alignment."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover Component C."
+        },
+        {
+          "kind": "primary",
+          "text": "Carry C to the Tideline Stash."
+        },
+        {
+          "kind": "sub",
+          "text": "Recover Lantern Page C."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid carrying another component."
+        },
+        {
+          "kind": "optional",
+          "text": "Trigger Noor's recording."
+        },
+        {
+          "kind": "optional",
+          "text": "Map the trade passage exit."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M18"
+    },
+    {
+      "id": "M19",
+      "title": "THE DRY DOCK",
+      "act": "IV",
+      "location": "Wreck Harbor",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "None recovered; six bank cells are the objective",
+      "characters": "Rowan; Vanya \"Kestrel\" Rook; Halden \"Hal\" Pike",
+      "factions": "Harrow Salvage; Warden Corps (distant)",
+      "purpose": "Present the campaign's clearest faction fork: a fair deal or a clean heist. Establish the six cells as dead inventory that only Rowan values, and introduce Kestrel's debt, Hal's duplicate ledger and the moral shape of the Act IV economy.",
+      "summary": "Rowan reaches Wreck Harbor with Isha's introduction, or alone if Driftward trust is low. The yard is loud, patched and working. Kestrel meets her at the dry dock, where six discharged cells sit in racks like empty bottles. Kestrel knows what they are and what they are worth to the Array; she also knows they are worth nothing to her until someone needs that exact cell type. She offers a deal: the cells, the manifest access and a skiff, in exchange for a share of the rescue claim and Rowan's help clearing a Warden lien on the yard. Hal, the engineer, offers the other path in a quieter voice: the cells are barely guarded, the dock drains slowly, and he can be looking the other way for a price.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Reach Wreck Harbor."
+        },
+        {
+          "kind": "primary",
+          "text": "Meet Kestrel."
+        },
+        {
+          "kind": "primary",
+          "text": "Inspect the six cells."
+        },
+        {
+          "kind": "primary",
+          "text": "Learn the terms of the deal."
+        },
+        {
+          "kind": "primary",
+          "text": "Choose deal or heist."
+        },
+        {
+          "kind": "sub",
+          "text": "Speak with Hal."
+        },
+        {
+          "kind": "sub",
+          "text": "Inspect the dock drain controls."
+        },
+        {
+          "kind": "optional",
+          "text": "Clear the Warden lien (deal route)."
+        },
+        {
+          "kind": "optional",
+          "text": "Map the guard rotation (heist route)."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover Kestrel's brother's name from the crew list."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M19"
+    },
+    {
+      "id": "M20",
+      "title": "THE MANIFEST",
+      "act": "IV",
+      "location": "Wreck Harbor / Harbor Office",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "Six cells (transport)",
+      "characters": "Rowan; Kestrel; Hal; Warden patrol",
+      "factions": "Harrow Salvage; Warden Corps",
+      "purpose": "Convert the cells from inventory into evidence-bearing cargo. Deliver the manifest that links wrecks to quiet windows, and make the player choose between the deniable copy and the undeniable original.",
+      "summary": "The cells must leave the yard, and the manifest must leave the office. On the deal route Kestrel walks Rowan through customs as a contract surveyor; on the heist route Rowan enters through the roof and the drain. The Harbor Office holds the full manifest: every wreck cleared, every window paid for, every hull that went down inside one. Rowan can scan it into Tidewatch or take the physical ledger. The haul then moves to the coast road, where a Warden patrol is waiting for a shipment that is not supposed to exist.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Access the Harbor Office."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover the manifest."
+        },
+        {
+          "kind": "primary",
+          "text": "Move the six cells out of the yard."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid or delay the Warden patrol."
+        },
+        {
+          "kind": "sub",
+          "text": "Keep the cells dry and upright."
+        },
+        {
+          "kind": "optional",
+          "text": "Copy the customs stamp."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the *Bright Mercy* entry."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover Hal's ledger if he kept it."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M20"
+    },
+    {
+      "id": "M21",
+      "title": "THE SECOND STASH",
+      "act": "IV",
+      "location": "Tideline backcountry",
+      "minutes": "14 minutes (estimated, unverified)",
+      "components": "B and C (storage and custody)",
+      "characters": "Rowan; Miri Tal; Isha Wren",
+      "factions": "Driftward",
+      "purpose": "Consolidate the component chain, formalise custody, and deliver Noor's logistics plan in her own handwriting. Make the player physically handle the risk of storing two fragile components in one place.",
+      "summary": "B arrives from Isha's skiff and C comes up from the Tideline Stash. The second stash is a backcountry cave-warehouse with separate shielded bays. Miri insists the components be stored apart; Isha insists they be stored together so they can be moved in one trip. In a supply crate Rowan finds a folded page in Noor's handwriting: a logistics plan for the four-component chain, written two years ago, ending with the line \"don't shout\". The page proves Noor planned for someone to finish her work.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Receive B from Isha."
+        },
+        {
+          "kind": "primary",
+          "text": "Move C from the first stash."
+        },
+        {
+          "kind": "primary",
+          "text": "Store both components safely."
+        },
+        {
+          "kind": "primary",
+          "text": "Find Noor's logistics plan."
+        },
+        {
+          "kind": "sub",
+          "text": "Choose bay separation."
+        },
+        {
+          "kind": "sub",
+          "text": "Shield the bays."
+        },
+        {
+          "kind": "optional",
+          "text": "Repair the cave drainage."
+        },
+        {
+          "kind": "optional",
+          "text": "Catalogue the stash inventory."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M21"
+    },
+    {
+      "id": "M22",
+      "title": "THE DINNER",
+      "act": "IV",
+      "location": "Tideline Camp safehouse",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Marguerite Ostrander; Nuwan; Miri; Isha; Soren Vask",
+      "factions": "Meridian Remnants; Warden Corps; Driftward",
+      "purpose": "Put the antagonist across a table. Reveal the Operator Key and its custody. Deliver the first contact with Noor since the crash \u2014 remote, monitored, and far too short. This is the act's political turn.",
+      "summary": "Ostrander arrives at Tideline under a flag of truce with two Wardens and Vask, who stays outside. She is calm, prepared and not armed. She wants the components secured, the island quiet and the survivor rescued \u2014 on her terms. She wears the Operator Key on a chain, and she lets Rowan see it. Over dinner she makes her offer: amnesty, a seat on the rescue flight, and a version of events that keeps the Array running. Halfway through, her field set receives a narrow-band transmission from Lumen: Noor's voice, live but one-way, intercepted rather than addressed to the room, three sentences long. Ostrander cuts the feed. The table does not recover.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Attend the dinner."
+        },
+        {
+          "kind": "primary",
+          "text": "Hear Ostrander's offer."
+        },
+        {
+          "kind": "primary",
+          "text": "Inspect the Operator Key."
+        },
+        {
+          "kind": "primary",
+          "text": "Hear Noor's transmission."
+        },
+        {
+          "kind": "sub",
+          "text": "Keep the peace at the table."
+        },
+        {
+          "kind": "sub",
+          "text": "Learn the Key's custody."
+        },
+        {
+          "kind": "optional",
+          "text": "Question Vask outside."
+        },
+        {
+          "kind": "optional",
+          "text": "Record the dinner on Tidewatch."
+        },
+        {
+          "kind": "optional",
+          "text": "Refuse the truce publicly."
+        },
+        {
+          "kind": "optional",
+          "text": "Ask Ostrander for the bonded manifest copy (only if the M20 manifest was lost)."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M22"
+    },
+    {
+      "id": "M23",
+      "title": "THE WITHDRAWAL",
+      "act": "IV",
+      "location": "Tideline approach / stash road",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "B and C (at risk)",
+      "characters": "Rowan; Isha; Miri; Vask (radio); Strand (radio)",
+      "factions": "Warden Corps; Driftward",
+      "purpose": "Test the custody chain under attack. Force the player to choose what to save when they cannot save everything. Establish that the components are not abstractions.",
+      "summary": "A Warden unit moves on the first stash during the withdrawal. The order is ambiguous: Strand calls it a security sweep, Vask calls it a raid. The player must move B and C to the second stash, or defend the first, or abandon one to save the other. The drainage channel from M21 determines whether the lower bay floods. If Vask trusts Rowan, he delays the unit by ten minutes; if not, the attack arrives early.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Move B and C to the second stash."
+        },
+        {
+          "kind": "primary",
+          "text": "Survive the raid."
+        },
+        {
+          "kind": "sub",
+          "text": "Clear the drainage channel."
+        },
+        {
+          "kind": "sub",
+          "text": "Hold the cave mouth."
+        },
+        {
+          "kind": "optional",
+          "text": "Save the first stash's supplies."
+        },
+        {
+          "kind": "optional",
+          "text": "Capture a Warden for questioning."
+        },
+        {
+          "kind": "optional",
+          "text": "Call Vask for a delay."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M23"
+    },
+    {
+      "id": "M24",
+      "title": "THE ASH TRAIL",
+      "act": "IV",
+      "location": "Cinder Ridge",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "D \u2014 Mast Coupling Assembly",
+      "characters": "Rowan; Nuwan; Driftward porters; Warden observation post",
+      "factions": "Driftward; Warden Corps",
+      "purpose": "Recover the final component and hand C to someone else. Make the chain depend on other hands for the first time, which is the lived form of Noor's Rule.",
+      "summary": "D sits in a sealed survey cache at the Ash Trail hut: a mast coupling assembly, the part that ties the Tower to the seven masts. Rowan climbs the exposed ridge, opens the cache, and carries D down to the trailhead. There Nuwan waits with porters to take C onward to the Tower. The handoff is short and awkward. Rowan keeps D because it is the part she understands; C goes with Nuwan because the plan requires two carriers moving on two routes.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Climb the Ash Trail."
+        },
+        {
+          "kind": "primary",
+          "text": "Open the survey cache."
+        },
+        {
+          "kind": "primary",
+          "text": "Recover Component D."
+        },
+        {
+          "kind": "primary",
+          "text": "Hand C to Nuwan."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid the observation post."
+        },
+        {
+          "kind": "sub",
+          "text": "Secure D for the descent."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the survey log."
+        },
+        {
+          "kind": "optional",
+          "text": "Mark the safe route for the porters."
+        },
+        {
+          "kind": "optional",
+          "text": "Disable the Ridge Mast."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M24"
+    },
+    {
+      "id": "M25",
+      "title": "THE RIDGE LINE",
+      "act": "IV",
+      "location": "Cinder Ridge / Switchyard",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "Six cells (transport)",
+      "characters": "Rowan; Isha; Nuwan; Kestrel or the Cantor (variable); Vask (radio)",
+      "factions": "Driftward; Harrow Salvage or Hollow Choir; Warden Corps",
+      "purpose": "Move the cells to the Tower and convert faction trust into visible manpower. Force the Switchyard decision that shapes M29's power budget.",
+      "summary": "Six cells, two components already forward, and one ridge between the harbor and the Tower. The route is exposed and the cells are heavy. Whoever trusts Rowan sends hands: Driftward porters, Harrow crew with a sledge, or Choir guides who know the wind shelters. At the Switchyard, Rowan can route the Ridge Line's power to the Tower charger, to the masts, or cut it entirely. The choice determines how much charge M29 can draw and whether the masts remain available for Oversight.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Move the six cells across the ridge."
+        },
+        {
+          "kind": "primary",
+          "text": "Reach the Switchyard."
+        },
+        {
+          "kind": "primary",
+          "text": "Set the power route."
+        },
+        {
+          "kind": "sub",
+          "text": "Keep the cells upright."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid the Warden patrol."
+        },
+        {
+          "kind": "optional",
+          "text": "Recruit the Choir guides."
+        },
+        {
+          "kind": "optional",
+          "text": "Recruit Harrow crew."
+        },
+        {
+          "kind": "optional",
+          "text": "Secure the wind shelters."
+        },
+        {
+          "kind": "optional",
+          "text": "Disable the Ridge Mast."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M25"
+    },
+    {
+      "id": "M26",
+      "title": "THE REUNION",
+      "act": "IV",
+      "location": "Lumen Station / Cormorant Tower",
+      "minutes": "19 minutes (estimated, unverified)",
+      "components": "B installed (transmitter hall); C installed (coupling vault)",
+      "characters": "Rowan; Noor Hale; Ostrander (distant); Vask (radio)",
+      "factions": "Meridian Remnants; Warden Corps",
+      "purpose": "Deliver the emotional centre of the campaign, install two components, run the diagnostic that proves the bank can stay at zero, and let Noor tell Rowan what Maren was carrying.",
+      "summary": "Rowan enters Lumen through the service funicular or the trade passage. The station is warm, lit and wrong: a research facility running on habit with six staff and a machine that has been waiting. Noor is in the Resonance Lab, thinner, angrier and entirely alive. She does not embrace Rowan. She checks her hands for tremors, then checks the components. C had arrived at dawn on a Driftward cart, Noor says, brought by Nuwan himself because he would not hand it to anyone else, and it was waiting under seal. B came up the service road two hours later with Isha's skiff team, under canvas, on a shock frame. Both go in: B into the transmitter hall, C into the coupling vault. Noor refuses to charge the bank. Instead she runs a diagnostic: thirteen QU drawn from the dam's service feed through an isolated loop and a dummy load, with the charger physically off and the bank at zero. The measurement tells her how the coupling will behave under load without committing a single joule to the cells. While the diagnostic runs, she talks about Maren.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Reach Noor."
+        },
+        {
+          "kind": "primary",
+          "text": "Install Component B."
+        },
+        {
+          "kind": "primary",
+          "text": "Install Component C."
+        },
+        {
+          "kind": "primary",
+          "text": "Run the coupling diagnostic."
+        },
+        {
+          "kind": "sub",
+          "text": "Keep the bank at zero."
+        },
+        {
+          "kind": "sub",
+          "text": "Keep the charger off."
+        },
+        {
+          "kind": "optional",
+          "text": "Read Noor's lab notes."
+        },
+        {
+          "kind": "optional",
+          "text": "Repair the funicular."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the hidden Retune Model copy."
+        },
+        {
+          "kind": "optional",
+          "text": "Ask Noor about the transfer order."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M26"
+    },
+    {
+      "id": "M27",
+      "title": "THE MAST HEAD",
+      "act": "IV",
+      "location": "Cormorant Tower mast head",
+      "minutes": "16 minutes (estimated, unverified)",
+      "components": "D installed (mast coupling)",
+      "characters": "Rowan; Noor (radio); Vask (radio)",
+      "factions": "Warden Corps; Meridian Remnants",
+      "purpose": "Install the final component and make the mast count a deliberate choice. Every mast the player disables lowers the burst demand, narrows the array's ability to absorb it, and changes which endings remain possible.",
+      "summary": "D is the Mast Coupling Assembly: the part that ties the Tower to the seven masts and turns seven separate voices into one. Rowan climbs the tower in rising wind, hauls D up the last ladder and seats it at the mast head. With the coupling live, the tuning room can address each mast individually. Noor talks her through the coupling alignment while Vask reports Warden movement on the ridge. The player may disable masts from the tuning room: each one reduces the burst demand by 10 QU and raises Warden alert, but worsens the outcome tier; disabling at least one brings the disclosure frame inside the bank's delivery envelope.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Climb to the mast head."
+        },
+        {
+          "kind": "primary",
+          "text": "Install Component D."
+        },
+        {
+          "kind": "primary",
+          "text": "Couple the seven mast feeds."
+        },
+        {
+          "kind": "sub",
+          "text": "Survive the wind."
+        },
+        {
+          "kind": "sub",
+          "text": "Avoid the Warden patrol on the ridge."
+        },
+        {
+          "kind": "optional",
+          "text": "Disable individual masts."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the tower's test log."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the original callsign plate."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M27"
+    },
+    {
+      "id": "D12",
+      "title": "THE QUIET WINDOW",
+      "act": "IV (chronology gate)",
+      "location": "Lumen Station / Cormorant Tower",
+      "minutes": "12 minutes (estimated, unverified; separate from the 486-minute campaign total)",
+      "components": "All four installed",
+      "characters": "Rowan; Noor; Vask (radio); Ostrander (radio)",
+      "factions": "Meridian Remnants; Warden Corps",
+      "purpose": "Commit. D12 is the point of no return: the charger is armed, the frame path is chosen, the Counterweight decision is made, and the quiet window closes behind the player.",
+      "summary": "In the afternoon the island enters a scheduled quiet window. For twelve minutes the Hard Pulse is absent, the masts are stable and the band is clear enough to do work that cannot be done at any other time. Noor runs the pre-charge checklist. Rowan must arm the charger, select the frame path, decide whether to send anyone to the Listeners' Gallery, and confirm the departure plan. The window is real time. When it closes, the storm arrives and M29 begins.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Complete the pre-charge checklist."
+        },
+        {
+          "kind": "primary",
+          "text": "Arm the charger."
+        },
+        {
+          "kind": "primary",
+          "text": "Select the frame path."
+        },
+        {
+          "kind": "primary",
+          "text": "Commit the Counterweight decision."
+        },
+        {
+          "kind": "sub",
+          "text": "Confirm the component chain."
+        },
+        {
+          "kind": "sub",
+          "text": "Confirm the evidence chain, including whether a manifest copy was obtained under M20.1."
+        },
+        {
+          "kind": "sub",
+          "text": "Confirm ally positions."
+        },
+        {
+          "kind": "optional",
+          "text": "Send a final message to the PSN."
+        },
+        {
+          "kind": "optional",
+          "text": "Brief the allies."
+        },
+        {
+          "kind": "optional",
+          "text": "Record a personal log."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission D12"
+    },
+    {
+      "id": "M28",
+      "title": "THE LEDGER",
+      "act": "IV",
+      "location": "Lumen records vault",
+      "minutes": "18 minutes (estimated, unverified)",
+      "components": "None",
+      "characters": "Rowan; Noor; Ostrander (remote); Vask",
+      "factions": "Meridian Remnants",
+      "purpose": "Open the full accounting. Confirm Maren's truth, expose the wreck pattern, unlock the forecast, and force the custody decision that defines what the evidence is for.",
+      "summary": "The Ledger Core sits behind a vault door in three partitions: Operations, Wreck Accounting and Retune Model. Noor can open Operations. Wreck Accounting needs Ostrander's authorisation or a physical bypass. The Retune Model is Noor's own work, hidden in a second copy. Rowan opens all three and sees the pattern: every suppressed wreck, every paid window, every hull that went down inside one, and the forecast that projects what each frame will do to the island. Maren's *Northway Survey 7* entry is there, with Ostrander's signature on the lane change and a cargo note that reads \"ledger extract \u2014 hand delivery\". The Ledger is now evidence, and evidence has custody.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Open the records vault."
+        },
+        {
+          "kind": "primary",
+          "text": "Access all three Ledger partitions."
+        },
+        {
+          "kind": "primary",
+          "text": "Confirm the wreck pattern."
+        },
+        {
+          "kind": "primary",
+          "text": "Decide the Ledger's custody."
+        },
+        {
+          "kind": "sub",
+          "text": "Copy the Retune Model."
+        },
+        {
+          "kind": "sub",
+          "text": "Scan the wreck accounting."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the Coringa entry."
+        },
+        {
+          "kind": "optional",
+          "text": "Read the *Bright Mercy* entry."
+        },
+        {
+          "kind": "optional",
+          "text": "Confront Ostrander by radio."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M28"
+    },
+    {
+      "id": "M29",
+      "title": "THE LONG NIGHT",
+      "act": "V",
+      "location": "Cinder Ridge / Cormorant Tower",
+      "minutes": "28 minutes (estimated, unverified)",
+      "components": "All four installed; six cells charging",
+      "characters": "Rowan; Noor; Vask; Strand; ally leaders",
+      "factions": "Warden Corps; Driftward; Harrow or Choir (variable)",
+      "purpose": "Convert preparation into endurance. The player must charge the bank to the frame's demand while managing heat, load and a Warden assault, using allies earned across the campaign.",
+      "summary": "The charger ramps. Six cells accept energy at a rate the player controls. The Warden Corps attacks in waves, driven by Strand's last order and by the fear that the Array is being stolen. Noor manages the coupling; Vask tries to talk the assault down; the allies hold the ridge, the stair or the gate depending on who trusts Rowan. The player balances charge rate against thermal limits and defends the bank room. By dawn the bank holds enough for the chosen frame, or it does not.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Charge the bank to the frame demand."
+        },
+        {
+          "kind": "primary",
+          "text": "Hold the Tower."
+        },
+        {
+          "kind": "primary",
+          "text": "Keep the cells within thermal limits."
+        },
+        {
+          "kind": "sub",
+          "text": "Coordinate allies."
+        },
+        {
+          "kind": "sub",
+          "text": "Repair damaged feeds."
+        },
+        {
+          "kind": "optional",
+          "text": "Talk Strand down."
+        },
+        {
+          "kind": "optional",
+          "text": "Save the wounded."
+        },
+        {
+          "kind": "optional",
+          "text": "Preserve the coolant reserve."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M29"
+    },
+    {
+      "id": "M30",
+      "title": "ONE LAST CHANCE",
+      "act": "V",
+      "location": "Hollows / Lumen / Cormorant Tower",
+      "minutes": "45 minutes total (estimated, unverified): Part A 10, Part B 8, Part C 27",
+      "components": "All four installed; bank charged",
+      "characters": "Rowan; Noor; Ostrander; the Cantor; Vask; the PSN watch desk (voice)",
+      "factions": "All",
+      "purpose": "Resolve the campaign in three movements: the physical choice at the Throat, the political choice at the Core, and the technical act of transmission.",
+      "summary": "If the Counterweight was ordered at D12, a team must reach the Listeners' Gallery and arm it. Rowan goes, because the Choir will not accept anyone else's hand. The route runs from the Tower through the Throat Shaft into the Hollows. The Choir is waiting, and they already know what the machine under the Gallery does. If allied, they open the Gallery, light the way and help arm the mechanism. If not, the player must sneak or fight through a people defending a sacred site, and every Choir body left in the Hollows is a line in the epilogue. Arming the Counterweight takes four minutes of physical work and cannot be undone.",
+      "objectives": [
+        {
+          "kind": "primary",
+          "text": "Reach the Listeners' Gallery."
+        },
+        {
+          "kind": "primary",
+          "text": "Arm the Counterweight."
+        },
+        {
+          "kind": "sub",
+          "text": "Keep the Choir calm."
+        },
+        {
+          "kind": "sub",
+          "text": "Survive the Throat Shaft."
+        },
+        {
+          "kind": "optional",
+          "text": "Speak with the Cantor."
+        },
+        {
+          "kind": "optional",
+          "text": "Evacuate the Choir."
+        },
+        {
+          "kind": "optional",
+          "text": "Recover the Gallery Page if not already held."
+        }
+      ],
+      "playable": false,
+      "canonSource": "Story Bible v1.5 \u00a7H mission M30"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Wreck Coast",
+      "areaKm2": "6.2",
+      "elevation": "0\u2013120",
+      "surface": "Sand, basalt, wreck metal",
+      "landmark": "The broken tail fin",
+      "act": "I"
+    },
+    {
+      "name": "Tideline Camp",
+      "areaKm2": "1.4",
+      "elevation": "5\u201330",
+      "surface": "Sand, timber, thatch",
+      "landmark": "The water tower",
+      "act": "I"
+    },
+    {
+      "name": "Greenroof Jungle",
+      "areaKm2": "28.0",
+      "elevation": "40\u2013340",
+      "surface": "Jungle floor, mud, roots",
+      "landmark": "The green canopy ridge",
+      "act": "II"
+    },
+    {
+      "name": "Silverfall Dam",
+      "areaKm2": "4.8",
+      "elevation": "180\u2013260",
+      "surface": "Concrete, wet rock",
+      "landmark": "The dam wall and spillway",
+      "act": "II"
+    },
+    {
+      "name": "Meridian Annex",
+      "areaKm2": "3.6",
+      "elevation": "120\u2013210",
+      "surface": "Concrete, glass, moss",
+      "landmark": "The annex dome",
+      "act": "II"
+    },
+    {
+      "name": "Wreck Harbor",
+      "areaKm2": "2.9",
+      "elevation": "0\u201340",
+      "surface": "Wet concrete, rust, timber",
+      "landmark": "The crane",
+      "act": "IV"
+    },
+    {
+      "name": "The Hollows",
+      "areaKm2": "9.1",
+      "elevation": "\u221240\u2013160",
+      "surface": "Limestone, water, crystal",
+      "landmark": "The resonant gallery",
+      "act": "III"
+    },
+    {
+      "name": "Cinder Ridge",
+      "areaKm2": "11.4",
+      "elevation": "240\u2013480",
+      "surface": "Ash, scree, basalt",
+      "landmark": "The switchyard pylons",
+      "act": "IV"
+    },
+    {
+      "name": "Lumen Station",
+      "areaKm2": "2.1",
+      "elevation": "300\u2013340",
+      "surface": "Concrete, glass, snow",
+      "landmark": "The resonance dish",
+      "act": "IV"
+    },
+    {
+      "name": "Cormorant Tower",
+      "areaKm2": "0.8",
+      "elevation": "340\u2013440",
+      "surface": "Rock, steel, cloud",
+      "landmark": "The 96 m tower",
+      "act": "IV\u2013V"
+    }
+  ],
+  "cinematics": [
+    {
+      "id": "C01",
+      "title": "The Fall",
+      "duration": "2:10",
+      "trigger": "New game",
+      "skippable": "No (first), yes after",
+      "type": "In-engine"
+    },
+    {
+      "id": "C02",
+      "title": "The Island",
+      "duration": "0:45",
+      "trigger": "M1 end",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C03",
+      "title": "Tideline",
+      "duration": "0:50",
+      "trigger": "M5 entry",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C04",
+      "title": "The Pulse",
+      "duration": "0:40",
+      "trigger": "M10 mid",
+      "skippable": "No",
+      "type": "In-engine"
+    },
+    {
+      "id": "C05",
+      "title": "The Choir",
+      "duration": "0:55",
+      "trigger": "M16 entry",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C06",
+      "title": "The Reunion",
+      "duration": "1:40",
+      "trigger": "M26 entry",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C07",
+      "title": "The Ledger",
+      "duration": "1:20",
+      "trigger": "M28 mid",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C08",
+      "title": "The Window",
+      "duration": "0:35",
+      "trigger": "D12 open",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C09",
+      "title": "The Long Night",
+      "duration": "0:50",
+      "trigger": "M29 start",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C10",
+      "title": "The Burst",
+      "duration": "1:10",
+      "trigger": "M30 Part C",
+      "skippable": "No",
+      "type": "In-engine"
+    },
+    {
+      "id": "C11",
+      "title": "Clear Sky",
+      "duration": "2:00",
+      "trigger": "Ending",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C12",
+      "title": "Black Box",
+      "duration": "2:00",
+      "trigger": "Ending",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C13",
+      "title": "Open Channel",
+      "duration": "2:20",
+      "trigger": "Ending",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C14",
+      "title": "Standing Watch",
+      "duration": "2:20",
+      "trigger": "Ending",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C15",
+      "title": "Act I transition",
+      "duration": "0:30",
+      "trigger": "M6 end",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C16",
+      "title": "Act II transition",
+      "duration": "0:30",
+      "trigger": "M12 end",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C17",
+      "title": "Act III transition",
+      "duration": "0:30",
+      "trigger": "M18 end",
+      "skippable": "Yes",
+      "type": "In-engine"
+    },
+    {
+      "id": "C18",
+      "title": "Act IV transition",
+      "duration": "0:30",
+      "trigger": "M28 end",
+      "skippable": "Yes",
+      "type": "In-engine"
+    }
+  ],
+  "endings": [
+    {
+      "id": "CLEAR_SKY",
+      "title": "Clear Sky",
+      "cinematic": "C11",
+      "oneLine": "Rowan transmits alone, on her own authority, and the island is left to whatever she has done to it.",
+      "gates": [
+        "Mode: Hostile / own authority",
+        "Frame: Plain"
+      ],
+      "island": "Player's tier"
+    },
+    {
+      "id": "BLACK_BOX",
+      "title": "Black Box",
+      "cinematic": "C12",
+      "oneLine": "Rowan transmits the full disclosure on her own authority, and the record goes out with no one's permission.",
+      "gates": [
+        "Mode: Hostile / own authority",
+        "Frame: Disclosure",
+        "d >= 1"
+      ],
+      "island": "Player's tier"
+    },
+    {
+      "id": "OPEN_CHANNEL",
+      "title": "Open Channel",
+      "cinematic": "C13",
+      "oneLine": "Rowan hands the signal over lawfully, with the evidence attached and the Throat sealed behind her.",
+      "gates": [
+        "Mode: Open Mode",
+        "Frame: Disclosure + Handover",
+        "Full Evidence",
+        "d >= 1",
+        "Counterweight armed"
+      ],
+      "island": "Sealed"
+    },
+    {
+      "id": "STANDING_WATCH",
+      "title": "Standing Watch",
+      "cinematic": "C14",
+      "oneLine": "Rowan transmits under supervision, with the Array intact and the island still speaking.",
+      "gates": [
+        "Mode: Terms",
+        "Frame: Plain + Oversight",
+        "5-7 live masts, or fewer with the Counterweight"
+      ],
+      "island": "Safe or Strain, or Sealed with fewer than five masts"
+    }
+  ]
+}

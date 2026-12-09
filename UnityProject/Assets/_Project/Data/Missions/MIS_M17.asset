@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M17
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M17
+  title: THE WATER UNDER STONE
+  act: 3
+  regionId: the_hollows
+  estimatedMinutes: 16
+  summary: Reveal the Throat's fragility and recover the Gallery Page.
+  location: Hollows lower passage
+  canonSource: "Story Bible v1.5 \xA7H.3 M17"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M18
+  objectives:
+  - {fileID: 11400000, guid: b26876bee51514dc8a38e53589630959, type: 2}
+  - {fileID: 11400000, guid: 921a64b36aaee48c0acb3752e7ca2cb6, type: 2}
+  - {fileID: 11400000, guid: e2174d6ea5eba4d86ab3a011cc3104da, type: 2}
+  - {fileID: 11400000, guid: 4bd4a60ed679d4544aa687bfc447f753, type: 2}
+  - {fileID: 11400000, guid: 68104dba5b3684536b20341537e81b95, type: 2}
+  - {fileID: 11400000, guid: 6667b695e6218416b9feeaabbb39dc30, type: 2}
+  - {fileID: 11400000, guid: 1bafd43dab1084f58b4b97715ddc2210, type: 2}
+  triggers:
+  - id: TR_M17_enter_lower_passage
+    type: 3
+    target: D23:M17:enter_lower_passage
+    effect: 0
+    effectTarget: M17_enter_lower_passage
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M17_recover_gallery_page
+    type: 3
+    target: D23:M17:recover_gallery_page
+    effect: 0
+    effectTarget: M17_recover_gallery_page
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M17_escape_rising_water
+    type: 3
+    target: D23:M17:escape_rising_water
+    effect: 0
+    effectTarget: M17_escape_rising_water
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M17_read_carved_record
+    type: 3
+    target: D23:M17:read_carved_record
+    effect: 0
+    effectTarget: M17_read_carved_record
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M17_avoid_warden_survey_team
+    type: 3
+    target: D23:M17:avoid_warden_survey_team
+    effect: 0
+    effectTarget: M17_avoid_warden_survey_team
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M17_recover_rusk_s_instrument
+    type: 3
+    target: D23:M17:recover_rusk_s_instrument
+    effect: 0
+    effectTarget: M17_recover_rusk_s_instrument
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M17_map_trade_passage
+    type: 3
+    target: D23:M17:map_trade_passage
+    effect: 0
+    effectTarget: M17_map_trade_passage
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M16
+  savePoints:
+  - id: SP_M17
+    label: Hollows lower passage
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M17_Playable
+  - D23_Mission_M17_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m17.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-3
+  - d23-campaign

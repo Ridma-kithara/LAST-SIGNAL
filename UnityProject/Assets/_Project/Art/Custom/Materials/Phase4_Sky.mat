@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Phase4_Sky
+  m_Shader: {fileID: 4800000, guid: 8431c1095ea02484fbd58343dfacf478, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _CloudCoverage: 0.46161553
+    - _CloudOpacity: 0.6144104
+    - _CloudScale: 2.2
+    - _CloudSpeed: 0.008
+    - _Exposure: 0.9839741
+    - _HorizonExponent: 1.7
+    - _SunGlow: 1.9438877
+    - _SunSize: 0.011279482
+    m_Colors:
+    - _CloudColor: {r: 0.89432406, g: 0.8451318, b: 0.7819439, a: 1}
+    - _CloudShadowColor: {r: 0.44355944, g: 0.47115767, b: 0.5175551, a: 1}
+    - _GroundColor: {r: 0.044596117, g: 0.10239094, b: 0.14294773, a: 1}
+    - _HazeColor: {r: 0.8991275, g: 0.70914906, b: 0.50637585, a: 1}
+    - _HorizonColor: {r: 0.6407431, g: 0.5733521, b: 0.4901642, a: 1}
+    - _MidColor: {r: 0.1334281, g: 0.27589548, b: 0.46476027, a: 1}
+    - _SunColor: {r: 0.94235855, g: 0.7631879, b: 0.5456328, a: 1}
+    - _SunDirection: {r: 0.42605367, g: 0.83319753, b: -0.35250556, a: 0}
+    - _TopColor: {r: 0.019598274, g: 0.07111361, b: 0.18278404, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

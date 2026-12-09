@@ -1,0 +1,194 @@
+LAST SIGNAL — Phase 6 macOS development player smoke test
+Date: 2026-12-02 19:07 +0530
+Build: Builds/Phase6/macOS/LAST SIGNAL.app
+Build kind: macOS x86_64 development player (Unity 6000.6.7f1)
+Build report: Documentation/04_Audit/PHASE_6_BUILD_REPORT.json
+  SHA-256 13f5f5e5b7a83c8ce8029869c5aa451e8815ce22cb6ba041b51c067052b11c49
+  result Succeeded; 735,435,865 bytes; 30.78 s; 0 errors; 1 warning
+Scene: UnityProject/Assets/Scenes/Island_Phase6.unity
+  SHA-256 483727f4af14b08f7c11fa18158214ea50e2cf5aef4878db9994b5531b46a1bc
+Machine: MacBookPro16,1 — 8-core Intel Core i9 2.4 GHz, 64 GB RAM,
+  AMD Radeon Pro 5500M 8176 MB VRAM, macOS 26.7.3 (25G342)
+Display mode: 1920x1080, windowed (-screen-fullscreen 0), vsync off
+Quality: Ultra asset set, quality tier 150 (session default; no saved override)
+Command:
+  "Builds/Phase6/macOS/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL" \
+    -smokeTest -smokeRes 1920x1080 -screen-fullscreen 0 \
+    -logFile "$PWD/_backups/phase6_smoke_final4.log"
+
+RESULT: 69 PASS / 0 FAIL, exit code 0, 0 exceptions.
+Final log: _backups/phase6_smoke_final4.log
+  SHA-256 7408f42be356bd6f2b523174a73fce12e35331376c043e0fc274df69bccb0c74
+
+Performance sample (same fixed spawn view as the gameplay capture):
+  resolution=1920x1080 frames=171 avgFps=34.1 avgMs=29.34
+  p95Ms=31.07 worstMs=32.09 vsync=0
+  gpu=AMD Radeon Pro 5500M vram=8176MB tier=150
+
+The run exercises the real built player: main menu, new game, Phase 6 island
+load, survival state, map and panels, waypoint, gathering, water use, an
+approved recipe, version-2 save, return to menu, Continue, and a full reload.
+It is a smoke test with scripted checks, not a human playthrough or a
+representative gameplay-average benchmark.
+
+=====================================================================
+1. CHECK LOG (69)
+=====================================================================
+ 1. menu controller present
+ 2. boot scene is MainMenu
+ 3. NEW GAME button exists
+ 4. SETTINGS button exists
+ 5. menu targets the Phase 6 island
+ 6. screenshot phase6_build_menu
+ 7. third-person controller spawned in island scene
+ 8. island scene loaded
+ 9. day/night clock present
+10. weather system present
+11. wildlife manager present
+12. wildlife population present
+13. vegetation population present
+14. five horror zones present
+15. Rowan rig present
+16. primitive avatar removed
+17. Phase 6 pack has 12 slots and a 4-slot belt
+18. new record starts with the escape kit
+19. survival body present
+20. new record starts with the crash laceration
+21. M1 is the active operation
+22. survey map and fog textures exist
+23. survey has regions and markers
+24. Phase 6 HUD and panels present
+25. Phase 6 save controller present
+26. gatherable resource nodes present
+27. dune shelter rest point present
+28. camp storage present
+29. camp crafting bench present
+30. screenshot phase6_build_gameplay
+31. panels start closed
+32. map tab opens
+33. opening the map pauses play
+34. screenshot phase6_survey_map
+35. inventory tab opens
+36. screenshot phase6_panel_inventory
+37. crafting tab opens
+38. screenshot phase6_panel_crafting
+39. journal tab opens
+40. screenshot phase6_panel_journal
+41. missions tab opens
+42. screenshot phase6_panel_missions
+43. settings tab opens
+44. screenshot phase6_panel_settings
+45. closing the panel resumes play
+46. waypoint set for navigation
+47. waypoint distance available
+48. resource node yields once
+49. gathered resource enters the pack
+50. water is consumed and restores hydration
+51. cloth added for the crafting test
+52. approved bandage recipe is present
+53. approved field recipe crafts bandages
+54. version-2 save written by the Phase 6 controller
+55. save carries the 12-slot pack
+56. save carries the survey waypoint
+57. save carries mission progress and the Phase 6 world state
+58. save carries the current survival state
+59. save read back at the recorded position
+60. master volume persisted through PlayerPrefs
+61. UI scale persisted through PlayerPrefs
+62. menu reloaded
+63. CONTINUE enabled with a save present
+64. LoadSlot accepted the written save
+65. island reloaded from the save
+66. player restored near the saved position
+67. pack contents restored from the Phase 6 save
+68. survey waypoint restored from the Phase 6 save
+69. survival state restored from the Phase 6 save
+
+=====================================================================
+2. QUALITY-TIER MEASUREMENTS ON THE SAME FINAL BUILD
+=====================================================================
+All rows are the same macOS development player, same fixed spawn view,
+1920x1080 windowed, vsync off. Each tier run also passed all 69 smoke checks
+and exited 0.
+
+  Profile   Frames   Avg FPS   Avg ms   p95 ms   Worst ms   Tier
+  Low          324      64.7    15.45    16.10      17.14     40
+  Medium       294      58.7    17.02    18.09      19.11     70
+  High         228      45.5    21.97    23.14      24.11    110
+  Ultra        171      34.1    29.34    31.07      32.09    150
+
+720p comparison:
+  Ultra        173      34.4    29.06    31.08      32.09    150  (1280x720)
+
+Phase 5 measured 32.3 FPS at 1920x1080. Phase 6 measures 34.1 FPS on the same
+class of machine at the same output resolution: a small improvement, not a
+60 FPS pass. 720p Ultra (34.4 FPS) is effectively identical to 1080p Ultra.
+That is consistent with a non-pixel-bound limit on this Mac (CPU, shadows,
+geometry or a mix); no profiler capture was taken, so the precise bottleneck
+is not claimed.
+
+The Low/Medium/High rows use -smokeQuality as a session override. They do not
+write a saved quality preference and do not change the scene's asset content.
+All profiles keep the Ultra asset set; only render scale, MSAA, shadow budget,
+LOD bias, texture streaming and target frame rate change.
+
+=====================================================================
+3. EVIDENCE IMAGES FROM THIS RUN
+=====================================================================
+All eight are real player captures at 1920x1080, generated by the smoke test.
+
+  Documentation/04_Audit/Evidence/Phase6/phase6_build_menu.png
+  Documentation/04_Audit/Evidence/Phase6/phase6_build_gameplay.png
+  Documentation/04_Audit/Evidence/Phase6/phase6_survey_map.png
+  Documentation/04_Audit/Evidence/Phase6/phase6_panel_inventory.png
+  Documentation/04_Audit/Evidence/Phase6/phase6_panel_crafting.png
+  Documentation/04_Audit/Evidence/Phase6/phase6_panel_journal.png
+  Documentation/04_Audit/Evidence/Phase6/phase6_panel_missions.png
+  Documentation/04_Audit/Evidence/Phase6/phase6_panel_settings.png
+
+The 11 editor scene renders are separate evidence and are listed in
+Documentation/04_Audit/PHASE_6_EVIDENCE_INDEX.md.
+
+=====================================================================
+4. COMMANDS
+=====================================================================
+Build:
+  Unity -batchmode -nographics -projectPath UnityProject \
+    -executeMethod LastSignal.EditorTools.Phase6Build.BuildMacDevelopment -quit
+
+Default smoke (Ultra):
+  "Builds/Phase6/macOS/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL" \
+    -smokeTest -smokeRes 1920x1080 -screen-fullscreen 0 \
+    -logFile "$PWD/_backups/phase6_smoke_final4.log"
+
+Tier override:
+  ... -smokeTest -smokeRes 1920x1080 -smokeQuality low|medium|high \
+      -screen-fullscreen 0 -logFile <path>
+
+720p comparison:
+  ... -smokeTest -smokeRes 1280x720 -screen-fullscreen 0 -logFile <path>
+
+=====================================================================
+5. LIMITS AND NON-CLAIMS
+=====================================================================
+- 34.1 FPS at 1920x1080 Ultra is below a 60 FPS target. It is reported as a
+  measured limitation, not a pass.
+- No Windows build was run. The RTX 5050 was not tested. No Windows frame rate
+  is claimed.
+- Native 3840x2160 is selectable in Settings, but no true-4K capture or
+  performance profile was produced. The 4K claim is resolution support only.
+- The player is an x86_64 development build. Unity warns that Intel macOS
+  support is deprecated; the single remaining build warning is that warning.
+- The performance sample is a fixed spawn view, not a whole-island average.
+  It is not directly comparable to a review benchmark.
+- The smoke test drives scripted checks. It does not replace human play
+  testing, and it does not prove every route or interaction is fun or clear.
+- Unity's PlayerConnection cleanup emitted a MemoryLeaks report of 831,160
+  bytes at process exit in the final run (831,160–831,340 bytes across the
+  tier runs). No exception or failed check occurred, and the report was not
+  investigated. It is recorded as an open development-player diagnostic, not
+  a pass.
+- Only M1 and M2 are playable. M3–M6 are recorded and visibly locked because
+  their world content is outside this southern slice.
+- Three canon-approved recipes are implemented. Torch needs fat, which is not
+  authored in this slice. No unapproved recipe exists.

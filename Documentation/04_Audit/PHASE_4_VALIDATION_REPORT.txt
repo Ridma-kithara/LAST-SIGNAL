@@ -1,0 +1,250 @@
+LAST SIGNAL - PHASE 4 VALIDATION
+Generated UTC: 2026-12-02 13:30:53Z
+Unity: 6000.6.7f1
+Scene: Assets/Scenes/Island_Phase4.unity
+
+
+-- Project configuration -------------------------------------
+PASS  GraphicsSettings default render pipeline is a URP asset
+PASS  QualitySettings render pipeline is a URP asset
+PASS  Colour space is Linear
+PASS  Phase 2 AssetVerification scene preserved
+PASS  Island scene is enabled in Build Settings
+PASS  AssetVerification scene still in Build Settings
+PASS  Island scene asset loads
+PASS  Layers Ground/Player/Interactable are defined
+
+-- Scene composition -----------------------------------------
+PASS  Scene contains root objects (33939)
+PASS  Directional sun present
+PASS  Terrain present
+PASS  Ocean surface present
+PASS  Player rig present
+PASS  Third-person camera present
+PASS  Prompt HUD present
+PASS  Global post-processing volume present
+PASS  No missing MonoBehaviour scripts (0)
+PASS  No missing material slots (0)
+PASS  Opened scene is the Phase 4 island scene
+
+-- Terrain and coast -----------------------------------------
+PASS  Terrain component found
+PASS  Terrain footprint is 260 m square
+PASS  Terrain volume starts at -6 m
+PASS  Heightmap resolution is 1025
+PASS  Eight terrain layers assigned
+PASS  Terrain layer has a diffuse texture: TL_WetSand
+PASS  Terrain layer has a diffuse texture: TL_Sand
+PASS  Terrain layer has a diffuse texture: TL_Grass
+PASS  Terrain layer has a diffuse texture: TL_ForestFloor
+PASS  Terrain layer has a diffuse texture: TL_Mud
+PASS  Terrain layer has a diffuse texture: TL_Rock
+PASS  Terrain layer has a diffuse texture: TL_Cliff
+PASS  Terrain layer has a diffuse texture: TL_Moss
+PASS  Every terrain layer has a normal map
+PASS  Terrain heights match IslandLayout.Height (worst delta 0.00 m)
+PASS  Seabed sits below sea level (min -6.00 m)
+PASS  Island rises above the relay plateau (max 14.89 m)
+PASS  Splatmap weights sum to 1
+PASS  Trail never drops into the sea (lowest 0.91 m)
+PASS  Trail gradient stays walkable (max 34.5 deg)
+PASS  Terrain has an enabled TerrainCollider
+PASS  Terrain is on the Ground layer
+
+-- Ocean, sky and atmosphere ---------------------------------
+PASS  Ocean object exists
+PASS  Ocean sits at sea level
+PASS  Ocean has OceanSurface driver
+PASS  Ocean has a material
+PASS  Ocean mesh uses 32-bit indices for its vertex count
+PASS  Ocean material has a wave normal map
+PASS  Ocean uses the custom water shader
+PASS  Ocean draws in the transparent queue
+PASS  Southern waterline reaches sea level
+PASS  Southern beach has a dry sand shelf
+PASS  Seabed grades below sea level
+PASS  Sun is directional
+PASS  Sun casts shadows
+PASS  RenderSettings.sun points at the sun
+PASS  Skybox material assigned
+PASS  Distance fog enabled
+PASS  Cool fill light present
+PASS  Hardware quality tier controller present
+PASS  Global volume has a profile
+PASS  Volume has Bloom
+PASS  Volume has Tonemapping
+PASS  Volume has Colour Adjustments
+PASS  Volume has film grain
+PASS  Volume has white balance
+PASS  Shadow distance covers the playable island
+
+-- Third-person controller -----------------------------------
+PASS  Player object exists
+PASS  Player on Player layer
+PASS  Player has a CharacterController
+PASS  Character height is human scale (1.80 m)
+PASS  Character radius is sane (0.32 m)
+PASS  Character can step onto low obstacles
+PASS  ThirdPersonController attached
+PASS  Controller ground mask includes the Ground layer
+PASS  Controller has a camera reference
+PASS  Walk speed produces a usable traverse time
+PASS  Camera tagged MainCamera exists
+PASS  Camera FOV is in a third-person range
+PASS  Camera far plane reaches the horizon
+PASS  Camera rig follows the player
+PASS  Camera orbits at a usable distance
+PASS  Phase 3 InteractionSensor preserved on the player
+PASS  PlayerInteractionBridge wires sensor to HUD and marker
+PASS  Bridge has a PromptHud
+PASS  Bridge has an InteractionMarker
+PASS  Bridge exposes a carry anchor
+PASS  Player has a visible avatar proxy
+PASS  Player has a fall-safety net
+PASS  Spawn point is on dry land
+
+-- Interaction, crates and bridge ----------------------------
+PASS  Official bridge instance present
+PASS  Bridge uses a non-convex MeshCollider
+PASS  Bridge deck top aligns with the pad height (3.20 m vs 3.2 m)
+PASS  Stream water ribbon present under the bridge
+PASS  Stream has a water material
+PASS  Stream water ribbon has a mesh
+PASS  Stream water triangles face upward (visible from above)
+PASS  Stream surface sits at the authored water level
+PASS  Bridge intentionally has no interactable (Phase 3 decision)
+PASS  Cable instances with prompts present (3)
+PASS  Cable prompt reads 'Splice cable'
+PASS  Static official crate present
+PASS  Static crate has an interactable
+PASS  Static crate prompt reads 'Search crate'
+PASS  Carryable crates present (4)
+PASS  CRATE_Carry_A: crate is a solid collider
+PASS  CRATE_Carry_A: prompt offers 'Lift'
+PASS  CRATE_Carry_A: no duplicate SimpleInteractable on the crate
+PASS  CRATE_Carry_B: crate is a solid collider
+PASS  CRATE_Carry_B: prompt offers 'Lift'
+PASS  CRATE_Carry_B: no duplicate SimpleInteractable on the crate
+PASS  CRATE_Carry_C: crate is a solid collider
+PASS  CRATE_Carry_C: prompt offers 'Lift'
+PASS  CRATE_Carry_C: no duplicate SimpleInteractable on the crate
+PASS  CRATE_Carry_Relay: crate is a solid collider
+PASS  CRATE_Carry_Relay: prompt offers 'Lift'
+PASS  CRATE_Carry_Relay: no duplicate SimpleInteractable on the crate
+PASS  Crate size supports stacking into a step (0.60 m)
+PASS  Original field radio placed at the relay station
+PASS  Field radio has a FieldRadio interaction
+PASS  Field radio prompt reads 'Toggle relay receiver'
+PASS  Field radio toggles power state
+PASS  Field radio returns to its original state
+PASS  Field radio has a collider
+PASS  Field radio has three LOD levels
+PASS  Pad 0 height matches the documented value
+PASS  Pad 1 height matches the documented value
+PASS  Pad 2 height matches the documented value
+PASS  Pad 3 height matches the documented value
+PASS  Pad 4 height matches the documented value
+PASS  Pad 5 height matches the documented value
+
+-- Vegetation, props and backdrop ----------------------------
+PASS  Palms scattered (35)
+PASS  Ferns scattered (900)
+PASS  Bushes scattered (1500)
+PASS  Grass clumps scattered (31017)
+PASS  Rocks scattered (106)
+PASS  Total decorative instances (33903)
+PASS  Distant ridge silhouettes present
+PASS  Communication props placed
+PASS  Every tree stands above sea level (35/35)
+
+-- Custom Blender asset library ------------------------------
+PASS  Register lists 35 custom assets
+PASS  Register records the Blender version
+PASS  External CC0 register lists 3 scanned assets
+PASS  All 3 external prefabs built (0 missing)
+PASS  All external FBX models imported (0 missing)
+PASS  Every external prefab carries provenance (0 missing)
+PASS  External provenance records CC0 Poly Haven source (3/3)
+PASS  External LOD groups built (0 missing)
+PASS  External heights match source within 5% (0 mismatched)
+PASS  External scan triangle budget is reasonable (22017)
+PASS  All 35 prefabs built (0 missing)
+PASS  All FBX models imported (0 missing)
+PASS  Every prefab carries a provenance record (0 missing)
+PASS  Every solid asset has a collider (0 missing)
+PASS  Every LOD1 export produced a LODGroup (0 missing)
+PASS  Prefab heights match Blender within 5% (0 mismatched)
+PASS  Total library triangle budget is reasonable (24470)
+PASS  Custom texture library present (90 files)
+PASS  Every base texture has a normal map
+PASS  Shared URP material set created (50)
+PASS  All custom materials use URP shaders
+PASS  Eight TerrainLayer assets created
+PASS  Field radio editable .blend source exists
+PASS  Field radio FBX export exists
+PASS  Field radio LOD1 FBX exists
+PASS  Field radio LOD2 FBX exists
+PASS  Field radio prefab built
+PASS  Field radio prefab has LOD0/1/2
+PASS  Field radio prefab has a collider
+PASS  Field radio provenance states it is original, not the official Fab asset
+PASS  Field radio prefab uses the 4K hero material set
+PASS  Field radio paint map imports at 4096
+PASS  Field radio LOD texture imports at 1024
+
+-- Branding and menu -----------------------------------------
+PASS  Editable LAST SIGNAL logo source exists
+PASS  Transparent title logo exported
+PASS  Presentation title logo exported
+PASS  Icon glyph render exported
+PASS  Windows .ico exported
+PASS  macOS .icns exported
+PASS  Multi-size PNG icon set exported (10)
+PASS  Transparent icon variant exported
+PASS  Editable logo animation project exists
+PASS  Logo animation manifest exists
+PASS  Logo reveal frame sequence exported (96 frames)
+PASS  Branding README records sources, exports and blockers
+PASS  LAST SIGNAL vector logo source exists
+PASS  LAST SIGNAL dark transparent logo exported
+PASS  LAST SIGNAL light 4K presentation plate exported
+PASS  LAST SIGNAL reveal MP4 rendered (1080p H.264)
+PASS  LAST SIGNAL identity manifest records SHA-256 hashes
+PASS  RK VANTAGE vector logo source exists
+PASS  RK VANTAGE transparent logo exported
+PASS  RK VANTAGE 4K presentation plate exported
+PASS  RK VANTAGE light 1080p presentation plate exported
+PASS  RK VANTAGE square mark plate exported
+PASS  RK VANTAGE animation source exists
+PASS  RK VANTAGE final video export exists
+PASS  RK VANTAGE GIF preview exists
+PASS  RK VANTAGE identity manifest exists
+PASS  NEXUS FORGE vector logo source exists
+PASS  NEXUS FORGE transparent logo exported
+PASS  NEXUS FORGE 4K presentation plate exported
+PASS  NEXUS FORGE light 1080p presentation plate exported
+PASS  NEXUS FORGE square mark plate exported
+PASS  NEXUS FORGE animation source exists
+PASS  NEXUS FORGE final video export exists
+PASS  NEXUS FORGE GIF preview exists
+PASS  NEXUS FORGE identity manifest exists
+PASS  Unity menu logo resource exists
+PASS  Unity menu background resource exists
+PASS  Main menu scene exists
+PASS  Main menu is the first enabled build scene
+PASS  Main menu controller present in boot scene
+PASS  Boot scene contains a camera
+PASS  Player product name configured (LAST SIGNAL)
+PASS  Player application icons configured (8 slots)
+PASS  Branding README records the owner-supplied mark status
+PASS  Top-level branding manifest exists
+PASS  Studio and team logo artwork are distinct files
+PASS  Studio manifest records SHA-256 hashes
+PASS  Team manifest records SHA-256 hashes
+PASS  Cinematic storyboard records the approved C01 structure
+PASS  Prologue teaser video rendered (1080p MP4)
+PASS  Prologue teaser poster rendered
+PASS  Original prologue ambience audio generated
+
+SUMMARY: 224 passed, 0 failed, 224 total
+RESULT: PHASE 4 VALIDATION PASSED

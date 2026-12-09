@@ -1,0 +1,187 @@
+[
+  {
+    "path": "Documentation/02_Story_Bible/LAST_SIGNAL_Story_Bible_Part_1_v1.5.md",
+    "bytes": 434880,
+    "sha256": "c38b8ba64ab0a75b5b8351bfeddba93c13d599885582109ecc2644c225d726b5"
+  },
+  {
+    "path": "Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.3.md",
+    "bytes": 383608,
+    "sha256": "9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624"
+  },
+  {
+    "path": "Documentation/04_Audit/PHASE_6_COMPLETION_REPORT.md",
+    "bytes": 32296,
+    "sha256": "97e210f7ca6ac2d6881865e58567787a08ecd477c42432ea9da922aa160a0678"
+  },
+  {
+    "path": "Documentation/04_Audit/PHASE_6_EVIDENCE_INDEX.md",
+    "bytes": 10615,
+    "sha256": "a7508b365ec1354578f6566170689ef8360dc51a26de54afd5c56c6c00e965b4"
+  },
+  {
+    "path": "Documentation/04_Audit/PHASE_6_VALIDATION_REPORT.txt",
+    "bytes": 7274,
+    "sha256": "379ba626bf600742748ce622c734f4c50ae591ea29aa4ecfdbde25ced6cd5338"
+  },
+  {
+    "path": "Documentation/04_Audit/PHASE_6_MACOS_SMOKE_TEST.txt",
+    "bytes": 8923,
+    "sha256": "2689e6f4b8c6f14c803d3857c0b62de83adb67bb561ffdc8ddc9794d7bc201d4"
+  },
+  {
+    "path": "Documentation/05_Production/PHASE_6_REQUIREMENTS_REGISTER.md",
+    "bytes": 20072,
+    "sha256": "8f3d77ad63f7b2b8f75403c57b909f0b05c89c9bd1e2d620df3ba2b19c7e96a7"
+  },
+  {
+    "path": "Documentation/05_Production/PHASE_6_FUTURE_SYSTEMS_REGISTER.md",
+    "bytes": 9729,
+    "sha256": "9ca6fdf1fa7566ff0a57d61515a7c7348cde7a109412f087c2529a1344378498"
+  },
+  {
+    "path": "Documentation/Assets/GAMORA_Official_Asset_Register.md",
+    "bytes": 16296,
+    "sha256": "a24ffa477b799a4e0addf4303d6013694db47f3c00284b5f1a4a4b694357ad5e"
+  },
+  {
+    "path": "Documentation/04_Audit/PRODUCTION_BIBLE_A.6.2_CORRECTION_PROPOSAL.md",
+    "bytes": 5448,
+    "sha256": "20ca8f571d4a84d6dd793b34311949f89ff32fe1e47bea40a9a83cbe78103b10"
+  },
+  {
+    "path": "Documentation/04_Audit/INDEPENDENT_FINAL_RELEASE_AUDIT.md",
+    "bytes": 46196,
+    "sha256": "16162f689f9c4ca6fa57992742cff743b60d95ce07cfc99709569544eefc10a4"
+  },
+  {
+    "path": "UnityProject/Assets/Scenes/Island_Phase4.unity",
+    "bytes": 65907900,
+    "sha256": "3b072bde075bf9b439360a636b2d017f091aeb02f1134f5eacb61f636734890b"
+  },
+  {
+    "path": "UnityProject/Assets/Scenes/Island_Phase5.unity",
+    "bytes": 65296544,
+    "sha256": "6efece1283c088f118e9be9923e59193cad941f18f9b69214673d64d5814d141"
+  },
+  {
+    "path": "UnityProject/Assets/Scenes/Island_Phase6.unity",
+    "bytes": 65241008,
+    "sha256": "483727f4af14b08f7c11fa18158214ea50e2cf5aef4878db9994b5531b46a1bc"
+  },
+  {
+    "path": "UnityProject/Assets/Scenes/MainMenu.unity",
+    "bytes": 7221,
+    "sha256": "3c135f6c9a80ad116dbc82932264b6c22f85fb5d1b5baf19167317f5f0c708d2"
+  },
+  {
+    "path": "UnityProject/Assets/Scenes/AssetVerification.unity",
+    "bytes": 35909,
+    "sha256": "5aa1ae111748ed4d163e848573626ac6796ba3aa23938d66c35cc14dc6a0ec5d"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/World/IslandLayout.cs",
+    "bytes": 10644,
+    "sha256": "e1875740ed0bc1ce7643dcd96bc383e5c8b9d72681fc91cc6b6f759b18331b94"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Phase6/MissionService.cs",
+    "bytes": 20520,
+    "sha256": "bc5d155a42d10731753054ed783a3ac79b0808661e1f91940ea8c52a8a0e531a"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Phase6/WorldMapService.cs",
+    "bytes": 24981,
+    "sha256": "a151a851fae546f805998aeae98b0cd24fbafa9ea90a2216130f08f6f8de7bb5"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Phase6/Phase6Content.cs",
+    "bytes": 17298,
+    "sha256": "64dc081ad39badd7125565810f4a5169b52633e43ad66d226bdf12c877041b20"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Phase6/PlayerSurvival.cs",
+    "bytes": 23053,
+    "sha256": "cfff32be06dda6b5b4507652b574e2cdaff420928b200964f63fbe24ed7ff068"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Phase6/PlayerInventory.cs",
+    "bytes": 12949,
+    "sha256": "2ae40b496f2b861ffb8bce7d9dc8dc647c9414031e864bd538fd4470ed507172"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Game/SaveGameService.cs",
+    "bytes": 8027,
+    "sha256": "35464753b67468c6e1e75b32f4038405d68043fb3371cb78f49aea2a4a6bf442"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Menu/MainMenuController.cs",
+    "bytes": 33869,
+    "sha256": "cd8350878f1b1e96648edf512eb4f58d5a4530f1207e4b26aff067304d5a03ac"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Menu/SettingsService.cs",
+    "bytes": 7291,
+    "sha256": "8b6fd8e49984edd3bbcefc9c7083d6a62c62b474bf3b3a6a4a5e17eaef176d31"
+  },
+  {
+    "path": "UnityProject/Assets/_Project/Scripts/Menu/IntroSequence.cs",
+    "bytes": 10443,
+    "sha256": "db734e7e7fd31f7375636aa63e61a7ce6d83ee31f90cfac84a2c79bb8bb3bdce"
+  },
+  {
+    "path": "UnityProject/ProjectSettings/ProjectVersion.txt",
+    "bytes": 83,
+    "sha256": "2a88e6864b6f54588287bed3bc6e9260e65bd49498910cca4478770ca8a5d674"
+  },
+  {
+    "path": "UnityProject/Packages/manifest.json",
+    "bytes": 1881,
+    "sha256": "f3a124a51893f1b582beb39d15a7f4f6a22ef75a873543f6cf5952262454fc16"
+  },
+  {
+    "path": "Assets_Custom/Exports/PHASE5_CHARACTER_REGISTER.json",
+    "bytes": 1495,
+    "sha256": "bf61526ee8b14ea5a6839c318b7690557a58741e80c77b9ee6b0a1a852c94de9"
+  },
+  {
+    "path": "Assets_Custom/Exports/PHASE5_WILDLIFE_REGISTER.json",
+    "bytes": 10631,
+    "sha256": "5e36a518a8b9e0ee031f447be6b5f0df12d34596c9693c6e3c1a681ba9e1219b"
+  },
+  {
+    "path": "Documentation/Final/LAST_SIGNAL_Part_1_Story_Bible.pdf",
+    "bytes": 5097191,
+    "sha256": "8df98c334c819aa0c9e3aeee55f4b1e0c21a34d9889e9e0980349a9be8c33954"
+  },
+  {
+    "path": "Documentation/Final/LAST_SIGNAL_Part_2_Production_Bible.pdf",
+    "bytes": 6742425,
+    "sha256": "4c1d718653283c854ff9e639f532245125eeb71a73e0a4feacbce430a9822147"
+  },
+  {
+    "path": "Documentation/Final/LAST_SIGNAL_Complete_Master_Document.pdf",
+    "bytes": 11573345,
+    "sha256": "b059678acd73e108129962689ea89a6de2e70537d50adad52ded5518c3eb4ab3"
+  },
+  {
+    "path": "Documentation/Final/LAST_SIGNAL_Registers_and_Compliance.pdf",
+    "bytes": 2164032,
+    "sha256": "cdcc0581cc9db90c0aafbac9e7a2a1b463e6a5423b87361f14664e351ff7f3a6"
+  },
+  {
+    "path": "Documentation/Final/LAST_SIGNAL_Master_Audit.pdf",
+    "bytes": 2691238,
+    "sha256": "47d1af5127c7c0fccf8775881c95bb7c66393f7aaaee996f6692a16e6963a13e"
+  },
+  {
+    "path": "Documentation/03_Production/Cinematic/PHASE4_FOLLOWUP_STORYBOARD.md",
+    "bytes": 4479,
+    "sha256": "d8ab55a2c800d2ae52630966b4f8731f7571fce4ef15914ec314645d3ccd80fe"
+  },
+  {
+    "path": "Documentation/03_Production/Cinematic/Exports/LAST_SIGNAL_Prologue_Teaser_1080p.mp4",
+    "bytes": 19684004,
+    "sha256": "9d63a0dadf8262ac90f603900f8103fccd1eac7f2fb94e572c8528a3e42a3851"
+  }
+]

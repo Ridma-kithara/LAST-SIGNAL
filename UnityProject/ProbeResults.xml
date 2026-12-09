@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.5665085">
+  <test-suite type="TestSuite" id="1020" name="LAST SIGNAL" fullname="LAST SIGNAL" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.566509" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1014" name="LastSignal.Tests.PlayMode.dll" fullname="/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/UnityProject/Library/ScriptAssemblies/LastSignal.Tests.PlayMode.dll" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.555442" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="50222" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1015" name="LastSignal" fullname="LastSignal" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.554489" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1016" name="Tests" fullname="LastSignal.Tests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.553790" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1017" name="PlayMode" fullname="LastSignal.Tests.PlayMode" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.549613" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1012" name="MovementProbe" fullname="LastSignal.Tests.PlayMode.MovementProbe" classname="LastSignal.Tests.PlayMode.MovementProbe" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.547825" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1013" name="Probe" fullname="LastSignal.Tests.PlayMode.MovementProbe.Probe" methodname="Probe" classname="LastSignal.Tests.PlayMode.MovementProbe" runstate="Runnable" seed="1808975804" result="Passed" start-time="2026-11-30 16:23:39Z" end-time="2026-11-30 16:23:39Z" duration="0.531668" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[PROBE] spawn=(0.00, 1.45, -82.00) grounded=True
+[PROBE] i=0 pos=(0.00, 1.45, -81.99) speed=0.44 grounded=True dt=0.0200
+[PROBE] i=20 pos=(0.00, 1.45, -81.99) speed=0.68 grounded=True dt=0.0005
+[PROBE] i=40 pos=(0.00, 1.45, -81.98) speed=0.88 grounded=True dt=0.0004
+[PROBE] i=60 pos=(0.00, 1.45, -81.97) speed=1.07 grounded=True dt=0.0004
+[PROBE] i=80 pos=(0.00, 1.45, -81.96) speed=1.27 grounded=True dt=0.0004
+[PROBE] i=100 pos=(-0.01, 1.45, -81.95) speed=1.46 grounded=True dt=0.0004
+[PROBE] overlap: STR_Boardwalk_-82 layer=Ground
+[PROBE] overlap: PLAYER_Island layer=Player
+[PROBE] camp start=(0.00, 2.18, -58.00) grounded=False
+[PROBE] camp moved=0.12 end=(-0.01, 2.07, -57.96)
+Saving results to: /Users/ridma/Library/Application Support/NEXUS FORGE/LAST SIGNAL/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

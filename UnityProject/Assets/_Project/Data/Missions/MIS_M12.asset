@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M12
+  m_EditorClassIdentifier: NexusForge.Data::LastSignal.Data.MissionDefinition
+  id: M12
+  title: THE FARADAY POUCH
+  act: 2
+  regionId: meridian_annex
+  estimatedMinutes: 12
+  summary: Give the player protection against the Hard Pulse and confirm that the Silence Field is powered and directional.
+  location: Meridian Annex laboratory
+  canonSource: "Story Bible v1.5 \xA7H.2 M12"
+  playable: 1
+  startUnlocked: 0
+  autoStartMissionId: M13
+  objectives:
+  - {fileID: 11400000, guid: 983a294a5e7a0479f93f68ff9e90ae55, type: 2}
+  - {fileID: 11400000, guid: 4e61126f217184409bec46b1d921617c, type: 2}
+  - {fileID: 11400000, guid: 8efbe6403d7584368b76f82af5be428d, type: 2}
+  - {fileID: 11400000, guid: 3b24ab3fdf46b4b228dd59f00fa9edb8, type: 2}
+  - {fileID: 11400000, guid: df4dbe1548dbc4af2a11d88cb2658568, type: 2}
+  - {fileID: 11400000, guid: a61657caa39834dedb9e6c0ef23515b1, type: 2}
+  - {fileID: 11400000, guid: f67a376308b8946a3816a7cc2579e635, type: 2}
+  - {fileID: 11400000, guid: 9bb31b5f4875446ce81ba2ffb7b1af0c, type: 2}
+  triggers:
+  - id: TR_M12_enter_laboratory
+    type: 3
+    target: D23:M12:enter_laboratory
+    effect: 0
+    effectTarget: M12_enter_laboratory
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M12_open_shielded_cabinet
+    type: 3
+    target: D23:M12:open_shielded_cabinet
+    effect: 0
+    effectTarget: M12_open_shielded_cabinet
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M12_recover_faraday_pouch
+    type: 3
+    target: D23:M12:recover_faraday_pouch
+    effect: 0
+    effectTarget: M12_recover_faraday_pouch
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M12_test_pouch_against_pulse_source
+    type: 3
+    target: D23:M12:test_pouch_against_pulse_source
+    effect: 0
+    effectTarget: M12_test_pouch_against_pulse_source
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M12_escape_lockdown
+    type: 3
+    target: D23:M12:escape_lockdown
+    effect: 0
+    effectTarget: M12_escape_lockdown
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M12_read_lab_note
+    type: 3
+    target: D23:M12:read_lab_note
+    effect: 0
+    effectTarget: M12_read_lab_note
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M12_recover_emitter_schematic
+    type: 3
+    target: D23:M12:recover_emitter_schematic
+    effect: 0
+    effectTarget: M12_recover_emitter_schematic
+    repeatable: 0
+    timerSeconds: 0
+  - id: TR_M12_wipe_security_log
+    type: 3
+    target: D23:M12:wipe_security_log
+    effect: 0
+    effectTarget: M12_wipe_security_log
+    repeatable: 0
+    timerSeconds: 0
+  dependencies:
+  - M11
+  savePoints:
+  - id: SP_M12
+    label: Meridian Annex laboratory
+    autosave: 1
+  testCaseIds:
+  - D23_Mission_M12_Playable
+  - D23_Mission_M12_SaveLoad
+  dialogue: {fileID: 0}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: d23.m12.complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-2
+  - d23-campaign

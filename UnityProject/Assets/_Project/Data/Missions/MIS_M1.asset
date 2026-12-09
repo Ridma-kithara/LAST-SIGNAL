@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3a78bda84b344518b4a2c167e929696, type: 3}
+  m_Name: MIS_M1
+  m_EditorClassIdentifier: LastSignal.Runtime::LastSignal.Data.MissionDefinition
+  id: M1
+  title: DEAD AIR
+  act: 1
+  regionId: wreck_coast
+  estimatedMinutes: 12
+  summary: Escape the cockpit, reach the beach, treat the forearm wound and find shelter before nightfall.
+  location: Wreck Coast
+  canonSource: "Story Bible v1.5 \xA7H.1 M1"
+  playable: 1
+  startUnlocked: 1
+  autoStartMissionId: M2
+  objectives:
+  - {fileID: 11400000, guid: 8035a4596d8b6478fbc98fd66010b414, type: 2}
+  - {fileID: 11400000, guid: 56caf2285e0184be59b6ab6a810869db, type: 2}
+  - {fileID: 11400000, guid: a91222680ac844eb6ac7077eb3de7d99, type: 2}
+  - {fileID: 11400000, guid: 5b70254476cd04bceab0a31bf5cc181b, type: 2}
+  - {fileID: 11400000, guid: 055e72223b4f34879ac3cac5dc3bbf16, type: 2}
+  - {fileID: 11400000, guid: f7e65692952b64d29b748f42a03aae62, type: 2}
+  triggers:
+  - id: m1_bandaged
+    type: 3
+    target: bandaged
+    effect: 1
+    effectTarget: m1_wound_treated
+    repeatable: 0
+    timerSeconds: 0
+  - id: m1_multitool
+    type: 2
+    target: multitool
+    effect: 1
+    effectTarget: m1_multitool_recovered
+    repeatable: 0
+    timerSeconds: 0
+  dependencies: []
+  savePoints:
+  - id: SP_M1_WRECK
+    label: Wreck Coast
+    autosave: 1
+  testCaseIds:
+  - Missions_M1LeadsToM2AndLaterActsStayLocked
+  - Data_ContentCatalogValidates
+  dialogue: {fileID: 11400000, guid: 4ab20028799a3454a855b61e62f3ef6f, type: 2}
+  rewards:
+  - itemId: 
+    amount: 1
+    flag: m1_complete
+    factionId: 
+    trustDelta: 0
+    unlockMissionId: 
+  tags:
+  - act-1
+  - vertical-slice
+  - d23-campaign

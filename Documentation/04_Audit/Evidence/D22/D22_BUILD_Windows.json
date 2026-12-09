@@ -1,0 +1,14 @@
+{
+  "milestone": "D22",
+  "platform": "Windows",
+  "architecture": "x64",
+  "scriptingBackend": "Mono2x",
+  "generatedUtc": "2026-12-07T12:54:20.2356700Z",
+  "result": "Succeeded",
+  "output": "/Users/ridma/Games/LAST_SIGNAL_BUILDS/Windows/LAST_SIGNAL_D22_Windows_x64/LAST SIGNAL.exe",
+  "playerPresent": true,
+  "totalErrors": 0,
+  "totalWarnings": 0,
+  "totalSizeBytes": 765533922,
+  "elapsedSeconds": 72.9
+}

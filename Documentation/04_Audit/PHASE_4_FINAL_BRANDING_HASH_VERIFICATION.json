@@ -1,0 +1,36 @@
+{
+  "generatedUtc": "2026-12-01T18:37:18Z",
+  "manifest": "Logos/branding_manifest.json",
+  "hashAlgorithm": "SHA-256",
+  "records": 186,
+  "verified": 186,
+  "missing": [],
+  "mismatched": [],
+  "identityManifests": {
+    "studio": {
+      "path": "Logos/Studio_RK_Vantage/identity_manifest.json",
+      "entries": 19,
+      "identity": "Studio_RK_Vantage"
+    },
+    "team": {
+      "path": "Logos/Team_Nexus_Forge/identity_manifest.json",
+      "entries": 19,
+      "identity": "Team_Nexus_Forge"
+    },
+    "game": {
+      "path": "Logos/Game_LastSignal/identity_manifest.json",
+      "entries": 143,
+      "identity": "Game_LastSignal"
+    }
+  },
+  "typography": {
+    "family": "LAST SIGNAL Display",
+    "style": "Bold",
+    "font": "Logos/Fonts/LastSignalDisplay-Bold.ttf",
+    "source": "UnityProject/Tools/Branding/custom_type.py",
+    "licence": "Logos/Fonts/LAST_SIGNAL_Display_LICENSE.txt",
+    "ownership": "PROJECT_OWNED_ORIGINAL",
+    "systemFontsUsed": false
+  },
+  "result": "PASS"
+}

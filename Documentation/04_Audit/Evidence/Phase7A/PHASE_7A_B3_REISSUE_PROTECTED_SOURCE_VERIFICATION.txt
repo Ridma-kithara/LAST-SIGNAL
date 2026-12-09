@@ -1,0 +1,85 @@
+LAST SIGNAL - PHASE 7A B3 CONTROLLED REISSUE PROTECTED-SOURCE VERIFICATION
+Generated UTC: 2026-12-04
+Authority: D15, 4 December 2026
+Scope: documentation-only five-row reissue; no gameplay, scene, prefab, asset, material or save-schema change
+
+Story Bible v1.5: PASS
+  path: Documentation/02_Story_Bible/LAST_SIGNAL_Story_Bible_Part_1_v1.5.md
+  size: 434880 bytes
+  expected: c38b8ba64ab0a75b5b8351bfeddba93c13d599885582109ecc2644c225d726b5
+  actual:   c38b8ba64ab0a75b5b8351bfeddba93c13d599885582109ecc2644c225d726b5
+Production Bible v1.3: PASS
+  path: Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.3.md
+  size: 383608 bytes
+  expected: 9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624
+  actual:   9cf216b8bafe3895ac252c83af8082e714ba0246fd6ce7f2e895baca7e732624
+Production Bible v1.4: PASS
+  path: Documentation/03_Production_Bible/LAST_SIGNAL_Production_Implementation_Bible_Part_2_v1.4.md
+  size: 385393 bytes
+  expected: bad103fc6622440c8441674783518501a3fa46da738e18e9700f6192908eaeb0
+  actual:   bad103fc6622440c8441674783518501a3fa46da738e18e9700f6192908eaeb0
+Official asset register v1.0: PASS
+  path: Documentation/Assets/GAMORA_Official_Asset_Register.md
+  size: 16296 bytes
+  expected: a24ffa477b799a4e0addf4303d6013694db47f3c00284b5f1a4a4b694357ad5e
+  actual:   a24ffa477b799a4e0addf4303d6013694db47f3c00284b5f1a4a4b694357ad5e
+Official asset register v1.1: PASS
+  path: Documentation/Assets/GAMORA_Official_Asset_Register_v1.1.md
+  size: 18303 bytes
+  expected: d8489e58a14c21807361d4dbdbd3149c75ffae3072df5f914874f6fe1fcfdee8
+  actual:   d8489e58a14c21807361d4dbdbd3149c75ffae3072df5f914874f6fe1fcfdee8
+Playable scene: PASS
+  path: UnityProject/Assets/_Project/Scenes/Island_Phase6.unity
+  size: 65275680 bytes
+  expected: 30cde905df7d0feab2985acd852c4c52e95043f4ec93dad7fd90e6b694397d0f
+  actual:   30cde905df7d0feab2985acd852c4c52e95043f4ec93dad7fd90e6b694397d0f
+Content catalogue: PASS
+  path: UnityProject/Assets/_Project/Data/Items/Phase6ContentCatalog.asset
+  size: 16751 bytes
+  expected: 4ce2220f64a21d2177c8d9f9d93d02eeeb5029b50cbd2b6bad918161715e821e
+  actual:   4ce2220f64a21d2177c8d9f9d93d02eeeb5029b50cbd2b6bad918161715e821e
+Canonical sky material: PASS
+  path: UnityProject/Assets/_Project/Art/Custom/Materials/Phase4_Sky.mat
+  size: 1602 bytes
+  expected: dafe266986f33534fd397895d373f55caab7c4d50b4f0396eddc8fc614f57a65
+  actual:   dafe266986f33534fd397895d373f55caab7c4d50b4f0396eddc8fc614f57a65
+v1.2 JSON archive: PASS
+  path: Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.json
+  size: 229210 bytes
+  expected: 7ee2232471278e46f078bb74cfea846112e1701a5fe0d95b4530e5e74bfc4bea
+  actual:   7ee2232471278e46f078bb74cfea846112e1701a5fe0d95b4530e5e74bfc4bea
+v1.2 CSV archive: PASS
+  path: Documentation/04_Audit/Evidence/Master/Archive/REQUIREMENT_DATASET_v1.2_20261204.csv
+  size: 133415 bytes
+  expected: 86ab815af9c9e703a939c4c8a32f4e1405e11b73343c4e09c99f13ac17fdb627
+  actual:   86ab815af9c9e703a939c4c8a32f4e1405e11b73343c4e09c99f13ac17fdb627
+v1.3 JSON dataset: PASS
+  path: Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.json
+  size: 235219 bytes
+  expected: 6256c0ed1b044f71a58eb62886769ec4e90cac2522191cf9517b46568bff0356
+  actual:   6256c0ed1b044f71a58eb62886769ec4e90cac2522191cf9517b46568bff0356
+v1.3 CSV dataset: PASS
+  path: Documentation/04_Audit/Evidence/Master/REQUIREMENT_DATASET.csv
+  size: 136339 bytes
+  expected: bd2fb69afe38b73138f8770973ab1752c283dff572ca6193059f2a4df3cb01a2
+  actual:   bd2fb69afe38b73138f8770973ab1752c283dff572ca6193059f2a4df3cb01a2
+
+== ARCHIVES ==
+Post-B3 implementation archive: PASS
+  path: _backups/phase7a_b3_post_20261204_143414.tar.gz
+  size: 1196466240 bytes
+  expected: bee56ef00b93a026a16894d0a8c61bfaccfc1f42296000906c9bea052cf256af
+  actual:   bee56ef00b93a026a16894d0a8c61bfaccfc1f42296000906c9bea052cf256af
+  gzip -t: PASS
+Pre-reissue archive: PASS
+  path: _backups/phase7a_b3_reissue_pre_20261204_153114.tar.gz
+  size: 160544522 bytes
+  expected: c41a07999037ffae485deaf93b73561a38bb888ac8bd5dc6d421e2349849510d
+  actual:   c41a07999037ffae485deaf93b73561a38bb888ac8bd5dc6d421e2349849510d
+  gzip -t: PASS
+
+== GAMEPLAY CHANGE CHECK ==
+Documentation-only run: no gameplay, scene, prefab, asset, material or save-schema file was edited.
+Scene, catalogue and sky hashes match the accepted B3 values: PASS
+
+RESULT: PROTECTED SOURCES AND GAMEPLAY STATE UNCHANGED

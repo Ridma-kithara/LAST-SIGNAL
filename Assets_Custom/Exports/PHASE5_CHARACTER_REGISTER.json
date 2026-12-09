@@ -1,0 +1,54 @@
+{
+  "generated_by": "UnityProject/Tools/Phase5/generate_phase5_character.py",
+  "blender": "4.5.17 LTS",
+  "units": "meters",
+  "licence": "Original LAST SIGNAL procedural asset (project-owned)",
+  "assets": [
+    {
+      "name": "CHR_Rowan_Phase5",
+      "category": "Character",
+      "role": "Rowan Hale, player character",
+      "height_m": 1.72,
+      "blend": "Assets_Custom/Blender/Phase5/Character/CHR_Rowan_Phase5.blend",
+      "fbx": "Assets_Custom/Exports/Phase5/Character/CHR_Rowan_Phase5.fbx",
+      "combined_lods": true,
+      "lod_triangles": {
+        "0": 4812,
+        "1": 3372,
+        "2": 2758
+      },
+      "bones": 53,
+      "finger_bones": 30,
+      "fingers_per_hand": 5,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run",
+        "CrouchIdle",
+        "CrouchWalk",
+        "Jump",
+        "Interact",
+        "Reach",
+        "LookAround"
+      ],
+      "materials": [
+        "MAT_Skin_Rowan",
+        "MAT_Shirt_Rowan",
+        "MAT_Trousers_Rowan",
+        "MAT_Boots_Rowan",
+        "MAT_Pack_Rowan",
+        "MAT_Hair_Rowan",
+        "MAT_Eye_White",
+        "MAT_Eye_Iris",
+        "MAT_Eye_Pupil",
+        "MAT_Lips_Rowan",
+        "MAT_Brow_Rowan",
+        "MAT_Brace",
+        "MAT_Tidewatch",
+        "MAT_Screen",
+        "MAT_Sole"
+      ],
+      "provenance": "Original LAST SIGNAL procedural visual interpretation of Rowan Hale. No scanned likeness, downloaded portrait or third-party character asset; no story canon added."
+    }
+  ]
+}

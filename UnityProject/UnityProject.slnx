@@ -1,0 +1,11 @@
+﻿<Solution>
+  <Project Path="NexusForge.UI.csproj" />
+  <Project Path="NexusForge.Gameplay.csproj" />
+  <Project Path="NexusForge.Tests.csproj" />
+  <Project Path="NexusForge.Data.csproj" />
+  <Project Path="NexusForge.Tests.PlayMode.csproj" />
+  <Project Path="NexusForge.Core.csproj" />
+  <Project Path="NexusForge.Editor.csproj" />
+  <Project Path="NexusForge.AI.csproj" />
+  <Project Path="NexusForge.Audio.csproj" />
+</Solution>

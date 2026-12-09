@@ -1,0 +1,15 @@
+LAST SIGNAL - PHASE 7A B3 SCENE WIRING
+Generated UTC: 2026-12-04 06:07:36Z
+Unity: 6000.6.7f1
+Scene: Assets/_Project/Scenes/Island_Phase6.unity
+
+catalog: splice_kit present (Splice kit, stack 3, 0.3 kg)
+crate: OFFICIAL_Crate_Camp -> SearchableCrate (splice_kit x1, cloth x2, bandage x1)
+cable: OFFICIAL_Cable_Camp -> SpliceableCable (camp_cable, -6 condition, splice_kit)
+cable: OFFICIAL_Cable_Relay_A -> SpliceableCable (relay_cable_a, -8 condition, splice_kit)
+cable: OFFICIAL_Cable_Relay_B -> SpliceableCable (relay_cable_b, -8 condition, splice_kit)
+bridge: STR_Bridge_Stream/B3_BridgeTrigger -> BridgeTraversal (35 kg limit, 1.9 x 2.0 x 8.0 m deck volume)
+pickup: P6_PICKUP_splice_kit_camp at (3.119, 3.480, -53.688)
+pickup: P6_PICKUP_splice_kit_relay at (23.100, 9.140, -13.900)
+
+RESULT: PASS
