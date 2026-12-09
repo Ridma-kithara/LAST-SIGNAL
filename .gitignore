@@ -79,3 +79,6 @@ LAST_SIGNAL_D24_*.pptx
 qa_*_preview.pdf
 *.zip
 !/Assets_External/**/*.zip
+
+# Release deliverables (inside the project, not in version control)
+/Project Reports/

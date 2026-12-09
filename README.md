@@ -160,13 +160,22 @@ LAST-SIGNAL/
 │   ├── 03_Production/, 05_Production/
 │   ├── Assets/                    Asset registers
 │   ├── Final/                     Preserved final documentation set
-│   └── 04_Audit/                  Per-release audit reports and 63-file evidence set
+│   ├── 04_Audit/                  Per-release audit reports and 63-file evidence set
+│   └── 06_D24_Release/            Document sources, media, evidence indexes, QA report
+├── Builds/                        Release players (not in version control)
+│   ├── Windows/x64/               Windows x64 player
+│   ├── macOS/Intel/               Playable macOS Intel build — the single Spotlight app
+│   ├── macOS/AppleSilicon/        Apple Silicon build (symlink into a .noindex folder)
+│   ├── Release/                   Windows ZIP, checksums, build notes, prior manifests
+│   └── Archive.noindex/           Obsolete bundles, archived not deleted
+├── Project Reports/               The three deliverables: .docx, .pdf, .pptx
 ├── Logos/                         Studio logo source material
 └── README.md, NOTICE.md, SECURITY.md
 ```
 
-`Builds/`, `_backups/`, `Library/`, `Logs/` and `UserSettings/` are deliberately
-excluded — see `.gitignore`.
+`Builds/`, `Project Reports/`, `_backups/`, `Library/`, `Logs/` and `UserSettings/` are
+deliberately excluded from version control — see `.gitignore`. They still live inside
+the checkout, not in a separate staging tree.
 
 ---
 
@@ -247,9 +256,23 @@ figure in a report is the frame that was actually captured.
 - **Blender `.blend` sources** are stored in the standard object store to stay inside
   the account's LFS quota; `.blend1` autosave backups are excluded entirely.
 - **Generated players** (`Builds/`), Unity caches (`Library/`), logs, local backups and
-  the Word/PowerPoint deliverables are intentionally not in this repository. They live
-  in the local release folder `LAST_SIGNAL_BUILDS/D24/` and are listed by hash in the
-  release checksum file.
+  the Word/PowerPoint deliverables (`Project Reports/`) are intentionally not in this
+  repository, but they *do* live inside the project checkout so the release is one
+  directory:
+
+  ```text
+  LAST_SIGNAL/
+  ├── Builds/
+  │   ├── Windows/x64/                     Windows x64 player
+  │   ├── macOS/Intel/LAST SIGNAL.app      Playable macOS Intel build (the Spotlight app)
+  │   ├── macOS/AppleSilicon/              Apple Silicon build (symlink into a .noindex folder)
+  │   ├── Release/                         ZIP, checksums, build notes, prior manifests
+  │   └── Archive.noindex/                 Obsolete bundles, preserved
+  └── Project Reports/                     The three deliverables: .docx, .pdf, .pptx
+  ```
+
+  `Builds/` and `Project Reports/` are ignored by Git; they are verified by
+  `Builds/Release/D24_RELEASE_SHA256.txt` (436 files, all OK).
 - Commit messages follow a plain `area: summary` convention.
 
 ---

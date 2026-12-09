@@ -63,8 +63,9 @@ gaps.
 
 | Manifest | Entries | Verified | Notes |
 |---|---:|---:|---|
-| `D24/Checksums/D24_RELEASE_SHA256.txt` | 942 | **942 / 942 OK** | Covers macOS Intel, Apple Silicon, Windows x64 and the Windows ZIP |
-| `Checksums/D23_RELEASE_SHA256.txt` | 316 | **316 / 316 OK** | Preserved baseline; D23 bundle symlinked from `Archive.noindex/` |
+| `Builds/Release/D24_RELEASE_SHA256.txt` | 436 | **436 / 436 OK** | Distribution manifest for the consolidated release: Windows x64, macOS Intel, Apple Silicon, Windows ZIP |
+| `Builds/Release/D24_BUILD_TREE_SHA256_942.txt` | 942 | **942 / 942 OK** | Build-time manifest of the original `D24` tree, kept unchanged as the builder's record |
+| `Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt` | 316 | **316 / 316 OK** | Preserved baseline; D23 bundle symlinked from `Archive.noindex/` |
 | `Evidence/D24/D24_EVIDENCE_MANIFEST.sha256` | 63 | **63 / 63 OK** | All D24 evidence JSON/PNG, including the cast stage and menu shots |
 
 Key artifact hashes:
@@ -85,25 +86,45 @@ Architecture bytes (`file`):
 
 ## D. Reproduce
 
+**Release location (consolidated 9 December 2026).** Every D24 deliverable now lives
+inside the project directory. The former external staging root
+`/Users/ridma/Games/LAST_SIGNAL_BUILDS/` was consolidated into:
+
+| Old path | New path |
+|---|---|
+| `LAST_SIGNAL_BUILDS/D24/Windows/x64/` | `LAST_SIGNAL/Builds/Windows/x64/` |
+| `LAST_SIGNAL_BUILDS/D24/macOS/Intel/` | `LAST_SIGNAL/Builds/macOS/Intel/` |
+| `LAST_SIGNAL_BUILDS/D24/macOS/AppleSilicon.noindex/` | `LAST_SIGNAL/Builds/macOS/AppleSilicon.noindex/` (reachable at `Builds/macOS/AppleSilicon/` by symlink) |
+| `LAST_SIGNAL_BUILDS/D24/Packages/*.zip` | `LAST_SIGNAL/Builds/Release/LAST_SIGNAL_D24_Windows_x64.zip` |
+| `LAST_SIGNAL_BUILDS/Archive.noindex/` | `LAST_SIGNAL/Builds/Archive.noindex/` |
+| `LAST_SIGNAL_BUILDS/Checksums/` | `LAST_SIGNAL/Builds/Release/prior_release_checksums/` |
+| `LAST_SIGNAL_BUILDS/D24/Documentation/` | `LAST_SIGNAL/Project Reports/` and `LAST_SIGNAL/Documentation/06_D24_Release/` |
+
+All artefact hashes were re-computed from the new paths and are identical to the
+build-time values; only the locations changed.
+
 ```
-cd LAST_SIGNAL_BUILDS/D24
-shasum -a 256 -c Checksums/D24_RELEASE_SHA256.txt
-cd ..
-shasum -a 256 -c Checksums/D23_RELEASE_SHA256.txt
-cd ../LAST_SIGNAL/Documentation/04_Audit/Evidence/D24
-shasum -a 256 -c D24_EVIDENCE_MANIFEST.sha256
+cd LAST_SIGNAL
+shasum -a 256 -c Builds/Release/D24_RELEASE_SHA256.txt          # 436 / 436 OK
+shasum -a 256 -c Builds/Release/D24_BUILD_TREE_SHA256_942.txt   # 942 / 942 OK (build tree)
+cd Builds
+shasum -a 256 -c Release/prior_release_checksums/D23_RELEASE_SHA256.txt   # 316 / 316 OK
+cd ../Documentation/04_Audit/Evidence/D24
+shasum -a 256 -c D24_EVIDENCE_MANIFEST.sha256                    # 63 / 63 OK
 ```
 
 ```
-APP="LAST_SIGNAL_BUILDS/D24/macOS/Intel/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL"
+APP="LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL"
 "$APP" -verifyD24    -logFile d24.log
 "$APP" -verifyStartup -logFile startup.log
 "$APP" -verifyD23    -logFile d23.log
 ```
 
-Note: the D24 manifest paths are relative to the `D24` folder; the D23 manifest paths
-are relative to `LAST_SIGNAL_BUILDS`. Running a manifest from the wrong directory will
-report unreadable files, not corrupt ones.
+Note: `D24_RELEASE_SHA256.txt` paths are relative to the project root `LAST_SIGNAL/`;
+`D24_BUILD_TREE_SHA256_942.txt` paths are relative to the pre-consolidation `D24`
+build root and are kept as the build-time record; the D23 manifest paths are relative
+to `LAST_SIGNAL/Builds/`. Running a manifest from the wrong directory reports
+unreadable files, not corrupt ones.
 
 ## E. Limitations
 

@@ -2,7 +2,7 @@
 
 **Record date:** 8 December 2026
 **Project:** LAST SIGNAL — RK VANTAGE GAMES / NEXUS FORGE
-**Determination:** **SPOTLIGHT NOW RETURNS EXACTLY ONE PLAYABLE LAST SIGNAL APP: THE D24 macOS INTEL BUILD. EIGHT OBSOLETE PROJECT BUNDLES (INCLUDING THE TWO D22 APPS) AND THE D23 BUNDLE WERE ARCHIVED — NOT DELETED — UNDER `LAST_SIGNAL_BUILDS/Archive.noindex/`. THE APPLE SILICON BUNDLE IS A CURRENT DELIVERABLE AND WAS MOVED TO A `.noindex` FOLDER, NOT ARCHIVED AS OBSOLETE. D23 CHECKSUMS STILL VERIFY 316/316.**
+**Determination:** **SPOTLIGHT RETURNS EXACTLY ONE PLAYABLE LAST SIGNAL APP: `LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app`, INSIDE THE PROJECT. THE APPLE SILICON BUNDLE IS A CURRENT DELIVERABLE, RETAINED IN A `.noindex` FOLDER; EIGHT OBSOLETE PROJECT BUNDLES AND THE D23 BUNDLE ARE ARCHIVED — NOT DELETED — UNDER `LAST_SIGNAL/Builds/Archive.noindex/`. D23 CHECKSUMS STILL VERIFY 316/316.**
 
 ---
 
@@ -17,36 +17,37 @@ build instead of the release candidate.
 
 Two mechanisms were used:
 
-1. **`.metadata_never_index` markers** placed in `LAST_SIGNAL_BUILDS/D23/`,
-   `LAST_SIGNAL_BUILDS/Archive.noindex/`, the project `Builds/` tree and
-   `D24/macOS/AppleSilicon.noindex/`. These are advisory to Spotlight; applying them
+1. **`.metadata_never_index` markers** placed in `LAST_SIGNAL/Builds/Archive.noindex/`,
+   `LAST_SIGNAL/Builds/Windows/` and `LAST_SIGNAL/Builds/macOS/AppleSilicon.noindex/`. These are advisory to Spotlight; applying them
    to an already-indexed volume requires a root reindex, which is **not** required
    for the D24 result below.
 2. **Physical archiving** of the obsolete bundles into
-   `Archive.noindex/Project_Builds/<label>/`, which Spotlight does not index by
-   default. Nothing was deleted; the original relative paths can be restored.
+   `LAST_SIGNAL/Builds/Archive.noindex/Project_Builds/<label>/`, which Spotlight does
+   not index by default. Nothing was deleted; the original relative paths are restored
+   by a symlink where a checksum manifest needs them.
 
-The D23 app was moved into `Archive.noindex/D23/macOS/Intel/` with a **symlink left
-at the original path**, so the 316-entry D23 release checksum manifest still resolves
-byte-for-byte without editing the preserved record.
+The D23 app lives in `Archive.noindex/D23/macOS/Intel/` with
+`Builds/D23` symlinked to `Archive.noindex/D23`, so the 316-entry D23 release checksum
+manifest still resolves byte-for-byte without editing the preserved record.
 
 ## C. What is where
 
 | Bundle | Location | Status |
 |---|---|---|
-| D24 macOS Intel | `D24/macOS/Intel/LAST SIGNAL.app` | **The single Spotlight app** |
-| D24 Apple Silicon | `D24/macOS/AppleSilicon.noindex/LAST SIGNAL.app` | Current build, hidden from Spotlight |
-| D23 Intel | `Archive.noindex/D23/macOS/Intel/...` (symlink at old path) | Preserved baseline |
-| macOS (Phase 3) | `Archive.noindex/Project_Builds/macOS/` | Archived |
-| D20 | `Archive.noindex/Project_Builds/D20/` | Archived |
-| D21 | `Archive.noindex/Project_Builds/D21/` | Archived |
-| P01 | `Archive.noindex/Project_Builds/P01/` | Archived |
-| Phase5 | `Archive.noindex/Project_Builds/Phase5/` | Archived |
-| Phase6 | `Archive.noindex/Project_Builds/Phase6/` | Archived |
-| D22 Intel | `Archive.noindex/Project_Builds/D22/Intel/` | Archived |
-| D22 Apple Silicon | `Archive.noindex/Project_Builds/D22/AppleSilicon/` | Archived |
+| D24 macOS Intel | `Builds/macOS/Intel/LAST SIGNAL.app` | **The single Spotlight app** |
+| D24 Apple Silicon | `Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app` (reached by the `AppleSilicon` symlink) | Current build, hidden from Spotlight |
+| D23 Intel | `Builds/Archive.noindex/D23/macOS/Intel/...` (via `Builds/D23` symlink) | Preserved baseline |
+| macOS (Phase 3) | `Builds/Archive.noindex/Project_Builds/macOS/` | Archived |
+| D20 | `Builds/Archive.noindex/Project_Builds/D20/` | Archived |
+| D21 | `Builds/Archive.noindex/Project_Builds/D21/` | Archived |
+| P01 | `Builds/Archive.noindex/Project_Builds/P01/` | Archived |
+| Phase5 | `Builds/Archive.noindex/Project_Builds/Phase5/` | Archived |
+| Phase6 | `Builds/Archive.noindex/Project_Builds/Phase6/` | Archived |
+| D22 Intel | `Builds/Archive.noindex/Project_Builds/D22/Intel/` | Archived |
+| D22 Apple Silicon | `Builds/Archive.noindex/Project_Builds/D22/AppleSilicon/` | Archived |
+| D22 Windows x64 | `Builds/Archive.noindex/Project_Builds/Windows_D22/` | Archived |
 
-`Archive.noindex/ARCHIVE_MANIFEST.txt` records each move. Each emptied project
+`Builds/Archive.noindex/ARCHIVE_MANIFEST.txt` records each move. Each emptied project
 `Builds/<label>/macOS/` folder contains a `MOVED_TO_ARCHIVE.txt` pointer so the tree
 is self-explanatory.
 
@@ -55,26 +56,27 @@ is self-explanatory.
 ```
 $ mdfind 'kMDItemContentType == "com.apple.application-bundle" \
     && kMDItemDisplayName == "LAST SIGNAL"'
-/Users/ridma/Games/LAST_SIGNAL_BUILDS/D24/macOS/Intel/LAST SIGNAL.app
+/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app
 ```
 
-Exactly one result. A second dedup pass found the two D22 apps still at
-`macOS/Intel/` and `macOS/AppleSilicon/`; they were moved into
-`Archive.noindex/Project_Builds/D22/` with their Unity symbol folders, and
-`mdfind` then returned only the D24 Intel app. `mdfind -name "LAST SIGNAL.app"` also
-returns no additional app bundles (only Unity Bee hash-cache JSON, which is not an
-app).
+Exactly one result, re-checked on 9 December 2026 after the release was consolidated
+into the project directory. Relocating the Apple Silicon bundle into a `.noindex`
+folder removed its stale index entry; `Builds/macOS/AppleSilicon` is a symlink to it,
+and Spotlight does not follow it. `mdfind -name "LAST SIGNAL.app"` returns no other app
+bundle (only Unity Bee hash-cache JSON, which is not an app).
 
 D23 integrity after the move:
 
 ```
-$ cd LAST_SIGNAL_BUILDS
-$ shasum -a 256 -c Checksums/D23_RELEASE_SHA256.txt
+$ cd LAST_SIGNAL/Builds
+$ shasum -a 256 -c Release/prior_release_checksums/D23_RELEASE_SHA256.txt
 316 / 316 OK, 0 FAILED
 ```
 
-The D24 release manifest (`D24/Checksums/D24_RELEASE_SHA256.txt`, 942 entries) is
-recomputed on the final artifacts and verifies 942/942.
+The consolidated D24 distribution manifest
+(`Builds/Release/D24_RELEASE_SHA256.txt`, 436 entries) verifies 436/436. The
+build-time manifest (`Builds/Release/D24_BUILD_TREE_SHA256_942.txt`, 942 entries) is
+preserved unchanged and verifies 942/942.
 
 ## E. Owner-side optional cleanup
 
@@ -85,12 +87,12 @@ sudo mdutil -E /
 ```
 
 This is optional; the current `mdfind` result is already correct without it. No app
-was installed to `/Applications`; distribution is via the D24 folder and the Windows
-ZIP, per the brief.
+was installed to `/Applications`; distribution is via `LAST_SIGNAL/Builds/` and the
+Windows ZIP in `Builds/Release/`, per the brief.
 
 ## F. Limitations
 
-- The archive keeps full obsolete bundles (~4.5 GB) to preserve evidence rather
+- The archive keeps full obsolete bundles (~7 GB) to preserve evidence rather
   than deleting them. The owner may move them to external storage later if space is
   needed, but should keep `ARCHIVE_MANIFEST.txt`.
 - Spotlight behaviour can vary on other Macs until their index refreshes; the

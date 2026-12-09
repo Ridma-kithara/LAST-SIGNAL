@@ -30,8 +30,8 @@
 | D24 features | `-verifyD24` | **30 / 30 pass, 0 fail, exit 0** | `Logs/D24_final_verifyD24.log`; `D24_BUILT_PLAYER_VERIFICATION.json` |
 | Startup idents | `-verifyStartup` | **0 failures, exit 0** (14 PASS lines) | `Logs/D24_final_startup.log`; three ident PNGs |
 | Campaign regression | `-verifyD23` | **110 / 110 pass, 0 fail, exit 0** | `Logs/D24_verifyD23.log` |
-| D23 release checksums | `shasum -c` | **316 / 316 OK** (D23 bundle reachable through the preserved archive symlink) | `LAST_SIGNAL_BUILDS/Checksums/D23_RELEASE_SHA256.txt` |
-| D24 release checksums | `shasum -c` | see `D24_VERIFICATION_AND_CHECKSUMS_v1.0.md` | `D24/Checksums/D24_RELEASE_SHA256.txt` |
+| D23 release checksums | `shasum -c` | **316 / 316 OK** (D23 bundle reachable through the preserved archive symlink) | `Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt` |
+| D24 release checksums | `shasum -c` | see `D24_VERIFICATION_AND_CHECKSUMS_v1.0.md` | `Builds/Release/D24_RELEASE_SHA256.txt` (436 entries) and `D24_BUILD_TREE_SHA256_942.txt` |
 | Performance | `-verifyPerf` | 38.1 fps average at Low / 1280×720, CPU main-thread bound (see §F) | `D24_PERFORMANCE_0_1280x720.json` |
 
 The 30 D24 checks cover: 3 startup videos load, total delivered ident duration, three ordered stages, LAST SIGNAL sting, menu controller, animated menu layer, rain/fog counts, New Game/Continue/Settings buttons, mission service at M1, 13 cast prefabs, rig + LOD for 13, three skinned LOD meshes, URP materials, four shape keys on all 13, Rowan rig and skinned mesh, 14 characters resolving, 51 animals, four species placed, zero bad placements, land-animal grounding, state-machine transitions, gull flight, player inventory, Field Cutter equip on the hand anchor, cutting swing start and completion, save slot round-trip and Continue listing.
@@ -71,10 +71,10 @@ The frame time is unchanged from 320×180 to 2304×1440 and barely moves when wi
 |---|---|---|
 | macOS Intel | `D24/macOS/Intel/LAST SIGNAL.app` (x86_64) | Built and runtime-tested on this host |
 | Windows x64 | `D24/Windows/x64/LAST SIGNAL.exe` + `LAST SIGNAL_Data/` | Built; **not executed** (no Windows host) |
-| Windows ZIP | `D24/Packages/LAST_SIGNAL_D24_Windows_x64.zip` | Packaged; `__MACOSX` metadata excluded; extract-tested |
-| macOS Apple Silicon | `D24/macOS/AppleSilicon.noindex/LAST SIGNAL.app` (arm64, IL2CPP) | Built; **not executed** (no Apple Silicon host) |
+| Windows ZIP | `Builds/Release/LAST_SIGNAL_D24_Windows_x64.zip` | Packaged; `__MACOSX` metadata excluded; extract-tested |
+| macOS Apple Silicon | `Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app` (arm64, IL2CPP) | Built; **not executed** (no Apple Silicon host) |
 
-Only the macOS Intel app is exposed to Spotlight; the Apple Silicon bundle lives in a `.noindex` folder and all older build trees are archived under `LAST_SIGNAL_BUILDS/Archive.noindex/`. Nothing was deleted. See `D24_PLATFORM_BUILD_REPORT_v1.0.md` and `D24_SPOTLIGHT_AND_DISTRIBUTION_REPORT_v1.0.md`.
+Only the macOS Intel app is exposed to Spotlight; the Apple Silicon bundle lives in a `.noindex` folder and all older build trees are archived under `LAST_SIGNAL/Builds/Archive.noindex/`. All D24 deliverables were consolidated into the project directory on 9 December 2026 (`Builds/`, `Project Reports/`, `Documentation/06_D24_Release/`); artefact hashes were re-verified after the move and are unchanged. Nothing was deleted. See `D24_PLATFORM_BUILD_REPORT_v1.0.md` and `D24_SPOTLIGHT_AND_DISTRIBUTION_REPORT_v1.0.md`.
 
 ## H. Remaining gaps (honest)
 
