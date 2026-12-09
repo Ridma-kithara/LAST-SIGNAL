@@ -131,7 +131,7 @@ Status vocabulary (from §17):
 |---|---|---|
 | Report/DOCX/PDF/PPTX | `Project Reports/` exactly 3 files, D25 edition | VERIFIED COMPLETE (D25) |
 | Wiki | 57 pages in `Documentation/06_D24_Release/wiki/`; GitHub wiki blocked by plan | BLOCKED (plan) |
-| Registers | Character, wildlife, asset, mission, cinematic, audio, defect registers | PARTIALLY COMPLETE → D25 consolidates |
+| Registers | Character, wildlife, asset, mission, cinematic, audio, build and defect registers | VERIFIED COMPLETE (files in `Documentation/05_Registers/`) |
 
 ---
 
@@ -228,3 +228,35 @@ change is in source and visible in the diff. No check was removed or weakened.
   signing/notarisation, GitHub Wiki publication.
 - **DISCLOSED CANON GAP:** the M20.1 bonded-copy route does not raise `evidence_full`
   in normal play; Handover therefore remains unavailable from a real bonded copy.
+
+
+## 16. GitHub publication (D25)
+
+| Item | Record |
+|---|---|
+| Repository | `Ridma-kithara/LAST-SIGNAL`, private, `main` |
+| Source push | D25 commits appended to the preserved history |
+| Release | GitHub **D25** release with the three complete player packages and SHA-256 asset manifest |
+| LFS | 93 tracked LFS objects, `git lfs fsck` OK; the players are release assets because the Free plan LFS quota cannot hold 2.7 GB |
+| Wiki | 58-page Markdown source published in-repo; the GitHub Wiki is **not** published |
+| Remote verification | see `D25_GITHUB_PUBLICATION.md` |
+
+The publication record, including the exact remote integrity checks, is
+`Documentation/07_D25_Production/D25_GITHUB_PUBLICATION.md`.
+
+## 17. Installed build and play test (9 December 2026)
+
+The D25 Intel application is installed at `/Applications/LAST SIGNAL.app` (Mach-O
+x86_64, executable SHA-256 `c73624d2…`). The previous installed copy and the build-tree
+copy are preserved under `Builds/Archive.noindex/D25_builds/`. Spotlight returns exactly
+one `LAST SIGNAL.app`: the installed one.
+
+| Suite (run from `/Applications/LAST SIGNAL.app/Contents/MacOS`) | Result | Exit |
+|---|---|---|
+| `-verifyD25` | 61 / 61 | 0 |
+| `-verifyD24` | 41 / 41 (one timing-sensitive menu-composition flake on the first run; passed on re-run) | 0 |
+| `-verifyStartup` | 14 / 14 | 0 |
+
+The installed copy is byte-identical to the archived build. Gameplay verification is the
+built-player campaign walkthrough, not a startup smoke test. Full record:
+`D25_INSTALLATION_AND_PLAYTEST.md`; logs: `Documentation/04_Audit/Evidence/D25/D25_VERIFY_INSTALLED*.log`.

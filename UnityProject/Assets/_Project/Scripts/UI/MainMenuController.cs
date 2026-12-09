@@ -33,7 +33,7 @@ namespace LastSignal.Menu
         }
 
         [SerializeField] private string islandScene = "Island_Phase6";
-        [SerializeField] private string versionLabel = "RELEASE CANDIDATE  ·  D24";
+        [SerializeField] private string versionLabel = "MASTER PRODUCTION  ·  D25";
 
         private Canvas canvas;
         private CanvasGroup canvasGroup;
@@ -276,7 +276,7 @@ namespace LastSignal.Menu
 
         private void Build()
         {
-            versionLabel = "RELEASE CANDIDATE  ·  D24";
+            versionLabel = "MASTER PRODUCTION  ·  D25";
             font = LoadFont();
 
             var canvasObject = new GameObject("MENU_Canvas", typeof(Canvas),

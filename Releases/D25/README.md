@@ -12,8 +12,14 @@ rejects files over 100 MB outside LFS.
 | Windows x64 | `LAST_SIGNAL_D25_Windows_x64.zip` | `Builds/Windows/x64/` | Built and manifest-verified; not runtime-tested |
 
 Checksums: `Checksums/D25_RELEASE_ASSETS_SHA256.txt` covers the three packages.
-`Checksums/D25_BUILD_TREE_SHA256.txt` covers every file in the three player trees and
-the Windows ZIP (435 entries).
+`Checksums/D25_RELEASE_SHA256.txt` and `Checksums/D25_BUILD_TREE_SHA256.txt` cover every
+file in the three player trees and the Windows ZIP (435 entries; identical copies).
+
+The D25 Intel application is installed at `/Applications/LAST SIGNAL.app` on the
+production host and was verified there (61/61 D25 checks). The build-tree copy is
+archived under `Builds/Archive.noindex/D25_builds/macOS_Intel/`; the installed copy is
+the single Spotlight result. See
+`Documentation/07_D25_Production/D25_INSTALLATION_AND_PLAYTEST.md`.
 
 All players are unsigned and not notarised. No Windows or Apple Silicon runtime claim is
 made.

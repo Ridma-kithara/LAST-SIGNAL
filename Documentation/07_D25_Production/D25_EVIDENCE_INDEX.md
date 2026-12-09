@@ -19,6 +19,12 @@ Every D25 claim maps to one of these files. The D24 evidence set is preserved in
 | `D25_VERIFY_D24.log` | Full text log | 41/41 D24 acceptance re-run, exit 0 |
 | `D25_VERIFY_STARTUP.log` | Full text log | 14/14 startup and menu re-run, exit 0 |
 | `D25_RUNTIME_INTEL.json` | Intel runtime proof | Real Intel launch, host, binary, exit code and results |
+| `D25_VERIFY_INSTALLED.log` | Installed build, D25 suite | `/Applications/LAST SIGNAL.app` — 61/61, exit 0 |
+| `D25_VERIFY_INSTALLED_D24.log` | Installed build, D24 suite | 41/41, exit 0 |
+| `D25_VERIFY_INSTALLED_D24_FLAKE.log` | First installed D24 run | 40/41 — timing-sensitive menu-composition check; preserved for audit, passed on re-run |
+| `D25_VERIFY_INSTALLED_STARTUP.log` | Installed build, startup suite | 14/14, exit 0 |
+| `../../07_D25_Production/D25_INSTALLATION_AND_PLAYTEST.md` | Installation record | Path, architecture, hash, launch and gameplay verification |
+| `../D25_GITHUB_PUBLICATION.md` | Publication record | Repository, release assets, LFS and remote integrity checks |
 | `D25_CAMPAIGN_COMPLETE.png` | Built-player capture | Post-campaign state after M1→M30 + D12 |
 | `D25_D12_GATE.png` | Built-player capture | The D12 commitment gate in the built player |
 | `D25_MENU_TITLE.png` | Built-player capture | The D25 emblem → title stage before the menu |

@@ -165,7 +165,7 @@ LAST-SIGNAL/
 │   └── 06_D24_Release/            Document sources, media, evidence indexes, QA report
 ├── Builds/                        Release players (not in version control)
 │   ├── Windows/x64/               Windows x64 player
-│   ├── macOS/Intel/               Playable macOS Intel build — the single Spotlight app
+│   ├── macOS/Intel/               Build output; the playable copy is installed in /Applications
 │   ├── macOS/AppleSilicon/        Apple Silicon build (symlink into a .noindex folder)
 │   ├── Release/                   Windows ZIP, checksums, build notes, prior manifests
 │   └── Archive.noindex/           Obsolete bundles, archived not deleted
@@ -280,7 +280,8 @@ is `D25_RUNTIME_INTEL.json`.
   LAST_SIGNAL/
   ├── Builds/
   │   ├── Windows/x64/                     Windows x64 player
-  │   ├── macOS/Intel/LAST SIGNAL.app      Playable macOS Intel build (the Spotlight app)
+  │   ├── macOS/Intel/LAST SIGNAL.app      Build output (archived after install)
+  │   ├── Archive.noindex/                 Preserved earlier builds, incl. the installed-app backup
   │   ├── macOS/AppleSilicon/              Apple Silicon build (symlink into a .noindex folder)
   │   ├── Release/                         ZIP, checksums, build notes, prior manifests
   │   └── Archive.noindex/                 Obsolete bundles, preserved
@@ -328,7 +329,7 @@ The complete D25 distributables are attached to the repository's
 
 | Package | Platform | Contents | Runtime status |
 |---|---|---|---|
-| `LAST_SIGNAL_D25_macOS_Intel.zip` | macOS Intel x86_64 | Full `LAST SIGNAL.app` | **Runtime-tested** on the Intel host: 61/61 D25 checks, exit 0 |
+| `LAST_SIGNAL_D25_macOS_Intel.zip` | macOS Intel x86_64 | Full `LAST SIGNAL.app` | **Runtime-tested** on the Intel host and installed at `/Applications/LAST SIGNAL.app`: 61/61 D25, 41/41 D24, 14/14 startup |
 | `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | macOS Apple Silicon ARM64 | Full `LAST SIGNAL.app` | Built and manifest-verified; **not runtime-tested** (no ARM host) |
 | `LAST_SIGNAL_D25_Windows_x64.zip` | Windows x64 | Full player tree (`LAST SIGNAL.exe`, `UnityPlayer.dll`, `_Data`) | Built and manifest-verified; **not runtime-tested** (Intel macOS host) |
 | `D25_RELEASE_SHA256.txt` | — | SHA-256 for the shipped trees | Verified locally |

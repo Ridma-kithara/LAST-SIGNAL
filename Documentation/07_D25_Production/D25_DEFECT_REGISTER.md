@@ -55,3 +55,4 @@ hidden failure: each row names the owner action or external dependency that clos
 
 Every row above is carried into `D25_PRODUCTION_MATRIX.md` §12–§13. A row moves to
 VERIFIED COMPLETE only when the named evidence exists in the repository.
+| D25-P10 | D24 menu-composition check | `-verifyD24` passed 41/41 on the D24 and rebuilt D25 players | One timing-sensitive failure on the first installed run ("two distinct compositions"); passed on immediate re-run | Make the composition comparison tolerant of frame timing |

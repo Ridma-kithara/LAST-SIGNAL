@@ -1561,7 +1561,8 @@ add_table(
     [
         ["Windows standalone", "LAST_SIGNAL/Builds/Windows/x64/LAST SIGNAL.exe"],
         ["Windows ZIP", "LAST_SIGNAL/Builds/Release/LAST_SIGNAL_D25_Windows_x64.zip"],
-        ["macOS Intel", "LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app"],
+        ["macOS Intel (installed)", "/Applications/LAST SIGNAL.app"],
+        ["macOS Intel (archived build)", "LAST_SIGNAL/Builds/Archive.noindex/D25_builds/macOS_Intel/LAST SIGNAL.app"],
         ["macOS Apple Silicon", "LAST_SIGNAL/Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app"],
         ["Release checksums", "LAST_SIGNAL/Builds/Release/D25_RELEASE_SHA256.txt"],
         ["D24 records (preserved)", "LAST_SIGNAL/Builds/Release/D24_RELEASE_SHA256.txt · D24_BUILD_TREE_SHA256_942.txt"],
@@ -1569,13 +1570,39 @@ add_table(
     ],
     widths=[4.8, 11.8], font_size=8.2)
 h2("Spotlight and distribution")
-add_para("Spotlight returns exactly one playable LAST SIGNAL app: the D25 macOS Intel "
-         "build. The D24 players, eight older project bundles (including the two D22 "
-         "apps) and the D23 bundle are archived — not deleted — under Archive.noindex. "
-         "The D25 Apple Silicon bundle is a current deliverable and lives in a .noindex "
-         "folder. The D23 bundle keeps a symlink at its original path so the preserved "
-         "316-entry checksum manifest still verifies. No app was installed to "
-         "/Applications.")
+add_para("Spotlight returns exactly one playable LAST SIGNAL app: the installed "
+         "/Applications/LAST SIGNAL.app (D25 macOS Intel). The D24 players, eight older "
+         "project bundles (including the two D22 apps), the D23 bundle and the D25 "
+         "Intel build copy are archived — not deleted — under Archive.noindex. The D25 "
+         "Apple Silicon bundle is a current deliverable and lives in a .noindex folder. "
+         "The D23 bundle keeps a symlink at its original path so the preserved "
+         "316-entry checksum manifest still verifies.")
+h2("Installed build and play test")
+add_para("The D25 Intel application was installed to /Applications/LAST SIGNAL.app "
+         "with ditto, preserving bundle metadata and permissions. The previous "
+         "installed copy (the same D25 build with the earlier D24 menu label) was "
+         "moved intact to Builds/Archive.noindex/D25_builds/LAST SIGNAL_prevlabel.app; "
+         "nothing was deleted. The installed executable and the archived build copy "
+         "are byte-identical (SHA-256 c73624d2…).")
+add_table(
+    ["Check", "Result"],
+    [
+        ["Installed path", "/Applications/LAST SIGNAL.app"],
+        ["Executable", "Contents/MacOS/LAST SIGNAL (Mach-O 64-bit x86_64)"],
+        ["Menu label", "MASTER PRODUCTION · D25"],
+        ["Launch from /Applications", "Main menu rendered with the realtime island diorama"],
+        ["Installed -verifyD25", "61 passed / 0 failed, exit 0"],
+        ["Installed -verifyD24", "41 passed / 0 failed, exit 0"],
+        ["Installed -verifyStartup", "14 passed / 0 failed, exit 0"],
+        ["Spotlight", "Exactly one LAST SIGNAL.app: the installed application"],
+        ["Quit", "Normal exit; no crash dialog"],
+    ],
+    widths=[5.2, 11.4], font_size=8.6)
+add_para("Gameplay is verified through the installed application's own built-player "
+         "suite, which walks the real campaign chain, the D12 gate, save/load and the "
+         "ending resolver; it is not a startup-only smoke test. The human acceptance "
+         "step remains the owner opening the app and playing it. The installed build is "
+         "unsigned and not notarised, and the same limits recorded in section 38 apply.")
 h2("Signing and first launch")
 add_para("All builds are unsigned and not notarised. Owners may need to approve them "
          "on first launch. Public distribution requires studio signing certificates, "
