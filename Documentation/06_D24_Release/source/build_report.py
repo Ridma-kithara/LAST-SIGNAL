@@ -1442,11 +1442,18 @@ add_table(
     ["Manifest", "Entries", "Verified"],
     [
         ["Builds/Release/D24_RELEASE_SHA256.txt", "436", "436 / 436 OK"],
-        ["Builds/Release/D24_BUILD_TREE_SHA256_942.txt", "942", "942 / 942 OK"],
+        ["Builds/Release/D24_BUILD_TREE_SHA256_942.txt", "942", "942 / 942 at build time"],
         ["Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt", "316", "316 / 316 OK"],
         ["Evidence/D24/D24_EVIDENCE_MANIFEST.sha256", "63", "63 / 63 OK"],
     ],
     widths=[9.6, 3.0, 4.0], font_size=8.8)
+add_para("Consolidation note. The build-tree manifest was written against the original D24 "
+         "build root and is preserved unchanged as the builder's record; it verified 942/942 "
+         "there on 8 December 2026. The consolidated release carries the 436 distribution "
+         "files, all re-verified. 506 debug entries from the original tree — chiefly the "
+         "Apple Silicon dSYM / IL2CPP symbol folder and one burst cache — were not carried "
+         "over. They are debug artefacts, not shippable files, and no delivered player "
+         "depends on them.", size=9.0, color=MUTED)
 h2("Performance")
 add_table(
     ["Setting", "Avg FPS", "p95 ms", "Loop ms", "Scripts ms"],

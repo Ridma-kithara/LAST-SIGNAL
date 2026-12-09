@@ -32,7 +32,8 @@ wording.
 - Campaign entry, M1 objective presentation, save/Continue.
 - The full M1–M30 chain completing 30/30.
 - Endings resolving with title cards and credits.
-- Release integrity: 436/436 distribution, 942/942 build-tree, 316/316 D23 baseline,
-  63/63 evidence.
+- Release integrity: 436/436 distribution, 316/316 preserved D23 baseline, 63/63
+  evidence. The 942-entry build-tree manifest is kept as the builder's record; 506 debug
+  entries from the original tree were not carried into the consolidated release.
 
 Full record: [`D24_DEFECT_REGISTER_v1.0.md`](https://github.com/Ridma-kithara/LAST-SIGNAL/blob/main/Documentation/04_Audit/D24_DEFECT_REGISTER_v1.0.md)

@@ -42,8 +42,11 @@ Architecture check (`file`):
 The complete per-file manifest is `Builds/Release/D24_RELEASE_SHA256.txt`
 (436 entries over the consolidated distribution, `shasum -c` 436/436 OK). The build-time
 manifest `Builds/Release/D24_BUILD_TREE_SHA256_942.txt` preserves the original 942-entry
-record and still verifies 942/942. Every hash above is identical before and after the
-consolidation move.
+record; it verified 942/942 against the original build root at build time and is not
+re-runnable from the consolidated layout. The 436 distribution files are re-verified in
+place, and every hash above is identical before and after the consolidation move. The 506
+build-debug entries that were not carried over (Apple Silicon dSYM/IL2CPP symbols and one
+burst cache) are debug artefacts only.
 
 ## C. Windows packaging
 

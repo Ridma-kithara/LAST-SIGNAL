@@ -900,7 +900,7 @@ s = prs.slides.add_slide(prs.slide_layouts[6])
 set_bg(s)
 slide_title(s, "verification", "Proof, not adjectives.")
 numbers = [("41/41", "D24 built-player checks"), ("14/14", "startup and menu checks"),
-           ("110/110", "D23 regression checks"), ("436/436", "D24 release files, 942/942 build tree"),
+           ("110/110", "D23 regression checks"), ("436/436", "D24 release files"),
            ("316/316", "D23 preserved files"), ("63/63", "D24 evidence files")]
 for i, (v, l) in enumerate(numbers):
     col = i % 3

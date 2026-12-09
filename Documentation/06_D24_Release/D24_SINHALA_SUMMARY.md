@@ -18,14 +18,14 @@
 | Startup සහ මෙනු පරීක්ෂණ | **14 / 14** |
 | D23 පසුගාමී පරීක්ෂණ | **110 / 110** |
 | D24 release ගොනු checksums (බෙදාහැරීම) | **436 / 436** |
-| D24 build-tree checksums | **942 / 942** |
+| D24 build-tree checksums (build time) | **942 / 942** |
 | D23 මූලික checksums | **316 / 316** |
 | D24 සාක්ෂි ගොනු | **63 / 63** |
 | කාර්ය සාධනය (2304×1440) | 32.5 fps, p95 38.63 ms, රාමු 859 |
 
 ## ලේඛන
 
-- **වාර්තාව:** `Project Reports/LAST_SIGNAL_COMPLETE_PROJECT_REPORT.docx` — පිටු 111, වචන 36,225,රූප 39, වගු 64, සජීවී TOC. සම්පූර්ණ කතාව, චරිත 14, M1–M30 උප ඡේද, ප්‍රදේශ 10 සහ සලකුණු 15, සාක්ෂි ඡායාරූප සහිතව.
+- **වාර්තාව:** `Project Reports/LAST_SIGNAL_COMPLETE_PROJECT_REPORT.docx` — පිටු 111, වචන 36,306,රූප 39, වගු 64, සජීවී TOC. සම්පූර්ණ කතාව, චරිත 14, M1–M30 උප ඡේද, ප්‍රදේශ 10 සහ සලකුණු 15, සාක්ෂි ඡායාරූප සහිතව.
 - **ඉදිරිපත් කිරීම:** `Project Reports/LAST_SIGNAL_COMPLETE_PROJECT_PRESENTATION.pptx` — ස්ලයිඩ 33, අඳුරු සිනමා ශෛලිය, සැබෑ රූප.
 - **සාක්ෂි දර්ශක:** `D24_REPORT_EVIDENCE_INDEX.md`, `D24_PRESENTATION_MEDIA_INDEX.md`.
 - **ලේඛන QA:** `D24_DOCUMENT_QA_REPORT.md` — සොයාගත් දෝෂ 13ක් සහ ඒවා නිවැරදි කළ ආකාරය.

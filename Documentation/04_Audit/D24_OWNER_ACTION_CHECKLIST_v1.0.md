@@ -57,7 +57,9 @@ optional steps to finish distribution.
 4. Distribute the Windows ZIP and the macOS apps from `Builds/`; no
    `/Applications` install was performed.
 5. Verify checksums before distribution:
-   - `Builds/Release/D24_RELEASE_SHA256.txt` — 436 entries (distribution), plus `D24_BUILD_TREE_SHA256_942.txt` — 942 entries (build tree).
+   - `Builds/Release/D24_RELEASE_SHA256.txt` — 436 entries (distribution). The
+     942-entry `D24_BUILD_TREE_SHA256_942.txt` is a historical build record, not a
+     live check: 506 debug entries from the original tree were not carried over.
    - `Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt` — 316 entries (D23 preserved).
 
 ## D. Documentation approvals

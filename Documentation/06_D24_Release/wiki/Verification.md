@@ -9,7 +9,7 @@ macOS Intel test host) unless stated otherwise. Every run exited 0.
 | `-verifyStartup` | **14 / 14** | Three ident stages, skip path, no ident replay on menu return, menu options present |
 | `-verifyD23` | **110 / 110** | 30-mission catalogue, M1–M30 chain, M7 stations, M8 Pell spawn, M30 → C11 resolution, D23 regression |
 | Release checksums (distribution) | **436 / 436 OK** | `Builds/Release/D24_RELEASE_SHA256.txt` |
-| Release checksums (build tree) | **942 / 942 OK** | `Builds/Release/D24_BUILD_TREE_SHA256_942.txt` |
+| Build-tree manifest (build time) | **942 / 942 at build** | `Builds/Release/D24_BUILD_TREE_SHA256_942.txt` — historical record; 506 debug entries were not carried into the release |
 | D23 baseline checksums | **316 / 316 OK** | `Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt` |
 | D24 evidence manifest | **63 / 63 OK** | `Documentation/04_Audit/Evidence/D24/D24_EVIDENCE_MANIFEST.sha256` |
 

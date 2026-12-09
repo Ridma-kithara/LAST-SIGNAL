@@ -76,7 +76,9 @@ $ shasum -a 256 -c Release/prior_release_checksums/D23_RELEASE_SHA256.txt
 The consolidated D24 distribution manifest
 (`Builds/Release/D24_RELEASE_SHA256.txt`, 436 entries) verifies 436/436. The
 build-time manifest (`Builds/Release/D24_BUILD_TREE_SHA256_942.txt`, 942 entries) is
-preserved unchanged and verifies 942/942.
+preserved unchanged as the builder's record; it verified 942/942 against the original
+build root at build time. 506 debug entries from that root (the Apple Silicon dSYM /
+IL2CPP symbol folder and one burst cache) are not part of the consolidated release.
 
 ## E. Owner-side optional cleanup
 

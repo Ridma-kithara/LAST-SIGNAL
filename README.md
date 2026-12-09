@@ -190,7 +190,8 @@ D24 is a **release candidate**. The distinction matters, so it is stated plainly
 - Startup idents play once, skip correctly, and do not replay on return to the menu.
 - Menu navigation: keyboard, mouse and controller; every listed option opens.
 - 41/41 D24 built-player checks, 14/14 startup checks, 110/110 D23 regression checks.
-- 942/942 release checksums and 63/63 evidence files verified.
+- 436/436 distribution checksums, 316/316 preserved D23 checksums and 63/63 evidence
+  files verified. The 942-entry build-time manifest is kept as the builder's record.
 - Performance on the reference host (macOS Intel, 2304×1440): 32.5 fps average,
   30.74 ms mean frame, p95 38.63 ms, p99 41.05 ms.
 

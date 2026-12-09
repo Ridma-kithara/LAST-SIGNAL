@@ -2,7 +2,7 @@
 
 **Record date:** 8 December 2026
 **Project:** LAST SIGNAL — RK VANTAGE GAMES / NEXUS FORGE
-**Determination:** **THE FINAL D24 macOS INTEL PLAYER PASSES 41/41 D24 CHECKS, 14/14 STARTUP CHECKS AND 110/110 D23 REGRESSION CHECKS, ALL EXIT 0. THE D24 RELEASE MANIFEST VERIFIES 942/942 AND THE PRESERVED D23 MANIFEST VERIFIES 316/316. THE WINDOWS AND APPLE SILICON BUILDS ARE STATIC/BUILD-VERIFIED ONLY.**
+**Determination:** **THE FINAL D24 macOS INTEL PLAYER PASSES 41/41 D24 CHECKS, 14/14 STARTUP CHECKS AND 110/110 D23 REGRESSION CHECKS, ALL EXIT 0. THE CONSOLIDATED D24 DISTRIBUTION MANIFEST VERIFIES 436/436 AND THE PRESERVED D23 MANIFEST VERIFIES 316/316; THE 942-ENTRY BUILD-TIME MANIFEST IS KEPT AS THE BUILDER'S RECORD. THE WINDOWS AND APPLE SILICON BUILDS ARE STATIC/BUILD-VERIFIED ONLY.**
 
 ---
 
@@ -64,7 +64,7 @@ gaps.
 | Manifest | Entries | Verified | Notes |
 |---|---:|---:|---|
 | `Builds/Release/D24_RELEASE_SHA256.txt` | 436 | **436 / 436 OK** | Distribution manifest for the consolidated release: Windows x64, macOS Intel, Apple Silicon, Windows ZIP |
-| `Builds/Release/D24_BUILD_TREE_SHA256_942.txt` | 942 | **942 / 942 OK** | Build-time manifest of the original `D24` tree, kept unchanged as the builder's record |
+| `Builds/Release/D24_BUILD_TREE_SHA256_942.txt` | 942 | **942 / 942 at build time** | Build-time manifest of the original `D24` tree, kept unchanged. Not re-runnable from the consolidated layout: 506 debug entries (Apple Silicon dSYM/IL2CPP symbols, one burst cache) were not carried over |
 | `Builds/Release/prior_release_checksums/D23_RELEASE_SHA256.txt` | 316 | **316 / 316 OK** | Preserved baseline; D23 bundle symlinked from `Archive.noindex/` |
 | `Evidence/D24/D24_EVIDENCE_MANIFEST.sha256` | 63 | **63 / 63 OK** | All D24 evidence JSON/PNG, including the cast stage and menu shots |
 
@@ -109,13 +109,17 @@ inside the project directory. The former external staging root
 | `LAST_SIGNAL_BUILDS/Checksums/` | `LAST_SIGNAL/Builds/Release/prior_release_checksums/` |
 | `LAST_SIGNAL_BUILDS/D24/Documentation/` | `LAST_SIGNAL/Project Reports/` and `LAST_SIGNAL/Documentation/06_D24_Release/` |
 
-All artefact hashes were re-computed from the new paths and are identical to the
-build-time values; only the locations changed.
+Every shippable artefact hash was re-computed from the new paths and is identical to the
+build-time value; only the locations changed. One qualification, stated plainly: the
+original tree also held **506 build-debug entries** — chiefly the Apple Silicon
+`GameAssembly.dSYM` / IL2CPP symbol folder and one burst cache — that were not carried
+into the consolidated release. They are debug artefacts, not shippable files, and no
+delivered player refers to them. That is why the 942-entry manifest is reported as
+build-time verification rather than current verification.
 
 ```
 cd LAST_SIGNAL
 shasum -a 256 -c Builds/Release/D24_RELEASE_SHA256.txt          # 436 / 436 OK
-shasum -a 256 -c Builds/Release/D24_BUILD_TREE_SHA256_942.txt   # 942 / 942 OK (build tree)
 cd Builds
 shasum -a 256 -c Release/prior_release_checksums/D23_RELEASE_SHA256.txt   # 316 / 316 OK
 cd ../Documentation/04_Audit/Evidence/D24
@@ -129,11 +133,11 @@ APP="LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL"
 "$APP" -verifyD23    -logFile d23.log
 ```
 
-Note: `D24_RELEASE_SHA256.txt` paths are relative to the project root `LAST_SIGNAL/`;
-`D24_BUILD_TREE_SHA256_942.txt` paths are relative to the pre-consolidation `D24`
-build root and are kept as the build-time record; the D23 manifest paths are relative
-to `LAST_SIGNAL/Builds/`. Running a manifest from the wrong directory reports
-unreadable files, not corrupt ones.
+Note: `D24_RELEASE_SHA256.txt` paths are relative to the project root `LAST_SIGNAL/`.
+`D24_BUILD_TREE_SHA256_942.txt` paths are relative to the pre-consolidation `D24` build
+root, which no longer exists; the file is a historical record, not a live check. The D23
+manifest paths are relative to `LAST_SIGNAL/Builds/`. Running a manifest from the wrong
+directory reports unreadable files, not corrupt ones.
 
 ## E. Limitations
 

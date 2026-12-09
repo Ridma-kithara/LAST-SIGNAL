@@ -20,7 +20,7 @@ evidence tree.
 |---|---|---|
 | Opens without repair prompt | Yes | Yes |
 | Page / slide count | 111 pages | 33 slides |
-| Word count | 36,225 | — |
+| Word count | 36,306 | — |
 | Numbered figures | 39 | — |
 | Tables | 64 | — |
 | Table of contents | Live field, page numbers resolved | — |
