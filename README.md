@@ -5,7 +5,9 @@
 RK VANTAGE GAMES · in association with NEXUS FORGE
 Master production build **D25** · 9 December 2026
 
-![Last Signal](Documentation/04_Audit/Evidence/D24/D24_MAIN_MENU.png)
+![Last Signal main menu](Documentation/04_Audit/Evidence/D25/D25_INSTALLED_MENU.png)
+
+*The installed D25 build, `/Applications/LAST SIGNAL.app`, showing the `MASTER PRODUCTION · D25` label.*
 
 ---
 
