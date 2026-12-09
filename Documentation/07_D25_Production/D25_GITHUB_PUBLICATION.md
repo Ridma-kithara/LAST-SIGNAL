@@ -60,8 +60,29 @@ LFS: all 93 objects answered a remote batch-download request, and one file
 (`Assets_External/GAMORA_Official/Wooden_Crate/Extracted/source/Crate.zip`,
 2,965,487 bytes) was downloaded from the remote endpoint and hashed: match.
 
-Release assets: recorded after upload in the table below.
+The three packages are uploaded one at a time to the release. The host's upload link
+measures roughly 40–80 KB/s (a mobile hotspot); a 437 MB asset takes hours. The table
+below records the local truth immediately and is completed with the remote digest and
+round-trip result when each upload finishes.
 
-| Asset | Bytes | Remote digest | Local SHA-256 |
-|---|---|---|---|
-| pending | | | |
+| Asset | Bytes | Local SHA-256 | Remote state |
+|---|---:|---|---|
+| `LAST_SIGNAL_D25_macOS_Intel.zip` | 437,078,042 | `522cafbe5f329eed0ecb23594f70bcb82b2b5ee0be1c86f3cfe1a915fd8e2660` | uploading |
+| `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | 433,892,526 | `0448e8fa30e9aa73ad175894e83896bcfe78747b079620c457fa3d41a974dcda` | uploading |
+| `LAST_SIGNAL_D25_Windows_x64.zip` | 444,150,520 | `aa28a4b1bcd17ec747c16ae8ece9372f29a2870358ab08f185530550130465b2` | uploading |
+| `D25_RELEASE_ASSETS_SHA256.txt` | 389 | see file | queued |
+
+## 5. What is not in the repository
+
+| Excluded | Reason |
+|---|---|
+| `UnityProject/Library/`, `Temp/`, `Obj/`, `Logs/` | Unity-generated caches; not source |
+| `_backups/`, `*.blend1` | Local autosave/backup copies |
+| `Builds/` player trees | 2.7 GB; published as release assets instead (LFS quota and the 100 MB blob limit) |
+| `Documentation/06_D24_Release/…` binaries | None existed; documents are tracked |
+| Credentials, tokens, keys | Never present in tracked text (scanned) |
+| GOV-09 Military Radio | Not acquired; no licence |
+| Paid/NonCommercial marketplace assets | None redistributed |
+
+`Project Reports/` is tracked (three deliverables) so a reader can open the report
+without a build.
