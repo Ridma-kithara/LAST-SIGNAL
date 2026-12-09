@@ -1413,34 +1413,36 @@ add_para("Limitations: the eel population is only three and limited to Wreck Har
 
 # ---------------------------------------------------------------- 34 cinematics + audio
 h1("34. Cinematics, Audio, Music and Voice")
-add_para("D24's presentation is strongest at the front of the game and honest about "
-         "the middle. The three startup idents, C01 (provisional), C02, C15 and the "
-         "C11–C14 endings play in the built player. C01-A and C03–C10/C16–C18 are not "
-         "produced.")
+add_para("The three startup idents, the provisional C01, C02, C15, the C03–C09 entry "
+         "beats and C16–C18 act transitions play in the built player. C01-A and C10 are "
+         "authored in the cinematic library and verified present, but have no automatic "
+         "playback trigger: the D20 opening owns the C01 beat and the ending service takes "
+         "M30 into C11–C14. C11–C14 play through the ending resolver.")
 add_table(
     ["Sequence", "Status", "Notes"],
     [
         ["Startup RK / NEXUS / LAST SIGNAL", "DELIVERED", "Three owner MP4s, silent, with stings"],
         ["C01 opening (0:45–2:10)", "PARTIAL", "Provisional in-engine sequence; real frames, subtitle-led"],
-        ["C01-A cockpit crash (0:00–0:45)", "NOT DELIVERED", "Requires cockpit set and performance"],
-        ["C02", "PARTIAL", "Preserved"],
-        ["C03–C10", "NOT DELIVERED", "No sets/performances"],
+        ["C01-A cockpit crash (0:00–0:45)", "IMPLEMENTED", "Library clip, verified present; no automatic trigger"],
+        ["C02", "DELIVERED", "45 s in-engine clip, M1 completion"],
+        ["C03–C09", "DELIVERED", "Entry beats at M5, M10, M16, M26, M28, D12 and M29"],
+        ["C10 The Burst", "IMPLEMENTED", "70 s library clip, verified present; no automatic trigger"],
         ["C11 Clear Sky", "PARTIAL", "Five-beat in-engine ending, 2:00"],
         ["C12 Black Box", "PARTIAL", "Five-beat in-engine ending, 2:00"],
         ["C13 Open Channel", "PARTIAL", "Five-beat in-engine ending, 2:20"],
         ["C14 Standing Watch", "PARTIAL", "Five-beat in-engine ending, 2:20"],
-        ["C15", "PARTIAL", "Preserved"],
-        ["C16–C18", "NOT DELIVERED", "Not produced"],
+        ["C15", "DELIVERED", "30 s Act I transition, M6 completion"],
+        ["C16–C18", "DELIVERED", "30 s transitions at M12, M18 and M28 completion"],
     ],
     widths=[5.8, 3.2, 7.6], font_size=8.4)
 add_figure("cine_maren.png",
            "Maren in the preserved D21 C01 evidence set. The C01 sequence is provisional and subtitle-led; this is a real frame, not a final performance.",
            15.2, "Evidence/D21/D21_C01_MAREN.png")
 h2("Audio inventory")
-add_para("The build ships 51 project-owned WAV files: 6 combat cues, 22 Foley cues, 4 "
-         "music beds, 4 radio cues, 10 UI cues, 2 weather loops and 3 boot stings. They "
-         "are original procedural synthesis, not licensed libraries. D24 adds "
-         "STING_LAST_SIGNAL.wav for the third ident.")
+add_para("The build ships 69 project-owned WAV files: 6 combat cues, 22 Foley cues, 4 "
+         "music beds, 4 radio cues, 10 UI cues, 2 weather loops, 3 boot stings and 18 "
+         "survival/ambience cues under Audio/Phase5. They are original procedural "
+         "synthesis, not licensed libraries.")
 add_table(
     ["Category", "Files", "Content"],
     [
@@ -1451,6 +1453,7 @@ add_table(
         ["Foley", "22", "Footsteps, interaction, creature, material"],
         ["Radio", "4", "Static and beacon cues"],
         ["UI", "10", "Menu, confirm, error, prompt"],
+        ["Survival/ambience", "18", "Injury, shelter, water, weather and location beds"],
     ],
     widths=[4.2, 2.4, 10.0], font_size=8.6)
 h2("What is absent")

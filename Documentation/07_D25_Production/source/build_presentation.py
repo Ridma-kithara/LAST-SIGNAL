@@ -431,7 +431,7 @@ kpis = [
     ("4", "canonical endings", 8.2, 2.0),
     ("238", "campaign objectives", 10.7, 2.0),
     ("3", "platform builds", 0.7, 4.0),
-    ("51", "original WAV cues", 3.2, 4.0),
+    ("69", "original WAV cues", 3.2, 4.0),
     (D25_LABEL, "D25 built-player checks", 5.7, 4.0),
     (str(D25.get("cinematic_clips", 0)), "in-engine cinematic clips", 8.2, 4.0),
     ("~39", "fps, Low 720p, test host", 10.7, 4.0),
@@ -450,7 +450,7 @@ rows = [
     ["D12 canon gate", "Act IV, §H.5: 12 minutes, ten canon objectives, M28→D12→M29"],
     ["Commitment", "Charger armed · frame committed in the shipped console · Counterweight and PSN decisions"],
     ["Menu", "Emblem → title card → interactive menu, skippable and reduced-motion aware"],
-    ["Cinematics", "C01-A, C03–C10 and C16–C18 in-engine presentations; C11–C14 endings preserved"],
+    ["Cinematics", "C01-A, C03–C10 and C16–C18 in the clip library; C11–C14 endings preserved"],
     ["Verification", f"{D25_LABEL} checks; {D25.get('campaign_completed', 0)} missions completed in the built-player walkthrough"],
     ["Builds", "Fresh Windows x64, macOS Intel and macOS Apple Silicon players; D24 archived"],
 ]
