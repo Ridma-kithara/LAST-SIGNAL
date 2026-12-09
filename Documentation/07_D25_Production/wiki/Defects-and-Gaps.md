@@ -1,39 +1,41 @@
 # Defects and gaps
 
-Nothing here is softened. Each item is carried in the D25 production record (D24 audit preserved) with the same
-wording.
+Nothing here is softened. Each item is carried in the D25 production record
+(`Documentation/07_D25_Production/D25_DEFECT_REGISTER.md`); the D24 register is preserved.
 
 ## Open defects
 
 | ID | Severity | Item | State |
 |---|---|---|---|
-| D24-D01 | High | No voice performance for any line; dialogue is subtitle-led | Open — owner must supply cast and recordings |
-| D24-D02 | High | No composed score, no final mix | Open — owner |
-| D24-D03 | High | C01-A cockpit prelude and C03–C10 / C16–C18 cinematics missing | Open — sets, performance and voice missing |
-| D24-D04 | High | Characters share one topology; no unique sculpts or scanned likeness | Open — documented as a production gap |
-| D24-D05 | Medium | Windows and Apple Silicon builds never launched | Open — no host available |
-| D24-D06 | Medium | macOS builds unsigned and unnotarised | Open — no signing material |
-| D24-D07 | Medium | `GOV-09` Military Radio not purchased; CC0 stand-in in place | Open — owner action |
-| D24-D08 | Medium | Island scene runs 32.5 fps at 2304×1440 on the 2019 Intel host | Accepted for this release |
-| D24-D09 | Low | No full key-rebinding screen | Accepted; sensitivity and invert only |
-| D24-D10 | Low | Mission variety carried by stations/items/dialogue, not bespoke geometry | Accepted |
-| D24-D11 | Low | Menu diorama is a purpose-built low-cost scene, not the playable island | Accepted, labelled |
+| D25-D01 | High | No voice performance for any line; dialogue is subtitle-led | Open — owner must supply cast and recordings |
+| D25-D02 | High | No composed score, no final mix | Open — owner |
+| D25-D03 | High | C01-A and C10 are library clips with no automatic trigger; no character performance inside any clip | Open — presentation design |
+| D25-D04 | High | Characters share one topology; no unique sculpts or scanned likeness | Open — documented as a production gap |
+| D25-D05 | Medium | Windows and Apple Silicon builds never launched | Open — no host available |
+| D25-D06 | Medium | macOS builds unsigned and unnotarised | Open — no signing material |
+| D25-D07 | Medium | `GOV-09` Military Radio not purchased; in-house prop only | Open — owner action |
+| D25-D08 | Medium | Island scene runs 32.5 fps at 2304×1440 on the 2019 Intel host | Accepted for this release |
+| D25-D09 | Low | No full key-rebinding screen | Accepted; sensitivity and invert only |
+| D25-D10 | Low | Mission variety carried by stations/items/dialogue, not bespoke geometry | Accepted |
+| D25-D11 | Low | Menu diorama is a purpose-built low-cost scene, not the playable island | Accepted, labelled |
+| D25-D12 | Low | D24 menu-composition check is timing-sensitive (one flake, passed on re-run) | Open — test robustness |
+| D25-D13 | Disclosed | M20.1 bonded-copy route cannot raise `evidence_full` in normal play; Handover unavailable | Canon gap, disclosed |
 
 ## Verification gaps
 
 - Assertion-based checks, not human acceptance testing of every mission branch.
-- No full M1–M30 narrative playthrough in D25.
-- The D24 character lineup proves silhouette variety, not hero-character quality.
+- No full human M1–M30 + D12 playthrough; the built-player walkthrough drives the chain.
+- Windows x64 and Apple Silicon were built and manifested, never launched.
+- The cast lineup proves silhouette variety, not hero-character quality.
 
 ## What is genuinely finished
 
-- Startup idents, skip logic and no-replay rule.
+- Startup idents, skip logic and no-replay rule; emblem → title → menu sequence.
 - Realtime menu with working navigation on mouse, keyboard and controller.
 - Campaign entry, M1 objective presentation, save/Continue.
-- The full M1–M30 chain completing 30/30.
-- Endings resolving with title cards and credits.
-- Release integrity: 436/436 distribution, 316/316 preserved D23 baseline, 63/63
-  evidence. The 942-entry build-tree manifest is kept as the builder's record; 506 debug
-  entries from the original tree were not carried into the consolidated release.
+- The full M1–M30 + D12 chain completing 31/31.
+- Endings resolving with title cards and credits; precedence preserved.
+- Release integrity: 435/435 D25 build tree, 436/436 preserved D24 distribution,
+  316/316 preserved D23 baseline.
 
-Full record: [`D24_DEFECT_REGISTER_v1.0.md`](https://github.com/Ridma-kithara/LAST-SIGNAL/blob/main/Documentation/04_Audit/D24_DEFECT_REGISTER_v1.0.md)
+Full record: `Documentation/07_D25_Production/D25_DEFECT_REGISTER.md`.

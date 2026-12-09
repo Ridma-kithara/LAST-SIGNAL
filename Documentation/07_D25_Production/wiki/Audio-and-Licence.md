@@ -2,18 +2,19 @@
 
 ## Shipped audio
 
-**51 project-owned WAV files.** Every one is original procedural synthesis produced by the
+**69 project-owned WAV files.** Every one is original procedural synthesis produced by the
 project's own Python tools. No sample library, no downloaded sound, no paid pack.
 
 | Category | Files | Content |
 |---|---:|---|
-| Boot stings | 3 | RK VANTAGE, NEXUS FORGE, LAST SIGNAL (new in D24, 3.0 s mono) |
+| Boot stings | 3 | RK VANTAGE, NEXUS FORGE, LAST SIGNAL (3.0 s mono) |
 | Music beds | 4 | Menu, Island, Tension, Ending — functional beds, **not** a composed score |
 | Weather | 2 | Wave loop, thunder |
 | Combat | 6 | Impact and tension cues |
 | Foley | 22 | Footsteps, interaction, creature, material |
 | Radio | 4 | Static and beacon cues |
 | UI | 10 | Menu, confirm, error, prompt |
+| Survival and ambience | 18 | Injury, shelter, water, weather and location beds |
 
 ## What does not exist
 
