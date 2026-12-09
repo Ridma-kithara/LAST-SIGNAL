@@ -92,7 +92,7 @@ Windows ZIP in `Builds/Release/`, per the brief.
 
 ## F. Limitations
 
-- The archive keeps full obsolete bundles (~7 GB) to preserve evidence rather
+- The archive keeps full obsolete bundles (~8.3 GB on disk) to preserve evidence rather
   than deleting them. The owner may move them to external storage later if space is
   needed, but should keep `ARCHIVE_MANIFEST.txt`.
 - Spotlight behaviour can vary on other Macs until their index refreshes; the
