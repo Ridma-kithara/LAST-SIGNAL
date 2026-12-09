@@ -790,9 +790,11 @@ slide_title(s, "cinematics", "Delivered at the front. Honest in the middle.")
 rows = [
     ["Startup RK / NEXUS / LAST SIGNAL", "DELIVERED", "Three owner MP4s + stings"],
     ["C01 opening", "PARTIAL", "0:45–2:10, subtitle-led"],
-    ["C01-A cockpit crash", "NOT DELIVERED", "Needs cockpit set"],
-    ["C02 / C15", "PARTIAL", "Preserved"],
-    ["C03–C10 / C16–C18", "NOT DELIVERED", "No sets/performances"],
+    ["C01-A cockpit crash", "IMPLEMENTED", "Library clip; no auto trigger"],
+    ["C02 / C15", "DELIVERED", "45 s / 30 s in-engine"],
+    ["C03–C09", "DELIVERED", "Entry beats, M5–M29"],
+    ["C10 The Burst", "IMPLEMENTED", "70 s library clip; no auto trigger"],
+    ["C16–C18", "DELIVERED", "Act transitions, M12/M18/M28"],
     ["C11–C14 endings", "PARTIAL", "Real camera beats, no VO"],
 ]
 table(s, ["Sequence", "Status", "Note"], rows, 0.62, 1.95, 7.6, 4.0,
@@ -807,13 +809,13 @@ finish(s, 23, [s.shapes[1].shape_id])
 # ---------------------------------------------------------------- slide 23 audio
 s = prs.slides.add_slide(prs.slide_layouts[6])
 set_bg(s)
-slide_title(s, "audio", "Fifty-one original cues. No voice. No score.")
+slide_title(s, "audio", "Sixty-nine original cues. No voice. No score.")
 cats = [("3", "BOOT STINGS"), ("4", "MUSIC BEDS"), ("2", "WEATHER"),
-        ("6", "COMBAT"), ("22", "FOLEY"), ("4", "RADIO"), ("10", "UI")]
+        ("6", "COMBAT"), ("22", "FOLEY"), ("4", "RADIO"), ("10", "UI"), ("18", "SURVIVAL")]
 for i, (n, label) in enumerate(cats):
-    x = 0.62 + i * 1.72
-    add_text(s, n, x, 2.0, 1.0, 0.6, size=30, color=BONE, font=FONT, bold=True)
-    add_text(s, label, x, 2.62, 1.55, 0.5, size=7, color=MUTED, font=FONT, caps=True, spacing=0.8)
+    x = 0.62 + i * 1.55
+    add_text(s, n, x, 2.0, 0.95, 0.6, size=26, color=BONE, font=FONT, bold=True)
+    add_text(s, label, x, 2.62, 1.4, 0.5, size=6.6, color=MUTED, font=FONT, caps=True, spacing=0.6)
 add_text(s, "Original procedural synthesis, project-owned. No sample library, no paid pack. "
             "The ident set includes STING_LAST_SIGNAL.wav for the third beat.",
          0.62, 3.45, 7.1, 1.0, size=11.5, color=BONE, font=SERIF, line_spacing=1.2)
