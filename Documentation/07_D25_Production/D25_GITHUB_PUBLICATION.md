@@ -70,7 +70,7 @@ round-trip result when each upload finishes.
 | `LAST_SIGNAL_D25_macOS_Intel.zip` | 437,078,042 | `522cafbe5f329eed0ecb23594f70bcb82b2b5ee0be1c86f3cfe1a915fd8e2660` | uploading |
 | `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | 433,892,526 | `0448e8fa30e9aa73ad175894e83896bcfe78747b079620c457fa3d41a974dcda` | uploading |
 | `LAST_SIGNAL_D25_Windows_x64.zip` | 444,150,520 | `aa28a4b1bcd17ec747c16ae8ece9372f29a2870358ab08f185530550130465b2` | uploading |
-| `D25_RELEASE_ASSETS_SHA256.txt` | 389 | see file | queued |
+| `D25_RELEASE_ASSETS_SHA256.txt` | 301 | see file | queued |
 
 ## 5. What is not in the repository
 
