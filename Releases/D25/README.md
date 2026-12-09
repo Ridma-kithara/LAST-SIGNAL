@@ -1,9 +1,16 @@
 # LAST SIGNAL — D25 release
 
+Public download page: https://github.com/Ridma-kithara/LAST-SIGNAL/releases/tag/D25
+Live wiki: https://github.com/Ridma-kithara/LAST-SIGNAL/wiki
+
 This directory records the D25 release. The complete, verified player packages are
 published as assets on the GitHub **D25** release; they are not stored as Git blobs
 because the Free plan's Git LFS quota cannot hold the 2.7 GB build set and GitHub
 rejects files over 100 MB outside LFS.
+
+Two Fab Standard License props (Wooden Crate, Power Cable) are excluded from public
+source by licence; the finished games still contain them. See `NOTICE.md` and
+`Documentation/Assets/EXCLUDED_FAB_ASSETS_AND_INSTALL.md`.
 
 | Platform | Package | Local path | Runtime status |
 |---|---|---|---|

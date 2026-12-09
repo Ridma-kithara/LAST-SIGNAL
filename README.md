@@ -313,18 +313,37 @@ material, it must be recorded in `NOTICE.md` with its licence before merge.
 
 ## 12. Wiki
 
-The 58-page wiki source is prepared and versioned in
-`Documentation/07_D25_Production/wiki/` (the preserved D24 set remains in
-`Documentation/06_D24_Release/wiki/`). It covers home, 14 character pages,
-M1–M30 + D12, and the systems, builds, audio and defect pages.
+The 58-page project wiki is published live:
 
-It is **not published** to GitHub Wiki: Wiki cannot be enabled on a private repository
-on the current Free plan. The source is the deliverable until the owner upgrades the
-plan or authorises a public repository. No published-wiki claim is made.
+**https://github.com/Ridma-kithara/LAST-SIGNAL/wiki**
+
+It covers the project home, all 14 character pages, M1–M30 + D12, startup and menu,
+builds and platforms, audio and licence, verification, defects, installation and the
+release. The Markdown source is versioned in
+`Documentation/07_D25_Production/wiki/` (the preserved D24 set remains in
+`Documentation/06_D24_Release/wiki/`).
 
 ---
 
-## 13. D25 release downloads
+## 13. Public source and licence
+
+This repository is the public, legally distributable source release. Original project
+work — code, Blender sources, Unity project, 69 WAVs, the LAST SIGNAL Display typeface —
+is included. Third-party material is recorded in
+[`NOTICE.md`](NOTICE.md):
+
+- **Included:** Poly Haven textures (CC0 1.0), the Bridge by kakoyto (CC BY 4.0, with
+  attribution), and the owner-supplied branding idents.
+- **Excluded by licence:** Wooden Crate (Max3d, Fab) and Power Cable (Quixel Megascans,
+  Fab) are Fab Standard License (Personal), which forbids standalone redistribution.
+  Their editable sources are not in this repository or its history; lawful installation
+  steps are in
+  [`Documentation/Assets/EXCLUDED_FAB_ASSETS_AND_INSTALL.md`](Documentation/Assets/EXCLUDED_FAB_ASSETS_AND_INSTALL.md).
+  The finished games still contain them as part of the product, which the licence allows.
+- **Not acquired:** the official GOV-09 Military Radio. No claim is made that it exists.
+- No credentials, tokens, keys or personal documents are tracked.
+
+## 14. D25 release downloads
 
 The complete D25 distributables are attached to the repository's
 [**D25 release**](https://github.com/Ridma-kithara/LAST-SIGNAL/releases/tag/D25):
@@ -344,7 +363,7 @@ sizes and build records under `Releases/D25/` and
 The binaries are release assets rather than Git blobs because of the plan's Git LFS
 quota; that limit is reported exactly, not hidden.
 
-## 14. Status
+## 15. Status
 
 **D25 MASTER PRODUCTION BUILD — 9 December 2026.**
 

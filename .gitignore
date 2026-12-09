@@ -86,3 +86,22 @@ qa_*_preview.pdf
 # D25 report deliverables are tracked; player binaries stay out of Git.
 !/Project Reports/
 !/Project Reports/**
+
+# Fab Standard License (Personal) assets: retained locally for builds, excluded from
+# public history because the licence forbids standalone redistribution.
+/Assets_External/GAMORA_Official/Wooden_Crate/
+/Assets_External/GAMORA_Official/Wooden_Crate.meta
+/Assets_External/GAMORA_Official/Power_Cable/
+/Assets_External/GAMORA_Official/Power_Cable.meta
+/Assets/GAMORA_Official/Wooden_Crate/
+/Assets/GAMORA_Official/Wooden_Crate.meta
+/Assets/GAMORA_Official/Power_Cable/
+/Assets/GAMORA_Official/Power_Cable.meta
+/UnityProject/Assets/ThirdParty/GAMORA_Official/Wooden_Crate/
+/UnityProject/Assets/ThirdParty/GAMORA_Official/Wooden_Crate.meta
+/UnityProject/Assets/ThirdParty/GAMORA_Official/Power_Cable/
+/UnityProject/Assets/ThirdParty/GAMORA_Official/Power_Cable.meta
+/UnityProject/Assets/ThirdParty/GAMORA_Official/Prefabs/Wooden_Crate.prefab*
+/UnityProject/Assets/ThirdParty/GAMORA_Official/Prefabs/Power_Cable.prefab*
+/UnityProject/Assets/_Project/Data/Provenance/PROV_Wooden_Crate.asset*
+/UnityProject/Assets/_Project/Data/Provenance/PROV_Power_Cable.asset*
