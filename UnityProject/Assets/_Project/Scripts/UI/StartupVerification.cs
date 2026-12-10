@@ -26,7 +26,7 @@ namespace LastSignal.Diagnostics
             if (Array.IndexOf(Environment.GetCommandLineArgs(), "-verifyStartup") < 0)
                 return;
             SettingsService.Load();
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
         }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]

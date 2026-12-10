@@ -6,6 +6,7 @@ using LastSignal.Survival;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using LastSignal.Core;
 
 namespace LastSignal.UI
 {
@@ -134,6 +135,10 @@ namespace LastSignal.UI
             CurrentEnding = ending;
             CurrentClipId = clip.id;
             IsPlayingEnding = true;
+            string bed = ending == EndingId.Retry
+                ? "Audio/Cinematic/CINE_Ending_Tense"
+                : "Audio/Cinematic/CINE_Ending_Calm";
+            AudioCue.OneShot(bed, 0.45f);
             PlayedCount++;
 
             player = D21CinematicPlayer.Play(clip);
@@ -227,6 +232,7 @@ namespace LastSignal.UI
                 "Official studio and technology marks remain the property\n" +
                 "of their respective owners and are supplied by them.";
 
+            AudioCue.OneShot("Audio/Cinematic/CINE_Credits", 0.5f);
             creditsRoutine = StartCoroutine(RollCredits(credits, button));
         }
 

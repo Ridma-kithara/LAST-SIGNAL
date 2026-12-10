@@ -4,6 +4,7 @@ using LastSignal.Data;
 using LastSignal.Survival;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using LastSignal.Core;
 
 namespace LastSignal.UI
 {

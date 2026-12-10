@@ -45,7 +45,7 @@ namespace LastSignal.Diagnostics
             Directory.CreateDirectory(evidenceDir);
             Debug.Log("[CINEMATIC-VERIFY] start");
 
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             GameSession.PendingOpeningCinematic = true;
             GameSession.ClearRestore();
             GameSession.CurrentSlot = 11;
@@ -146,7 +146,7 @@ namespace LastSignal.Diagnostics
                 "C02 marked as seen");
             yield return Capture("D21_C02_AFTERMATH");
 
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
             Debug.Log("[CINEMATIC-VERIFY] COMPLETE failures=" + failures +
                       " exit=" + (failures == 0 ? 0 : 1));
             Application.Quit(failures == 0 ? 0 : 1);

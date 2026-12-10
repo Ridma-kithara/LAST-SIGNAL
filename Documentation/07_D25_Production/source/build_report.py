@@ -1439,7 +1439,7 @@ add_figure("cine_maren.png",
            "Maren in the preserved D21 C01 evidence set. The C01 sequence is provisional and subtitle-led; this is a real frame, not a final performance.",
            15.2, "Evidence/D21/D21_C01_MAREN.png")
 h2("Audio inventory")
-add_para("The build ships 69 project-owned WAV files: 6 combat cues, 22 Foley cues, 4 "
+add_para("The build ships 75 project-owned WAV files: 12 combat cues, 22 Foley cues, 4 "
          "music beds, 4 radio cues, 10 UI cues, 2 weather loops, 3 boot stings and 18 "
          "survival/ambience cues under Audio/Phase5. They are original procedural "
          "synthesis, not licensed libraries.")

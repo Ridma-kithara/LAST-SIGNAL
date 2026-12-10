@@ -128,6 +128,7 @@ namespace LastSignal.Interaction
             if (target == null)
             {
                 Hud?.ShowToast("Nothing in reach.");
+                AudioCue.Ui("Error");
                 return false;
             }
 
@@ -137,8 +138,18 @@ namespace LastSignal.Interaction
             if (!succeeded)
             {
                 Hud?.ShowToast("Cannot use " + prompt.TargetName + " right now.");
+                AudioCue.Ui("Error");
                 return false;
             }
+
+            string cue = key.Contains("crate") ? "Crate"
+                : key.Contains("door") ? "Door"
+                : key.Contains("station") || key.Contains("radio") ? "Station"
+                : key.Contains("craft") || key.Contains("splice") ? "Craft"
+                : key.Contains("lift") || key.Contains("pick") ||
+                  key.Contains("take") ? "Pickup"
+                : "Interact";
+            AudioCue.Foley(cue, 0.65f);
 
             LastInteractedName = prompt.TargetName;
             string message = feedback.TryGetValue(key, out string custom) ? custom : prompt.Text;

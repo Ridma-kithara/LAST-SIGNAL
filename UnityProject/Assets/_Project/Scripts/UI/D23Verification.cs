@@ -52,7 +52,7 @@ namespace LastSignal.Diagnostics
             Debug.Log("[D23-VERIFY] start");
 
             SettingsService.Load();
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             LastSignal.Game.GameSession.PendingOpeningCinematic = false;
             LastSignal.Game.GameSession.ClearRestore();
             LastSignal.Game.GameSession.CurrentSlot = 3;
@@ -413,7 +413,7 @@ namespace LastSignal.Diagnostics
 
             // Do not leave a verification run in the owner's save slot.
             LastSignal.Game.GameSession.ClearRestore();
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
             Finish();
         }
 

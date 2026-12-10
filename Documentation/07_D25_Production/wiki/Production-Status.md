@@ -9,8 +9,11 @@ installed at `/Applications/LAST SIGNAL.app`; not a finished commercial release.
   title → main-menu sequence; skippable, never replayed when returning to the menu.
 - Main menu: realtime 3D island diorama with six-shot camera choreography, ocean, storm
   sky, forest passes, gulls and rain; mouse, keyboard and controller navigation.
+- Loading: asynchronous island transition behind a full-screen LAST SIGNAL loading screen,
+  with real milestone captions, a blocked input gate, a no-double-load guard and a visible
+  error path if the scene cannot open.
 - Campaign entry: New Game → opening cinematic → M1 with the wound objective and cockpit
-  prompt live; Continue and Load work.
+  prompt live; Continue and Load work and use the same asynchronous loading path.
 - Campaign chain: M1–M30 plus the Act IV D12 gate, 31/31 in the built-player walkthrough.
 - D12: the Quiet Window (Story Bible v1.5 §H.5) between M28 and M29, driven through its
   real charger, frame console, Counterweight panel and final PSN message.
@@ -20,7 +23,15 @@ installed at `/Applications/LAST SIGNAL.app`; not a finished commercial release.
 - Wildlife: 4 species, 51 animals.
 - Cinematics: 14-clip library (C01-A, C02, C03–C10, C15–C18); C01-A and C10 are
   library-only with no automatic trigger.
-- Audio: 69 project-owned WAV files, three ident stings.
+- Combat: light/heavy strikes with a three-hit chain, guard, stamina-priced dodge with
+  i-frames, hit detection, Warden health bars, stagger and a non-lethal "driven off"
+  defeat that cannot block a mission. Controls page in the menu and an F1 card in play.
+- Audio: 119 project-owned WAV files covering menu, island, weather, wildlife, movement,
+  interaction, combat and cinematic cues; three ident stings, four persisted mixer buses
+  (Master/Music/Sound Effects/Ambience), one listener enforced in every scene. The
+  post-startup silence defect is fixed and verified (43/43 new clips, 39/39 runtime checks).
+- Camera/combat feedback: an unseen Warden that damages the player now pulls the camera
+  onto the attacker (mouse input cancels the assist) and raises the target bar.
 
 ## Built and statically verified, not runtime-verified
 

@@ -6,6 +6,7 @@ preserved as history, not replaced.
 
 | Suite | Result | What it asserts |
 |---|---|---|
+| `-verifyD25Play` | **25 / 25** | Asynchronous loading screen and milestones, blocked input, six combat clips, four-bus mix, real light/heavy damage, guard reduction, dodge i-frames, stamina refusal |
 | `-verifyD25` | **61 / 61** | 31-entry catalogue, M1→M30 + D12 walkthrough, real D12 charger/frame/decision gate, 14 cinematic clips, menu title stages, 14 characters, four wildlife species, ending precedence |
 | `-verifyD23` | **113 / 113** | 31-entry catalogue, M1–M30 + D12 chain, D12 station/objective resolution, M30 → ending resolution |
 | `-verifyD24` | **41 / 41** | Preserved D24 acceptance: cast prefabs, Rowan's live rig, menu/startup, save/Continue, Field Cutter |
@@ -45,6 +46,8 @@ The performance report states plainly that this is below 60 fps on the 2019 Inte
 
 ## What verification does not prove
 
+- Combat checks are assertion-based and use one live Warden; they do not prove that every
+  encounter in every mission feels balanced to a human player.
 - It is assertion-based, not human acceptance testing of every mission branch.
 - Windows x64 and Apple Silicon were built but never launched; every build record keeps
   `runtime_tested_on_host: false`.
@@ -58,7 +61,11 @@ Reproduce:
 cd LAST_SIGNAL
 shasum -a 256 -c Builds/Release/D25_RELEASE_SHA256.txt
 APP="Builds/macOS/Intel/LAST SIGNAL.app/Contents/MacOS/LAST SIGNAL"
-"$APP" -verifyD25 ; "$APP" -verifyD24 ; "$APP" -verifyStartup ; "$APP" -verifyD23
+"$APP" -verifyD25Play ; "$APP" -verifyD25 ; "$APP" -verifyD24
+"$APP" -verifyStartup ; "$APP" -verifyD23
 ```
+
+`-verifyD25Play` also writes `D25_PLAY_VERIFY.log` and two screenshots under
+`Documentation/04_Audit/Evidence/D25/`.
 
 Full D25 record: `Documentation/07_D25_Production/D25_PRODUCTION_MATRIX.md`.

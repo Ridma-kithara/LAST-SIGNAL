@@ -80,7 +80,7 @@ namespace LastSignal.Survival
         [SerializeField, Min(0f)] private float warmthWetPerSecond = 1f / 120f;
         [SerializeField, Min(0f)] private float sprintDrainPerSecond = 12f;
         [SerializeField, Min(0f)] private float staminaRegenPerSecond = 8f;
-        [SerializeField, Min(0f)] private float bleedingPerSecond = 0.7f;
+        [SerializeField, Min(0f)] private float bleedingPerSecond = 0.45f;
         [SerializeField, Min(0f)] private float infectionPerSecond = 0.18f;
         [SerializeField, Min(0f)] private float starvationPerSecond = 0.12f;
         [SerializeField, Min(0f)] private float fallDamageThreshold = 8f;
@@ -90,6 +90,7 @@ namespace LastSignal.Survival
         private readonly HashSet<SurvivalHazard> hazards = new HashSet<SurvivalHazard>();
         private bool sheltered;
         private bool dead;
+        private float nextHurtCue;
         private float emptyNeedsTimer;
         private float exhaustedUntil;
         private float nextHazardDamage;
@@ -115,6 +116,12 @@ namespace LastSignal.Survival
         public int PainkillerUses => painkillerUses;
         public bool HasPainkillerHabit => painkillerUses >= 6;
         public float SurvivalRate => survivalRate;
+
+        /// <summary>
+        /// Scales incoming damage. Guarding and dodge i-frames set this from
+        /// the combat controller; 1 means normal damage.
+        /// </summary>
+        public float IncomingDamageMultiplier { get; set; } = 1f;
         public Transform RespawnPoint => respawnPoint;
         public IReadOnlyCollection<SurvivalHazard> ActiveHazards => hazards;
 
@@ -258,8 +265,22 @@ namespace LastSignal.Survival
         public void ApplyDamage(float amount, string cause = "injury")
         {
             if (dead || amount <= 0f) return;
+            amount *= Mathf.Clamp(IncomingDamageMultiplier, 0f, 2f);
+            if (amount <= 0f) return;
             health = Mathf.Max(0f, health - amount);
             pain = Mathf.Min(100f, pain + Mathf.Clamp(amount * 1.4f, 2f, 35f));
+            bool guarded = IncomingDamageMultiplier > 0f &&
+                           IncomingDamageMultiplier < 0.5f;
+            if (guarded)
+            {
+                AudioCue.OneShot("Audio/Combat/SFX_Blocked", 0.55f);
+            }
+            else if (Time.time >= nextHurtCue)
+            {
+                nextHurtCue = Time.time + 0.28f;
+                AudioCue.OneShot("Audio/Combat/SFX_PlayerHurt", 0.5f);
+                AudioCue.Foley(UnityEngine.Random.value < 0.5f ? "Pain_1" : "Pain_2", 0.4f);
+            }
             if (cause == "metal" || cause == "fall" || cause == "gored")
             {
                 if (amount >= 4f) bleeding = true;
@@ -292,6 +313,33 @@ namespace LastSignal.Survival
             ill = false;
             exhausted = false;
             dead = false;
+            Changed?.Invoke();
+        }
+
+        /// <summary>
+        /// Spends stamina for a combat action. Returns false when the body is
+        /// exhausted or the cost cannot be paid, so combat never fires a free
+        /// attack from an empty bar.
+        /// </summary>
+        public bool TrySpendStamina(float amount)
+        {
+            if (dead || amount <= 0f) return false;
+            if (IsExhausted || stamina < amount) return false;
+            stamina = Mathf.Max(0f, stamina - amount);
+            if (stamina <= 0f)
+            {
+                exhausted = true;
+                exhaustedUntil = Time.time + 6f;
+            }
+            Changed?.Invoke();
+            return true;
+        }
+
+        /// <summary>Restores stamina (used by guard recovery and rest states).</summary>
+        public void RestoreStamina(float amount)
+        {
+            if (dead || amount <= 0f) return;
+            stamina = Mathf.Min(100f, stamina + amount);
             Changed?.Invoke();
         }
 
@@ -363,6 +411,7 @@ namespace LastSignal.Survival
                     bool hadBleeding = bleeding;
                     bleeding = false;
                     pain = Mathf.Max(0f, pain - 12f);
+                    AudioCue.Foley("Bandage", 0.8f);
                     Bandaged?.Invoke();
                     GameEventBus.Publish(new PlayerBandagedEvent());
                     StatusMessage?.Invoke(hadBleeding
@@ -372,6 +421,7 @@ namespace LastSignal.Survival
                 case ItemUseKind.Antiseptic:
                     health = Mathf.Min(100f, health + item.health);
                     infected = false;
+                    AudioCue.Foley("Bandage", 0.6f);
                     StatusMessage?.Invoke("Antiseptic applied. Infection risk lowered.");
                     break;
                 case ItemUseKind.Painkiller:
@@ -404,6 +454,7 @@ namespace LastSignal.Survival
                     break;
                 case ItemUseKind.Water:
                     hydration = Mathf.Min(100f, hydration + item.hydration);
+                    AudioCue.Foley("Drink", 0.7f);
                     if (item.id == "untreated_water" && UnityEngine.Random.value < 0.25f)
                     {
                         ill = true;
@@ -416,6 +467,7 @@ namespace LastSignal.Survival
                     break;
                 case ItemUseKind.Food:
                     calories = Mathf.Min(100f, calories + item.calories);
+                    AudioCue.Foley("Eat", 0.7f);
                     hydration = Mathf.Min(100f, hydration + item.hydration);
                     if (item.id == "shellfish" && UnityEngine.Random.value < 0.12f)
                     {
@@ -459,6 +511,7 @@ namespace LastSignal.Survival
         {
             if (dead) return;
             dead = true;
+            AudioCue.OneShot("Audio/Combat/SFX_PlayerDeath", 0.8f);
             health = 0f;
             if (motor != null)
             {

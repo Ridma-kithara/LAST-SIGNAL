@@ -50,7 +50,7 @@ namespace LastSignal.Tests.PlayMode
         [UnityTest]
         public IEnumerator SkipPreference_FadesMenuIn_WithoutIdents()
         {
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             startup.Play();
             yield return null;
             yield return null;
@@ -64,7 +64,7 @@ namespace LastSignal.Tests.PlayMode
         [UnityTest]
         public IEnumerator Idents_RunToCompletion_AndFadeMenuIn()
         {
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
             startup.Play();
             yield return new WaitUntil(() => !startup.IsPlaying);
             yield return new WaitUntil(() => menu.CanvasGroup != null && menu.CanvasGroup.alpha > 0.99f);

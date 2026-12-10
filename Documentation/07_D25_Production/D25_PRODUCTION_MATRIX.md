@@ -93,6 +93,10 @@ Status vocabulary (from §17):
 |---|---|---|
 | Movement, interaction, inventory, survival | `ThirdPersonController`, `InteractableBase`, `PlayerInventory`, `PlayerSurvival` | VERIFIED COMPLETE |
 | Tools | Field Cutter equips and swings (`-verifyD24`) | VERIFIED COMPLETE |
+| Loading | Async island transition, milestone progress, blocked input, no double load (`-verifyD25Play`) | VERIFIED COMPLETE |
+| Player combat | Light/heavy strikes, three-hit chain, guard, dodge i-frames, stamina prices (`-verifyD25Play`) | VERIFIED COMPLETE |
+| Enemy combat | Warden health, hit reaction, stagger, telegraph, non-lethal defeat (`-verifyD25Play`) | VERIFIED COMPLETE |
+| Controls reference | CONTROLS menu page and in-game F1 card | VERIFIED COMPLETE |
 | Save/load | `SaveGameService`, slot round-trip verified | VERIFIED COMPLETE |
 | HUD/UI | `Phase6UI`, objectives, notifications | VERIFIED COMPLETE |
 | Military Radio / GOV-09 | Official paid asset unavailable; original Blender replacement in use | BLOCKED (official asset) / lawful replacement present |
@@ -101,8 +105,8 @@ Status vocabulary (from §17):
 
 | Item | Observed state | Status |
 |---|---|---|
-| Audio assets | 69 WAVs: 22 foley, 10 UI, 6 combat, 4 radio, 4 music, 2 weather, 3 stings + misc | VERIFIED COMPLETE (SFX/music bed) |
-| Mixing / spatialisation | `AudioService`/mixer controls, settings | VERIFIED COMPLETE |
+| Audio assets | 75 WAVs: 22 foley, 10 UI, 12 combat, 4 radio, 4 music, 2 weather, 3 stings + misc | VERIFIED COMPLETE (SFX/music bed) |
+| Mixing / spatialisation | Master/Music/SFX/Ambience buses persisted and applied; combat one-shots spatialised | VERIFIED COMPLETE |
 | Character voice | No recorded dialogue, no cast | BLOCKED (owner/voice dependency) |
 | Lip-sync | Depends on voice masters | BLOCKED |
 | Original score | Placeholder music beds only; no composed score | PARTIALLY COMPLETE |

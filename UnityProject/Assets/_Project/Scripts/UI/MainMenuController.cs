@@ -29,6 +29,7 @@ namespace LastSignal.Menu
             Settings,
             Graphics,
             Accessibility,
+            Controls,
             Credits
         }
 
@@ -72,8 +73,11 @@ namespace LastSignal.Menu
             EnsureEventSystem();
             Build();
             RefreshAvailability();
-            statusLabel.text = SaveGameService.HasAny()
-                ? "SIGNAL LOG FOUND  ·  " + SaveGameService.NewestSlot() + " SLOT(S) ON RECORD"
+            int recordedSlots = 0;
+            for (int slot = 1; slot <= 3; slot++)
+                if (SaveGameService.Exists(slot)) recordedSlots++;
+            statusLabel.text = recordedSlots > 0
+                ? "SIGNAL LOG FOUND  ·  " + recordedSlots + " SLOT(S) ON RECORD"
                 : "NO SIGNAL LOG  ·  BEGIN A NEW EXPEDITION";
 
             // Startup ident sequence: RK VANTAGE GAMES -> NEXUS FORGE -> menu.
@@ -173,6 +177,12 @@ namespace LastSignal.Menu
 
         public void OpenCredits() => BuildCredits();
 
+        private void Update()
+        {
+            // Escape closes any open menu modal, matching the in-game panel.
+            if (modal != Modal.None && Input.GetKeyDown(KeyCode.Escape)) CloseModal();
+        }
+
         public void CloseModal()
         {
             modal = Modal.None;
@@ -237,7 +247,20 @@ namespace LastSignal.Menu
                 statusLabel.text = "ISLAND SCENE NOT CONFIGURED";
                 return;
             }
-            SceneManager.LoadScene(islandScene);
+
+            string title = GameSession.HasPendingRestore
+                ? "RECOVERING SIGNAL LOG"
+                : "PREPARING EXPEDITION";
+            if (!LoadingScreen.BeginLoad(islandScene, title))
+            {
+                statusLabel.text = "A LOAD IS ALREADY IN PROGRESS";
+                return;
+            }
+            if (canvasGroup != null)
+            {
+                canvasGroup.interactable = false;
+                canvasGroup.blocksRaycasts = false;
+            }
         }
 
         private void RefreshAvailability()
@@ -367,8 +390,9 @@ namespace LastSignal.Menu
 
         private void BuildMenuButtons(Transform parent)
         {
-            string[] labels = { "NEW GAME", "CONTINUE", "LOAD GAME", "SETTINGS", "CREDITS", "QUIT" };
-            const float startY = -470f;
+            string[] labels = { "NEW GAME", "CONTINUE", "LOAD GAME", "SETTINGS",
+                "CONTROLS", "CREDITS", "QUIT" };
+            const float startY = -440f;
             const float step = 76f;
 
             for (int i = 0; i < labels.Length; i++)
@@ -392,6 +416,7 @@ namespace LastSignal.Menu
                 case "CONTINUE": ContinueGame(); break;
                 case "LOAD GAME": OpenLoad(); break;
                 case "SETTINGS": OpenSettings(); break;
+                case "CONTROLS": BuildControls(); break;
                 case "CREDITS": OpenCredits(); break;
                 case "QUIT": QuitGame(); break;
             }
@@ -416,7 +441,7 @@ namespace LastSignal.Menu
             modalPanel.anchorMin = new Vector2(0.5f, 0.5f);
             modalPanel.anchorMax = new Vector2(0.5f, 0.5f);
             modalPanel.pivot = new Vector2(0.5f, 0.5f);
-            modalPanel.sizeDelta = new Vector2(900f, 660f);
+            modalPanel.sizeDelta = new Vector2(900f, 700f);
             modalPanel.anchoredPosition = Vector2.zero;
 
             var edge = CreateImage(modalPanel, "MENU_ModalEdge",
@@ -434,7 +459,7 @@ namespace LastSignal.Menu
             titleRect.anchorMin = new Vector2(0f, 1f);
             titleRect.anchorMax = new Vector2(1f, 1f);
             titleRect.pivot = new Vector2(0f, 1f);
-            titleRect.sizeDelta = new Vector2(-120f, 54f);
+            titleRect.sizeDelta = new Vector2(-240f, 54f);
             titleRect.anchoredPosition = new Vector2(56f, -36f);
 
             var close = CreateButton(modalPanel, "MENU_ModalClose", "CLOSE",
@@ -465,7 +490,7 @@ namespace LastSignal.Menu
         private void OpenSlots(Modal mode)
         {
             BeginModal(mode, mode == Modal.Overwrite
-                ? "ALL SLOTS FULL  ·  CHOOSE ONE TO OVERWRITE"
+                ? "CHOOSE A SLOT TO REPLACE"
                 : "LOAD SIGNAL LOG");
 
             const float rowHeight = 84f;
@@ -514,8 +539,6 @@ namespace LastSignal.Menu
             BeginModal(Modal.Settings, "SETTINGS");
             float y = 0f;
 
-            y = AddSlider("MASTER VOLUME", SettingsService.MasterVolume, 0f, 1f,
-                SettingsService.SetMasterVolume, y);
             y = AddSlider("QUALITY PRESET", SettingsService.QualityLevel, 0f, 3f,
                 value => SettingsService.SetQuality(Mathf.RoundToInt(value)), y);
             y = AddResolutionRow(y);
@@ -528,6 +551,16 @@ namespace LastSignal.Menu
                 SettingsService.SetInvertY, y);
             y = AddToggle("SKIP INTRO SEQUENCES", SettingsService.SkipIntros,
                 SettingsService.SetSkipIntros, y);
+
+            var audio = CreateButton(modalBody, "MENU_Audio",
+                "AUDIO OPTIONS", new Vector2(0f, y - 4f),
+                new Vector2(0f, 46f), TextAnchor.MiddleCenter,
+                new Vector2(0f, 1f), new Vector2(1f, 1f));
+            var audioRect = audio.GetComponent<RectTransform>();
+            audioRect.pivot = new Vector2(0.5f, 1f);
+            audioRect.sizeDelta = new Vector2(0f, 46f);
+            audio.onClick.AddListener(BuildAudio);
+            y -= 58f;
 
             var graphics = CreateButton(modalBody, "MENU_Graphics",
                 "GRAPHICS OPTIONS", new Vector2(0f, y - 4f),
@@ -560,6 +593,70 @@ namespace LastSignal.Menu
                 SettingsService.ResetToDefaults();
                 BuildSettings();
             });
+        }
+
+        private void BuildAudio()
+        {
+            BeginModal(Modal.Settings, "AUDIO OPTIONS");
+            float y = 0f;
+            y = AddSlider("MASTER VOLUME", SettingsService.MasterVolume, 0f, 1f,
+                SettingsService.SetMasterVolume, y);
+            y = AddSlider("MUSIC", SettingsService.MusicVolume, 0f, 1f,
+                SettingsService.SetMusicVolume, y);
+            y = AddSlider("SOUND EFFECTS", SettingsService.SfxVolume, 0f, 1f,
+                SettingsService.SetSfxVolume, y);
+            y = AddSlider("AMBIENCE", SettingsService.AmbientVolume, 0f, 1f,
+                SettingsService.SetAmbientVolume, y);
+
+            var note = CreateText(modalBody, "MENU_AudioNote", 14,
+                TextAnchor.UpperLeft, new Color(0.55f, 0.63f, 0.66f, 0.9f));
+            var noteRect = note.rectTransform;
+            noteRect.anchorMin = new Vector2(0f, 1f);
+            noteRect.anchorMax = new Vector2(1f, 1f);
+            noteRect.pivot = new Vector2(0f, 1f);
+            noteRect.sizeDelta = new Vector2(0f, 72f);
+            noteRect.anchoredPosition = new Vector2(0f, y - 4f);
+            note.text = "Master scales the whole listener. Music, effects and ambience " +
+                "are separate buses applied by the audio director, and every value is " +
+                "saved between sessions.";
+
+            var back = CreateButton(modalBody, "MENU_AudioBack", "BACK TO SETTINGS",
+                new Vector2(0f, y - 86f), new Vector2(0f, 46f),
+                TextAnchor.MiddleCenter, new Vector2(0f, 1f), new Vector2(1f, 1f));
+            var backRect = back.GetComponent<RectTransform>();
+            backRect.pivot = new Vector2(0.5f, 1f);
+            backRect.sizeDelta = new Vector2(0f, 46f);
+            back.onClick.AddListener(BuildSettings);
+        }
+
+        private void BuildControls()
+        {
+            BeginModal(Modal.Controls, "CONTROLS AND COMBAT");
+            string[] lines =
+            {
+                "ON FOOT",
+                "WASD / arrows  move      SHIFT  sprint      SPACE  jump",
+                "Mouse  look             E  interact      TAB  cycle target",
+                "M  map     I  inventory     J  journal     ESC  pause",
+                "",
+                "CLOSE QUARTERS",
+                "LMB or F  light strike     RMB  heavy strike",
+                "CTRL (hold)  guard         ALT  dodge with i-frames",
+                "F1  show or hide this card in play",
+                "",
+                "Light strikes chain up to three times. Heavy strikes cost more",
+                "stamina and stagger a Warden. Guarding cuts incoming damage to a",
+                "quarter but drains stamina, and a dodge spends stamina for a short",
+                "window of immunity. Every action is priced: exhaustion disables",
+                "sprinting and slows the body until breath returns.",
+                "",
+                "Wardens are driven off, not killed. Removing a patrol never blocks",
+                "a mission objective; the canonical story and endings are unchanged."
+            };
+            var text = CreateText(modalBody, "MENU_ControlsText", 17,
+                TextAnchor.UpperLeft, new Color(0.82f, 0.88f, 0.89f));
+            Stretch(text.rectTransform);
+            text.text = string.Join("\n", lines);
         }
 
         private void BuildGraphics()
@@ -797,6 +894,14 @@ namespace LastSignal.Menu
             button.colors = colors;
             button.onClick.AddListener(() =>
                 LastSignal.Core.AudioCue.Ui("Click"));
+            var hover = go.AddComponent<EventTrigger>();
+            var enter = new EventTrigger.Entry { eventID = EventTriggerType.PointerEnter };
+            enter.callback.AddListener(_ =>
+            {
+                if (button.interactable)
+                    LastSignal.Core.AudioCue.Ui("Hover", 0.5f);
+            });
+            hover.triggers.Add(enter);
 
             var accent = CreateImage(go.transform, name + "_Accent",
                 new Color(0.36f, 0.82f, 0.95f, 0.55f));

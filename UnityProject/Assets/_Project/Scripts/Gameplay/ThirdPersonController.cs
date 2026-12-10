@@ -54,6 +54,9 @@ namespace LastSignal.Player
         private float lastGroundedTime = -999f;
         private float jumpRequestedAt = -999f;
         private bool jumpHeld;
+        private bool wasGrounded = true;
+        private float airTime;
+        private float fallSpeed;
         private bool sprintHeld;
         private bool grounded;
 
@@ -118,7 +121,13 @@ namespace LastSignal.Player
 
         private void Update()
         {
-            if (readPlayerInput && ControlEnabled)
+            if (LastSignal.Core.GameInput.Blocked)
+            {
+                moveInput = Vector2.zero;
+                jumpHeld = false;
+                sprintHeld = false;
+            }
+            else if (readPlayerInput && ControlEnabled)
             {
                 moveInput = new Vector2(
                     Input.GetAxisRaw(horizontalAxis),
@@ -195,11 +204,29 @@ namespace LastSignal.Player
                 verticalVelocity = Mathf.Sqrt(2f * jumpHeight * -gravity);
                 jumpRequestedAt = -999f;
                 grounded = false;
+                LastSignal.Core.AudioCue.Foley("Jump", 0.55f);
             }
 
             if (!grounded)
+            {
                 verticalVelocity = Mathf.Max(verticalVelocity + gravity * deltaTime,
                     terminalVelocity);
+                airTime += deltaTime;
+                fallSpeed = Mathf.Max(fallSpeed, -verticalVelocity);
+            }
+            else
+            {
+                if (!wasGrounded && airTime > 0.12f)
+                {
+                    LastSignal.Core.AudioCue.Foley(
+                        fallSpeed > 8f ? "LandHeavy" : "Land", 0.55f);
+                    if (fallSpeed > 7f)
+                        LastSignal.Core.AudioCue.Foley("Gear", 0.28f);
+                }
+                airTime = 0f;
+                fallSpeed = 0f;
+            }
+            wasGrounded = grounded;
 
             Vector3 motion = new Vector3(
                 smoothedPlanarVelocity.x, verticalVelocity, smoothedPlanarVelocity.y) * deltaTime;

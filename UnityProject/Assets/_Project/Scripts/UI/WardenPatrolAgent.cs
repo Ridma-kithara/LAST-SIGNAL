@@ -41,11 +41,17 @@ namespace LastSignal.UI
         private float fieldOfView = 105f;
         private float eyeHeight = 1.62f;
         private float nextShot;
+        private float stepTimer;
+        private int stepIndex;
         private float lastSeenTime = -99f;
         private float searchUntil;
         private bool alerted;
+        private bool defeated;
+        private float staggerUntil;
         private float stuckTimer;
         private Vector3 lastPosition;
+
+        public bool IsDefeated => defeated;
 
         private void Awake()
         {
@@ -114,6 +120,19 @@ namespace LastSignal.UI
 
         private void Update()
         {
+            if (defeated) return;
+            // A patrol must never open fire during a cutscene: the player has no
+            // control and the opening wake sequence would otherwise be lethal.
+            if (CinematicGate.Active || DialogueGate.Active)
+            {
+                AnimateLegs(0f);
+                return;
+            }
+            if (Time.time < staggerUntil)
+            {
+                AnimateLegs(0f);
+                return;
+            }
             if (player == null) BindPlayer();
             if (player == null) return;
 
@@ -126,7 +145,8 @@ namespace LastSignal.UI
                     alerted = true;
                     IsAlerted = true;
                     Spotted?.Invoke(this);
-                    AudioCue.Ui("Error");
+                    LastSignal.Audio.AudioDirector.PlayWorldOneShot(
+                        "Audio/Combat/SFX_EnemyAlert", transform.position, 0.65f);
                     GameNotifications.Show("Warden patrol: contact.");
                 }
             }
@@ -136,6 +156,8 @@ namespace LastSignal.UI
                 IsAlerted = false;
                 searchUntil = Time.time + 4f;
                 Lost?.Invoke(this);
+                LastSignal.Audio.AudioDirector.PlayWorldOneShot(
+                    "Audio/Combat/SFX_Disengage", transform.position, 0.5f);
             }
 
             Vector3 destination;
@@ -144,12 +166,13 @@ namespace LastSignal.UI
             {
                 destination = player.position;
                 speed = chaseSpeed;
-                if (Vector3.Distance(transform.position, player.position) < 2.6f &&
-                    Time.time >= nextShot)
+                float range = Vector3.Distance(transform.position, player.position);
+                if (range > 4f && range < 22f && Time.time >= nextShot)
                 {
-                    nextShot = Time.time + 1.05f;
+                    nextShot = Time.time + 1.35f;
                     survival?.ApplyDamage(9f, "gunshot");
-                    AudioCue.OneShot("Audio/Combat/SFX_Gunshot", 0.55f);
+                    LastSignal.Audio.AudioDirector.PlayWorldOneShot(
+                        "Audio/Combat/SFX_Gunshot", transform.position, 0.6f);
                 }
             }
             else if (Time.time < searchUntil)
@@ -165,6 +188,20 @@ namespace LastSignal.UI
 
             MoveToward(destination, speed);
             AnimateLegs(speed);
+            FootstepAudio(speed);
+        }
+
+        private void FootstepAudio(float speed)
+        {
+            if (speed < 0.05f) return;
+            stepTimer += Time.deltaTime;
+            float cadence = speed > chaseSpeed * 0.9f ? 0.36f : 0.55f;
+            if (stepTimer < cadence) return;
+            stepTimer = 0f;
+            stepIndex = stepIndex % 3 + 1;
+            LastSignal.Audio.AudioDirector.PlayWorldOneShot(
+                "Audio/Combat/SFX_EnemyFootstep_" + stepIndex,
+                transform.position, 0.45f);
         }
 
         private void BindPlayer()
@@ -239,6 +276,34 @@ namespace LastSignal.UI
             float swing = Mathf.Sin(Time.time * (speed > 2f ? 9f : 5f)) * 18f;
             left.localRotation = Quaternion.Euler(swing, 0f, 0f);
             right.localRotation = Quaternion.Euler(-swing, 0f, 0f);
+        }
+
+        /// <summary>Marks the patrol hostile through the normal alert path.</summary>
+        public void Alert()
+        {
+            ForceAlertForTest();
+        }
+
+        /// <summary>Short hit-stun from a player strike; movement and fire pause.</summary>
+        public void Stagger(float seconds)
+        {
+            staggerUntil = Mathf.Max(staggerUntil, Time.time + Mathf.Max(0f, seconds));
+        }
+
+        /// <summary>
+        /// Non-lethal defeat: the patrol is driven off. Mission watchers treat
+        /// this as the patrol no longer seeing the player, so no objective
+        /// becomes unreachable.
+        /// </summary>
+        public void CombatDefeat()
+        {
+            if (defeated) return;
+            defeated = true;
+            alerted = false;
+            IsAlerted = false;
+            lastSeenTime = -99f;
+            Lost?.Invoke(this);
+            if (controller != null) controller.enabled = false;
         }
 
         /// <summary>Test hook: reports detection through the same public event path.</summary>

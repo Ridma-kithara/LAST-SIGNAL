@@ -44,10 +44,20 @@ namespace LastSignal.Audio
 
         public static AudioDirector Instance { get; private set; }
 
-        [SerializeField, Range(0f, 1f)] private float musicVolume = 0.34f;
-        [SerializeField, Range(0f, 1f)] private float uiVolume = 0.55f;
-        [SerializeField, Range(0f, 1f)] private float foleyVolume = 0.75f;
-        [SerializeField, Range(0f, 1f)] private float ambienceVolume = 0.22f;
+        // Base mix levels. The player-facing Music / SFX / Ambient buses scale
+        // these, while Master is applied by AudioListener.volume in
+        // AudioBusSettings, so every slider changes the real mix.
+        private const float BaseMusic = 0.34f;
+        private const float BaseUi = 0.55f;
+        private const float BaseFoley = 0.75f;
+        private const float BaseAmbience = 0.55f;
+
+        private float musicVolume = BaseMusic;
+        private float uiVolume = BaseUi;
+        private float foleyVolume = BaseFoley;
+        private float ambienceVolume = BaseAmbience;
+        private float ambienceLevel = 0.35f;
+        private float nextListenerCheck;
 
         private AudioSource musicA;
         private AudioSource musicB;
@@ -84,6 +94,9 @@ namespace LastSignal.Audio
             }
             Instance = this;
             BuildSources();
+            AudioBusSettings.Load();
+            AudioBusSettings.Changed += ApplyBusVolumes;
+            ApplyBusVolumes();
             audioCueSubscription = GameEventBus.Subscribe<AudioCueEvent>(OnAudioCue);
             SceneManager.sceneLoaded += OnSceneLoaded;
             if (SceneManager.GetActiveScene().isLoaded) ApplySceneMusic();
@@ -91,11 +104,30 @@ namespace LastSignal.Audio
 
         private void OnDestroy()
         {
+            AudioBusSettings.Changed -= ApplyBusVolumes;
             SceneManager.sceneLoaded -= OnSceneLoaded;
             audioCueSubscription?.Dispose();
             audioCueSubscription = null;
             if (Instance == this) Instance = null;
         }
+
+        private void ApplyBusVolumes()
+        {
+            musicVolume = BaseMusic * AudioBusSettings.MusicVolume;
+            uiVolume = BaseUi * AudioBusSettings.SfxVolume;
+            foleyVolume = BaseFoley * AudioBusSettings.SfxVolume;
+            ambienceVolume = BaseAmbience * AudioBusSettings.AmbientVolume;
+            if (ambienceSource != null && ambienceSource.isPlaying)
+                ambienceSource.volume = ambienceLevel * ambienceVolume;
+            if (musicA != null && musicA.isPlaying && usingA)
+                musicA.volume = musicVolume * fade;
+            if (musicB != null && musicB.isPlaying && !usingA)
+                musicB.volume = musicVolume * fade;
+        }
+
+        /// <summary>Read-only view of the live bus levels for tests and the HUD.</summary>
+        public float EffectiveAmbienceVolume => ambienceVolume;
+        public float EffectiveSfxVolume => foleyVolume;
 
         private void OnAudioCue(AudioCueEvent cue)
         {
@@ -109,7 +141,7 @@ namespace LastSignal.Audio
                     PlayFoleyInternal(cue.Cue, cue.Volume);
                     break;
                 case AudioCue.ChannelFootstep:
-                    PlayFootstepInternal(cue.Cue);
+                    PlayFootstepInternal(cue.Cue, cue.Volume);
                     break;
                 case AudioCue.ChannelRadio:
                     PlayRadioInternal(cue.Cue, cue.Volume);
@@ -171,13 +203,13 @@ namespace LastSignal.Audio
             if (string.Equals(scene, "MainMenu", StringComparison.Ordinal))
             {
                 SetMusic(MusicTrack.Menu);
-                PlayAmbience("Audio/Weather/WX_WaveLoop", 0.12f);
+                PlayAmbience("Audio/Weather/WX_WaveLoop", 0.45f);
             }
             else if (string.Equals(scene, "Island_Phase6", StringComparison.Ordinal) ||
                      string.Equals(scene, "Island_Phase5", StringComparison.Ordinal))
             {
                 SetMusic(MusicTrack.Island);
-                PlayAmbience("Audio/Weather/WX_WaveLoop", 0.10f);
+                PlayAmbience("Audio/Weather/WX_WaveLoop", 0.32f);
             }
             else
             {
@@ -187,12 +219,23 @@ namespace LastSignal.Audio
 
         private void Update()
         {
+            // The island scenes were authored without a listener. Re-assert one
+            // after every scene change and after any camera swap, so music,
+            // ambience, footsteps and combat never fall silent again.
+            if (Time.unscaledTime >= nextListenerCheck)
+            {
+                nextListenerCheck = Time.unscaledTime + 2f;
+                AudioListenerGuard.EnsureListener();
+            }
             if (musicA == null || musicB == null) return;
             fade = Mathf.MoveTowards(fade, 1f, Time.unscaledDeltaTime / 1.4f);
+            // Duck the score under authored dialogue and cinematics without
+            // stopping it; the island bed resumes as soon as the gate clears.
+            float gate = (CinematicGate.Active || DialogueGate.Active) ? 0.45f : 1f;
             AudioSource incoming = usingA ? musicA : musicB;
             AudioSource outgoing = usingA ? musicB : musicA;
-            incoming.volume = musicVolume * fade;
-            outgoing.volume = musicVolume * (1f - fade);
+            incoming.volume = musicVolume * fade * gate;
+            outgoing.volume = musicVolume * (1f - fade) * gate;
         }
 
         public void SetMusic(MusicTrack track)
@@ -236,13 +279,10 @@ namespace LastSignal.Audio
             if (ambienceSource == null) return;
             AudioClip clip = Load(path);
             if (clip == null) return;
-            if (ambienceSource.clip == clip && ambienceSource.isPlaying)
-            {
-                ambienceSource.volume = volume * ambienceVolume * 4f;
-                return;
-            }
+            ambienceLevel = Mathf.Clamp01(volume);
+            ambienceSource.volume = ambienceLevel * ambienceVolume;
+            if (ambienceSource.clip == clip && ambienceSource.isPlaying) return;
             ambienceSource.clip = clip;
-            ambienceSource.volume = volume * ambienceVolume * 4f;
             ambienceSource.Play();
         }
 
@@ -266,7 +306,7 @@ namespace LastSignal.Audio
             Instance.PlayFootstepInternal(surface);
         }
 
-        private void PlayFootstepInternal(string surface)
+        private void PlayFootstepInternal(string surface, float volume = 1f)
         {
             if (uiSource == null) return;
             string family = string.IsNullOrEmpty(surface) ? "Grass" : surface;
@@ -275,7 +315,7 @@ namespace LastSignal.Audio
             int index = random.Next(1, count + 1);
             AudioClip clip = Load("Audio/Foley/FOLEY_" + family + "_" + index);
             if (clip == null) return;
-            uiSource.PlayOneShot(clip, foleyVolume * 0.42f);
+            uiSource.PlayOneShot(clip, foleyVolume * 0.42f * Mathf.Clamp01(volume));
         }
 
         public static void PlayFoley(string name, float volume = 1f)
@@ -298,6 +338,19 @@ namespace LastSignal.Audio
             if (Instance == null) return;
             AudioClip clip = Instance.Load(resourcePath);
             if (clip != null) Instance.uiSource.PlayOneShot(clip, Mathf.Clamp01(volume));
+        }
+
+        /// <summary>
+        /// Plays a one-shot at a world position so patrol footsteps, gunshots
+        /// and wildlife calls are placed rather than glued to the listener.
+        /// </summary>
+        public static void PlayWorldOneShot(string resourcePath, Vector3 position,
+            float volume = 1f)
+        {
+            if (Instance == null) return;
+            AudioClip clip = Instance.Load(resourcePath);
+            if (clip != null)
+                AudioSource.PlayClipAtPoint(clip, position, Mathf.Clamp01(volume));
         }
 
         public AudioClip Load(string resourcePath)

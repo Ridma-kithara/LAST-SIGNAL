@@ -52,7 +52,7 @@ namespace LastSignal.Diagnostics
             Debug.Log("[D22-VERIFY] start");
 
             SettingsService.Load();
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             GameSession.PendingOpeningCinematic = false;
             GameSession.ClearRestore();
             // SaveSlotCount is 3; a verification run must use a real slot and
@@ -212,7 +212,7 @@ namespace LastSignal.Diagnostics
 
             // Leave the player in a clean default state.
             LastSignal.World.D22GraphicsSettings.ResetToDefaults();
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
             RestoreVerificationSlot();
 
             Debug.Log("[D22-VERIFY] COMPLETE failures=" + failures +

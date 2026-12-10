@@ -14,6 +14,8 @@ namespace LastSignal.Menu
     public static class SettingsService
     {
         private const string KeyMaster = "ls.settings.master";
+        private const string KeyBuildStamp = "ls.settings.buildstamp";
+        private const string BuildStamp = "D25R2";
         private const string KeyQuality = "ls.settings.quality";
         private const string KeyFullscreen = "ls.settings.fullscreen";
         private const string KeyWidth = "ls.settings.width";
@@ -29,14 +31,26 @@ namespace LastSignal.Menu
 
         public static event Action Changed;
 
-        public static float MasterVolume { get; private set; } = 0.85f;
+        public static float MasterVolume => AudioBusSettings.MasterVolume;
+        public static float MusicVolume => AudioBusSettings.MusicVolume;
+        public static float SfxVolume => AudioBusSettings.SfxVolume;
+        public static float AmbientVolume => AudioBusSettings.AmbientVolume;
         public static int QualityLevel { get; private set; } = 2; // Low/Medium/High/Ultra preset
         public static bool Fullscreen { get; private set; } = true;
         public static int ResolutionWidth { get; private set; } = 1600;
         public static int ResolutionHeight { get; private set; } = 900;
         public static float LookSensitivity { get; private set; } = 1.0f;
         public static bool InvertY { get; private set; }
-        public static bool SkipIntros { get; private set; }
+        private static bool skipIntrosPersisted;
+        private static bool? skipIntrosSession;
+
+        /// <summary>
+        /// True when the ident sequence should be skipped. A session override
+        /// (set by automated verification and by the first launch after an
+        /// update) takes priority over the persisted preference so an old
+        /// "skip" left by a test run can never hide the studio logos.
+        /// </summary>
+        public static bool SkipIntros => skipIntrosSession ?? skipIntrosPersisted;
         public static bool Subtitles { get; private set; } = true;
         public static float UiScale { get; private set; } = 1f;
         public static bool ReducedMotion { get; private set; } = false;
@@ -76,14 +90,28 @@ namespace LastSignal.Menu
             if (loaded) return;
             loaded = true;
 
-            MasterVolume = PlayerPrefs.GetFloat(KeyMaster, MasterVolume);
+            // Migrate the pre-D25 single master volume into the bus mixer once.
+            if (PlayerPrefs.HasKey(KeyMaster) && !PlayerPrefs.HasKey(AudioBusSettings.KeyMaster))
+                AudioBusSettings.SetMaster(PlayerPrefs.GetFloat(KeyMaster, 0.85f));
+            AudioBusSettings.Load();
+
+            // A fresh install or a new build always shows the three idents once,
+            // even if an earlier automated run persisted a skip preference.
+            string stamp = PlayerPrefs.GetString(KeyBuildStamp, string.Empty);
+            if (!string.Equals(stamp, BuildStamp, StringComparison.Ordinal))
+            {
+                skipIntrosSession = false;
+                PlayerPrefs.SetString(KeyBuildStamp, BuildStamp);
+                PlayerPrefs.Save();
+            }
+
             QualityLevel = Mathf.Clamp(PlayerPrefs.GetInt(KeyQuality, 2), 0, 3);
             Fullscreen = PlayerPrefs.GetInt(KeyFullscreen, 1) == 1;
             ResolutionWidth = PlayerPrefs.GetInt(KeyWidth, 1600);
             ResolutionHeight = PlayerPrefs.GetInt(KeyHeight, 900);
             LookSensitivity = PlayerPrefs.GetFloat(KeySensitivity, 1.0f);
             InvertY = PlayerPrefs.GetInt(KeyInvertY, 0) == 1;
-            SkipIntros = PlayerPrefs.GetInt(KeySkipIntros, 0) == 1;
+            skipIntrosPersisted = PlayerPrefs.GetInt(KeySkipIntros, 0) == 1;
             Subtitles = PlayerPrefs.GetInt(KeySubtitles, 1) == 1;
             UiScale = Mathf.Clamp(PlayerPrefs.GetFloat(KeyUiScale, 1f), 0.75f, 1.5f);
             ReducedMotion = PlayerPrefs.GetInt(KeyReducedMotion, 0) == 1;
@@ -94,12 +122,13 @@ namespace LastSignal.Menu
             Apply();
         }
 
-        public static void SetMasterVolume(float value)
-        {
-            MasterVolume = Mathf.Clamp01(value);
-            AudioListener.volume = MasterVolume;
-            Commit(KeyMaster, MasterVolume);
-        }
+        public static void SetMasterVolume(float value) => AudioBusSettings.SetMaster(value);
+
+        public static void SetMusicVolume(float value) => AudioBusSettings.SetMusic(value);
+
+        public static void SetSfxVolume(float value) => AudioBusSettings.SetSfx(value);
+
+        public static void SetAmbientVolume(float value) => AudioBusSettings.SetAmbient(value);
 
         public static void SetQuality(int level)
         {
@@ -138,9 +167,18 @@ namespace LastSignal.Menu
 
         public static void SetSkipIntros(bool value)
         {
-            SkipIntros = value;
+            skipIntrosPersisted = value;
             Commit(KeySkipIntros, value ? 1 : 0);
         }
+
+        /// <summary>
+        /// Non-persistent override used by verification harnesses and by the
+        /// first launch after an update. It never changes the player's stored
+        /// preference.
+        /// </summary>
+        public static void SetSkipIntrosSession(bool value) => skipIntrosSession = value;
+
+        public static void ClearSkipIntrosSession() => skipIntrosSession = null;
 
         public static void SetSubtitles(bool value)
         {
@@ -247,12 +285,13 @@ namespace LastSignal.Menu
 
         public static void ResetToDefaults()
         {
-            MasterVolume = 0.85f;
+            AudioBusSettings.ResetToDefaults();
             QualityLevel = 2;
             Fullscreen = true;
             LookSensitivity = 1.0f;
             InvertY = false;
-            SkipIntros = false;
+            skipIntrosPersisted = false;
+            skipIntrosSession = null;
             Subtitles = true;
             UiScale = 1f;
             ReducedMotion = false;

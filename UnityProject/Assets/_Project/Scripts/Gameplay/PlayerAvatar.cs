@@ -23,6 +23,13 @@ namespace LastSignal.Player
 
         private float phase;
         private Vector3 torsoBase;
+        private float attackTime;
+        private float attackDuration;
+        private float attackStrength;
+        private bool attackHeavy;
+
+        /// <summary>True while the combat controller is driving an attack pose.</summary>
+        public bool IsAttacking => attackTime > 0f;
 
         public float Phase => phase;
 
@@ -30,6 +37,31 @@ namespace LastSignal.Player
         {
             if (controller == null) controller = GetComponentInParent<ThirdPersonController>();
             if (torso != null) torsoBase = torso.localPosition;
+        }
+
+        /// <summary>
+        /// Starts a melee swing on the right arm and a torso twist. The same
+        /// procedural rig used for walking drives the attack, so no extra
+        /// animation asset is required.
+        /// </summary>
+        public void PlayAttackPose(float duration, bool heavy)
+        {
+            attackDuration = Mathf.Max(0.1f, duration);
+            attackTime = attackDuration;
+            attackHeavy = heavy;
+            attackStrength = heavy ? 1.35f : 1f;
+        }
+
+        private void LateUpdate()
+        {
+            if (attackTime <= 0f || rightArm == null) return;
+            attackTime = Mathf.Max(0f, attackTime - Time.deltaTime);
+            float t = 1f - attackTime / attackDuration;
+            // wind-up, strike, recover
+            float swing = Mathf.Sin(t * Mathf.PI) * (attackHeavy ? 150f : 105f) * attackStrength;
+            rightArm.localRotation = Quaternion.Euler(-swing, 0f, -swing * 0.25f);
+            if (torso != null && attackTime <= 0f)
+                torso.localRotation = Quaternion.identity;
         }
 
         private void Update()

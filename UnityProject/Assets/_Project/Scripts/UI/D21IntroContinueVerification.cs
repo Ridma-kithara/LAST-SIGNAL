@@ -56,7 +56,7 @@ namespace LastSignal.Diagnostics
 
             BackupSlots();
             originalSkipIntros = SettingsService.SkipIntros;
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
             hadSeenFlag = PlayerPrefs.HasKey("last_signal_c01_seen_v1");
             seenFlag = PlayerPrefs.GetInt("last_signal_c01_seen_v1", 0);
             D20OpeningCinematic.ClearSeenFlagForTest();
@@ -316,7 +316,7 @@ namespace LastSignal.Diagnostics
                 PlayerPrefs.SetInt("last_signal_c01_seen_v1", seenFlag);
             else
                 PlayerPrefs.DeleteKey("last_signal_c01_seen_v1");
-            SettingsService.SetSkipIntros(originalSkipIntros);
+            SettingsService.SetSkipIntrosSession(originalSkipIntros);
             PlayerPrefs.Save();
             Debug.Log("[INTRO-CONTINUE-VERIFY] COMPLETE failures=" + failures +
                       " exit=" + (failures == 0 ? 0 : 1));

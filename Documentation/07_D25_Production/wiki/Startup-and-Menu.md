@@ -14,6 +14,27 @@ the menu from the campaign goes straight to the menu: **the idents never replay*
 If a video file is missing, the stage falls back to a static mark rather than a black
 screen.
 
+## Loading between menu and island
+
+New Game, Continue and Load no longer swap scenes synchronously. A persistent loading
+screen (`SYSTEM_LoadingScreen`) stays above the transition while the island scene is
+loaded asynchronously with `allowSceneActivation = false`. The bar and the caption are
+driven by real milestones, not a timer:
+
+| Stage | Milestone |
+|---|---|
+| OPENING THE SIGNAL LOG | scene request accepted |
+| LOADING ISLAND GEOMETRY | `AsyncOperation.progress` to 0.9 |
+| INITIALISING WORLD | activation begins, world builders run |
+| SHAPING TERRAIN AND STRUCTURES | `D20WorldBootstrap.HasBuiltScene` |
+| PREPARING PLAYER | `ThirdPersonController` resolves |
+| PREPARING MISSION | `MissionService` resolves |
+| SIGNAL ACQUIRED | hand-off, overlay fades |
+
+Gameplay input is gated with `GameInput.Blocked` until the overlay has faded, so a key
+pressed during the wait cannot move or fight. A second click cannot queue a second load.
+If the scene fails to open, the overlay says so and returns to the menu instead of hanging.
+
 ## The menu
 
 The main menu is a **realtime 3D island diorama** rendered by a dedicated camera behind
@@ -35,7 +56,14 @@ the report and the deck.
 
 ## Options
 
-New Game · Continue · Load · Settings (Graphics, Audio, Controls) · Credits · Exit.
+New Game · Continue · Load Game · Settings · Controls · Credits · Quit.
+
+Settings is split into **Settings** (resolution, quality, sensitivity, fullscreen, invert,
+skip idents, subtitles), **Audio Options** (Master, Music, Sound Effects, Ambience),
+**Graphics Options** (texture, shadow, anti-aliasing, vsync, post-processing, motion blur,
+depth of field) and **Accessibility** (UI scale, high contrast, reduced motion).
+**Controls** is a first-class menu page, not a tooltip.
+
 Mouse, keyboard and controller are all supported; the menu is keyboard-navigable and
 readable at 1280×720 and above.
 
@@ -53,6 +81,30 @@ readable at 1280×720 and above.
 | Map / Journal / Crafting | `M` / `J` / `C` | Menu |
 | Pause | `Esc` | Start |
 | Skip cutscene | `Esc` / `Space` / right mouse | A / Cross |
+| Light strike | `LMB` / `F` | Right trigger |
+| Heavy strike | `RMB` | Right bumper |
+| Guard (hold) | `Ctrl` | Left trigger |
+| Dodge | `Alt` | B / Circle |
+| Toggle controls card | `F1` | — |
+
+## Close-quarters combat
+
+Rowan fights with the pry bar and field cutter already in the survival kit. There are no
+superpowers and no firearms for the player: every engagement is a Warden patrol met at
+close range, and every action is paid for from the stamina bar.
+
+- **Light strike** — 16 base damage, 0.42 s recovery, chains up to three times with a
+  14 % per-step bonus inside a 1.15 s window.
+- **Heavy strike** — 31 base damage, 0.9 s recovery, larger stagger and knockback.
+- **Guard** — cuts incoming damage to 25 %, slows movement to 55 %, drains stamina while
+  held; a break staggers the camera and drops the guard.
+- **Dodge** — 18 stamina, 0.24 s of immunity and a burst of movement.
+- A field cutter in the inventory adds 25 % damage. Wardens stagger, flash, telegraph a
+  baton strike and are **driven off** rather than killed. Defeat never clears a mission
+  flag, so the canonical chain and endings are unchanged.
+
+The HUD adds a centre hit marker, a Warden health bar with live numbers, and a controls
+card that appears on arrival and returns on `F1`.
 
 There is no full key-rebinding screen; look sensitivity and Y-inversion are configurable in
 Settings → Controls. That is recorded as a limitation, not presented as a feature.

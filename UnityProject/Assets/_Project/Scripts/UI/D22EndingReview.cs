@@ -33,7 +33,7 @@ namespace LastSignal.UI
         {
             Application.runInBackground = true;
             SettingsService.Load();
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             GameSession.PendingOpeningCinematic = false;
             GameSession.ClearRestore();
             GameSession.ClearContinueTransition();

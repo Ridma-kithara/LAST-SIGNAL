@@ -1,5 +1,6 @@
 using LastSignal.Core;
 using LastSignal.Player;
+using LastSignal.Survival;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -20,10 +21,13 @@ namespace LastSignal.UI
         private float stepTimer;
         private int stepCount;
         private float gearTimer;
+        private float breathTimer;
+        private PlayerSurvival survival;
 
         private void Awake()
         {
             motor = GetComponent<ThirdPersonController>();
+            survival = GetComponent<PlayerSurvival>();
         }
 
         private void Update()
@@ -45,13 +49,26 @@ namespace LastSignal.UI
             stepCount++;
 
             string surface = DetectSurface();
-            AudioCue.Footstep(surface);
+            bool crouched = speed < motor.WalkSpeed * 0.6f;
+            AudioCue.Footstep(surface, crouched ? 0.45f : 1f);
 
             gearTimer += cadence;
             if (stepCount % 6 == 0 || gearTimer > 3.4f)
             {
                 gearTimer = 0f;
                 AudioCue.Foley("Gear", 0.22f);
+            }
+
+            if (survival != null)
+            {
+                breathTimer += Time.deltaTime;
+                bool winded = survival.Stamina < 35f || survival.Health < 40f;
+                float interval = winded ? 2.8f : 7.5f;
+                if (breathTimer >= interval)
+                {
+                    breathTimer = 0f;
+                    AudioCue.Foley("BreathHeavy", winded ? 0.42f : 0.16f);
+                }
             }
         }
 

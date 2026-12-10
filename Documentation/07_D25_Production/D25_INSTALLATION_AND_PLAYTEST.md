@@ -8,6 +8,27 @@
 
 ---
 
+## 0. 11 December 2026 audio/gameplay update
+
+The installed application was replaced with the final D25 rebuild that fixes the
+post-startup silence and completes the audio graph.
+
+| Item | Value |
+|---|---|
+| Installed app | `/Applications/LAST SIGNAL.app` |
+| Binary SHA-256 | `8b75cc1106a34c235ddd7f843c80ff74fc29de7ae55e060296355a5f4cbc7ef1` |
+| Previous install preserved as | `Builds/Archive.noindex/D25_builds/LAST SIGNAL_pre_r13.app` |
+| Runtime check | `-verifyD25Play` → **39 passed, 0 failed, 39 checks** |
+| Audio check | one listener, active island music, built ambience, 43/43 new clips, audible master, persisted buses |
+| Architecture | Intel x86_64 |
+
+The install was a clean replace after quitting the previous build. The previous
+application was archived before replacement and remains recoverable. Older
+interim snapshots were removed in the storage cleanup; `pre_r13` and all release
+packages were kept. See `Documentation/04_Audit/D25_STORAGE_AUDIT.md`.
+
+---
+
 ## 1. Installation
 
 | Step | Result |

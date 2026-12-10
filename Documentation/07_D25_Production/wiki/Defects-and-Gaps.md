@@ -21,6 +21,20 @@ Nothing here is softened. Each item is carried in the D25 production record
 | D25-D12 | Low | D24 menu-composition check is timing-sensitive (one flake, passed on re-run) | Open — test robustness |
 | D25-D13 | Disclosed | M20.1 bonded-copy route cannot raise `evidence_full` in normal play; Handover unavailable | Canon gap, disclosed |
 
+## Fixed in the D25 gameplay pass
+
+| ID | Was | Fix |
+|---|---|---|
+| D25-D14 | Loading was synchronous and could appear to freeze | Asynchronous load with milestone progress, input gate and no-double-load guard |
+| D25-D15 | Stale persisted "skip intros" hid the three idents | Session-only skip override plus a build stamp that shows idents once per update |
+| D25-D16 | No player attack or enemy health | `PlayerCombat` and `CombatEnemy`; wards can be guarded, dodged, staggered and driven off |
+| D25-D17 | One volume slider only | Master / Music / Sound Effects / Ambience buses, persisted |
+| D25-D18 | No controls reference | CONTROLS menu page and in-game F1 card |
+
+Combat is deliberately melee-only. Rowan uses the pry bar and field cutter; there is no
+player firearm and no supernatural ability. Wardens are driven off rather than killed, so
+no mission flag changes and no ending is altered.
+
 ## Verification gaps
 
 - Assertion-based checks, not human acceptance testing of every mission branch.

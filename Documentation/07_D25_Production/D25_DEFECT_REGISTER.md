@@ -32,9 +32,20 @@ hidden failure: each row names the owner action or external dependency that clos
 | D25-P03 | Animation set | Procedural/Animator-driven motion, nine canonical actions, shared humanoid rig | Authored `.anim` performance clips and unique per-character idles | Animation production pass |
 | D25-P04 | Open-world traversal | 260 m playable campaign slice with the canon island shape, structures and wildlife | Full 70.3 km² playable envelope | World streaming and content build-out |
 | D25-P05 | Performance | D24 measured 32.5 fps @ 2304×1440 on the Intel host; D25 preserves the measurement and does not claim 60 fps | Approved target frame rate and a GPU/CPU profile pass | Profile the D25 build on target hardware |
-| D25-P06 | Audio mix | 69 original WAV assets, mixer controls, settings persistence | Final loudness standard, dynamic mix, surround | Mix pass after B03 |
+| D25-P06 | Audio mix | 119 original WAV assets with complete menu, island, weather, wildlife, movement, interaction, combat and cinematic coverage; one listener enforced; four persisted buses | Final loudness standard, dynamic mix, surround, human audition | Mix pass after B03 |
 | D25-P07 | Registers | Character, wildlife, asset, mission, cinematic, audio and defect registers exist | Owner sign-off on the remaining gaps | Review and close each row |
 | D25-P08 | C01-A and C10 playback | Both clips are authored in `D21CinematicLibrary` and verified present in the built player | No automatic trigger: the D20 opening owns the C01 beat and the ending service takes M30 into C11–C14 | Decide whether C01-A and C10 should play in the shipped flow |
+
+## 2a. Fixed in the 11 December audio and gameplay pass
+
+| ID | Defect | Root cause | Fix | Evidence |
+|---|---|---|---|---|
+| D25-F01 | Silence after startup | Island scenes had no `AudioListener`; the menu listener was destroyed on load | `AudioListenerGuard` plus a two-second director re-assert | 39/39 `-verifyD25Play`, one listener, active island music |
+| D25-F02 | No island ambience/wildlife | Beds existed but were unheard; wildlife had no cues | Listener fix, bed volume correction, spatial bird/goat/rat/eel calls | ambience built + clips assigned |
+| D25-F03 | Silent movement/interaction/combat events | No clips for jump, land, blocked hit, Warden footsteps, doors, stations, crafting, save | 44 new original clips wired to the real gameplay paths | 43/43 library load, live source check |
+| D25-F04 | Off-camera Warden attacks | Camera never turned toward an unseen shooter | Damage-aware `ThirdPersonCameraRig.FramePoint` assist; mouse input cancels it | combat runtime checks; manual combat previously proven |
+| D25-F05 | Harsh M1 bleed | Bleed drained 0.7 HP/s before the player could bandage | Reduced to 0.45 HP/s; bandage flow unchanged | code + playtest prerequisite |
+| D25-F06 | Camera target bar lost after a hit | Target was only refreshed inside locked-cursor input | Threat scan now runs before the input gate | `CurrentTarget` set on damage |
 
 ## 3. Canon gap disclosed, not patched
 

@@ -6,8 +6,8 @@
   "output": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/macOS/Intel/LAST SIGNAL.app",
   "result": "SUCCESS",
   "errors": 0,
-  "warnings": 1,
-  "size_bytes": 797510681,
-  "seconds": 86.3,
+  "warnings": 10,
+  "size_bytes": 804929679,
+  "seconds": 36.6,
   "runtime_tested_on_host": false
 }

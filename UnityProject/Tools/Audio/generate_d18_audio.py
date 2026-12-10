@@ -426,6 +426,57 @@ def enemy_death():
     return fade(x, 0.01, 0.3)
 
 
+# ---------------------------------------------------------------------------
+# D25 melee combat set
+# ---------------------------------------------------------------------------
+
+def swing(seed=111, heavy=False):
+    dur = 0.42 if heavy else 0.26
+    n = t(dur)
+    # air whoosh: band-passed noise swept by an envelope
+    x = highpass(noise(dur, seed), 700)
+    x *= np.sin(np.pi * n / dur) ** 2
+    if heavy:
+        x += 0.5 * lowpass(noise(dur, seed + 4), 240) * np.exp(-7 * n)
+        x += 0.25 * sine(70, dur) * np.exp(-9 * n)
+    return fade(x, 0.008, 0.06)
+
+
+def block_impact():
+    dur = 0.30
+    n = t(dur)
+    x = 0.7 * highpass(noise(dur, 121), 1200) * np.exp(-18 * n)
+    x += 0.4 * sine(180, dur) * np.exp(-14 * n)
+    x += 0.25 * lowpass(noise(dur, 127), 500) * np.exp(-8 * n)
+    return fade(x, 0.001, 0.05)
+
+
+def dodge_whoosh():
+    dur = 0.38
+    n = t(dur)
+    x = highpass(noise(dur, 131), 400) * np.sin(np.pi * n / dur) ** 1.6
+    x += 0.2 * sine(220, dur) * np.exp(-6 * n)
+    return fade(x, 0.01, 0.08)
+
+
+def player_hurt():
+    dur = 0.42
+    n = t(dur)
+    x = lowpass(noise(dur, 137), 800) * np.exp(-7 * n)
+    x += 0.35 * sine(105, dur) * np.exp(-10 * n)
+    x += 0.15 * sine(58, dur) * np.exp(-4 * n)
+    return fade(x, 0.002, 0.09)
+
+
+def enemy_alert():
+    dur = 0.55
+    n = t(dur)
+    x = 0.4 * triangle(220, dur) * np.exp(-4 * n)
+    x += 0.3 * triangle(330, dur) * np.exp(-5 * n)
+    x += 0.2 * highpass(noise(dur, 149), 2000) * np.exp(-12 * n)
+    return fade(x, 0.004, 0.12)
+
+
 def main():
     write("Music", "MUS_Menu", music_menu(), stereo=True)
     write("Music", "MUS_Island", music_island(), stereo=True)
@@ -476,6 +527,12 @@ def main():
     write("Combat", "SFX_Impact", impact())
     write("Combat", "SFX_EnemyHit", enemy_hit())
     write("Combat", "SFX_EnemyDeath", enemy_death())
+    write("Combat", "SFX_Swing_Light", swing(111, False))
+    write("Combat", "SFX_Swing_Heavy", swing(117, True))
+    write("Combat", "SFX_Block", block_impact())
+    write("Combat", "SFX_Dodge", dodge_whoosh())
+    write("Combat", "SFX_PlayerHurt", player_hurt())
+    write("Combat", "SFX_EnemyAlert", enemy_alert())
 
 
 if __name__ == "__main__":

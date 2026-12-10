@@ -5,6 +5,7 @@ using LastSignal.UI;
 using LastSignal.World;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using LastSignal.Core;
 
 namespace LastSignal.UI
 {

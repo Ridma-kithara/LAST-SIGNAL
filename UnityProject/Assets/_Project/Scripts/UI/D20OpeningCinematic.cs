@@ -5,6 +5,7 @@ using LastSignal.Survival;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using LastSignal.Core;
 
 namespace LastSignal.UI
 {
@@ -227,6 +228,7 @@ namespace LastSignal.UI
             }
 
             BuildOverlay();
+            LastSignal.Core.AudioCue.OneShot("Audio/Cinematic/CINE_Transition", 0.5f);
             campaign = FindAnyObjectByType<CampaignStateService>();
             CanSkip = (campaign != null && campaign.HasSeenCinematic(CinematicId)) ||
                       PlayerPrefs.GetInt(SeenPrefKey, 0) == 1;
@@ -463,6 +465,7 @@ namespace LastSignal.UI
             CinematicGate.Active = false;
             GameSession.CinematicBlockingSave = false;
             SetPlayerControl(true);
+            LastSignal.Core.AudioCue.OneShot("Audio/Cinematic/CINE_Transition", 0.3f);
             cameraComponent.fieldOfView = originalFov;
             if (campaign != null) campaign.MarkCinematicSeen(CinematicId);
             PlayerPrefs.SetInt(SeenPrefKey, 1);

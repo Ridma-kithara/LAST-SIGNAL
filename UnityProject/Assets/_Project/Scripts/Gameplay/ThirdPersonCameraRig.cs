@@ -40,6 +40,9 @@ namespace LastSignal.Player
 
         private float yaw;
         private float pitch;
+        private float autoFrameYaw;
+        private float autoFrameUntil;
+        private float autoFrameRate = 300f;
         private Vector3 smoothedPivot;
         private Vector3 lookInput;
 
@@ -69,8 +72,19 @@ namespace LastSignal.Player
 
             if (lookInput.sqrMagnitude > 0.000001f)
             {
+                // A deliberate look always wins over the combat assist.
+                autoFrameUntil = 0f;
                 AddLook(lookInput * mouseSensitivity);
                 lookInput = Vector2.zero;
+            }
+
+            // Combat awareness: when a Warden strikes from outside the frame,
+            // swing the camera onto it so the player can answer. Mouse input
+            // cancels this immediately, so it never fights the player.
+            if (Time.time < autoFrameUntil)
+            {
+                yaw = Mathf.MoveTowardsAngle(yaw, autoFrameYaw,
+                    autoFrameRate * Time.deltaTime);
             }
 
             float dt = Time.deltaTime;
@@ -90,6 +104,24 @@ namespace LastSignal.Player
             pitch += invertY ? delta.y : -delta.y;
             pitch = Mathf.Clamp(pitch, minPitch, maxPitch);
         }
+
+        /// <summary>
+        /// Turns the orbit toward a world point for a short window. Used when
+        /// the player is hit by an off-screen attacker.
+        /// </summary>
+        public void FramePoint(Vector3 worldPoint, float holdSeconds = 0.7f,
+            float rate = 300f)
+        {
+            if (target == null) return;
+            Vector3 to = worldPoint - target.position;
+            to.y = 0f;
+            if (to.sqrMagnitude < 0.01f) return;
+            autoFrameYaw = Mathf.Atan2(to.x, to.z) * Mathf.Rad2Deg;
+            autoFrameRate = Mathf.Max(30f, rate);
+            autoFrameUntil = Time.time + Mathf.Max(0.1f, holdSeconds);
+        }
+
+        public bool AutoFraming => Time.time < autoFrameUntil;
 
         /// <summary>Immediately places the camera behind the target at the given yaw.</summary>
         public void SnapBehind(float newYaw = 0f)

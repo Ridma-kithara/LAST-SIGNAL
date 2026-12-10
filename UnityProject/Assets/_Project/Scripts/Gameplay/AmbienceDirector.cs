@@ -1,3 +1,4 @@
+using LastSignal.Core;
 using UnityEngine;
 
 namespace LastSignal.World
@@ -41,6 +42,18 @@ namespace LastSignal.World
         private AudioSource streamSource;
         private AudioSource dreadSource;
         private bool built;
+        private float wildlifeTimer = 9f;
+
+        private static readonly string[] WildlifeClips =
+        {
+            "Audio/Wildlife/WILD_Bird_1",
+            "Audio/Wildlife/WILD_Bird_2",
+            "Audio/Wildlife/WILD_Bird_3",
+            "Audio/Wildlife/WILD_Goat_1",
+            "Audio/Wildlife/WILD_Goat_2",
+            "Audio/Wildlife/WILD_Rat_1",
+            "Audio/Wildlife/WILD_Eel_1"
+        };
 
         public float DayLevel { get; private set; }
         public float NightLevel { get; private set; }
@@ -128,9 +141,11 @@ namespace LastSignal.World
             DreadLevel = Mathf.MoveTowards(DreadLevel, dreadVolume * dread,
                 Time.deltaTime * 0.7f);
 
-            if (daySource != null) daySource.volume = DayLevel;
-            if (nightSource != null) nightSource.volume = NightLevel;
-            if (dreadSource != null) dreadSource.volume = DreadLevel;
+            // Dialogue and cinematics duck the bed; they never cut it dead.
+            float gate = (CinematicGate.Active || DialogueGate.Active) ? 0.35f : 1f;
+            if (daySource != null) daySource.volume = DayLevel * gate;
+            if (nightSource != null) nightSource.volume = NightLevel * gate;
+            if (dreadSource != null) dreadSource.volume = DreadLevel * gate;
 
             if (player != null)
             {
@@ -144,9 +159,29 @@ namespace LastSignal.World
                 {
                     float distance = Vector3.Distance(player.position, streamAnchor);
                     streamSource.volume = streamVolume *
-                        Mathf.Clamp01(1f - distance / streamRange) * duck;
+                        Mathf.Clamp01(1f - distance / streamRange) * duck * gate;
                 }
+                TickWildlife(gate);
             }
+        }
+
+        /// <summary>
+        /// Places occasional bird, goat, rat and eel calls around the player.
+        /// They are spaced and spatial so the island reads as inhabited rather
+        /// than looping a single sample.
+        /// </summary>
+        private void TickWildlife(float gate)
+        {
+            if (gate < 0.9f) return;
+            wildlifeTimer -= Time.deltaTime;
+            if (wildlifeTimer > 0f) return;
+            wildlifeTimer = UnityEngine.Random.Range(7f, 17f);
+            int index = UnityEngine.Random.Range(0, WildlifeClips.Length);
+            AudioClip clip = Resources.Load<AudioClip>(WildlifeClips[index]);
+            if (clip == null) return;
+            Vector2 offset = UnityEngine.Random.insideUnitCircle * 24f;
+            Vector3 point = player.position + new Vector3(offset.x, 1.3f, offset.y);
+            AudioSource.PlayClipAtPoint(clip, point, 0.42f);
         }
 
         public void Configure(AudioClip day, AudioClip night, AudioClip coast, AudioClip streamClip,

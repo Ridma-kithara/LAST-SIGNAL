@@ -15,6 +15,7 @@ using LastSignal.World;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using LastSignal.Core;
 
 namespace LastSignal.Diagnostics
 {
@@ -74,7 +75,7 @@ namespace LastSignal.Diagnostics
             Debug.Log("[D25-VERIFY] start");
 
             SettingsService.Load();
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             D21CinematicDirector.AutoTriggerEnabled = false;
             GameSession.PendingOpeningCinematic = false;
             GameSession.ClearRestore();
@@ -552,7 +553,7 @@ namespace LastSignal.Diagnostics
 
             yield return Capture("D25_CAMPAIGN_COMPLETE");
             GameSession.ClearRestore();
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
             RestoreOwnerSlot();
             Finish();
         }

@@ -62,7 +62,7 @@ namespace LastSignal.Diagnostics
             Debug.Log("[D24-VERIFY] start");
 
             SettingsService.Load();
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             GameSession.PendingOpeningCinematic = false;
             GameSession.ClearRestore();
             GameSession.CurrentSlot = 3;

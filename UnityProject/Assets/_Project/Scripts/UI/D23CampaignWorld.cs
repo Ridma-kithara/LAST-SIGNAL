@@ -401,14 +401,14 @@ namespace LastSignal.UI
                     new Vector3(0.06f, 0.72f, 0.06f), new Color(0.34f, 0.28f, 0.20f));
                 var label = new GameObject("Label");
                 label.transform.SetParent(root.transform, false);
-                label.transform.localPosition = new Vector3(0f, 1.55f, 0f);
-                label.transform.localRotation = Quaternion.Euler(0f, 180f, 0f);
+                label.transform.localPosition = new Vector3(0f, 1.58f, 0f);
                 var text = label.AddComponent<TextMesh>();
                 text.text = pair.Key.Replace('_', ' ').ToUpperInvariant();
-                text.fontSize = 48;
-                text.characterSize = 0.055f;
+                text.fontSize = 44;
+                text.characterSize = 0.02f;
                 text.anchor = TextAnchor.MiddleCenter;
                 text.color = new Color(0.94f, 0.92f, 0.84f);
+                label.AddComponent<WorldLabelBillboard>();
             }
         }
 

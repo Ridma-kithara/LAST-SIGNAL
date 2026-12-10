@@ -63,7 +63,7 @@ namespace LastSignal.Diagnostics
             BackupSlot();
             originalVolume = SettingsService.MasterVolume;
             originalSkipIntros = SettingsService.SkipIntros;
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
 
             yield return WaitForScene("MainMenu", 20f);
             var menu = FindAnyObjectByType<MainMenuController>();
@@ -619,7 +619,7 @@ namespace LastSignal.Diagnostics
                     "first-person model visible after reload");
             }
 
-            SettingsService.SetSkipIntros(originalSkipIntros);
+            SettingsService.SetSkipIntrosSession(originalSkipIntros);
             Finish();
         }
 
@@ -788,7 +788,7 @@ namespace LastSignal.Diagnostics
 
         private void Finish()
         {
-            SettingsService.SetSkipIntros(originalSkipIntros);
+            SettingsService.SetSkipIntrosSession(originalSkipIntros);
             RestoreSlot();
             int code = failures == 0 ? 0 : 1;
             Debug.Log("[SMOKE] COMPLETE failures=" + failures + " exit=" + code);

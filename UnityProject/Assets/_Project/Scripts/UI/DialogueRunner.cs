@@ -80,11 +80,26 @@ namespace LastSignal.UI
             }
             Instance = this;
             BuildUi();
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnSceneLoaded;
         }
 
         private void OnDestroy()
         {
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
+            LastSignal.Core.DialogueGate.Active = false;
             if (Instance == this) Instance = null;
+        }
+
+        // A dialogue must never survive a scene change, a death or a return to
+        // the title: that leaves a permanent caption floating over the menu.
+        private void OnSceneLoaded(UnityEngine.SceneManagement.Scene scene,
+            UnityEngine.SceneManagement.LoadSceneMode mode)
+        {
+            if (scene.name == "MainMenu" && IsActive)
+            {
+                Finish();
+                SetVisible(false);
+            }
         }
 
         private void BuildUi()
@@ -98,13 +113,13 @@ namespace LastSignal.UI
 
             choicePanel = NarrativeUIKit.CreatePanel(canvas.transform, "UI_DialogueChoices",
                 new Color(0.02f, 0.05f, 0.06f, 0.96f), new Vector2(0.5f, 0f),
-                new Vector2(0.5f, 0f), new Vector2(0f, 338f), new Vector2(980f, 10f));
+                new Vector2(0.5f, 0f), new Vector2(0f, 372f), new Vector2(980f, 10f));
             choicePanel.pivot = new Vector2(0.5f, 0f);
             choicePanel.gameObject.SetActive(false);
 
             captionPanel = NarrativeUIKit.CreatePanel(canvas.transform, "UI_Subtitles",
                 new Color(0.02f, 0.05f, 0.06f, 0.92f), new Vector2(0.5f, 0f),
-                new Vector2(0.5f, 0f), new Vector2(0f, 54f), new Vector2(1360f, 196f));
+                new Vector2(0.5f, 0f), new Vector2(150f, 126f), new Vector2(1320f, 196f));
             captionPanel.pivot = new Vector2(0.5f, 0f);
             captionPanel.GetComponent<Image>().raycastTarget = false;
 
@@ -164,6 +179,14 @@ namespace LastSignal.UI
 
             if (!IsActive) return;
 
+            PlayerSurvival player = FindAnyObjectByType<PlayerSurvival>();
+            if (player != null && player.IsDead)
+            {
+                Finish();
+                SetVisible(false);
+                return;
+            }
+
             if (typing)
             {
                 typeTimer += Time.unscaledDeltaTime;
@@ -198,6 +221,16 @@ namespace LastSignal.UI
 
             if (visibleChoices.Count > 0)
             {
+                // Space/Enter confirms the first (highlighted) option, the same
+                // gesture that advances every other line. Number keys still
+                // select any option directly.
+                if (Input.GetKeyDown(KeyCode.Space) ||
+                    Input.GetKeyDown(KeyCode.Return) ||
+                    Input.GetKeyDown(KeyCode.KeypadEnter))
+                {
+                    Choose(0);
+                    return;
+                }
                 for (int i = 0; i < visibleChoices.Count; i++)
                 {
                     if (Input.GetKeyDown(KeyCode.Alpha1 + i) ||
@@ -272,6 +305,7 @@ namespace LastSignal.UI
 
             graph = dialogue;
             finished = false;
+            LastSignal.Core.DialogueGate.Active = true;
             node = null;
             visibleChoices.Clear();
             SetVisible(true);
@@ -497,6 +531,8 @@ namespace LastSignal.UI
             ClearChoiceButtons();
             choicePanel.gameObject.SetActive(false);
             graph = null;
+            LastSignal.Core.DialogueGate.Active = false;
+            SetVisible(false);
             missions = missions != null ? missions : FindAnyObjectByType<MissionService>();
             if (completed != null && !string.IsNullOrEmpty(completed.id))
                 missions?.NotifyDialogue(completed.id);

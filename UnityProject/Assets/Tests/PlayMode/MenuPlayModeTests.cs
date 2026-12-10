@@ -95,7 +95,7 @@ namespace LastSignal.Tests.PlayMode
             SettingsService.SetMasterVolume(0.42f);
             SettingsService.SetLookSensitivity(1.75f);
             SettingsService.SetInvertY(true);
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             yield return null;
 
             Assert.That(PlayerPrefs.GetFloat("ls.settings.master"), Is.EqualTo(0.42f).Within(0.001f));
@@ -108,7 +108,7 @@ namespace LastSignal.Tests.PlayMode
         [UnityTest]
         public IEnumerator NewGame_WithoutSave_IsEnabledAndStartsIntro()
         {
-            SettingsService.SetSkipIntros(false);
+            SettingsService.SetSkipIntrosSession(false);
             menu.StartNewGame();
             yield return null;
 
@@ -148,7 +148,7 @@ namespace LastSignal.Tests.PlayMode
         [UnityTest]
         public IEnumerator NewGame_WithSkipPreference_LoadsIslandDirectly()
         {
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             menu.StartNewGame();
             yield return null;
             yield return null;
@@ -234,7 +234,7 @@ namespace LastSignal.Tests.PlayMode
             Assert.AreEqual(MenuScene, SceneManager.GetActiveScene().name,
                 "Menu should not have loaded the island yet.");
 
-            SettingsService.SetSkipIntros(true);
+            SettingsService.SetSkipIntrosSession(true);
             menu.StartNewGameInSlot(2);
             yield return null;
             yield return null;

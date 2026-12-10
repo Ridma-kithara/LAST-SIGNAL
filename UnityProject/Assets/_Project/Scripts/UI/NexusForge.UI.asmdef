@@ -5,6 +5,7 @@
         "NexusForge.Core",
         "NexusForge.Data",
         "NexusForge.Gameplay",
+        "NexusForge.Audio",
         "UnityEngine.UI",
         "Unity.RenderPipelines.Core.Runtime",
         "Unity.RenderPipelines.Universal.Runtime"

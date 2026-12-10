@@ -340,9 +340,12 @@ namespace LastSignal.Core
             GameEventBus.Publish(new AudioCueEvent(ChannelFoley, name, volume));
         }
 
-        public static void Footstep(string surface)
+        public static void Footstep(string surface) => Footstep(surface, 1f);
+
+        public static void Footstep(string surface, float volume)
         {
-            GameEventBus.Publish(new AudioCueEvent(ChannelFootstep, surface, 1f));
+            float clamped = volume < 0f ? 0f : volume > 1f ? 1f : volume;
+            GameEventBus.Publish(new AudioCueEvent(ChannelFootstep, surface, clamped));
         }
 
         public static void Radio(string clipName, float volume = 1f)

@@ -6,8 +6,8 @@
   "output": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/macOS/AppleSilicon.noindex/LAST SIGNAL.app",
   "result": "SUCCESS",
   "errors": 0,
-  "warnings": 0,
-  "size_bytes": 1769996597,
-  "seconds": 101.7,
+  "warnings": 16,
+  "size_bytes": 1780039030,
+  "seconds": 139.3,
   "runtime_tested_on_host": false
 }

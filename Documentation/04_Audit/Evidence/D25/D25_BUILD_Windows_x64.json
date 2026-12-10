@@ -6,8 +6,8 @@
   "output": "/Users/ridma/University/Icbt HD/GAMORA 2026/LAST_SIGNAL/Builds/Windows/x64/LAST SIGNAL.exe",
   "result": "SUCCESS",
   "errors": 0,
-  "warnings": 0,
-  "size_bytes": 817725393,
-  "seconds": 79.7,
+  "warnings": 15,
+  "size_bytes": 825144391,
+  "seconds": 89.6,
   "runtime_tested_on_host": false
 }
