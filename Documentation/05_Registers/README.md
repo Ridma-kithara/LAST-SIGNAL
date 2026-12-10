@@ -17,4 +17,4 @@ v1.5 under `Documentation/02_Story_Bible/`.
 
 Counts: 14 canonical characters, 4 wildlife species / 51 agents,
 31 campaign entries (M1–M30 + D12), 238 objectives, 14 in-engine cinematic clips,
-75 WAV assets. GOV-09 is not acquired. No voice, lip-sync or score masters exist.
+119 WAV assets (98 in Resources/Audio, 18 Phase5, 3 Boot). GOV-09 is not acquired. No voice, lip-sync or score masters exist.

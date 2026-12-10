@@ -23,7 +23,7 @@ snapshots (21 GB), followed by the Unity import cache (6.6 GB).
 
 | Path | Size | Files | Classification |
 |---|---:|---:|---|
-| `Builds/Archive.noindex/D25_builds` | 10.0 GB | 14 app bundles | **SAFE TO CLEAN (13 superseded), KEEP (pre_r12)** |
+| `Builds/Archive.noindex/D25_builds` | 10.0 GB | 14 app bundles | **SAFE TO CLEAN (all superseded); one install snapshot retained for rollback** |
 | `Builds/Archive.noindex/Project_Builds` | 7.3 GB | D20–D22/Phase5–6 builds | OWNER APPROVAL REQUIRED |
 | `UnityProject/Library` | 6.6 GB | 2,005 | SAFE TO CLEAN (regenerable cache) |
 | `Builds/Archive.noindex/D24_builds` | 2.2 GB | 3 platform builds | KEEP (D24 evidence) |
@@ -57,7 +57,7 @@ snapshots (21 GB), followed by the Unity import cache (6.6 GB).
 | `LAST SIGNAL_pre_r9.app` | `a487f98e77a79def` | **byte-identical duplicate of r8** |
 | `LAST SIGNAL_pre_r10.app` | `b6ad79ec1b0ab6cb` | superseded |
 | `LAST SIGNAL_pre_r11.app` | `d67d40d546aaef33` | superseded |
-| `LAST SIGNAL_pre_r12.app` | `3799717fcb52f29e` | **KEEP — last pre-audio install** |
+| `LAST SIGNAL_pre_r12.app` | `3799717fcb52f29e` | superseded by the audio final (removed) |
 | `LAST SIGNAL_prevlabel.app` | `cb65cdafb3608da4` | superseded |
 | `macOS_Intel/` | build output copy | superseded |
 
@@ -94,7 +94,7 @@ release builds and the installed `/Applications/LAST SIGNAL.app` are separate.
 
 **SAFE TO CLEAN after verification**
 
-1. 13 superseded D25 app snapshots listed in §3 (keep `pre_r12`).
+1. All superseded D25 app snapshots listed in §3, retaining one rollback install.
 2. `UnityProject/Library` after the final build and test pass; Unity rebuilds it.
 3. Old logs in `Logs/` and `UnityProject/Logs/` except the final D25 build/test
    logs.

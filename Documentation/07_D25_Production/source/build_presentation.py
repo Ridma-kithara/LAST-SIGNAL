@@ -431,7 +431,7 @@ kpis = [
     ("4", "canonical endings", 8.2, 2.0),
     ("238", "campaign objectives", 10.7, 2.0),
     ("3", "platform builds", 0.7, 4.0),
-    ("69", "original WAV cues", 3.2, 4.0),
+    ("119", "original WAV cues", 3.2, 4.0),
     (D25_LABEL, "D25 built-player checks", 5.7, 4.0),
     (str(D25.get("cinematic_clips", 0)), "in-engine cinematic clips", 8.2, 4.0),
     ("~39", "fps, Low 720p, test host", 10.7, 4.0),
@@ -809,20 +809,21 @@ finish(s, 23, [s.shapes[1].shape_id])
 # ---------------------------------------------------------------- slide 23 audio
 s = prs.slides.add_slide(prs.slide_layouts[6])
 set_bg(s)
-slide_title(s, "audio", "Sixty-nine original cues. No voice. No score.")
-cats = [("3", "BOOT STINGS"), ("4", "MUSIC BEDS"), ("2", "WEATHER"),
-        ("6", "COMBAT"), ("22", "FOLEY"), ("4", "RADIO"), ("10", "UI"), ("18", "SURVIVAL")]
+slide_title(s, "audio", "119 original cues. No voice. No score.")
+cats = [("3", "BOOT STINGS"), ("4", "MUSIC BEDS"), ("7", "AMBIENCE"),
+        ("5", "WEATHER"), ("7", "WILDLIFE"), ("20", "COMBAT"), ("37", "FOLEY"), ("10", "UI")]
 for i, (n, label) in enumerate(cats):
     x = 0.62 + i * 1.55
     add_text(s, n, x, 2.0, 0.95, 0.6, size=26, color=BONE, font=FONT, bold=True)
     add_text(s, label, x, 2.62, 1.4, 0.5, size=6.6, color=MUTED, font=FONT, caps=True, spacing=0.6)
 add_text(s, "Original procedural synthesis, project-owned. No sample library, no paid pack. "
-            "The ident set includes STING_LAST_SIGNAL.wav for the third beat.",
-         0.62, 3.45, 7.1, 1.0, size=11.5, color=BONE, font=SERIF, line_spacing=1.2)
+            "Plus 4 radio cues, 4 cinematic beds and 18 survival beds. The post-startup silence "
+            "is fixed: one AudioListener per scene, 43/43 new clips and persisted buses verified 39/39.",
+         0.62, 3.45, 7.1, 1.05, size=11, color=BONE, font=SERIF, line_spacing=1.16)
 add_text(s, "ABSENT", 0.62, 4.75, 1.2, 0.3, size=9, color=CRIMSON, font=FONT, bold=True, caps=True, spacing=2.0)
 bullets(s, ["Approved voice cast and recorded dialogue",
             "Composed score and final mix / loudness pass",
-            "Wildlife vocalisations",
+            "Full wildlife vocal system (only sparse calls exist)",
             "GOV-09 paid Military Radio asset (blocked)"],
         0.62, 5.12, 6.5, 1.7, size=9.5, gap=0.4)
 add_picture_fit(s, os.path.join(MEDIA, "03_startup_last_signal.png"), 8.15, 2.0, 4.55, 2.85)

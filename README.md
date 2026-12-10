@@ -202,7 +202,9 @@ D25 is a **master production build**. The distinction matters, so it is stated p
   `d12_complete` raised, and the gate sits immediately between M28 and M29.
 - Menu: emblem → cinematic title → interactive menu, skippable and reduced-motion aware.
 - Startup idents play once, skip correctly, and do not replay on return to the menu.
-- 61/61 D25 built-player checks, with the preserved startup and D23/D24 suites re-run.
+- 61/61 D25 built-player checks, plus 39/39 audio/gameplay checks (one AudioListener per
+  scene, active island music, built ambience, 43/43 new clips, four persisted buses),
+  with the preserved startup and D23/D24 suites re-run; 434/434 build-tree checksums.
 - 14 in-engine cinematic clips (C01-A, C02–C10, C15–C18) and the C11–C14 endings with
   the canon precedence Open Channel → Standing Watch → Black Box → Clear Sky.
 - 14 canonical characters resolve; 13/13 distinct appearance signatures; 13/13 cast
@@ -358,7 +360,7 @@ The complete D25 distributables are attached to the repository's
 
 | Package | Platform | Contents | Runtime status |
 |---|---|---|---|
-| `LAST_SIGNAL_D25_macOS_Intel.zip` | macOS Intel x86_64 | Full `LAST SIGNAL.app` | **Runtime-tested** on the Intel host and installed at `/Applications/LAST SIGNAL.app`: 61/61 D25, 41/41 D24, 14/14 startup |
+| `LAST_SIGNAL_D25_macOS_Intel.zip` | macOS Intel x86_64 | Full `LAST SIGNAL.app` | **Runtime-tested** on the Intel host and installed at `/Applications/LAST SIGNAL.app`: 39/39 audio, 61/61 D25, 41/41 D24, 14/14 startup, 113/113 D23 |
 | `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | macOS Apple Silicon ARM64 | Full `LAST SIGNAL.app` | Built and manifest-verified; **not runtime-tested** (no ARM host) |
 | `LAST_SIGNAL_D25_Windows_x64.zip` | Windows x64 | Full player tree (`LAST SIGNAL.exe`, `UnityPlayer.dll`, `_Data`) | Built and manifest-verified; **not runtime-tested** (Intel macOS host) |
 | `D25_RELEASE_SHA256.txt` | — | SHA-256 for the shipped trees | Verified locally |

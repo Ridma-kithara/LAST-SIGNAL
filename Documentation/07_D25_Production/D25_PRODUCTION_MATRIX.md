@@ -105,8 +105,8 @@ Status vocabulary (from §17):
 
 | Item | Observed state | Status |
 |---|---|---|
-| Audio assets | 75 WAVs: 22 foley, 10 UI, 12 combat, 4 radio, 4 music, 2 weather, 3 stings + misc | VERIFIED COMPLETE (SFX/music bed) |
-| Mixing / spatialisation | Master/Music/SFX/Ambience buses persisted and applied; combat one-shots spatialised | VERIFIED COMPLETE |
+| Audio assets | 119 WAVs: ambience 7, weather 5, wildlife 7, combat 20, Foley 37, UI 10, radio 4, music 4, stings 3, cinematic 4, survival 18 | VERIFIED COMPLETE (every gameplay event has a cue; one listener enforced) |
+| Mixing / spatialisation | Master/Music/SFX/Ambience buses persisted and applied; Warden/wildlife one-shots spatialised at their world positions; ducking under dialogue/cinematics | VERIFIED COMPLETE |
 | Character voice | No recorded dialogue, no cast | BLOCKED (owner/voice dependency) |
 | Lip-sync | Depends on voice masters | BLOCKED |
 | Original score | Placeholder music beds only; no composed score | PARTIALLY COMPLETE |

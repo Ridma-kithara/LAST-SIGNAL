@@ -18,7 +18,7 @@
 | Owner-supplied and third-party asset packs | `Assets_External/` | Published where licence permits; see `ASSET_LICENCE_REGISTER_D25.md` |
 | Story, production and audit documentation | `Documentation/` | Published |
 | Registers | `Documentation/05_Registers/` | Published |
-| Wiki Markdown source (58 pages, not published as a wiki) | `Documentation/07_D25_Production/wiki/` | Published as source only |
+| Wiki Markdown source (55 public pages + sidebar/footer, not published as a wiki) | `Documentation/07_D25_Production/wiki/` | Published as source only |
 | Report set | `Project Reports/` (DOCX, PDF, PPTX) | Published |
 | Release layout, build notes and checksums | `Releases/D25/` | Published |
 | Full macOS Intel package | GitHub D25 release asset | Published |

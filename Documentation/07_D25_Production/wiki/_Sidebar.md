@@ -58,3 +58,4 @@
 - [M28](Mission-M28-THE-LEDGER)
 - [M29](Mission-M29-THE-LONG-NIGHT)
 - [M30](Mission-M30-ONE-LAST-CHANCE)
+- [D12 — The Quiet Window](Mission-D12-THE-QUIET-WINDOW)

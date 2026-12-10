@@ -1,6 +1,6 @@
 # LAST SIGNAL — project wiki
 
-**RK VANTAGE GAMES** · in association with **NEXUS FORGE** · **D25 master production build, 9 December 2026**
+**RK VANTAGE GAMES** · in association with **NEXUS FORGE** · **D25 master production build, 11 December 2026**
 
 A single-player survival-mystery campaign set on a drowned island that decides who can be heard.
 

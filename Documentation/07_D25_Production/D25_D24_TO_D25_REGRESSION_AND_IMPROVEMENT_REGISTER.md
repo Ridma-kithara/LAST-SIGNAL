@@ -42,6 +42,7 @@ three logos. That is a real D25 regression, not a missing asset.
 | R-D25-06 | Combat sounds existed but were unused placeholders | No combat system | Six new project-generated clips (light/heavy swing, guard impact, dodge, player hurt, enemy alert) wired to the new combat path | **FIXED** — 75 original WAVs total in Resources |
 | R-D25-07 | Warden patrols could not be fought | No health/reaction layer | `CombatEnemy` component; non-lethal "driven off" defeat that cannot block a mission | **FIXED** |
 | R-D25-08 | No player attack | No combat controller | `PlayerCombat`: light/heavy/chain, guard, dodge with i-frames, stamina prices, hit detection, hit marker, target bar | **FIXED** |
+| R-D25-09 | Game fell silent after leaving the menu | Island scenes had no `AudioListener` | `AudioListenerGuard` + director re-assert; 44 further original cues; movement/interaction/environment/combat/cinematic wiring | **FIXED** — 119 original WAVs, 39/39 runtime audio checks |
 
 ---
 
