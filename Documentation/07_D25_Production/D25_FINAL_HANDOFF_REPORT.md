@@ -189,7 +189,7 @@ audio assertions, camera/combat feedback and the 44 new cues.
 | Paid assets in HEAD | none (only the exclusion notice is tracked) |
 | Owner video uploaded | no |
 
-### 6.1 Release packages (local, checksum-verified)
+### 6.1 Release packages (uploaded and digest-verified)
 
 | Package | Bytes | SHA-256 |
 |---|---:|---|
@@ -207,10 +207,22 @@ web session on this machine. `Tools/publish_wiki.sh` completes the publish in on
 command after a single manual page creation.
 See `Documentation/07_D25_Production/D25_WIKI_PUBLICATION.md`.
 
-### 6.3 Push and asset upload
+### 6.3 Push and history rewrite
 
-See the status block appended to this report on the day of publication
-(`Documentation/07_D25_Production/D25_GITHUB_PUBLICATION.md`, updated).
+The approved Fab-purge rewrite is now on the remote:
+
+```
+LFS upload   137/137 objects, 393 MB
+main         2e7c404 -> fae2da8 (forced) -> b9ea75f (docs)
+tag D25      216e6be -> 1d0975b -> 095b7b8
+```
+
+Anonymous checks after the push: repository page HTTP 200, README HTTP 200,
+`AUDIO_REGISTER_D25.md` HTTP 200 ("119 WAV assets"), `AudioListenerGuard.cs`
+HTTP 200, D25 release page HTTP 200. A new audio LFS object answers an anonymous
+batch request with a valid download href (3,528,044 B). Details in
+`D25_GITHUB_PUBLICATION.md`. Release-asset upload state is recorded there in
+§4.1.
 
 ---
 
@@ -233,7 +245,7 @@ See the status block appended to this report on the day of publication
 | Item | Status | Owner/dependency |
 |---|---|---|
 | Wiki pages live | **BLOCKED** | one manual first-page creation in a signed-in browser |
-| Release ZIP uploads to GitHub | **BLOCKED by bandwidth** | 1.27 GB over a mobile hotspot; assets were previously HTTP 100/408 timeouts. Local packages are complete and hashed |
+| Release ZIP uploads to GitHub | **VERIFIED COMPLETE** | all five D25 assets uploaded; GitHub digest matches local SHA-256; anonymous ranged download HTTP 206 |
 | Voice acting, lip-sync, dialogue bus | **BLOCKED** | no approved voice assets exist |
 | Original orchestral score, final loudness/surround mix, human audition | **NOT STARTED / PARTIALLY COMPLETE** | owner/audio engineer |
 | Apple Silicon and Windows runtime testing | **IMPLEMENTED, NOT RUNTIME VERIFIED** | no ARM/Windows host here |

@@ -1,88 +1,112 @@
 # D25 GitHub Publication Report
 
-**Recorded:** 9 December 2026
+**Updated:** 11 December 2026
 **Repository:** https://github.com/Ridma-kithara/LAST-SIGNAL
-**Owner:** `Ridma-kithara` (authenticated account confirmed)
-**Visibility:** Private
-**Branch:** `main`
+**Owner:** `Ridma-kithara`
+**Visibility:** **PUBLIC** (`private: false`, `visibility: public`, `has_wiki: true`)
+**Default branch:** `main` at `b9ea75f400dc1611b76bb713fdb1e0b260fae3f1`
+**Tag:** `D25` → `095b7b86b610c43810064c77f7049501e40bc9c4` (annotated)
 
 ---
 
-## 1. What was published
+## 1. What is published
 
 | Item | Location | Status |
 |---|---|---|
-| D25 source, scripts, scenes, prefabs, materials and `.meta` files | `UnityProject/` | Published |
-| Blender sources (107 `.blend` files outside local backups) | `Assets_Custom/Blender/` | Published |
-| Exported FBX/PNG derivatives and textures | `Assets/`, `Assets_Custom/Exports/` | Published |
-| Owner-supplied and third-party asset packs | `Assets_External/` | Published where licence permits; see `ASSET_LICENCE_REGISTER_D25.md` |
-| Story, production and audit documentation | `Documentation/` | Published |
-| Registers | `Documentation/05_Registers/` | Published |
-| Wiki Markdown source (55 public pages + sidebar/footer, not published as a wiki) | `Documentation/07_D25_Production/wiki/` | Published as source only |
-| Report set | `Project Reports/` (DOCX, PDF, PPTX) | Published |
-| Release layout, build notes and checksums | `Releases/D25/` | Published |
-| Full macOS Intel package | GitHub D25 release asset | Published |
-| Full macOS Apple Silicon package | GitHub D25 release asset | Published |
-| Full Windows x64 package | GitHub D25 release asset | Published |
+| D25 source, scripts, scenes, prefabs, materials, `.meta` | `UnityProject/` | Published |
+| Audio completion code (`AudioListenerGuard`, director, wiring) | `UnityProject/Assets/_Project/Scripts/Audio/` | Published |
+| 44 new original WAVs + generators | `Resources/Audio/`, `Tools/Audio/` | Published (LFS) |
+| Blender sources (107 `.blend`) | `Assets_Custom/Blender/` | Published |
+| Exports and textures | `Assets/`, `Assets_Custom/Exports/` | Published |
+| Documentation, registers, audits, evidence | `Documentation/` | Published |
+| Wiki Markdown source (55 public pages + sidebar/footer) | `Documentation/07_D25_Production/wiki/` | Published as source; live wiki blocked (see §5) |
+| Report set | `Project Reports/` (DOCX, PDF, PPTX) | Published, regenerated 11 Dec |
+| Release layout, build notes, checksums | `Builds/Releases/D25/` | Published |
+| Player packages | GitHub D25 release assets | **Published, digest-verified (§4)** |
 
-## 2. Why the players are release assets, not Git blobs
+## 2. History rewrite (approved Fab purge)
 
-The Free plan provides 1 GB of Git LFS storage and 1 GB/month of bandwidth; 354 MB was
-already used by the preserved D24/D23 LFS objects. The three D25 player trees total
-about 2.7 GB, and GitHub rejects any non-LFS file over 100 MB. The complete packages are
-therefore attached in full to the D25 release:
+The one previously approved force-push replaced the remote history that still
+contained the Fab Standard License props. The rewrite was prepared earlier with a
+local backup; this pass re-pointed the remote refs:
 
-- `LAST_SIGNAL_D25_macOS_Intel.zip` — full `.app`
-- `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` — full `.app`
-- `LAST_SIGNAL_D25_Windows_x64.zip` — full player tree (`LAST_SIGNAL.exe`, `UnityPlayer.dll`, `LAST SIGNAL_Data`)
+```
+LFS upload          137/137 objects, 393 MB
+main                2e7c404 → fae2da8  (forced update)
+tag D25             216e6be → 1d0975b  (forced update)
+main                fae2da8 → b9ea75f  (fast-forward, docs)
+tag D25             1d0975b → 095b7b8  (moved to the docs tip)
+```
 
-This is an explicit, documented limit, not an omission. The repository still records the
-exact local paths, sizes, build records and SHA-256 sums.
+No paid asset is tracked: `git ls-files` matches only
+`Documentation/Assets/EXCLUDED_FAB_ASSETS_AND_INSTALL.md` for Fab-related names.
 
 ## 3. Verification performed
 
 | Check | Result |
 |---|---|
-| Authenticated account | `Ridma-kithara` |
-| Repository private | Yes (`private: true`; unauthenticated API returns 404) |
-| Branch | `main` |
-| Git history | Preserved; D25 commits appended |
-| Git LFS objects | 93/93 present remotely (batch API); `git lfs fsck` OK |
-| Round-trip LFS check | `Crate.zip` downloaded from the remote LFS endpoint; SHA-256 matched (`d3bdfd…`) |
-| Release assets | see §4 |
-| SHA-256 of local packages | recorded in `D25_RELEASE_ASSETS_SHA256.txt` |
-| Secret scan | No tokens, private keys or passwords found in tracked text |
-| Wiki published | **No** — source only |
+| Anonymous API visibility | `private: false`, `visibility: public` |
+| Anonymous repository page | HTTP 200 |
+| Anonymous README | HTTP 200, current text served |
+| Anonymous `AUDIO_REGISTER_D25.md` | HTTP 200, "119 WAV assets" |
+| Anonymous `AudioListenerGuard.cs` | HTTP 200 |
+| Anonymous D25 release page | HTTP 200 |
+| Git LFS objects | 140 tracked (90 existing + 50 new) |
+| Remote LFS batch for a new cue | `HTTP 200`, oid `6e26591cf892…`, 3,528,044 B, download href present |
+| Secret scan of every changed text file | no tokens, keys or passwords |
+| Owner video uploaded | **no** |
+| Wiki feature | enabled, public; wiki repo not yet created by GitHub (§5) |
 
-## 4. Remote download verification
+## 4. Release assets
 
-LFS: all 93 objects answered a remote batch-download request, and one file
-(`Assets_External/GAMORA_Official/Wooden_Crate/Extracted/source/Crate.zip`,
-2,965,487 bytes) was downloaded from the remote endpoint and hashed: match.
+Local packages are complete and checksum-verified (**3/3 OK**):
 
-The three packages are uploaded one at a time to the release. The host's upload link
-measures roughly 40–80 KB/s (a mobile hotspot); a 437 MB asset takes hours. The table
-below records the local truth immediately and is completed with the remote digest and
-round-trip result when each upload finishes.
+| Asset | Bytes | SHA-256 |
+|---|---:|---|
+| `LAST_SIGNAL_D25_macOS_Intel.zip` | 443,724,749 | `29f26ca59dca41776030556837e5d3ddef68e34a892dd9b6b8919ec6ce98c987` |
+| `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | 440,622,001 | `2738130e0bef4999f9c1a5ba2c43b5f59270b00b985af878d74d5d8d97977717` |
+| `LAST_SIGNAL_D25_Windows_x64.zip` | 450,827,217 | `7779120e4cd3ccb2d6bb833dc88fb1459838c85c61ce1b55de22bf1e8a50c21c` |
+| `D25_RELEASE_ASSETS_SHA256.txt` | 301 | see file |
+| `BUILD_NOTES_D25.md` | — | see file |
 
-| Asset | Bytes | Local SHA-256 | Remote state |
-|---|---:|---|---|
-| `LAST_SIGNAL_D25_macOS_Intel.zip` | 437,078,042 | `522cafbe5f329eed0ecb23594f70bcb82b2b5ee0be1c86f3cfe1a915fd8e2660` | uploading |
-| `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | 433,892,526 | `0448e8fa30e9aa73ad175894e83896bcfe78747b079620c457fa3d41a974dcda` | uploading |
-| `LAST_SIGNAL_D25_Windows_x64.zip` | 444,150,520 | `aa28a4b1bcd17ec747c16ae8ece9372f29a2870358ab08f185530550130465b2` | uploading |
-| `D25_RELEASE_ASSETS_SHA256.txt` | 301 | see file | queued |
+The upload used `Tools/upload_release_assets.sh`; the link sustained ≈900 KB/s and
+each package took about eight minutes. Two small text assets were re-posted with
+an explicit content type after the script's `application/zip` type returned 422;
+all five assets are now present.
 
-## 5. What is not in the repository
+### 4.1 Remote state — uploaded and digest-verified
+
+Every asset reached `state: uploaded`, and GitHub's own `digest` field matches
+the local SHA-256 exactly:
+
+| Asset | Bytes | Remote digest |
+|---|---:|---|
+| `LAST_SIGNAL_D25_macOS_Intel.zip` | 443,724,749 | `sha256:29f26ca5…c987` |
+| `LAST_SIGNAL_D25_macOS_AppleSilicon.zip` | 440,622,001 | `sha256:2738130e…7717` |
+| `LAST_SIGNAL_D25_Windows_x64.zip` | 450,827,217 | `sha256:7779120e…c21c` |
+| `D25_RELEASE_ASSETS_SHA256.txt` | 301 | `sha256:04a1a462…f555` |
+| `BUILD_NOTES_D25.md` | 2,321 | `sha256:7524b63d…3f0b` |
+
+Anonymous ranged download of the Intel package and the build notes returned
+`HTTP 206`, so the assets are publicly reachable without authentication. The
+release `475536803` (tag `D25`) now lists all five assets.
+
+## 5. Wiki
+
+The repository wiki is enabled and public, but GitHub creates the wiki git
+repository only when a signed-in user saves the first page; there is no wiki REST
+or GraphQL endpoint, and this machine has no signed-in GitHub web session.
+`Tools/publish_wiki.sh` publishes all 55 pages in one command once that page
+exists. Full evidence: `D25_WIKI_PUBLICATION.md`.
+
+## 6. What is not in the repository
 
 | Excluded | Reason |
 |---|---|
-| `UnityProject/Library/`, `Temp/`, `Obj/`, `Logs/` | Unity-generated caches; not source |
-| `_backups/`, `*.blend1` | Local autosave/backup copies |
-| `Builds/` player trees | 2.7 GB; published as release assets instead (LFS quota and the 100 MB blob limit) |
-| `Documentation/06_D24_Release/…` binaries | None existed; documents are tracked |
-| Credentials, tokens, keys | Never present in tracked text (scanned) |
-| GOV-09 Military Radio | Not acquired; no licence |
-| Paid/NonCommercial marketplace assets | None redistributed |
-
-`Project Reports/` is tracked (three deliverables) so a reader can open the report
-without a build.
+| `UnityProject/Library/`, `Temp/`, `Obj/`, `Logs/` | Unity caches |
+| `_backups/`, `*.blend1` | local autosave copies |
+| `Builds/` player trees | 2.3 GB; published as release assets (100 MB blob limit, LFS quota) |
+| Fab Standard License props | licence forbids redistribution |
+| GOV-09 Military Radio | never acquired; no licence |
+| Credentials, tokens, keys | scanned; never present |
+| Owner gameplay video | not uploaded, per instruction |
