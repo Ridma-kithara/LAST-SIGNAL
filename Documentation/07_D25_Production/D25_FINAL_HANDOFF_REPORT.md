@@ -213,8 +213,8 @@ The approved Fab-purge rewrite is now on the remote:
 
 ```
 LFS upload   137/137 objects, 393 MB
-main         2e7c404 -> fae2da8 (forced) -> b9ea75f (docs)
-tag D25      216e6be -> 1d0975b -> 095b7b8
+main         2e7c404 -> fae2da8 (forced) -> b9ea75f -> 9a6805f -> 8be30d6
+tag D25      216e6be -> 1d0975b -> ... -> e814158
 ```
 
 Anonymous checks after the push: repository page HTTP 200, README HTTP 200,
