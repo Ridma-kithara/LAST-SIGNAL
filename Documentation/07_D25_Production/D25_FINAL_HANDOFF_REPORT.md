@@ -120,7 +120,8 @@ audio hashes; no duplicate `.blend`/FBX/large assets; release ZIPs all distinct.
 `ProjectSettings`, Blender originals (107 `.blend`), exports, `Builds/Release`
 ZIPs, `D24_builds`, D23/D24/D25 evidence, `Documentation/Final`, registers,
 `.git` + all LFS objects, the installed app, one rollback install
-(`pre_r13`), and both five-minute D25 captures.
+(`pre_r13`). The two five-minute D25 test captures were later deleted under explicit
+owner approval (§4).
 
 **OWNER APPROVAL REQUIRED (not deleted):**
 `Builds/Archive.noindex/Project_Builds` (7.3 GB) and
@@ -128,24 +129,27 @@ ZIPs, `D24_builds`, D23/D24/D25 evidence, `Documentation/Final`, registers,
 
 ---
 
-## 4. Owner video
+## 4. Owner video and the temporary captures
 
-**Status: VERIFIED — preserved, not re-recorded.**
+**Status: owner video preserved; the two agent test captures deleted on explicit owner approval.**
 
-No owner-supplied gameplay video exists on this machine (searched the project,
-Desktop, Movies, Documents, iCloud Drive, Downloads, plus an `mdfind` duration
-sweep). The two five-minute D25 captures that do exist are intact:
+No owner-supplied gameplay video exists on this machine (project, Desktop,
+Movies, Documents, iCloud Drive, Downloads, plus an `mdfind` duration sweep). It
+was never touched.
 
-| File | Size | Duration | Resolution | Created |
-|---|---:|---:|---|---|
-| `…/T/opencode/D25_CAPTURE_20261210_182512.mov` | 803,341,331 B | 320.04 s | 2304×1440 | 2026-12-10 12:55 UTC |
-| `…/T/opencode/D25_CAPTURE_20261210_185539.mov` | 1,040,595,143 B | 335.03 s | 2304×1440 | 2026-12-10 13:25 UTC |
+The two agent-recorded five-minute D25 captures were verified against the audit
+(byte size, duration and SHA-256 all matched) and then permanently deleted under
+the owner's explicit instruction, with no backup made:
 
-Full path: `/private/var/folders/43/y5krjqg950s10t6ms9qph6rr0000gn/T/opencode/`.
-No video was recorded, generated, edited, moved, renamed, uploaded or deleted.
+| File (in `/private/var/folders/43/y5krjqg950s10t6ms9qph6rr0000gn/T/opencode/`) | Bytes | Duration | SHA-256 |
+|---|---:|---:|---|
+| `D25_CAPTURE_20261210_182512.mov` | 803,341,331 | 320.04 s | `0a0da886…c59e1e57` |
+| `D25_CAPTURE_20261210_185539.mov` | 1,040,595,143 | 335.03 s | `470ce0bb…3e9e524a` |
+
+Total reclaimed: **1,843,936,474 bytes = 1.717 GiB = 1.843 GB** (measured free-space
+gain 1,816,800 KB). Both paths confirmed absent afterwards. The preserved
+`D22_ENDINGS_REVIEW_960x540.mov` and every branding/cinematic video remain.
 Details: `Documentation/04_Audit/D25_VIDEO_PRESERVATION.md`.
-
----
 
 ## 5. Builds and installation
 

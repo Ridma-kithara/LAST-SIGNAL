@@ -135,7 +135,9 @@ Free space rose from 84 GB to 94 GB.
 No OWNER APPROVAL REQUIRED item was deleted. `Project_Builds`, `D23`,
 `D24_builds`, the release ZIPs, `pre_r13`, `Documentation/04_Audit/Evidence`,
 `Documentation/Final`, the Blender sources, the Unity project and `.git` were
-untouched. The two D25 gameplay captures (320 s and 335 s) were preserved.
+untouched. The two D25 test captures (320 s and 335 s) were preserved at cleanup
+time and later deleted under explicit owner approval on 11 December 2026
+(1,843,936,474 bytes; see `D25_VIDEO_PRESERVATION.md`).
 
 ## 8. Verification after cleanup
 
