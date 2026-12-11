@@ -4,8 +4,8 @@
 **Repository:** https://github.com/Ridma-kithara/LAST-SIGNAL
 **Owner:** `Ridma-kithara`
 **Visibility:** **PUBLIC** (`private: false`, `visibility: public`, `has_wiki: true`)
-**Default branch:** `main` at `8be30d6ccff8aaac99539c606c4784ecc412808a`
-**Tag:** `D25` → `e81415812cc2c6e0a0f9c52bc8783041336b4b5b` (annotated)
+**Default branch:** `main` (live tip: `git ls-remote origin refs/heads/main`)
+**Tag:** `D25` (annotated; live value: `git ls-remote origin refs/tags/D25`)
 
 ---
 
