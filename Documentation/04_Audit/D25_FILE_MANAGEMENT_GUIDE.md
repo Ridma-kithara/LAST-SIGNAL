@@ -97,14 +97,17 @@ Run it before every release and after every cleanup.
 
 | Measure | Before (11 Dec, pre-cleanup) | After | Change |
 |---|---:|---:|---:|
-| Project size | 41,220,544 KB (≈39.3 GiB) | 24,874,040 KB (≈23.7 GiB) | **−15.61 GB** |
+| Project size | 41,220,544 KB (≈39.3 GiB) | 24,874,040 KB (≈23.7 GiB) at cleanup; 24.1 GiB settled | **−15.61 GB** |
 | `Builds/` | 23 GB | 16 GB | −7 GB |
 | `UnityProject/` | 7.9 GB | 3.0 GB | −4.9 GB |
 | Free disk | 84 GB | 94 GB immediately after | +10 GB |
 | D25 install snapshots | 14 × 761 MB | 1 × 761 MB (rollback) | −9.9 GB |
 
 `UnityProject` is now 3.0 GB because the regenerable `Library` build caches were
-cleared; the next Unity build re-creates them.
+cleared. The final rebuilds, re-zipping and new Git/LFS objects settled the
+project at **24.1 GiB / 80 GB free**, a net **≈15.2 GiB** below the 39.3 GiB
+baseline. One 949 MB `tmp_pack_*` from an interrupted diagnostic fetch was also
+removed; both `git fsck` and `git lfs fsck` pass.
 
 ## 7. Every move, rename and deletion in this pass
 

@@ -150,3 +150,24 @@ untouched. The two D25 gameplay captures (320 s and 335 s) were preserved.
 - `/Applications/LAST SIGNAL.app` exists and its binary SHA-256 is
   `8b75cc1106a34c235ddd7f843c80ff74fc29de7ae55e060296355a5f4cbc7ef1`.
 - Protected-path existence was re-checked after cleanup.
+
+### 8.1 Final reconciled state (11 December, after the last builds)
+
+The cleanup measurement above (23.7 GiB) was taken immediately after deletion.
+The final rebuild of three players, the re-zipping of the release packages, the
+new audio assets and the new Git/LFS objects then added roughly 1 GiB, so the
+settled figure is:
+
+| Measure | Value |
+|---|---:|
+| Project after everything | 24,220,444 KB (≈24.1 GiB) |
+| `Builds/` | 16 GB |
+| `UnityProject/` | 3.0 GB |
+| `Documentation/` | 942 MB |
+| `.git` (objects 1.7 GB + LFS 392 MB) | 2.1 GB |
+| Free disk | 80 GB |
+
+Net reduction from the audited 39.3 GiB baseline: **≈15.2 GiB**. A final scan
+also removed a 994,779,147-byte `tmp_pack_2QwGCO` left in
+`.git/objects/pack/` by the interrupted diagnostic fetch; `git fsck` and
+`git lfs fsck` both pass afterwards.
